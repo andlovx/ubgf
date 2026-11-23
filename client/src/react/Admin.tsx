@@ -1,0 +1,86 @@
+import Alert from '@mui/material/Alert';
+import Box from '@mui/material/Box';
+import Button from '@mui/material/Button';
+import MenuItem from '@mui/material/MenuItem';
+import Paper from '@mui/material/Paper';
+import Stack from '@mui/material/Stack';
+import TextField from '@mui/material/TextField';
+import Typography from '@mui/material/Typography';
+import { useState, type FormEvent } from 'react';
+import { api } from '../api/ApiClient';
+import type { Settings } from '../api/types';
+import { Page } from './Page';
+import { useSession } from './session';
+import { Users } from './Users';
+
+function SettingsForm() {
+  const { settings, pages, refresh } = useSession();
+  const [values, setValues] = useState<Settings>(settings);
+  const [status, setStatus] = useState<{ ok: boolean; text: string } | null>(null);
+
+  const set = (key: keyof Settings) => (event: { target: { value: string } }) =>
+    setValues({ ...values, [key]: event.target.value });
+
+  async function save(event: FormEvent) {
+    event.preventDefault();
+    try {
+      await api.saveSettings(values);
+      await refresh();
+      setStatus({ ok: true, text: 'Sparat.' });
+    } catch (err) {
+      setStatus({ ok: false, text: (err as Error).message });
+    }
+  }
+
+  return (
+    <Paper variant="outlined" sx={{ p: 3 }}>
+      <Stack component="form" spacing={2} onSubmit={(event) => void save(event)}>
+        <Typography variant="h2">Inställningar</Typography>
+        <TextField
+          label="Webbplatsens titel"
+          value={values.site_title}
+          onChange={set('site_title')}
+          required
+        />
+        <TextField label="Undertitel" value={values.site_tagline} onChange={set('site_tagline')} />
+        <TextField select label="Startsida" value={values.home_page} onChange={set('home_page')}>
+          {!pages.some((page) => page.slug === values.home_page) && (
+            <MenuItem value={values.home_page}>{values.home_page} (saknas)</MenuItem>
+          )}
+          {pages.map((page) => (
+            <MenuItem key={page.slug} value={page.slug}>
+              {page.title} ({page.slug})
+            </MenuItem>
+          ))}
+        </TextField>
+        {status && <Alert severity={status.ok ? 'success' : 'error'}>{status.text}</Alert>}
+        <Box>
+          <Button type="submit" variant="contained">
+            Spara inställningar
+          </Button>
+        </Box>
+      </Stack>
+    </Paper>
+  );
+}
+
+export function Admin() {
+  return (
+    <Page wide>
+      <Typography variant="h1" sx={{ mb: 3 }}>
+        Administration
+      </Typography>
+      <Box
+        sx={{
+          display: 'grid',
+          gap: 3,
+          alignItems: 'start',
+          gridTemplateColumns: { lg: 'minmax(0, 1fr) minmax(0, 1.8fr)' },
+        }}
+      >
+        <SettingsForm />
+        <Users />
+      </Box>
+    </Page>
+  );
+}

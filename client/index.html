@@ -1,12 +1,33 @@
 <!doctype html>
-<html lang="en">
+<html lang="sv">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0c2347" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>UBGF</title>
+    <!--
+      Sets the colour mode before the first paint, so a dark page never flashes
+      white. Uses the same storage key and attribute as the MUI theme
+      (src/react/theme.ts), which takes over once the app has loaded.
+    -->
+    <script>
+      try {
+        var mode = localStorage.getItem('ubgf.theme');
+        if (mode !== 'light' && mode !== 'dark') {
+          mode = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', mode);
+      } catch (e) {}
+    </script>
+    <style>
+      html { background: #f6f7fb; }
+      html[data-theme='dark'] { background: #0b1220; }
+    </style>
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <script type="module" src="/src/react/main.tsx"></script>
   </body>
 </html>
