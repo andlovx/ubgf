@@ -1,0 +1,263 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import Database from 'better-sqlite3';
+
+/** `root` is never stored: it is an account whose email is listed in `SUPER_USERS` in `.env`. */
+export type Role = 'user' | 'admin' | 'root';
+export type StoredRole = Exclude<Role, 'root'>;
+
+export interface User {
+  id: number;
+  /** Lower-case, and unique: the email is what identifies an account at login. */
+  email: string;
+  name: string;
+  avatarUrl: string | null;
+  role: Role;
+  createdAt: string;
+  lastLoginAt: string | null;
+}
+
+/** A root (supervisor) account, defined by an entry of `SUPER_USERS` in `.env`. */
+export interface SuperUser {
+  name: string;
+  email: string;
+}
+
+export interface UserInput {
+  email: string;
+  name: string;
+  role: StoredRole;
+}
+
+/**
+ * Every setting the application knows about, with its default. Settings are
+ * site configuration and are readable by everyone, so nothing secret belongs here.
+ */
+export const SETTING_DEFAULTS = {
+  site_title: 'UBGF',
+  site_tagline: 'Uppsala Backgammon Förening',
+  home_page: 'index',
+} as const;
+
+export type SettingKey = keyof typeof SETTING_DEFAULTS;
+export type Settings = Record<SettingKey, string>;
+
+/** Ordered schema migrations; `PRAGMA user_version` records how many have run. */
+const MIGRATIONS = [
+  `
+  CREATE TABLE settings (
+    key   TEXT PRIMARY KEY,
+    value TEXT NOT NULL
+  );
+  CREATE TABLE users (
+    id          INTEGER PRIMARY KEY,
+    provider    TEXT NOT NULL,
+    provider_id TEXT NOT NULL,
+    email       TEXT,
+    name        TEXT NOT NULL,
+    avatar_url  TEXT,
+    role        TEXT NOT NULL DEFAULT 'user' CHECK (role IN ('user', 'admin')),
+    created_at  TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    UNIQUE (provider, provider_id)
+  );
+  CREATE TABLE sessions (
+    sid        TEXT PRIMARY KEY,
+    data       TEXT NOT NULL,
+    expires_at INTEGER NOT NULL
+  );
+  CREATE INDEX sessions_expires_at ON sessions (expires_at);
+  `,
+  // Accounts are identified by email instead of by login provider, so that an
+  // administrator can add a user before they have ever logged in. Rows that
+  // share an email are merged (an administrator row wins); rows without an
+  // email are dropped, since they can no longer log in.
+  `
+  CREATE TABLE users_new (
+    id            INTEGER PRIMARY KEY,
+    email         TEXT NOT NULL UNIQUE,
+    name          TEXT NOT NULL,
+    avatar_url    TEXT,
+    role          TEXT NOT NULL DEFAULT 'user' CHECK (role IN ('user', 'admin')),
+    created_at    TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    last_login_at TEXT
+  );
+  INSERT OR IGNORE INTO users_new (id, email, name, avatar_url, role, created_at)
+    SELECT id, lower(email), name, avatar_url, role, created_at
+    FROM users WHERE email IS NOT NULL AND email <> ''
+    ORDER BY (role = 'admin') DESC, id;
+  DROP TABLE users;
+  ALTER TABLE users_new RENAME TO users;
+  `,
+];
+
+const USER_COLUMNS = `
+  id, email, name, avatar_url AS avatarUrl, role,
+  created_at AS createdAt, last_login_at AS lastLoginAt
+`;
+
+const EMAIL_PATTERN = /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/;
+
+export class Db {
+  readonly sqlite: Database.Database;
+
+  static isSettingKey(key: string): key is SettingKey {
+    return Object.hasOwn(SETTING_DEFAULTS, key);
+  }
+
+  static isValidEmail(value: unknown): value is string {
+    return typeof value === 'string' && value.length <= 254 && EMAIL_PATTERN.test(value);
+  }
+
+  /** `file` may be `:memory:` for tests. `superUsers` are the root accounts from `.env`. */
+  constructor(
+    file: string,
+    private readonly superUsers: readonly SuperUser[] = [],
+  ) {
+    if (file !== ':memory:') fs.mkdirSync(path.dirname(file), { recursive: true });
+    this.sqlite = new Database(file);
+    this.sqlite.pragma('journal_mode = WAL');
+    this.sqlite.pragma('foreign_keys = ON');
+    this.migrate();
+  }
+
+  private migrate(): void {
+    const current = this.sqlite.pragma('user_version', { simple: true }) as number;
+    for (let version = current; version < MIGRATIONS.length; version++) {
+      this.sqlite.transaction(() => {
+        this.sqlite.exec(MIGRATIONS[version]!);
+        this.sqlite.pragma(`user_version = ${version + 1}`);
+      })();
+    }
+  }
+
+  close(): void {
+    this.sqlite.close();
+  }
+
+  // --- settings -----------------------------------------------------------
+
+  getSettings(): Settings {
+    const rows = this.sqlite.prepare('SELECT key, value FROM settings').all() as {
+      key: string;
+      value: string;
+    }[];
+    const settings: Settings = { ...SETTING_DEFAULTS };
+    for (const row of rows) {
+      if (Db.isSettingKey(row.key)) settings[row.key] = row.value;
+    }
+    return settings;
+  }
+
+  setSettings(values: Partial<Settings>): void {
+    const upsert = this.sqlite.prepare(
+      `INSERT INTO settings (key, value) VALUES (?, ?)
+       ON CONFLICT (key) DO UPDATE SET value = excluded.value`,
+    );
+    this.sqlite.transaction(() => {
+      for (const [key, value] of Object.entries(values)) upsert.run(key, value);
+    })();
+  }
+
+  // --- users --------------------------------------------------------------
+
+  /** Applies the super users from `.env` on top of a stored row: their role and name. */
+  private effective<T extends User | undefined>(user: T): T {
+    const superUser = user && this.superUser(user.email);
+    return superUser ? { ...user, role: 'root', name: superUser.name } : user;
+  }
+
+  private superUser(email: string): SuperUser | undefined {
+    const address = email.toLowerCase();
+    return this.superUsers.find((entry) => entry.email === address);
+  }
+
+  isRoot(email: string): boolean {
+    return this.superUser(email) !== undefined;
+  }
+
+  getUser(id: number): User | undefined {
+    return this.effective(
+      this.sqlite.prepare(`SELECT ${USER_COLUMNS} FROM users WHERE id = ?`).get(id) as
+        | User
+        | undefined,
+    );
+  }
+
+  getUserByEmail(email: string): User | undefined {
+    return this.effective(
+      this.sqlite
+        .prepare(`SELECT ${USER_COLUMNS} FROM users WHERE email = ?`)
+        .get(email.toLowerCase()) as User | undefined,
+    );
+  }
+
+  listUsers(): User[] {
+    const users = this.sqlite
+      .prepare(`SELECT ${USER_COLUMNS} FROM users ORDER BY name COLLATE NOCASE, id`)
+      .all() as User[];
+    return users.map((user) => this.effective(user));
+  }
+
+  /** The caller checks first that the email is free. */
+  createUser(input: UserInput): User {
+    return this.sqlite
+      .prepare(
+        `INSERT INTO users (email, name, role) VALUES (@email, @name, @role)
+         RETURNING ${USER_COLUMNS}`,
+      )
+      .get({ ...input, email: input.email.toLowerCase() }) as User;
+  }
+
+  /** Changes the given fields and leaves the others as they are. */
+  updateUser(id: number, changes: Partial<UserInput>): User | undefined {
+    return this.effective(
+      this.sqlite
+        .prepare(
+          `UPDATE users SET
+             email = COALESCE(@email, email),
+             name = COALESCE(@name, name),
+             role = COALESCE(@role, role)
+           WHERE id = @id RETURNING ${USER_COLUMNS}`,
+        )
+        .get({
+          id,
+          email: changes.email?.toLowerCase() ?? null,
+          name: changes.name ?? null,
+          role: changes.role ?? null,
+        }) as User | undefined,
+    );
+  }
+
+  /** The user's sessions end by themselves: a session whose user is gone is anonymous. */
+  deleteUser(id: number): boolean {
+    return this.sqlite.prepare('DELETE FROM users WHERE id = ?').run(id).changes > 0;
+  }
+
+  /**
+   * Called when somebody has proved they own `email`. Returns their account,
+   * or undefined when no administrator has added them: only known users may
+   * log in. A super user needs no row in advance; one is created here.
+   */
+  recordLogin(email: string, avatarUrl: string | null): User | undefined {
+    const address = email.toLowerCase();
+    const superUser = this.superUser(address);
+    if (superUser) {
+      this.sqlite
+        .prepare(
+          `INSERT INTO users (email, name, role) VALUES (?, ?, 'user')
+           ON CONFLICT (email) DO NOTHING`,
+        )
+        .run(address, superUser.name);
+    }
+    return this.effective(
+      this.sqlite
+        .prepare(
+          `UPDATE users SET
+             avatar_url = COALESCE(?, avatar_url),
+             last_login_at = CURRENT_TIMESTAMP
+           WHERE email = ? RETURNING ${USER_COLUMNS}`,
+        )
+        .get(avatarUrl, address) as User | undefined,
+    );
+  }
+}

@@ -2,44 +2,48 @@ import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { PageStore, isValidSlug, parsePageFile, renderMarkdown } from '../src/pages.js';
+import { MarkdownRenderer } from '../src/MarkdownRenderer.js';
+import { PageFile } from '../src/PageFile.js';
+import { PageStore } from '../src/PageStore.js';
 
-describe('isValidSlug', () => {
+describe('PageStore.isValidSlug', () => {
   it.each(['index', 'about-us', 'page-2'])('accepts %s', (slug) => {
-    expect(isValidSlug(slug)).toBe(true);
+    expect(PageStore.isValidSlug(slug)).toBe(true);
   });
 
   it.each(['', '..', '../etc', 'a/b', 'a.b', 'Upper', '-a', 'a--b', 'a-'])(
     'rejects %j',
     (slug) => {
-      expect(isValidSlug(slug)).toBe(false);
+      expect(PageStore.isValidSlug(slug)).toBe(false);
     },
   );
 });
 
-describe('parsePageFile', () => {
+describe('PageFile.parse', () => {
   it('reads front matter', () => {
-    const source = parsePageFile('---\ntitle: Hello\nvisibility: public\n---\n# Body\n', 'x');
+    const source = PageFile.parse('---\ntitle: Hello\nvisibility: public\n---\n# Body\n', 'x');
     expect(source).toEqual({ title: 'Hello', visibility: 'public', markdown: '# Body\n' });
   });
 
   it('keeps pages without a valid visibility private', () => {
-    expect(parsePageFile('# Body', 'x')).toEqual({
+    expect(PageFile.parse('# Body', 'x')).toEqual({
       title: 'x',
       visibility: 'admins',
       markdown: '# Body',
     });
-    expect(parsePageFile('---\nvisibility: everyone\n---\n', 'x').visibility).toBe('admins');
+    expect(PageFile.parse('---\nvisibility: everyone\n---\n', 'x').visibility).toBe('admins');
   });
 });
 
-describe('renderMarkdown', () => {
+describe('MarkdownRenderer', () => {
+  const renderer = new MarkdownRenderer();
+
   it('renders markdown', () => {
-    expect(renderMarkdown('# Hi\n\n**bold**')).toContain('<strong>bold</strong>');
+    expect(renderer.render('# Hi\n\n**bold**')).toContain('<strong>bold</strong>');
   });
 
   it('strips scripts and event handlers', () => {
-    const html = renderMarkdown('<script>alert(1)</script><a href="javascript:x" onclick="y">l</a>');
+    const html = renderer.render('<script>alert(1)</script><a href="javascript:x" onclick="y">l</a>');
     expect(html).not.toContain('script');
     expect(html).not.toContain('onclick');
     expect(html).not.toContain('javascript:');

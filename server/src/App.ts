@@ -1,0 +1,69 @@
+import path from 'node:path';
+import express, { type ErrorRequestHandler } from 'express';
+import { Api } from './Api.js';
+import { Auth } from './Auth.js';
+import type { Config } from './Config.js';
+import type { Db } from './Db.js';
+import { ImageStore } from './ImageStore.js';
+import type { PageStore } from './PageStore.js';
+
+/** The Express app. All dependencies are injected so tests can supply their own. */
+export class App {
+  readonly express = express();
+
+  constructor(config: Config, db: Db, pages: PageStore, images: ImageStore) {
+    const app = this.express;
+    app.disable('x-powered-by');
+
+    const auth = new Auth(config, db);
+    auth.install(app);
+    app.use('/api', new Api(db, pages, images, auth.providers).router);
+
+    // Uploaded images. They are public: anyone with the address can fetch one,
+    // whatever the visibility of the page that shows it.
+    app.use(
+      ImageStore.URL_PREFIX,
+      express.static(images.dir, {
+        index: false,
+        // Browsers must trust the file extension, never guess a type from the content.
+        setHeaders: (res) => res.setHeader('X-Content-Type-Options', 'nosniff'),
+      }),
+      (_req, res) => {
+        res.status(404).json({ error: 'Bilden hittades inte' });
+      },
+    );
+
+    if (config.clientDir) {
+      const clientDir = config.clientDir;
+      app.use(express.static(clientDir));
+      // Client-side routing: any other GET is answered with the single-page app.
+      app.use((req, res, next) => {
+        if (req.method !== 'GET' || req.path.startsWith('/auth/')) return next();
+        res.sendFile(path.join(clientDir, 'index.html'));
+      });
+    } else if (config.devClientUrl) {
+      // Development: the client is served by Vite, so send stray page requests there.
+      const devClientUrl = config.devClientUrl;
+      app.use((req, res, next) => {
+        if (req.method !== 'GET' || req.path.startsWith('/auth/')) return next();
+        res.redirect(`${devClientUrl}${req.originalUrl}`);
+      });
+    }
+
+    app.use(App.onError);
+  }
+
+  private static readonly onError: ErrorRequestHandler = (err, _req, res, _next) => {
+    const status = (err as { status?: number }).status;
+    if (status === 413) {
+      res.status(413).json({ error: 'Filen är för stor' });
+      return;
+    }
+    if (status && status >= 400 && status < 500) {
+      res.status(status).json({ error: (err as Error).message });
+      return;
+    }
+    console.error(err);
+    res.status(500).json({ error: 'Internt serverfel' });
+  };
+}
