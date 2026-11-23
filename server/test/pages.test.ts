@@ -1,0 +1,98 @@
+import fs from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { PageStore, isValidSlug, parsePageFile, renderMarkdown } from '../src/pages.js';
+
+describe('isValidSlug', () => {
+  it.each(['index', 'about-us', 'page-2'])('accepts %s', (slug) => {
+    expect(isValidSlug(slug)).toBe(true);
+  });
+
+  it.each(['', '..', '../etc', 'a/b', 'a.b', 'Upper', '-a', 'a--b', 'a-'])(
+    'rejects %j',
+    (slug) => {
+      expect(isValidSlug(slug)).toBe(false);
+    },
+  );
+});
+
+describe('parsePageFile', () => {
+  it('reads front matter', () => {
+    const source = parsePageFile('---\ntitle: Hello\nvisibility: public\n---\n# Body\n', 'x');
+    expect(source).toEqual({ title: 'Hello', visibility: 'public', markdown: '# Body\n' });
+  });
+
+  it('keeps pages without a valid visibility private', () => {
+    expect(parsePageFile('# Body', 'x')).toEqual({
+      title: 'x',
+      visibility: 'admins',
+      markdown: '# Body',
+    });
+    expect(parsePageFile('---\nvisibility: everyone\n---\n', 'x').visibility).toBe('admins');
+  });
+});
+
+describe('renderMarkdown', () => {
+  it('renders markdown', () => {
+    expect(renderMarkdown('# Hi\n\n**bold**')).toContain('<strong>bold</strong>');
+  });
+
+  it('strips scripts and event handlers', () => {
+    const html = renderMarkdown('<script>alert(1)</script><a href="javascript:x" onclick="y">l</a>');
+    expect(html).not.toContain('script');
+    expect(html).not.toContain('onclick');
+    expect(html).not.toContain('javascript:');
+  });
+});
+
+describe('PageStore', () => {
+  let dir: string;
+  let store: PageStore;
+
+  beforeEach(async () => {
+    dir = await fs.mkdtemp(path.join(os.tmpdir(), 'ubgf-pages-'));
+    store = new PageStore(dir);
+  });
+
+  afterEach(async () => {
+    await fs.rm(dir, { recursive: true, force: true });
+  });
+
+  it('saves, reads, lists and deletes pages', async () => {
+    await store.save('about', { title: 'About', visibility: 'public', markdown: '*hi*' });
+
+    const page = await store.get('about');
+    expect(page).toMatchObject({ slug: 'about', title: 'About', visibility: 'public' });
+    expect(page!.html).toContain('<em>hi</em>');
+    expect((await store.list()).map((entry) => entry.slug)).toEqual(['about']);
+
+    expect(await store.delete('about')).toBe(true);
+    expect(await store.get('about')).toBeUndefined();
+    expect(await store.delete('about')).toBe(false);
+  });
+
+  it('serves the cached page until the file changes', async () => {
+    await store.save('a', { title: 'A', visibility: 'public', markdown: 'one' });
+    const first = await store.get('a');
+    expect(await store.get('a')).toBe(first);
+
+    const file = path.join(dir, 'a.md');
+    await fs.writeFile(file, '---\ntitle: A\nvisibility: public\n---\ntwo');
+    await fs.utimes(file, new Date(), new Date(Date.now() + 5000));
+
+    expect((await store.get('a'))!.html).toContain('two');
+  });
+
+  it('never reads outside the pages directory', async () => {
+    await fs.writeFile(path.join(dir, '..', 'ubgf-outside.md'), 'secret');
+    try {
+      expect(await store.get('../ubgf-outside')).toBeUndefined();
+      await expect(
+        store.save('../x', { title: 'x', visibility: 'public', markdown: '' }),
+      ).rejects.toThrow(/Invalid page slug/);
+    } finally {
+      await fs.rm(path.join(dir, '..', 'ubgf-outside.md'), { force: true });
+    }
+  });
+});
