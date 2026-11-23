@@ -6,6 +6,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 UBGF is a small CMS: a TypeScript Express server (`server/`) and a React single-page client (`client/`), organised as npm workspaces. Users log in with Google or Facebook. Pages are Markdown files rendered on the server.
 
+The site is in Swedish. Everything a visitor can read is written in Swedish: interface text in the client, the error messages the API returns (the client displays them as they are), image descriptions and page content. Code, comments, logs, tests and documentation stay in English. `client/src/text/labels.ts` holds the Swedish display names for API keywords such as roles and visibilities.
+
+## Further documentation
+
+`docs/` holds additional development documentation, and `docs/README.md` is its index. Before working on an area, check the index and read any document that covers it; what is written there applies in the same way as this file. When a change makes a document wrong, update it in the same change, and list new documents in the index.
+
 ## Commands
 
 Run from the repository root (Node 22+).
@@ -29,27 +35,45 @@ npm test -w server -- -t "lets ordinary users"
 
 Add dependencies to a workspace with `npm install <pkg> -w server` (or `-w client`).
 
-Configuration is environment variables, loaded from `.env` in the repository root; `.env.example` documents all of them. For local work without OAuth credentials, set `DEV_LOGIN=1` and put your email in `ADMIN_EMAILS`: the login page then offers a password-less login.
+Configuration is environment variables, loaded from `.env` in the repository root; `.env.example` documents all of them. For local work without OAuth credentials, set `DEV_LOGIN=1` and list yourself in `SUPER_USERS` (`Name <email>`): the login page then offers a password-less login for any existing user.
 
 ## Architecture
 
 ### Where data lives
 
-- **SQLite** (`data/ubgf.sqlite`, git-ignored) holds settings, users and sessions. Schema changes go in the `MIGRATIONS` array in `server/src/db.ts`: append a new entry, never edit an existing one (`PRAGMA user_version` tracks how many have run).
+- **SQLite** (`data/ubgf.sqlite`, git-ignored) holds settings, users and sessions. Schema changes go in the `MIGRATIONS` array in `server/src/Db.ts`: append a new entry, never edit an existing one (`PRAGMA user_version` tracks how many have run).
+- **Uploaded images are files** too: `content/images/` (`IMAGES_DIR`), written by `ImageStore` and served publicly under `/media/`.
 - **Pages are files**, not database rows: `content/pages/<slug>.md` with YAML front matter (`title`, `visibility`). They are committed to git and may be edited outside the app.
-- Settings are a fixed set of keys defined by `SETTING_DEFAULTS` in `db.ts`. They are all readable without login, so secrets do not belong there. Adding a setting means adding it there and to the `Settings` type in `client/src/api.ts`.
+- Settings are a fixed set of keys defined by `SETTING_DEFAULTS` in `Db.ts`. They are all readable without login, so secrets do not belong there. Adding a setting means adding it there and to the `Settings` type in `client/src/api/types.ts`.
 
 ### Server (`server/src`)
 
-`index.ts` wires real dependencies together; `app.ts` exports `createApp(config, db, pages)`, which takes everything injected so tests can build an app with an in-memory database and a temporary pages directory.
+One class per file, with the file named after the class (see `docs/coding-standard.md`). `index.ts` only starts `Server`, which wires the real dependencies together. `new App(config, db, pages, images)` takes everything injected, so tests can build an app with an in-memory database and a temporary pages directory; the Express instance is its `express` property.
 
-- `auth.ts`: sessions (stored in SQLite through `sessionStore.ts`), Passport strategies and the `/auth/*` routes. A provider is only registered when its credentials are configured. Exports the `requireAdmin` guard.
-- `api.ts`: every `/api/*` route.
-- `pages.ts`: `PageStore` (file access plus the render cache), Markdown rendering, and `canView`.
+- `Config`: configuration read from environment variables (`new Config(env)`).
+- `Db`: the SQLite database: migrations, settings and users.
+- `Roles`: who may manage whom.
+- `ImageStore`: images uploaded in the page editor.
+- `Auth`: sessions (stored in SQLite through `SqliteSessionStore`), Passport strategies and the `/auth/*` routes. A provider is only registered when its credentials are configured. `Auth.requireAdmin` is the admin guard.
+- `Api`: every `/api/*` route.
+- `PageStore`: page file access plus the render cache. `PageFile` parses and serializes the file format, `MarkdownRenderer` turns Markdown into sanitized HTML, and `PageAccess` holds the read-permission check.
 
 ### Permission model
 
-There are two roles, `user` and `admin`, and three page visibilities:
+There are three roles:
+
+| role | what it adds |
+| --- | --- |
+| `user` | reads `users` pages |
+| `admin` | edits pages and settings; adds, edits and removes users |
+| `root` | everything `admin` can, plus adds, edits and removes administrators |
+
+- `root` is never stored. `SUPER_USERS` in `.env` is a comma-separated list of `Name <email>` entries; an account whose email is listed there is root, with the name from `.env`. `Db` applies this whenever it returns a user, so removing an entry demotes that account on its next request.
+- `Roles` (`server/src/Roles.ts`) holds the rules for who may manage whom, and `client/src/auth/Permissions.ts` mirrors it to decide which controls to show. Nobody can edit or remove a root user in the admin area, and `root` cannot be assigned there.
+- Accounts are identified by their lower-case email address, which is unique. **Only known users can log in**: a root user, or someone an administrator has added in the admin area. A login from any other address is refused, and removing a user ends their access at once.
+- Google, Facebook and the development login only prove who owns an email address; the same person gets the same account whichever they use. Unverified Google emails are discarded.
+
+And three page visibilities:
 
 | visibility | who can read |
 | --- | --- |
@@ -57,27 +81,52 @@ There are two roles, `user` and `admin`, and three page visibilities:
 | `users` | any logged-in user |
 | `admins` | administrators only (used as the draft state) |
 
-- `canView` in `pages.ts` is the single read check; all writes (pages, settings, user roles) go through `requireAdmin`. The client hides admin UI but enforces nothing.
+- `PageAccess.canView` is the single read check; all writes go through `Auth.requireAdmin`, which admits `admin` and `root`, and user management is checked further with `Roles`. The client hides admin UI but enforces nothing.
 - A page whose front matter has a missing or unknown `visibility` is treated as `admins`, so a malformed file is never published by accident.
 - For a page the visitor may not read, the API returns 401 for `users` pages (the client then shows the login form) and 404 for `admins` pages, so drafts are indistinguishable from missing pages.
-- Admins are bootstrapped through `ADMIN_EMAILS`: a matching email is promoted at login. That only promotes; demotion is done in the admin UI. Unverified Google emails are discarded before the match.
 - The user row is re-read on every request, so a role change takes effect immediately.
-- Accounts are keyed by `(provider, provider_id)`. The same person logging in through Google and Facebook gets two separate accounts.
 
 ### Page rendering and cache
 
-`PageStore.get` renders Markdown with `marked`, sanitizes the HTML with `sanitize-html`, and caches the result in memory per slug. Each read stats the file and re-renders when the mtime changed, which is what lets pages be edited on disk without a restart. The client injects this HTML with `dangerouslySetInnerHTML`, so the sanitizing step in `renderMarkdown` is what makes that safe; widen `SANITIZE_OPTIONS` with care.
+`PageStore.get` renders Markdown with `marked`, sanitizes the HTML with `sanitize-html`, and caches the result in memory per slug. Each read stats the file and re-renders when the mtime changed, which is what lets pages be edited on disk without a restart. The client injects this HTML with `dangerouslySetInnerHTML`, so the sanitizing step in `MarkdownRenderer.render` is what makes that safe; widen its `SANITIZE_OPTIONS` with care.
 
-Slugs are file names. `isValidSlug` (lower-case letters, digits, single hyphens) is what keeps page paths inside the pages directory, so pages are flat: no nested paths.
+Slugs are file names. `PageStore.isValidSlug` (lower-case letters, digits, single hyphens) is what keeps page paths inside the pages directory, so pages are flat: no nested paths.
 
 ### Client (`client/src`)
 
-`session.tsx` provides one context with the current user, enabled login providers, settings and the list of visible pages. Call its `refresh()` after anything that changes them (login, logout, saving a page or settings). `api.ts` is the typed wrapper around every endpoint and mirrors the server's response shapes by hand; the two workspaces share no code.
+React code and other code are kept apart:
 
-Routes: `/` shows the page named by the `home_page` setting, `/p/:slug` shows a page, `/p/:slug/edit` and `/new` are the editor, `/admin` has settings and user roles.
+- `react/`: everything that depends on React: the components, `session.tsx`, the `main.tsx` entry point and `styles.css`.
+- `api/`: plain TypeScript with no React imports. `ApiClient` is the typed wrapper around every endpoint (use the shared `api` instance it exports), `ApiError` is what it throws, and `types.ts` mirrors the server's response shapes by hand; the two workspaces share no code.
+
+- `text/`: Swedish display names for API keywords.
+- `auth/`: `Permissions`, the client's copy of the server's role rules.
+
+New non-React code goes in its own folder beside these, never in `react/`.
+
+`react/session.tsx` provides one context with the current user, enabled login providers, settings and the list of visible pages. Call its `refresh()` after anything that changes them (login, logout, saving a page or settings).
+
+Routes: `/` shows the page named by the `home_page` setting, `/p/:slug` shows a page, `/p/:slug/edit` and `/new` are the editor, `/admin` has settings and user management.
+
+### UI components and theme
+
+The interface is built with MUI (`@mui/material`, icons from `@mui/icons-material`). Use MUI components for buttons, form fields, dialogs, tables, alerts and layout rather than hand-written HTML and CSS, and style them through the theme or the `sx` prop. Each view wraps its content in `react/Page.tsx`, which sets the column width.
+
+`react/theme.ts` holds the MUI theme: Uppsala's blue and gold, with separate light and dark palettes, and Swedish texts for MUI's own components. Its `brand` object has the colours that stay the same in both modes: the night-blue band used by the header, the menu drawer and the home page hero (`react/Hero.tsx`, shown only on `/`). Take colours from the theme or `brand`, never literal values in components.
+
+Light and dark follow the system setting unless the visitor picks a mode with `react/ThemeSwitch.tsx`. MUI handles this itself: it stores the choice in localStorage under `ubgf.theme` and sets `data-theme` on `<html>`. A small inline script in `client/index.html` sets the same attribute before the first paint, so it must keep using the same key and attribute as `theme.ts`.
+
+`react/styles.css` only styles rendered Markdown (the `.markdown` class), because page content arrives as plain HTML and cannot be built from MUI components. It takes its colours from the theme's CSS variables (`--mui-palette-*`).
+
+Images come from two places, and pages reference both with ordinary Markdown image syntax (or an `<img>` tag when a width is needed):
+
+- The site's own artwork is in `client/public/` and is part of the client build (`/images/backgammon-board.svg`, `/favicon.svg`).
+- Images that administrators upload in the page editor (`react/ImageDialog.tsx`) go through `POST /api/images` into `ImageStore` and are served from `/media/<name>`, so they appear without a rebuild. The Vite dev server proxies `/media` to Express.
+
+Uploads are restricted on purpose. `ImageStore` accepts PNG, JPEG, GIF and WebP only, recognised by the file's first bytes, never by its name or declared type; SVG is refused because it can carry scripts that would run on this origin. The server chooses the file name (`ImageStore.isValidName` is what keeps paths inside the images directory), never overwrites an existing file, and limits the size to `ImageStore.MAX_BYTES`. `/media` is served with `X-Content-Type-Options: nosniff`. Uploaded images are public whatever the visibility of the page that uses them.
 
 ### Development vs production
 
-In development the browser talks only to Vite (:5173), which proxies `/api` and `/auth` to Express. `PUBLIC_URL` must therefore be the Vite origin, since OAuth callback URLs are built from it and the session cookie belongs to that origin. In production (`NODE_ENV=production`) Express serves `client/dist` itself, with a fallback to `index.html` for client-side routes, and `SESSION_SECRET` is required. An `https://` `PUBLIC_URL` turns on secure cookies and `trust proxy`.
+In development the browser talks only to Vite (:5173), which proxies `/api` and `/auth` to Express. Express redirects page requests on :3000 to Vite (`DEV_CLIENT_URL`, default `http://localhost:5173`). `PUBLIC_URL` must therefore be the Vite origin, since OAuth callback URLs are built from it and the session cookie belongs to that origin. In production (`NODE_ENV=production`) Express serves `client/dist` itself, with a fallback to `index.html` for client-side routes, and `SESSION_SECRET` is required. An `https://` `PUBLIC_URL` turns on secure cookies and `trust proxy`.
 
 CSRF protection for the JSON API is the session cookie's `SameSite=Lax` attribute; there are no CSRF tokens.
