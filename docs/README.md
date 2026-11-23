@@ -1,0 +1,20 @@
+# Development documentation
+
+Additional development documentation for UBGF. `CLAUDE.md` in the repository root gives the overview (commands, architecture, permission model); the documents here go deeper on individual topics.
+
+## Documents
+
+- [Coding standard](coding-standard.md): how to structure and name new TypeScript code. Read before adding code.
+
+When adding a document, list it here with one line saying what it covers:
+
+```md
+- [Title](file-name.md): what it covers and when to read it.
+```
+
+## Conventions
+
+- One topic per Markdown file, named in lower-case with hyphens (`deployment.md`, `oauth-setup.md`).
+- Keep this index up to date: it is what readers (and Claude Code) use to find the relevant document.
+- Document what the code cannot tell you: decisions and their reasons, procedures, constraints. Do not restate the code.
+- When a change makes a document wrong, update the document in the same change.
