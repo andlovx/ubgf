@@ -1,0 +1,90 @@
+import Alert from '@mui/material/Alert';
+import Box from '@mui/material/Box';
+import type { ReactNode } from 'react';
+import { Route, Routes, useMatch, useParams } from 'react-router-dom';
+import { Permissions } from '../auth/Permissions';
+import { Admin } from './Admin';
+import { Header } from './Header';
+import { Hero } from './Hero';
+import { Login } from './Login';
+import { Page } from './Page';
+import { PageEditor } from './PageEditor';
+import { PageView } from './PageView';
+import { useSession } from './session';
+
+function AdminOnly({ children }: { children: ReactNode }) {
+  const { user } = useSession();
+  if (!user) return <Login />;
+  if (!Permissions.isAdmin(user)) {
+    return (
+      <Page>
+        <Alert severity="error">Den här delen är endast för administratörer.</Alert>
+      </Page>
+    );
+  }
+  return children;
+}
+
+function Home() {
+  return <PageView slug={useSession().settings.home_page} />;
+}
+
+function PageRoute() {
+  const { slug = '' } = useParams();
+  return <PageView slug={slug} />;
+}
+
+function EditRoute() {
+  const { slug = '' } = useParams();
+  return <PageEditor key={slug} slug={slug} />;
+}
+
+function NotFound() {
+  return (
+    <Page>
+      <Alert severity="info">Sidan hittades inte.</Alert>
+    </Page>
+  );
+}
+
+export function App() {
+  const isHome = useMatch('/') !== null;
+  return (
+    <>
+      <Header />
+      {isHome && <Hero />}
+      <Box component="main">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/p/:slug" element={<PageRoute />} />
+          <Route
+            path="/p/:slug/edit"
+            element={
+              <AdminOnly>
+                <EditRoute />
+              </AdminOnly>
+            }
+          />
+          <Route
+            path="/new"
+            element={
+              <AdminOnly>
+                <PageEditor />
+              </AdminOnly>
+            }
+          />
+          <Route
+            path="/admin"
+            element={
+              <AdminOnly>
+                <Admin />
+              </AdminOnly>
+            }
+          />
+          <Route path="/login" element={<Login />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </Box>
+    </>
+  );
+}

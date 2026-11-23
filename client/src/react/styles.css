@@ -1,0 +1,81 @@
+/*
+ * Styles for rendered Markdown only. Page content arrives from the server as
+ * plain HTML, so it cannot be built from MUI components; everything else in
+ * the interface is styled through the MUI theme (theme.ts) and `sx` props.
+ *
+ * Colours come from the MUI theme's CSS variables, so they follow light/dark.
+ */
+
+.markdown {
+  overflow-wrap: break-word;
+  line-height: 1.7;
+}
+
+.markdown > :first-child {
+  margin-top: 0;
+}
+
+/* The first paragraph of a page reads as its introduction. */
+.markdown > p:first-child {
+  color: var(--mui-palette-text-secondary);
+  font-size: 1.15rem;
+}
+
+.markdown h1,
+.markdown h2,
+.markdown h3 {
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.markdown h1 {
+  font-size: clamp(1.8rem, 1.3rem + 2vw, 2.5rem);
+}
+
+.markdown h2 {
+  margin-top: 2.5rem;
+  font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.6rem);
+}
+
+.markdown a {
+  color: var(--mui-palette-primary-main);
+}
+
+.markdown img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.5rem auto;
+  border-radius: 18px;
+}
+
+/* Wide code and tables scroll inside themselves instead of widening the page. */
+.markdown pre {
+  padding: 0.75rem 1rem;
+  overflow-x: auto;
+  background: var(--mui-palette-background-paper);
+  border: 1px solid var(--mui-palette-divider);
+  border-radius: 10px;
+}
+
+.markdown table {
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+
+.markdown th,
+.markdown td {
+  padding: 0.5rem 0.6rem;
+  border-bottom: 1px solid var(--mui-palette-divider);
+  text-align: left;
+}
+
+.markdown blockquote {
+  margin-left: 0;
+  padding-left: 1rem;
+  border-left: 3px solid var(--mui-palette-divider);
+  color: var(--mui-palette-text-secondary);
+}

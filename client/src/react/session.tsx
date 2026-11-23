@@ -1,5 +1,9 @@
+import Alert from '@mui/material/Alert';
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react';
-import { api, type PageSummary, type Settings, type User } from './api';
+import { api } from '../api/ApiClient';
+import type { PageSummary, Settings, User } from '../api/types';
+import { Loading } from './Loading';
+import { Page } from './Page';
 
 interface Session {
   user: User | null;
@@ -36,8 +40,14 @@ export function SessionProvider({ children }: { children: ReactNode }) {
     if (state) document.title = state.settings.site_title;
   }, [state]);
 
-  if (error && !state) return <p className="status error">Could not reach the server: {error}</p>;
-  if (!state) return <p className="status">Loading…</p>;
+  if (error && !state) {
+    return (
+      <Page>
+        <Alert severity="error">Kunde inte nå servern: {error}</Alert>
+      </Page>
+    );
+  }
+  if (!state) return <Loading />;
   return <SessionContext value={{ ...state, refresh }}>{children}</SessionContext>;
 }
 

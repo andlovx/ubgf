@@ -1,0 +1,103 @@
+import EditOutlined from '@mui/icons-material/EditOutlined';
+import Alert from '@mui/material/Alert';
+import Button from '@mui/material/Button';
+import Chip from '@mui/material/Chip';
+import Stack from '@mui/material/Stack';
+import { useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
+import { api } from '../api/ApiClient';
+import { ApiError } from '../api/ApiError';
+import type { RenderedPage } from '../api/types';
+import { Permissions } from '../auth/Permissions';
+import { VISIBILITY_NAMES } from '../text/labels';
+import { Loading } from './Loading';
+import { Login } from './Login';
+import { Page } from './Page';
+import { useSession } from './session';
+
+type State =
+  | { status: 'loading' }
+  | { status: 'ready'; page: RenderedPage }
+  | { status: 'error'; code: number; message: string };
+
+export function PageView({ slug }: { slug: string }) {
+  const { user } = useSession();
+  const [state, setState] = useState<State>({ status: 'loading' });
+  const isAdmin = Permissions.isAdmin(user);
+
+  // Depends on the user so a login or logout re-checks access to this page.
+  useEffect(() => {
+    let cancelled = false;
+    setState({ status: 'loading' });
+    api.page(slug).then(
+      (page) => !cancelled && setState({ status: 'ready', page }),
+      (err: unknown) =>
+        !cancelled &&
+        setState({
+          status: 'error',
+          code: err instanceof ApiError ? err.status : 0,
+          message: (err as Error).message,
+        }),
+    );
+    return () => {
+      cancelled = true;
+    };
+  }, [slug, user?.id]);
+
+  if (state.status === 'loading') return <Loading />;
+
+  if (state.status === 'error') {
+    if (state.code === 401) return <Login message="Logga in för att läsa den här sidan." />;
+    if (state.code === 404) {
+      return (
+        <Page>
+          <Alert
+            severity="info"
+            action={
+              isAdmin && (
+                <Button
+                  component={Link}
+                  to={`/new?slug=${encodeURIComponent(slug)}`}
+                  color="inherit"
+                  size="small"
+                >
+                  Skapa den
+                </Button>
+              )
+            }
+          >
+            Sidan finns inte.
+          </Alert>
+        </Page>
+      );
+    }
+    return (
+      <Page>
+        <Alert severity="error">{state.message}</Alert>
+      </Page>
+    );
+  }
+
+  const { page } = state;
+  return (
+    <Page>
+      <article>
+        {isAdmin && (
+          <Stack direction="row" spacing={1} sx={{ justifyContent: 'flex-end', mb: 1 }}>
+            <Chip label={VISIBILITY_NAMES[page.visibility]} size="small" variant="outlined" />
+            <Button
+              component={Link}
+              to={`/p/${page.slug}/edit`}
+              size="small"
+              startIcon={<EditOutlined />}
+            >
+              Redigera
+            </Button>
+          </Stack>
+        )}
+        {/* The server sanitizes rendered markdown (server/src/MarkdownRenderer.ts). */}
+        <div className="markdown" dangerouslySetInnerHTML={{ __html: page.html }} />
+      </article>
+    </Page>
+  );
+}
