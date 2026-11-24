@@ -1,7 +1,8 @@
 /*
- * Styles for rendered Markdown only. Page content arrives from the server as
- * plain HTML, so it cannot be built from MUI components; everything else in
- * the interface is styled through the MUI theme (theme.ts) and `sx` props.
+ * Styles for page text only: the rendered Markdown, which arrives from the
+ * server as plain HTML and cannot be built from MUI components, and the same
+ * text inside the formatted editor. Everything else in the interface is styled
+ * through the MUI theme (theme.ts) and `sx` props.
  *
  * Colours come from the MUI theme's CSS variables, so they follow light/dark.
  */
@@ -78,4 +79,13 @@
   padding-left: 1rem;
   border-left: 3px solid var(--mui-palette-divider);
   color: var(--mui-palette-text-secondary);
+}
+
+/*
+ * The formatted editor (RichTextEditor) shows page text with the styles above.
+ * It wraps each image in an inline box that shrinks to fit, inside which
+ * `max-width: 100%` collapses the image to nothing; a block wrapper fixes that.
+ */
+.mdxeditor [data-editor-block-type='image'] {
+  display: block;
 }

@@ -116,7 +116,7 @@ The interface is built with MUI (`@mui/material`, icons from `@mui/icons-materia
 
 Light and dark follow the system setting unless the visitor picks a mode with `react/ThemeSwitch.tsx`. MUI handles this itself: it stores the choice in localStorage under `ubgf.theme` and sets `data-theme` on `<html>`. A small inline script in `client/index.html` sets the same attribute before the first paint, so it must keep using the same key and attribute as `theme.ts`.
 
-`react/styles.css` only styles rendered Markdown (the `.markdown` class), because page content arrives as plain HTML and cannot be built from MUI components. It takes its colours from the theme's CSS variables (`--mui-palette-*`).
+`react/styles.css` only styles page text (the `.markdown` class): the rendered Markdown, which arrives as plain HTML and cannot be built from MUI components, and the same text inside the formatted editor. It takes its colours from the theme's CSS variables (`--mui-palette-*`).
 
 Images come from two places, and pages reference both with ordinary Markdown image syntax (or an `<img>` tag when a width is needed):
 
@@ -124,6 +124,14 @@ Images come from two places, and pages reference both with ordinary Markdown ima
 - Images that administrators upload in the page editor (`react/ImageDialog.tsx`) go through `POST /api/images` into `ImageStore` and are served from `/media/<name>`, so they appear without a rebuild. The Vite dev server proxies `/media` to Express.
 
 Uploads are restricted on purpose. `ImageStore` accepts PNG, JPEG, GIF and WebP only, recognised by the file's first bytes, never by its name or declared type; SVG is refused because it can carry scripts that would run on this origin. The server chooses the file name (`ImageStore.isValidName` is what keeps paths inside the images directory), never overwrites an existing file, and limits the size to `ImageStore.MAX_BYTES`. `/media` is served with `X-Content-Type-Options: nosniff`. Uploaded images are public whatever the visibility of the page that uses them.
+
+### Page editor
+
+`react/PageEditor.tsx` edits the page text in one of two modes, chosen with a switch and remembered in localStorage (`ubgf.editor`): a formatted editor, or the raw Markdown in a text field. Both edit the same `markdown` state, so switching keeps the text, and what is saved is always Markdown.
+
+The formatted editor is `react/RichTextEditor.tsx`, a wrapper around MDXEditor (`@mdxeditor/editor`). It is loaded with `React.lazy`, because the library is large and only editors need it. Its interface texts are translated in `text/editorTexts.ts`. MDXEditor cannot show every text: raw HTML it does not know makes it report an error, and `PageEditor` then switches to the Markdown mode with a notice, so such pages stay editable. Keep that fallback when changing the editor.
+
+The "Förhandsgranska" button still asks the server to render the text, since the server's sanitized HTML is what visitors get.
 
 ### Development vs production
 
