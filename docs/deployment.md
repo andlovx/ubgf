@@ -90,7 +90,7 @@ A provider is offered on the login page when both its values are set. Register t
 | Google | Google Cloud Console, an OAuth client of type "Web application" | `https://ubgf.example.org/auth/google/callback` |
 | Facebook | Meta for Developers, an app with Facebook Login | `https://ubgf.example.org/auth/facebook/callback` |
 
-The address must match `PUBLIC_URL` exactly, including `https` and the host name. The site asks for the user's name, email address and picture only.
+The address must match `PUBLIC_URL` exactly, including `https` and the host name. The site asks for the user's name, email address and picture only. `login-providers.md` goes through the registration with each provider step by step.
 
 An account is identified by its email address, so users log in with a Google or Facebook account that has the address they were added with.
 
