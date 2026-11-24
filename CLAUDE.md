@@ -37,6 +37,8 @@ Add dependencies to a workspace with `npm install <pkg> -w server` (or `-w clien
 
 Configuration is environment variables, loaded from `.env` in the repository root; `.env.example` documents all of them. For local work without OAuth credentials, set `DEV_LOGIN=1` and list yourself in `SUPER_USERS` (`Name <email>`): the login page then offers a password-less login for any existing user.
 
+`tools/` has maintenance scripts that are run by hand, described in `tools/README.md`. `npm run import:ubgf` imports the menu pages of the old site, http://ubgf.se/, as Markdown pages and images; `docs/importing-the-old-site.md` covers the procedure and the conversion rules. The tools import code from `server/src` (for example `PageFile`), so they write the same formats as the server.
+
 ## Architecture
 
 ### Where data lives

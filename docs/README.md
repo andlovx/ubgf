@@ -5,6 +5,7 @@ Additional development documentation for UBGF. `CLAUDE.md` in the repository roo
 ## Documents
 
 - [Coding standard](coding-standard.md): how to structure and name new TypeScript code. Read before adding code.
+- [Importing the old site](importing-the-old-site.md): running `npm run import:ubgf`, what to review afterwards, and how the conversion works. Read before importing or changing `tools/`.
 
 When adding a document, list it here with one line saying what it covers:
 
