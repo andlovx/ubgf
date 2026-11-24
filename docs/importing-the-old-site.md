@@ -2,7 +2,7 @@
 
 The club's previous website, <http://ubgf.se/>, is hand-written HTML from the late 1990s onwards. `npm run import:ubgf` copies the pages in its menu into this site as Markdown pages and images. This document covers how to run an import, what to check afterwards, how the conversion works and how to change it.
 
-`tools/README.md` is the short reference for the command and its options.
+`tools/import/README.md` is the short reference for the command and its options.
 
 ## Running an import
 
@@ -74,7 +74,7 @@ Pages with only plain Markdown open in the formatted editor. The import writes n
 
 ## How the conversion works
 
-Only content is taken over: text, headings, lists, tables, links and images. Layout, fonts and colours are dropped. The work is split over five files in `tools/`:
+Only content is taken over: text, headings, lists, tables, links and images. Layout, fonts and colours are dropped. The work is split over five files in `tools/import/`:
 
 | file | job |
 | --- | --- |

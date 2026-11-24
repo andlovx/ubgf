@@ -1,17 +1,17 @@
 // Imports the pages of the old site, http://ubgf.se/, as Markdown pages.
 // Usage: npm run import:ubgf -- [--dry-run] [--force] [--base=<url>]
-// See tools/README.md.
+// See README.md in this directory.
 
-import { parseArgs } from "node:util";
-import { Config } from "../server/src/Config.js";
-import { SiteImporter } from "./SiteImporter.js";
+import { parseArgs } from 'node:util';
+import { Config } from '../../server/src/Config.js';
+import { SiteImporter } from './SiteImporter.js';
 
 const { values } = parseArgs({
   options: {
     // Plain http: the old site's https certificate belongs to its web host, not to ubgf.se.
-    base: { type: "string", default: "http://ubgf.se/" },
-    force: { type: "boolean", default: false },
-    "dry-run": { type: "boolean", default: false },
+    base: { type: 'string', default: 'http://ubgf.se/' },
+    force: { type: 'boolean', default: false },
+    'dry-run': { type: 'boolean', default: false },
   },
 });
 
@@ -23,5 +23,5 @@ await new SiteImporter({
   pagesDir: config.pagesDir,
   imagesDir: config.imagesDir,
   force: values.force,
-  dryRun: values["dry-run"],
+  dryRun: values['dry-run'],
 }).run();
