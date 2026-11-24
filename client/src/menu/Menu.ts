@@ -1,0 +1,47 @@
+import type { PageSummary, Settings } from '../api/types';
+import { VISIBILITY_NAMES } from '../text/labels';
+
+export interface MenuLink {
+  to: string;
+  label: string;
+}
+
+/**
+ * The site's navigation, split in two. The main links are the pages named by
+ * the `main_menu` setting, in that order; they sit in the header. All other
+ * pages are secondary: in the footer on wide screens, and below a separator in
+ * the menu drawer on narrow ones.
+ */
+export class Menu {
+  readonly main: MenuLink[];
+  readonly other: MenuLink[];
+
+  /** `pages` are the pages the visitor may see; the home page is reached through the logo. */
+  constructor(pages: PageSummary[], settings: Settings) {
+    const listed = pages.filter((page) => page.slug !== settings.home_page);
+    const order = Menu.slugs(settings.main_menu);
+    // A slug in the setting that names no visible page is skipped.
+    const main = order
+      .map((slug) => listed.find((page) => page.slug === slug))
+      .filter((page) => page !== undefined);
+
+    this.main = main.map(Menu.link);
+    this.other = listed.filter((page) => !main.includes(page)).map(Menu.link);
+  }
+
+  /** The `main_menu` setting is a comma-separated list of page slugs. */
+  static slugs(setting: string): string[] {
+    return [...new Set(setting.split(',').map((slug) => slug.trim()).filter(Boolean))];
+  }
+
+  private static link(page: PageSummary): MenuLink {
+    return {
+      to: `/p/${page.slug}`,
+      // Pages that not everyone can see say so, for those who can.
+      label:
+        page.visibility === 'public'
+          ? page.title
+          : `${page.title} (${VISIBILITY_NAMES[page.visibility]})`,
+    };
+  }
+}

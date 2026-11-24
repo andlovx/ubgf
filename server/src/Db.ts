@@ -37,6 +37,8 @@ export const SETTING_DEFAULTS = {
   site_title: 'UBGF',
   site_tagline: 'Uppsala Backgammon Förening',
   home_page: 'index',
+  /** Slugs of the pages in the header's main menu, in order, comma-separated. */
+  main_menu: 'turneringar,poangjakten,rankinglista,youtube,facebook',
 } as const;
 
 export type SettingKey = keyof typeof SETTING_DEFAULTS;

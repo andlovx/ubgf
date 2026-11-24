@@ -103,10 +103,13 @@ React code and other code are kept apart:
 
 - `text/`: Swedish display names for API keywords.
 - `auth/`: `Permissions`, the client's copy of the server's role rules.
+- `menu/`: `Menu`, which splits the visible pages into main and other links.
 
 New non-React code goes in its own folder beside these, never in `react/`.
 
 `react/session.tsx` provides one context with the current user, enabled login providers, settings and the list of visible pages. Call its `refresh()` after anything that changes them (login, logout, saving a page or settings).
+
+Navigation comes in two groups. The `main_menu` setting lists the slugs of the most important pages, in order; `react/Header.tsx` shows those in the header. All other visible pages are secondary: `react/Footer.tsx` lists them on wide screens, and on narrow screens the header's menu drawer lists both groups with a separator between them (the footer is hidden there). The setting is edited as "Huvudmeny" under Admin.
 
 Routes: `/` shows the page named by the `home_page` setting, `/p/:slug` shows a page, `/p/:slug/edit` and `/new` are the editor, `/admin` has settings and user management.
 
