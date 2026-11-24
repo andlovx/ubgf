@@ -28,6 +28,8 @@ export interface Settings {
   site_title: string;
   site_tagline: string;
   home_page: string;
+  /** Slugs of the pages in the header's main menu, in order, comma-separated. */
+  main_menu: string;
 }
 
 export interface PageSummary {

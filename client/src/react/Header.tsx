@@ -16,7 +16,7 @@ import { useState } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router-dom';
 import { api } from '../api/ApiClient';
 import { Permissions } from '../auth/Permissions';
-import { VISIBILITY_NAMES } from '../text/labels';
+import { Menu } from '../menu/Menu';
 import { useSession } from './session';
 import { brand } from './theme';
 import { ThemeSwitch } from './ThemeSwitch';
@@ -26,7 +26,10 @@ const NIGHT = { color: brand.onNight, bgcolor: brand.night, backgroundImage: 'no
 const LINK = { color: 'inherit', '&.active': { color: brand.gold } };
 const LOGIN = { color: brand.night, bgcolor: brand.gold, '&:hover': { bgcolor: brand.goldDark } };
 
-/** The site header: inline navigation on wide screens, a menu drawer on narrow ones. */
+/**
+ * The site header. Wide screens show the main menu inline (the other pages are
+ * in the footer); narrow screens show every page in a drawer.
+ */
 export function Header() {
   const { user, settings, pages, refresh } = useSession();
   const navigate = useNavigate();
@@ -34,15 +37,7 @@ export function Header() {
   const closeMenu = () => setMenuOpen(false);
 
   const isAdmin = Permissions.isAdmin(user);
-  const links = pages
-    .filter((page) => page.slug !== settings.home_page)
-    .map((page) => ({
-      to: `/p/${page.slug}`,
-      label:
-        page.visibility === 'public'
-          ? page.title
-          : `${page.title} (${VISIBILITY_NAMES[page.visibility]})`,
-    }));
+  const menu = new Menu(pages, settings);
 
   async function logout() {
     closeMenu();
@@ -85,7 +80,7 @@ export function Header() {
           {/* Wide screens: everything inline. */}
           <Box sx={{ display: { xs: 'none', md: 'flex' }, flex: 1, alignItems: 'center', gap: 1 }}>
             <Box component="nav" aria-label="Sidor" sx={{ display: 'flex', flex: 1, flexWrap: 'wrap' }}>
-              {links.map((link) => (
+              {menu.main.map((link) => (
                 <Button key={link.to} component={NavLink} to={link.to} sx={LINK}>
                   {link.label}
                 </Button>
@@ -139,8 +134,17 @@ export function Header() {
         slotProps={{ paper: { sx: { ...NIGHT, width: 'min(20rem, 85vw)' } } }}
       >
         <List component="nav" aria-label="Sidor" onClick={closeMenu}>
-          {links.map((link) => (
+          {menu.main.map((link) => (
             <ListItemButton key={link.to} component={NavLink} to={link.to} sx={LINK}>
+              <ListItemText primary={link.label} />
+            </ListItemButton>
+          ))}
+          {/* The drawer lists every page: the main ones first, then the rest. */}
+          {menu.main.length > 0 && menu.other.length > 0 && (
+            <Divider sx={{ my: 1, borderColor: brand.nightBorder }} />
+          )}
+          {menu.other.map((link) => (
+            <ListItemButton key={link.to} component={NavLink} to={link.to} dense sx={LINK}>
               <ListItemText primary={link.label} />
             </ListItemButton>
           ))}

@@ -1,4 +1,5 @@
 import Alert from '@mui/material/Alert';
+import Autocomplete from '@mui/material/Autocomplete';
 import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
 import MenuItem from '@mui/material/MenuItem';
@@ -9,6 +10,7 @@ import Typography from '@mui/material/Typography';
 import { useState, type FormEvent } from 'react';
 import { api } from '../api/ApiClient';
 import type { Settings } from '../api/types';
+import { Menu } from '../menu/Menu';
 import { Page } from './Page';
 import { useSession } from './session';
 import { Users } from './Users';
@@ -53,6 +55,20 @@ function SettingsForm() {
             </MenuItem>
           ))}
         </TextField>
+        <Autocomplete
+          multiple
+          options={pages.filter((page) => page.slug !== values.home_page).map((page) => page.slug)}
+          getOptionLabel={(slug) => pages.find((page) => page.slug === slug)?.title ?? slug}
+          value={Menu.slugs(values.main_menu)}
+          onChange={(_event, slugs) => setValues({ ...values, main_menu: slugs.join(',') })}
+          renderInput={(params) => (
+            <TextField
+              {...params}
+              label="Huvudmeny"
+              helperText="Visas överst på sidan, i den här ordningen. Övriga sidor visas i sidfoten."
+            />
+          )}
+        />
         {status && <Alert severity={status.ok ? 'success' : 'error'}>{status.text}</Alert>}
         <Box>
           <Button type="submit" variant="contained">

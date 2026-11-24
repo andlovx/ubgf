@@ -4,6 +4,7 @@ import type { ReactNode } from 'react';
 import { Route, Routes, useMatch, useParams } from 'react-router-dom';
 import { Permissions } from '../auth/Permissions';
 import { Admin } from './Admin';
+import { Footer } from './Footer';
 import { Header } from './Header';
 import { Hero } from './Hero';
 import { Login } from './Login';
@@ -50,10 +51,11 @@ function NotFound() {
 export function App() {
   const isHome = useMatch('/') !== null;
   return (
-    <>
+    // A column at least as tall as the window, so the footer sits at the bottom of short pages.
+    <Box sx={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
       <Header />
       {isHome && <Hero />}
-      <Box component="main">
+      <Box component="main" sx={{ flex: 1 }}>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/p/:slug" element={<PageRoute />} />
@@ -85,6 +87,7 @@ export function App() {
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Box>
-    </>
+      <Footer />
+    </Box>
   );
 }
