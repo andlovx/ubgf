@@ -171,14 +171,42 @@ export function PageEditor({ slug }: { slug?: string }) {
     setMarkdown(`${before}${lead}![${description}](${image.url})${trail}${after}`);
   }
 
-  /** Shows the preview, rendered from the current text, or hides it when it is showing. */
+  /** Opens the preview, or closes it when it is open. The effect below fills it. */
   function togglePreview() {
-    if (preview !== null) {
-      setPreview(null);
+    setPreview(preview === null ? '' : null);
+  }
+
+  // While the preview is open it follows the text: at once when it opens, then
+  // shortly after each pause in typing, so the server is not asked per keystroke.
+  const previewOpen = preview !== null;
+  const previewedMarkdown = useRef<string | null>(null);
+  useEffect(() => {
+    if (!previewOpen) {
+      previewedMarkdown.current = null;
       return;
     }
-    void run(async () => setPreview((await api.preview(markdown)).html));
-  }
+    if (previewedMarkdown.current === markdown) return;
+    let cancelled = false;
+    const delay = previewedMarkdown.current === null ? 0 : 400;
+    const timer = setTimeout(() => {
+      api.preview(markdown).then(
+        ({ html }) => {
+          if (cancelled) return;
+          previewedMarkdown.current = markdown;
+          // Leaves the preview closed if it was closed while the server answered.
+          setPreview((current) => (current === null ? null : html));
+          setError(null);
+        },
+        (err: unknown) => {
+          if (!cancelled) setError((err as Error).message);
+        },
+      );
+    }, delay);
+    return () => {
+      cancelled = true;
+      clearTimeout(timer);
+    };
+  }, [markdown, previewOpen]);
 
   if (loading) return <Loading />;
 
