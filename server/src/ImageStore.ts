@@ -40,6 +40,11 @@ export class ImageStore {
     return name.length <= 100 && NAME_PATTERN.test(name);
   }
 
+  /** The file extension for image data in an accepted format, or undefined for anything else. */
+  static extensionOf(data: Buffer): string | undefined {
+    return FORMATS.find((candidate) => candidate.matches(data))?.extension;
+  }
+
   /** A safe, readable file name stem from whatever the uploaded file was called. */
   private static stem(originalName: string): string {
     const stem = path
@@ -70,13 +75,13 @@ export class ImageStore {
    * An existing image is never overwritten: a number is added to the name.
    */
   async save(originalName: string, data: Buffer): Promise<StoredImage | undefined> {
-    const format = FORMATS.find((candidate) => candidate.matches(data));
-    if (!format) return undefined;
+    const extension = ImageStore.extensionOf(data);
+    if (!extension) return undefined;
 
     await fs.mkdir(this.dir, { recursive: true });
     const stem = ImageStore.stem(originalName);
     for (let attempt = 1; ; attempt++) {
-      const name = `${attempt === 1 ? stem : `${stem}-${attempt}`}.${format.extension}`;
+      const name = `${attempt === 1 ? stem : `${stem}-${attempt}`}.${extension}`;
       try {
         // `wx` fails if the file exists, so two uploads can never share a name.
         await fs.writeFile(path.join(this.dir, name), data, { flag: 'wx' });
