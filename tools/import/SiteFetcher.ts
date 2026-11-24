@@ -11,13 +11,11 @@ export class SiteFetcher {
    * charset, so the page is the only place that says which one it is.
    */
   static decode(data: Buffer): string {
-    const declared = /charset\s*=\s*["']?([\w-]+)/i.exec(
-      data.toString("latin1", 0, 4096),
-    )?.[1];
+    const declared = /charset\s*=\s*["']?([\w-]+)/i.exec(data.toString('latin1', 0, 4096))?.[1];
     try {
-      return new TextDecoder(declared ?? "windows-1252").decode(data);
+      return new TextDecoder(declared ?? 'windows-1252').decode(data);
     } catch {
-      return new TextDecoder("windows-1252").decode(data);
+      return new TextDecoder('windows-1252').decode(data);
     }
   }
 
@@ -27,7 +25,7 @@ export class SiteFetcher {
     this.lastRequest = Date.now();
 
     const response = await fetch(url, {
-      headers: { "User-Agent": "ubgf-site-import" },
+      headers: { 'User-Agent': 'ubgf-site-import' },
       signal: AbortSignal.timeout(30_000),
     });
     if (!response.ok) throw new Error(`${url.href}: HTTP ${response.status}`);

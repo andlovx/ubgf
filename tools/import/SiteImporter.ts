@@ -1,12 +1,12 @@
-import fs from "node:fs/promises";
-import path from "node:path";
-import * as cheerio from "cheerio";
-import { ImageStore } from "../server/src/ImageStore.js";
-import { PageFile } from "../server/src/PageFile.js";
-import { PageStore } from "../server/src/PageStore.js";
-import { LegacyHtmlCleaner } from "./LegacyHtmlCleaner.js";
-import { MarkdownConverter } from "./MarkdownConverter.js";
-import { SiteFetcher } from "./SiteFetcher.js";
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import * as cheerio from 'cheerio';
+import { ImageStore } from '../../server/src/ImageStore.js';
+import { PageFile } from '../../server/src/PageFile.js';
+import { PageStore } from '../../server/src/PageStore.js';
+import { LegacyHtmlCleaner } from './LegacyHtmlCleaner.js';
+import { MarkdownConverter } from './MarkdownConverter.js';
+import { SiteFetcher } from './SiteFetcher.js';
 
 export interface ImportOptions {
   /** The old site's start page. */
@@ -50,26 +50,22 @@ export class SiteImporter {
   /** "Hall of Fame" becomes "hall-of-fame", "Bräden" becomes "braden". */
   static slugify(name: string): string {
     return name
-      .normalize("NFKD")
-      .replace(/[̀-ͯ]/g, "") // å, ä and ö lose their marks
+      .normalize('NFKD')
+      .replace(/[̀-ͯ]/g, '') // å, ä and ö lose their marks
       .toLowerCase()
-      .replace(/[^a-z0-9]+/g, "-")
-      .replace(/^-+|-+$/g, "");
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-+|-+$/g, '');
   }
 
   async run(): Promise<void> {
     const { options } = this;
     this.menu = await this.readMenu();
-    console.log(
-      `Found ${this.menu.length} menu entries on ${options.baseUrl.href}\n`,
-    );
+    console.log(`Found ${this.menu.length} menu entries on ${options.baseUrl.href}\n`);
 
     for (const entry of this.menu) {
       const file = path.join(options.pagesDir, `${entry.slug}.md`);
       if (!options.force && (await SiteImporter.exists(file))) {
-        console.log(
-          `  skip  ${entry.slug}.md (exists; use --force to overwrite)`,
-        );
+        console.log(`  skip  ${entry.slug}.md (exists; use --force to overwrite)`);
         continue;
       }
       try {
@@ -78,28 +74,24 @@ export class SiteImporter {
           await fs.mkdir(options.pagesDir, { recursive: true });
           const source = {
             title: entry.name,
-            visibility: "public" as const,
+            visibility: 'public' as const,
             markdown,
           };
-          await fs.writeFile(file, PageFile.serialize(source), "utf8");
+          await fs.writeFile(file, PageFile.serialize(source), 'utf8');
         }
-        console.log(
-          `  page  ${entry.slug}.md  "${entry.name}"  (${markdown.length} characters)`,
-        );
+        console.log(`  page  ${entry.slug}.md  "${entry.name}"  (${markdown.length} characters)`);
       } catch (err) {
         this.warnings.push(`${entry.name}: ${(err as Error).message}`);
         console.log(`  FAIL  ${entry.slug}.md  "${entry.name}"`);
       }
     }
 
-    console.log(
-      `\n${this.images.size} images ${options.dryRun ? "found" : "downloaded"}.`,
-    );
+    console.log(`\n${this.images.size} images ${options.dryRun ? 'found' : 'downloaded'}.`);
     if (this.warnings.length > 0) {
       console.log(`\n${this.warnings.length} warnings:`);
       for (const warning of this.warnings) console.log(`  - ${warning}`);
     }
-    if (options.dryRun) console.log("\nDry run: no files were written.");
+    if (options.dryRun) console.log('\nDry run: no files were written.');
   }
 
   private static async exists(file: string): Promise<boolean> {
@@ -113,20 +105,20 @@ export class SiteImporter {
   private async readMenu(): Promise<MenuEntry[]> {
     const { baseUrl } = this.options;
     const start = cheerio.load(await this.fetcher.html(baseUrl));
-    const frame = start('frame[name="left"]').attr("src");
+    const frame = start('frame[name="left"]').attr('src');
     const menuUrl = frame ? new URL(frame, baseUrl) : baseUrl;
     const $ = frame ? cheerio.load(await this.fetcher.html(menuUrl)) : start;
 
     const entries = new Map<string, MenuEntry>();
-    $("a[href]").each((_index, element) => {
-      const name = $(element).text().replace(/\s+/g, " ").trim();
+    $('a[href]').each((_index, element) => {
+      const name = $(element).text().replace(/\s+/g, ' ').trim();
       const slug = SiteImporter.slugify(name);
       // Links without text, and a second link with the same name, are leftovers in the old menu.
       if (!PageStore.isValidSlug(slug) || entries.has(slug)) return;
       entries.set(slug, {
         name,
         slug,
-        url: new URL($(element).attr("href")!, menuUrl),
+        url: new URL($(element).attr('href')!, menuUrl),
       });
     });
     return [...entries.values()];
@@ -139,15 +131,12 @@ export class SiteImporter {
     }
     const html = await this.loadDocument(entry.url, 0);
     const markdown = this.converter.convert(html);
-    if (!markdown.trim()) throw new Error("the page has no content");
+    if (!markdown.trim()) throw new Error('the page has no content');
     return markdown;
   }
 
   private isOldSite(url: URL): boolean {
-    return (
-      url.host.replace(/^www\./, "") ===
-      this.options.baseUrl.host.replace(/^www\./, "")
-    );
+    return url.host.replace(/^www\./, '') === this.options.baseUrl.host.replace(/^www\./, '');
   }
 
   /**
@@ -159,41 +148,30 @@ export class SiteImporter {
   private async loadDocument(url: URL, depth: number): Promise<string> {
     const $ = cheerio.load(await this.fetcher.html(url));
 
-    const frames = $("frame[src]").toArray();
+    const frames = $('frame[src]').toArray();
     if (frames.length > 0) {
-      if (depth >= MAX_FRAME_DEPTH)
-        throw new Error(`${url.href}: framesets nested too deep`);
+      if (depth >= MAX_FRAME_DEPTH) throw new Error(`${url.href}: framesets nested too deep`);
       const parts: string[] = [];
       for (const frame of frames) {
-        parts.push(
-          await this.loadDocument(
-            new URL($(frame).attr("src")!, url),
-            depth + 1,
-          ),
-        );
+        parts.push(await this.loadDocument(new URL($(frame).attr('src')!, url), depth + 1));
       }
-      return parts.join("\n<hr>\n");
+      return parts.join('\n<hr>\n');
     }
 
     new LegacyHtmlCleaner($).clean();
     // An embedded page (the calendar) cannot live in Markdown: link to it instead.
-    $("iframe[src]").each((_index, element) => {
-      const src = new URL($(element).attr("src")!, url);
-      const link = $("<a>")
-        .attr("href", src.href)
-        .text(`Öppna innehållet på ${src.host}`);
-      $(element).replaceWith($("<p>").append(link));
+    $('iframe[src]').each((_index, element) => {
+      const src = new URL($(element).attr('src')!, url);
+      const link = $('<a>').attr('href', src.href).text(`Öppna innehållet på ${src.host}`);
+      $(element).replaceWith($('<p>').append(link));
     });
 
-    for (const element of $("img[src]").toArray()) {
-      $(element).attr(
-        "src",
-        await this.importImage(new URL($(element).attr("src")!, url)),
-      );
+    for (const element of $('img[src]').toArray()) {
+      $(element).attr('src', await this.importImage(new URL($(element).attr('src')!, url)));
     }
-    $("a[href]").each((_index, element) => {
-      const href = this.rewriteLink($(element).attr("href")!, url);
-      if (href) $(element).attr("href", href);
+    $('a[href]').each((_index, element) => {
+      const href = this.rewriteLink($(element).attr('href')!, url);
+      if (href) $(element).attr('href', href);
       else $(element).replaceWith($(element).contents());
     });
 
@@ -203,13 +181,9 @@ export class SiteImporter {
       // anchor, what follows it, then what follows each of its ancestors.
       const target = $(`a[name="${anchor}"], [id="${anchor}"]`).first();
       if (target.length > 0) {
-        const block = target.closest("h1, h2, h3, h4, h5, h6, p, div, li, td");
+        const block = target.closest('h1, h2, h3, h4, h5, h6, p, div, li, td');
         const parts = [block.length > 0 ? block : target];
-        for (
-          let node = parts[0]!;
-          node.length > 0 && !node.is("body");
-          node = node.parent()
-        ) {
+        for (let node = parts[0]!; node.length > 0 && !node.is('body'); node = node.parent()) {
           parts.push(
             ...node
               .nextAll()
@@ -217,13 +191,13 @@ export class SiteImporter {
               .map((element) => $(element)),
           );
         }
-        return parts.map((element) => $.html(element)).join("\n");
+        return parts.map((element) => $.html(element)).join('\n');
       }
       this.warnings.push(
         `${url.href}: the anchor "${anchor}" was not found; the whole page was imported`,
       );
     }
-    return $("body").html() ?? "";
+    return $('body').html() ?? '';
   }
 
   /**
@@ -232,7 +206,7 @@ export class SiteImporter {
    * Returns undefined for links that cannot work on the new site.
    */
   private rewriteLink(href: string, pageUrl: URL): string | undefined {
-    if (href.startsWith("#") || /^javascript:/i.test(href)) return undefined;
+    if (href.startsWith('#') || /^javascript:/i.test(href)) return undefined;
     let target: URL;
     try {
       target = new URL(href, pageUrl);
@@ -241,19 +215,12 @@ export class SiteImporter {
     }
     if (!this.isOldSite(target)) return target.href;
 
-    const same = (a: URL, b: URL) =>
-      a.pathname === b.pathname && a.search === b.search;
+    const same = (a: URL, b: URL) => a.pathname === b.pathname && a.search === b.search;
     const entry =
       this.menu.find(
-        (candidate) =>
-          same(candidate.url, target) && candidate.url.hash === target.hash,
-      ) ??
-      this.menu.find(
-        (candidate) => same(candidate.url, target) && !candidate.url.hash,
-      );
-    return entry && this.isOldSite(entry.url)
-      ? `/p/${entry.slug}`
-      : target.href;
+        (candidate) => same(candidate.url, target) && candidate.url.hash === target.hash,
+      ) ?? this.menu.find((candidate) => same(candidate.url, target) && !candidate.url.hash);
+    return entry && this.isOldSite(entry.url) ? `/p/${entry.slug}` : target.href;
   }
 
   /**
@@ -268,16 +235,12 @@ export class SiteImporter {
     try {
       const data = await this.fetcher.bytes(url);
       const extension = ImageStore.extensionOf(data);
-      if (!extension) throw new Error("not a PNG, JPEG, GIF or WebP image");
-      if (data.length > ImageStore.MAX_BYTES)
-        throw new Error("larger than the upload limit");
+      if (!extension) throw new Error('not a PNG, JPEG, GIF or WebP image');
+      if (data.length > ImageStore.MAX_BYTES) throw new Error('larger than the upload limit');
 
       // Named after its path on the old site, so importing again gives the same name.
       const { dir, name } = path.posix.parse(decodeURIComponent(url.pathname));
-      const stem =
-        SiteImporter.slugify(`${dir}/${name}`)
-          .slice(0, 90)
-          .replace(/-+$/, "") || "bild";
+      const stem = SiteImporter.slugify(`${dir}/${name}`).slice(0, 90).replace(/-+$/, '') || 'bild';
       const file = `${stem}.${extension}`;
       if (!this.options.dryRun) {
         await fs.mkdir(this.options.imagesDir, { recursive: true });

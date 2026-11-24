@@ -1,19 +1,19 @@
-import TurndownService from "turndown";
+import TurndownService from 'turndown';
 
 /** Elements that cannot be written inside a Markdown table cell. */
 const BLOCKS_IN_CELL = new Set([
-  "TABLE",
-  "UL",
-  "OL",
-  "H1",
-  "H2",
-  "H3",
-  "H4",
-  "H5",
-  "H6",
-  "BLOCKQUOTE",
-  "PRE",
-  "HR",
+  'TABLE',
+  'UL',
+  'OL',
+  'H1',
+  'H2',
+  'H3',
+  'H4',
+  'H5',
+  'H6',
+  'BLOCKQUOTE',
+  'PRE',
+  'HR',
 ]);
 const MAX_CELL_TEXT = 300;
 
@@ -27,68 +27,55 @@ const MAX_CELL_TEXT = 300;
  */
 export class MarkdownConverter {
   private readonly turndown = new TurndownService({
-    headingStyle: "atx",
-    bulletListMarker: "-",
-    codeBlockStyle: "fenced",
-    emDelimiter: "*",
+    headingStyle: 'atx',
+    bulletListMarker: '-',
+    codeBlockStyle: 'fenced',
+    emDelimiter: '*',
   });
   private readonly dataTables = new WeakMap<Node, boolean>();
 
   constructor() {
-    this.turndown.remove([
-      "script",
-      "style",
-      "noscript",
-      "head",
-      "title",
-      "meta",
-      "link",
-    ]);
+    this.turndown.remove(['script', 'style', 'noscript', 'head', 'title', 'meta', 'link']);
 
     // A link around nothing, which the old pages have a few of, would become "[](url)".
-    this.turndown.addRule("emptyLink", {
+    this.turndown.addRule('emptyLink', {
       filter: (node) =>
-        node.nodeName === "A" &&
+        node.nodeName === 'A' &&
         !node.textContent?.trim() &&
-        MarkdownConverter.descendants(node).every(
-          (child) => child.nodeName !== "IMG",
-        ),
-      replacement: () => "",
+        MarkdownConverter.descendants(node).every((child) => child.nodeName !== 'IMG'),
+      replacement: () => '',
     });
 
-    this.turndown.addRule("tableCell", {
-      filter: ["td", "th"],
+    this.turndown.addRule('tableCell', {
+      filter: ['td', 'th'],
       replacement: (content, node) => {
         if (!this.inDataTable(node)) return `\n\n${content}\n\n`;
-        const text = content.replace(/\s+/g, " ").trim().replace(/\|/g, "\\|");
+        const text = content.replace(/\s+/g, ' ').trim().replace(/\|/g, '\\|');
         // A cell spanning several columns is followed by empty ones, to keep the columns aligned.
-        return ` ${text} |${" |".repeat(MarkdownConverter.span(node) - 1)}`;
+        return ` ${text} |${' |'.repeat(MarkdownConverter.span(node) - 1)}`;
       },
     });
 
-    this.turndown.addRule("tableRow", {
-      filter: "tr",
+    this.turndown.addRule('tableRow', {
+      filter: 'tr',
       replacement: (content, node) => {
         const table = MarkdownConverter.tableOf(node);
         if (!table || !this.isDataTable(table)) return content;
         const columns = MarkdownConverter.columns(table);
-        const padding = " |".repeat(
-          columns - MarkdownConverter.width(node as Element),
-        );
+        const padding = ' |'.repeat(columns - MarkdownConverter.width(node as Element));
         const row = `|${content}${padding}\n`;
         if (MarkdownConverter.rows(table)[0] !== node) return row;
         // Markdown needs a header row. A first row that is not one gets an empty header above it.
-        const separator = `|${" --- |".repeat(columns)}\n`;
+        const separator = `|${' --- |'.repeat(columns)}\n`;
         return MarkdownConverter.isHeaderRow(node as Element)
           ? `${row}${separator}`
-          : `|${" |".repeat(columns)}\n${separator}${row}`;
+          : `|${' |'.repeat(columns)}\n${separator}${row}`;
       },
     });
 
-    this.turndown.addRule("table", {
-      filter: ["table", "thead", "tbody", "tfoot"],
-      replacement: (content, node) =>
-        node.nodeName === "TABLE" ? `\n\n${content}\n\n` : content,
+    this.turndown.addRule('table', {
+      filter: ['table', 'thead', 'tbody', 'tfoot'],
+      replacement: (content, node) => (node.nodeName === 'TABLE' ? `\n\n${content}\n\n` : content),
     });
   }
 
@@ -96,13 +83,13 @@ export class MarkdownConverter {
     return (
       this.turndown
         .turndown(html)
-        .replace(/\u00a0/g, " ")
-        .replace(/^[ \t]+$/gm, "") // lines of only spaces
-        .replace(/[ \t]+\n(?=\n|$)/g, "\n") // a line break at the end of a paragraph does nothing
-        .replace(/^ {1,3}(?=\S)/gm, "") // stray indentation; list continuations use four spaces
-        .replace(/\*{4}/g, "") // bold closed and reopened at once
-        .replace(/\n{3,}/g, "\n\n")
-        .trim() + "\n"
+        .replace(/\u00a0/g, ' ')
+        .replace(/^[ \t]+$/gm, '') // lines of only spaces
+        .replace(/[ \t]+\n(?=\n|$)/g, '\n') // a line break at the end of a paragraph does nothing
+        .replace(/^ {1,3}(?=\S)/gm, '') // stray indentation; list continuations use four spaces
+        .replace(/\*{4}/g, '') // bold closed and reopened at once
+        .replace(/\n{3,}/g, '\n\n')
+        .trim() + '\n'
     );
   }
 
@@ -111,7 +98,7 @@ export class MarkdownConverter {
   // tree with the basic properties only.
 
   private static descendants(node: Node): Element[] {
-    const all = (node as Element).getElementsByTagName("*");
+    const all = (node as Element).getElementsByTagName('*');
     const result: Element[] = [];
     for (let index = 0; index < all.length; index++) result.push(all[index]!);
     return result;
@@ -120,7 +107,7 @@ export class MarkdownConverter {
   /** The nearest table around a row or cell. */
   private static tableOf(node: Node): Element | null {
     for (let parent = node.parentNode; parent; parent = parent.parentNode) {
-      if (parent.nodeName === "TABLE") return parent as Element;
+      if (parent.nodeName === 'TABLE') return parent as Element;
     }
     return null;
   }
@@ -128,44 +115,35 @@ export class MarkdownConverter {
   /** The rows of this table itself, not of tables nested inside it. */
   private static rows(table: Element): Element[] {
     return MarkdownConverter.descendants(table).filter(
-      (row) =>
-        row.nodeName === "TR" && MarkdownConverter.tableOf(row) === table,
+      (row) => row.nodeName === 'TR' && MarkdownConverter.tableOf(row) === table,
     );
   }
 
   private static cells(row: Element): Element[] {
     const result: Element[] = [];
     for (let child = row.firstChild; child; child = child.nextSibling) {
-      if (child.nodeName === "TD" || child.nodeName === "TH")
-        result.push(child as Element);
+      if (child.nodeName === 'TD' || child.nodeName === 'TH') result.push(child as Element);
     }
     return result;
   }
 
   /** A header row is written with `<th>`, or entirely in bold. */
   private static isHeaderRow(row: Element): boolean {
-    const cells = MarkdownConverter.cells(row).filter((cell) =>
-      cell.textContent?.trim(),
-    );
+    const cells = MarkdownConverter.cells(row).filter((cell) => cell.textContent?.trim());
     return (
       cells.length > 0 &&
       cells.every((cell) => {
-        if (cell.nodeName === "TH") return true;
+        if (cell.nodeName === 'TH') return true;
         const bold = MarkdownConverter.descendants(cell)
-          .filter(
-            (child) => child.nodeName === "B" || child.nodeName === "STRONG",
-          )
-          .reduce(
-            (length, child) => length + (child.textContent ?? "").trim().length,
-            0,
-          );
-        return bold >= (cell.textContent ?? "").trim().length;
+          .filter((child) => child.nodeName === 'B' || child.nodeName === 'STRONG')
+          .reduce((length, child) => length + (child.textContent ?? '').trim().length, 0);
+        return bold >= (cell.textContent ?? '').trim().length;
       })
     );
   }
 
   private static span(cell: Node): number {
-    return Math.max(1, Number((cell as Element).getAttribute("colspan")) || 1);
+    return Math.max(1, Number((cell as Element).getAttribute('colspan')) || 1);
   }
 
   /** The number of columns a row fills, counting cells that span several. */
@@ -177,12 +155,7 @@ export class MarkdownConverter {
   }
 
   private static columns(table: Element): number {
-    return Math.max(
-      0,
-      ...MarkdownConverter.rows(table).map((row) =>
-        MarkdownConverter.width(row),
-      ),
-    );
+    return Math.max(0, ...MarkdownConverter.rows(table).map((row) => MarkdownConverter.width(row)));
   }
 
   private inDataTable(cell: Node): boolean {
@@ -205,9 +178,7 @@ export class MarkdownConverter {
         MarkdownConverter.descendants(table).every(
           (child) => !BLOCKS_IN_CELL.has(child.nodeName),
         ) &&
-        cells.every(
-          (cell) => (cell.textContent ?? "").trim().length <= MAX_CELL_TEXT,
-        );
+        cells.every((cell) => (cell.textContent ?? '').trim().length <= MAX_CELL_TEXT);
       this.dataTables.set(table, result);
     }
     return result;
