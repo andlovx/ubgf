@@ -1,4 +1,6 @@
 import AddPhotoAlternateOutlined from '@mui/icons-material/AddPhotoAlternateOutlined';
+import CodeOutlined from '@mui/icons-material/CodeOutlined';
+import EditNoteOutlined from '@mui/icons-material/EditNoteOutlined';
 import Alert from '@mui/material/Alert';
 import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
@@ -11,14 +13,17 @@ import MenuItem from '@mui/material/MenuItem';
 import Paper from '@mui/material/Paper';
 import Stack from '@mui/material/Stack';
 import TextField from '@mui/material/TextField';
+import ToggleButton from '@mui/material/ToggleButton';
+import ToggleButtonGroup from '@mui/material/ToggleButtonGroup';
 import Typography from '@mui/material/Typography';
-import { useEffect, useRef, useState, type FormEvent } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useRef, useState, type FormEvent } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { api } from '../api/ApiClient';
 import type { UploadedImage, Visibility } from '../api/types';
 import { ImageDialog } from './ImageDialog';
 import { Loading } from './Loading';
 import { Page } from './Page';
+import type { RichTextEditorMethods } from './RichTextEditor';
 import { useSession } from './session';
 
 const VISIBILITY_LABELS: Record<Visibility, string> = {
@@ -26,6 +31,23 @@ const VISIBILITY_LABELS: Record<Visibility, string> = {
   users: 'Inloggade: endast inloggade användare',
   admins: 'Administratörer: utkast, endast administratörer',
 };
+
+// Loaded on first use: the editor library is large and only editors need it.
+const RichTextEditor = lazy(() =>
+  import('./RichTextEditor').then((module) => ({ default: module.RichTextEditor })),
+);
+
+/** How the page text is edited: formatted, or as the Markdown source. */
+type EditorMode = 'rich' | 'markdown';
+const MODE_STORAGE_KEY = 'ubgf.editor';
+
+function savedMode(): EditorMode {
+  try {
+    return localStorage.getItem(MODE_STORAGE_KEY) === 'markdown' ? 'markdown' : 'rich';
+  } catch {
+    return 'rich';
+  }
+}
 
 const MONOSPACE = 'ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
 
@@ -43,6 +65,31 @@ export function PageEditor({ slug }: { slug?: string }) {
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [pickingImage, setPickingImage] = useState(false);
   const markdownInput = useRef<HTMLTextAreaElement>(null);
+  const richEditor = useRef<RichTextEditorMethods>(null);
+  const [mode, setMode] = useState<EditorMode>(savedMode);
+  const [notice, setNotice] = useState<string | null>(null);
+
+  function chooseMode(next: EditorMode) {
+    setMode(next);
+    setNotice(null);
+    // The preview belongs to the Markdown mode; the formatted editor is its own preview.
+    if (next === 'rich') setPreview(null);
+    try {
+      localStorage.setItem(MODE_STORAGE_KEY, next);
+    } catch {
+      // The choice then only lasts until the page is reloaded.
+    }
+  }
+
+  // The formatted editor gave up on the text. Show the source instead, without
+  // remembering that as the user's preference.
+  const showSource = useCallback(() => {
+    setMode('markdown');
+    setNotice(
+      'Texten innehåller något som redigeraren inte kan visa, till exempel HTML. Den visas därför som Markdown.',
+    );
+  }, []);
+  const pickImage = useCallback(() => setPickingImage(true), []);
   const [loading, setLoading] = useState(slug !== undefined);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -106,6 +153,11 @@ export function PageEditor({ slug }: { slug?: string }) {
   /** Puts the image's Markdown where the cursor is in the text, on a line of its own. */
   function insertImage(image: UploadedImage) {
     setPickingImage(false);
+    if (mode === 'rich') {
+      const name = image.name.replace(/\.[a-z]+$/, '').replaceAll('-', ' ');
+      richEditor.current?.insertMarkdown(`![${name}](${image.url})`);
+      return;
+    }
     const input = markdownInput.current;
     const start = input?.selectionStart ?? markdown.length;
     const end = input?.selectionEnd ?? markdown.length;
@@ -119,7 +171,12 @@ export function PageEditor({ slug }: { slug?: string }) {
     setMarkdown(`${before}${lead}![${description}](${image.url})${trail}${after}`);
   }
 
-  function showPreview() {
+  /** Shows the preview, rendered from the current text, or hides it when it is showing. */
+  function togglePreview() {
+    if (preview !== null) {
+      setPreview(null);
+      return;
+    }
     void run(async () => setPreview((await api.preview(markdown)).html));
   }
 
@@ -139,7 +196,12 @@ export function PageEditor({ slug }: { slug?: string }) {
             display: 'grid',
             gap: 3,
             alignItems: 'start',
-            gridTemplateColumns: { lg: preview === null ? '1fr' : 'repeat(2, minmax(0, 1fr))' },
+            // minmax(0, …) lets wide content, such as the editor toolbar, scroll
+            // inside its column instead of widening the page.
+            gridTemplateColumns: {
+              xs: 'minmax(0, 1fr)',
+              lg: preview === null ? 'minmax(0, 1fr)' : 'repeat(2, minmax(0, 1fr))',
+            },
           }}
         >
           <Stack component="form" spacing={2} onSubmit={save}>
@@ -172,34 +234,87 @@ export function PageEditor({ slug }: { slug?: string }) {
                 </MenuItem>
               ))}
             </TextField>
-            <TextField
-              label="Markdown"
-              value={markdown}
-              onChange={(event) => setMarkdown(event.target.value)}
-              multiline
-              minRows={16}
-              maxRows={40}
-              inputRef={markdownInput}
-              slotProps={{
-                htmlInput: { spellCheck: true, style: { fontFamily: MONOSPACE, fontSize: '0.95rem' } },
-              }}
-            />
+            <Stack direction="row" sx={{ alignItems: 'center', justifyContent: 'space-between' }}>
+              <Typography variant="subtitle2" color="text.secondary">
+                Text
+              </Typography>
+              <ToggleButtonGroup
+                exclusive
+                size="small"
+                color="primary"
+                value={mode}
+                onChange={(_event, next: EditorMode | null) => {
+                  if (next) chooseMode(next);
+                }}
+                aria-label="Redigeringsläge"
+              >
+                <ToggleButton value="rich">
+                  <EditNoteOutlined fontSize="small" sx={{ mr: 0.75 }} />
+                  Redigerare
+                </ToggleButton>
+                <ToggleButton value="markdown">
+                  <CodeOutlined fontSize="small" sx={{ mr: 0.75 }} />
+                  Markdown
+                </ToggleButton>
+              </ToggleButtonGroup>
+            </Stack>
+            {notice && (
+              <Alert severity="info" onClose={() => setNotice(null)}>
+                {notice}
+              </Alert>
+            )}
+
+            {/* Both modes edit the same `markdown` state, so switching keeps the text. */}
+            {mode === 'rich' ? (
+              <Suspense fallback={<Loading />}>
+                <RichTextEditor
+                  ref={richEditor}
+                  initialMarkdown={markdown}
+                  onChange={setMarkdown}
+                  onUnsupported={showSource}
+                  onPickImage={pickImage}
+                />
+              </Suspense>
+            ) : (
+              <TextField
+                label="Markdown"
+                value={markdown}
+                onChange={(event) => setMarkdown(event.target.value)}
+                multiline
+                minRows={16}
+                maxRows={40}
+                inputRef={markdownInput}
+                slotProps={{
+                  htmlInput: { spellCheck: true, style: { fontFamily: MONOSPACE, fontSize: '0.95rem' } },
+                }}
+              />
+            )}
 
             <Stack direction="row" spacing={1} useFlexGap sx={{ flexWrap: 'wrap' }}>
               <Button type="submit" variant="contained" disabled={busy}>
                 Spara
               </Button>
-              <Button variant="outlined" onClick={showPreview} disabled={busy}>
-                Förhandsgranska
-              </Button>
-              <Button
-                variant="outlined"
-                startIcon={<AddPhotoAlternateOutlined />}
-                onClick={() => setPickingImage(true)}
-                disabled={busy}
-              >
-                Infoga bild
-              </Button>
+              {/* The formatted editor already shows the result and has its own image button. */}
+              {mode === 'markdown' && (
+                <>
+                  <Button
+                    variant={preview === null ? 'outlined' : 'contained'}
+                    onClick={togglePreview}
+                    disabled={busy}
+                    aria-pressed={preview !== null}
+                  >
+                    Förhandsgranska
+                  </Button>
+                  <Button
+                    variant="outlined"
+                    startIcon={<AddPhotoAlternateOutlined />}
+                    onClick={() => setPickingImage(true)}
+                    disabled={busy}
+                  >
+                    Infoga bild
+                  </Button>
+                </>
+              )}
               <Button onClick={() => navigate(slug ? pagePath : '/')} disabled={busy}>
                 Avbryt
               </Button>
