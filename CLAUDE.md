@@ -142,4 +142,6 @@ The "Förhandsgranska" button still asks the server to render the text, since th
 
 In development the browser talks only to Vite (:5173), which proxies `/api` and `/auth` to Express. Express redirects page requests on :3000 to Vite (`DEV_CLIENT_URL`, default `http://localhost:5173`). `PUBLIC_URL` must therefore be the Vite origin, since OAuth callback URLs are built from it and the session cookie belongs to that origin. In production (`NODE_ENV=production`) Express serves `client/dist` itself, with a fallback to `index.html` for client-side routes, and `SESSION_SECRET` is required. An `https://` `PUBLIC_URL` turns on secure cookies and `trust proxy`.
 
+`docs/deployment.md` describes a complete production setup. Keep it in step when a change affects how the site is installed, configured or run, such as a new environment variable, a new directory the server writes to, or a larger upload limit.
+
 CSRF protection for the JSON API is the session cookie's `SameSite=Lax` attribute; there are no CSRF tokens.
