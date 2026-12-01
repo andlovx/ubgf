@@ -56,6 +56,12 @@ describe('MarkdownRenderer', () => {
     expect(html).not.toContain('onclick');
   });
 
+  it('keeps the language of a chart block, which the client draws as a chart', () => {
+    const html = renderer.render('```chart\n{"labels": ["a"], "series": []}\n```');
+    expect(html).toContain('<code class="language-chart">');
+    expect(html).toContain('{"labels": ["a"], "series": []}');
+  });
+
   it('keeps only the known table row classes', () => {
     const html = renderer.render('<table><tr class="shaded other"><td>a</td></tr><tr class="x"><td>b</td></tr></table>');
     expect(html).toContain('<tr class="shaded">');

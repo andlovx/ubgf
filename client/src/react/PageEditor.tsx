@@ -22,6 +22,7 @@ import { api } from '../api/ApiClient';
 import type { UploadedImage, Visibility } from '../api/types';
 import { ImageDialog } from './ImageDialog';
 import { Loading } from './Loading';
+import { MarkdownContent } from './MarkdownContent';
 import { Page } from './Page';
 import type { RichTextEditorMethods } from './RichTextEditor';
 import { useSession } from './session';
@@ -86,7 +87,7 @@ export function PageEditor({ slug }: { slug?: string }) {
   const showSource = useCallback(() => {
     setMode('markdown');
     setNotice(
-      'Texten innehåller något som redigeraren inte kan visa, till exempel HTML. Den visas därför som Markdown.',
+      'Texten innehåller något som redigeraren inte kan visa, till exempel HTML eller ett diagram. Den visas därför som Markdown.',
     );
   }, []);
   const pickImage = useCallback(() => setPickingImage(true), []);
@@ -378,7 +379,7 @@ export function PageEditor({ slug }: { slug?: string }) {
               <Typography variant="overline" color="text.secondary">
                 Förhandsgranskning
               </Typography>
-              <div className="markdown" dangerouslySetInnerHTML={{ __html: preview }} />
+              <MarkdownContent html={preview} />
             </Paper>
           )}
         </Box>

@@ -90,7 +90,7 @@ And three page visibilities:
 
 ### Page rendering and cache
 
-`PageStore.get` renders Markdown with `marked`, sanitizes the HTML with `sanitize-html`, and caches the result in memory per slug. Each read stats the file and re-renders when the mtime changed, which is what lets pages be edited on disk without a restart. The client injects this HTML with `dangerouslySetInnerHTML`, so the sanitizing step in `MarkdownRenderer.render` is what makes that safe; widen its `SANITIZE_OPTIONS` with care. Beyond the library defaults it allows images, `<details>`/`<summary>` for collapsible sections, the `shaded` class on table rows (both used on Poängjakten, styled in `react/styles.css`) and task-list checkboxes.
+`PageStore.get` renders Markdown with `marked`, sanitizes the HTML with `sanitize-html`, and caches the result in memory per slug. Each read stats the file and re-renders when the mtime changed, which is what lets pages be edited on disk without a restart. The client injects this HTML with `dangerouslySetInnerHTML` (in `react/MarkdownContent.tsx`), so the sanitizing step in `MarkdownRenderer.render` is what makes that safe; widen its `SANITIZE_OPTIONS` with care, and never to allow scripts. Beyond the library defaults it allows images, `<details>`/`<summary>` for collapsible sections, the `shaded` class on table rows (both used on Poängjakten, styled in `react/styles.css`) and task-list checkboxes.
 
 A slug is a file name, or a directory and a file name: `regler` is `content/pages/regler.md` and `pj-statistik/statistik-varen-26` is `content/pages/pj-statistik/statistik-varen-26.md`. One level of sub directory is the limit. `PageStore.isValidSlug` (each part lower-case letters, digits and single hyphens) is what keeps page paths inside the pages directory. Because a slug can contain a slash, the page routes take it as a wildcard: `/api/pages/*slug`, and `/api/page-sources/*slug` for the Markdown source.
 
@@ -104,6 +104,7 @@ React code and other code are kept apart:
 - `text/`: Swedish display names for API keywords.
 - `auth/`: `Permissions`, the client's copy of the server's role rules.
 - `menu/`: `Menu`, which splits the visible pages into main and other links.
+- `charts/`: `ChartSpec`, which parses and checks the data of a `chart` block.
 
 New non-React code goes in its own folder beside these, never in `react/`.
 
@@ -130,11 +131,15 @@ Images come from two places, and pages reference both with ordinary Markdown ima
 
 Uploads are restricted on purpose. `ImageStore` accepts PNG, JPEG, GIF and WebP only, recognised by the file's first bytes, never by its name or declared type; SVG is refused because it can carry scripts that would run on this origin. The server chooses the file name (`ImageStore.isValidName` is what keeps paths inside the images directory), never overwrites an existing file, and limits the size to `ImageStore.MAX_BYTES`. `/media` is served with `X-Content-Type-Options: nosniff`. Uploaded images are public whatever the visibility of the page that uses them.
 
+### Charts
+
+A fenced code block with the language `chart` holds a chart as JSON data, and the client draws it: `react/MarkdownContent.tsx` hides the block and renders `react/ChartBlock.tsx` (MUI X Charts) after it, in the page view and the editor preview alike. `charts/ChartSpec.ts` checks the data strictly. This is how pages get charts without scripts; `docs/charts.md` describes the format.
+
 ### Page editor
 
 `react/PageEditor.tsx` edits the page text in one of two modes, chosen with a switch and remembered in localStorage (`ubgf.editor`): a formatted editor, or the raw Markdown in a text field. Both edit the same `markdown` state, so switching keeps the text, and what is saved is always Markdown.
 
-The formatted editor is `react/RichTextEditor.tsx`, a wrapper around MDXEditor (`@mdxeditor/editor`). It is loaded with `React.lazy`, because the library is large and only editors need it. Its interface texts are translated in `text/editorTexts.ts`. MDXEditor cannot show every text: raw HTML it does not know makes it report an error, and `PageEditor` then switches to the Markdown mode with a notice, so such pages stay editable. Keep that fallback when changing the editor.
+The formatted editor is `react/RichTextEditor.tsx`, a wrapper around MDXEditor (`@mdxeditor/editor`). It is loaded with `React.lazy`, because the library is large and only editors need it. Its interface texts are translated in `text/editorTexts.ts`. MDXEditor cannot show every text: raw HTML it does not know, or a fenced code block such as a chart, makes it report an error, and `PageEditor` then switches to the Markdown mode with a notice, so such pages stay editable. Keep that fallback when changing the editor.
 
 The "Förhandsgranska" button still asks the server to render the text, since the server's sanitized HTML is what visitors get.
 

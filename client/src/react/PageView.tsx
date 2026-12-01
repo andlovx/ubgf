@@ -13,6 +13,7 @@ import { Permissions } from '../auth/Permissions';
 import { VISIBILITY_NAMES } from '../text/labels';
 import { Loading } from './Loading';
 import { Login } from './Login';
+import { MarkdownContent } from './MarkdownContent';
 import { Page } from './Page';
 import { useSession } from './session';
 
@@ -105,8 +106,7 @@ export function PageView({ slug }: { slug: string }) {
             {parent.title}
           </Button>
         )}
-        {/* The server sanitizes rendered markdown (server/src/MarkdownRenderer.ts). */}
-        <div className="markdown" dangerouslySetInnerHTML={{ __html: page.html }} />
+        <MarkdownContent html={page.html} />
       </article>
     </Page>
   );
