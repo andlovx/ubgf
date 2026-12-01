@@ -24,4 +24,4 @@ visibility: public
 
 -   Tomas Brenning höll en presentation om ett nytt turnerings-/lottningsverktyg. UBGF kommer att testa detta under torsdagarna och kontinuerligt utvärdera. Även fortsättningsvis kommer fysisk bracket finnas på plats.
 
-[Tidigare årsmötesprokoll fr o m 2020 och framåt hittar ni här](http://ubgf.se/Arsmoteshistorik.htm)
+[Tidigare årsmötesprokoll fr o m 2020 och framåt hittar ni här](/p/ovrigt/arsmoteshistorik)

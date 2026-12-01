@@ -2,105 +2,105 @@
 title: Spelarprofiler
 visibility: public
 ---
-**[Alberg Baghdasarian](http://ubgf.se/Spelarprofiler/albertb.htm)**
+**[Alberg Baghdasarian](/p/spelarprofiler/albertb)**
 
-**[Alex Yazdani](http://ubgf.se/Spelarprofiler/alexy.htm)**
+**[Alex Yazdani](/p/spelarprofiler/alexy)**
 
-[**Ali Marankoz**](http://ubgf.se/Spelarprofiler/ali.htm)
+[**Ali Marankoz**](/p/spelarprofiler/ali)
 
-**[A T Karaman](http://ubgf.se/Spelarprofiler/karaman.htm)**
+**[A T Karaman](/p/spelarprofiler/karaman)**
 
-[**Azam Kabire**](http://ubgf.se/Spelarprofiler/azamk.htm)
+[**Azam Kabire**](/p/spelarprofiler/azamk)
 
-[**Charlie Victor**](http://ubgf.se/Spelarprofiler/charlie.htm)
+[**Charlie Victor**](/p/spelarprofiler/charlie)
 
-[**Cilla Clark**](http://ubgf.se/Spelarprofiler/cilla.htm)
+[**Cilla Clark**](/p/spelarprofiler/cilla)
 
-[**Dan Sandberg**](http://ubgf.se/Spelarprofiler/dan.htm)
+[**Dan Sandberg**](/p/spelarprofiler/dan)
 
-**[Denho Haffo](http://ubgf.se/Spelarprofiler/denho.htm)**
+**[Denho Haffo](/p/spelarprofiler/denho)**
 
-**[Dennis Nilsson](http://ubgf.se/Spelarprofiler/dennis.htm)**
+**[Dennis Nilsson](/p/spelarprofiler/dennis)**
 
-**[Einar Tryggvason](http://ubgf.se/Spelarprofiler/einar.htm)**
+**[Einar Tryggvason](/p/spelarprofiler/einar)**
 
-**[Elias Håkansson](http://ubgf.se/Spelarprofiler/elias.htm)**
+**[Elias Håkansson](/p/spelarprofiler/elias)**
 
-**[Erik Zetterman](http://ubgf.se/Spelarprofiler/erik.htm)**
+**[Erik Zetterman](/p/spelarprofiler/erik)**
 
-**[Fredrik Lindström](http://ubgf.se/Spelarprofiler/fredrikl.htm)**
+**[Fredrik Lindström](/p/spelarprofiler/fredrikl)**
 
-**[Fredrik Ångman](http://ubgf.se/Spelarprofiler/fredrika.htm)**
+**[Fredrik Ångman](/p/spelarprofiler/fredrika)**
 
-**[Garnik Babakhanlov](http://ubgf.se/Spelarprofiler/garnikb.htm)**
+**[Garnik Babakhanlov](/p/spelarprofiler/garnikb)**
 
-**[Garnik Shahbandari](http://ubgf.se/Spelarprofiler/garniks.htm)**
+**[Garnik Shahbandari](/p/spelarprofiler/garniks)**
 
-**[Gregor "Grishan" Wiklund](http://ubgf.se/Spelarprofiler/grishan.htm)
+**[Gregor "Grishan" Wiklund](/p/spelarprofiler/grishan)
 
-[Göran Karlsson](http://ubgf.se/Spelarprofiler/goran.htm)**
+[Göran Karlsson](/p/spelarprofiler/goran)**
 
-**[Johan Eriksson](http://ubgf.se/Spelarprofiler/johane.htm)**
+**[Johan Eriksson](/p/spelarprofiler/johane)**
 
-**[Johan Norberg](http://ubgf.se/Spelarprofiler/johan.htm)**
+**[Johan Norberg](/p/spelarprofiler/johan)**
 
-**[Jonas Bergkvist](http://ubgf.se/Spelarprofiler/jonas.htm)**
+**[Jonas Bergkvist](/p/spelarprofiler/jonas)**
 
-**[Josef](http://ubgf.se/Spelarprofiler/josef.htm)**
+**[Josef](/p/spelarprofiler/josef)**
 
-[**Joakim Tengstrand**](http://ubgf.se/Spelarprofiler/joakim.htm)
+[**Joakim Tengstrand**](/p/spelarprofiler/joakim)
 
-**[Laila Leonhardt](http://ubgf.se/Spelarprofiler/laila.htm)**
+**[Laila Leonhardt](/p/spelarprofiler/laila)**
 
-**[Lars Järdö](http://ubgf.se/Spelarprofiler/larsj.htm)**
+**[Lars Järdö](/p/spelarprofiler/larsj)**
 
-**[Lars Larsson](http://ubgf.se/Spelarprofiler/lars.htm)**
+**[Lars Larsson](/p/spelarprofiler/lars)**
 
-**[Linnea Edlund](http://ubgf.se/Spelarprofiler/linnea.htm)**
+**[Linnea Edlund](/p/spelarprofiler/linnea)**
 
-**[Mahmoud Gramin](http://ubgf.se/Spelarprofiler/mahmoud.htm)**
+**[Mahmoud Gramin](/p/spelarprofiler/mahmoud)**
 
-**[Martin Alm](http://ubgf.se/Spelarprofiler/martin.htm)**
+**[Martin Alm](/p/spelarprofiler/martin)**
 
-**[Mattias Rosendahl](http://ubgf.se/Spelarprofiler/mattias.htm)**
+**[Mattias Rosendahl](/p/spelarprofiler/mattias)**
 
-**[Mikael "Liket" Lindgren](http://ubgf.se/Spelarprofiler/liket.htm)**
+**[Mikael "Liket" Lindgren](/p/spelarprofiler/liket)**
 
-**[Mikael Nilsson](http://ubgf.se/Spelarprofiler/micke.htm)**
+**[Mikael Nilsson](/p/spelarprofiler/micke)**
 
-**[Nicolas Lysandrides](http://ubgf.se/Spelarprofiler/nicolas.htm)**
+**[Nicolas Lysandrides](/p/spelarprofiler/nicolas)**
 
-**[Niklas Farhat](http://ubgf.se/Spelarprofiler/niklasf.htm)  
+**[Niklas Farhat](/p/spelarprofiler/niklasf)  
 [  
-Olle Bäckgren](http://ubgf.se/Spelarprofiler/olle.htm)**
+Olle Bäckgren](/p/spelarprofiler/olle)**
 
-**[Petter Sjöberg](http://ubgf.se/Spelarprofiler/petter.htm)**
+**[Petter Sjöberg](/p/spelarprofiler/petter)**
 
-**[Peyman Solymani](http://ubgf.se/Spelarprofiler/peyman.htm)**
+**[Peyman Solymani](/p/spelarprofiler/peyman)**
 
-[**Patrick Kimari**](http://ubgf.se/Spelarprofiler/patrick.htm)
+[**Patrick Kimari**](/p/spelarprofiler/patrick)
 
-[**Razmik Mehrabi**](http://ubgf.se/Spelarprofiler/razmik.htm)
+[**Razmik Mehrabi**](/p/spelarprofiler/razmik)
 
-[**Robert Karlsson**](http://ubgf.se/Spelarprofiler/robertk.htm)
+[**Robert Karlsson**](/p/spelarprofiler/robertk)
 
-**[Robert Ricciuti](http://ubgf.se/Spelarprofiler/robertr.htm)**
+**[Robert Ricciuti](/p/spelarprofiler/robertr)**
 
-**[Rizgar Kurdi](http://ubgf.se/Spelarprofiler/rizgar.htm)**
+**[Rizgar Kurdi](/p/spelarprofiler/rizgar)**
 
-**[Said Haffo](http://ubgf.se/Spelarprofiler/said.htm)**
+**[Said Haffo](/p/spelarprofiler/said)**
 
-**[Simon Olsson](http://ubgf.se/Spelarprofiler/simono.htm)**
+**[Simon Olsson](/p/spelarprofiler/simono)**
 
-**[Stefan Hogeborn](http://ubgf.se/Spelarprofiler/stefanhog.htm)**
+**[Stefan Hogeborn](/p/spelarprofiler/stefanhog)**
 
-**[Stefan Hörbing](http://ubgf.se/Spelarprofiler/stefanhor.htm)**
+**[Stefan Hörbing](/p/spelarprofiler/stefanhor)**
 
-**[Sture Lifh](http://ubgf.se/Spelarprofiler/sture.htm)**
+**[Sture Lifh](/p/spelarprofiler/sture)**
 
-**[Ulf Kristiansson](http://ubgf.se/Spelarprofiler/ulf.htm)**
+**[Ulf Kristiansson](/p/spelarprofiler/ulf)**
 
-**[Örjan Nordhage](http://ubgf.se/Spelarprofiler/orjan.htm)**
+**[Örjan Nordhage](/p/spelarprofiler/orjan)**
 
 * * *
 

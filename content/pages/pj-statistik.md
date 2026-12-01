@@ -2,48 +2,48 @@
 title: PJ-statistik
 visibility: public
 ---
-[Hösten 26](http://ubgf.se/Statistik.htm)  
-[Våren 26](http://ubgf.se/Statistikhistorik/Statistik_varen_26.htm)  
-[Hösten 25](http://ubgf.se/Statistikhistorik/Statistik_hosten_25.htm)  
-[Våren 25](http://ubgf.se/Statistikhistorik/Statistik_varen_25.htm)  
-[Hösten 24](http://ubgf.se/Statistikhistorik/Statistik_hosten_24.htm)  
-[Våren 24](http://ubgf.se/Statistikhistorik/Statistik_varen_24.htm)  
-[Hösten 23](http://ubgf.se/Statistikhistorik/Statistik_hosten_23.htm)  
-[Våren 23](http://ubgf.se/Statistikhistorik/Statistik_varen_23.htm)  
-[Hösten 22](http://ubgf.se/Statistikhistorik/Statistik_hosten_22.htm)  
-[Våren 22](http://ubgf.se/Statistikhistorik/Statistik_varen_22.htm)  
-[Hösten 21](http://ubgf.se/Statistikhistorik/Statistik_hosten_21.htm)  
-[Våren 20](http://ubgf.se/Statistikhistorik/Statistik_varen_20.htm)  
-[Hösten 19](http://ubgf.se/Statistikhistorik/Statistik_hosten_19.htm)  
-[Våren 19](http://ubgf.se/Statistikhistorik/Statistik_varen_19.htm)  
-[Hösten 18](http://ubgf.se/Statistikhistorik/Statistik_hosten_18.htm)  
-[Våren 18](http://ubgf.se/Statistikhistorik/Statistik_varen_18.htm)  
-[Hösten 17](http://ubgf.se/Statistikhistorik/Statistik_hosten_17.htm)  
-[Våren 17](http://ubgf.se/Statistikhistorik/Statistik_varen_17.html)  
-[Hösten 16](http://ubgf.se/Statistikhistorik/Statistik_hosten_16.htm)  
-[Våren 16](http://ubgf.se/Statistikhistorik/Statistik_varen_16.html)  
-[Hösten 15](http://ubgf.se/Statistikhistorik/Statistik_hosten_15.htm)  
-[Våren 15](http://ubgf.se/Statistikhistorik/Statistik_varen_15.htm)  
-[Hösten 14](http://ubgf.se/Statistikhistorik/Statistik_hosten_14.html)  
-[Våren 14](http://ubgf.se/Statistikhistorik/Statistik_varen_14.html)  
-[Hösten 13](http://ubgf.se/Statistikhistorik/Statistik_hosten_13.html)  
-[Våren 13](http://ubgf.se/Statistikhistorik/Statistik_varen_13.html)  
-[Hösten 12](http://ubgf.se/Statistikhistorik/Statistik_hosten_12.html)  
-[Våren 12](http://ubgf.se/Statistikhistorik/Statistik_varen_12.html)  
-[Hösten 11](http://ubgf.se/Statistikhistorik/Statistik_hosten_11.html)  
-[Våren 11](http://ubgf.se/Statistikhistorik/Statistik_varen_11.html)  
-[Hösten 10](http://ubgf.se/Statistikhistorik/Statistik_hosten_10.html)  
-[Våren 10](http://ubgf.se/Statistikhistorik/Statistik_varen_10.htm)  
-[Hösten 09](http://ubgf.se/Statistikhistorik/Statistik_hosten_09.html)  
-[Våren 09](http://ubgf.se/Statistikhistorik/Statistik_varen_09.html)  
-[Hösten 08](http://ubgf.se/Statistikhistorik/Statistik_hosten_08.htm)  
-[Våren 08](http://ubgf.se/Statistikhistorik/Statistik_varen_08.htm)  
-[Hösten 07](http://ubgf.se/Statistikhistorik/Statistik_hosten_07.htm)  
-[Våren 07](http://ubgf.se/Statistikhistorik/Statistik_varen_07.htm)  
-[Hösten 06](http://ubgf.se/Statistikhistorik/Statistik_hosten_06.htm)  
-[Våren 06](http://ubgf.se/Statistikhistorik/Statistik_varen_06.htm)  
-[Hösten 05](http://ubgf.se/Statistikhistorik/Statistik_hosten_2005.htm)  
-[Våren 05](http://ubgf.se/Statistikhistorik/Statistik_varen_05.htm)
+[Hösten 26](/p/ovrigt/statistik)  
+[Våren 26](/p/pj-statistik/statistik-varen-26)  
+[Hösten 25](/p/pj-statistik/statistik-hosten-25)  
+[Våren 25](/p/pj-statistik/statistik-varen-25)  
+[Hösten 24](/p/pj-statistik/statistik-hosten-24)  
+[Våren 24](/p/pj-statistik/statistik-varen-24)  
+[Hösten 23](/p/pj-statistik/statistik-hosten-23)  
+[Våren 23](/p/pj-statistik/statistik-varen-23)  
+[Hösten 22](/p/pj-statistik/statistik-hosten-22)  
+[Våren 22](/p/pj-statistik/statistik-varen-22)  
+[Hösten 21](/p/pj-statistik/statistik-hosten-21)  
+[Våren 20](/p/pj-statistik/statistik-varen-20)  
+[Hösten 19](/p/pj-statistik/statistik-hosten-19)  
+[Våren 19](/p/pj-statistik/statistik-varen-19)  
+[Hösten 18](/p/pj-statistik/statistik-hosten-18)  
+[Våren 18](/p/pj-statistik/statistik-varen-18)  
+[Hösten 17](/p/pj-statistik/statistik-hosten-17)  
+[Våren 17](/p/pj-statistik/statistik-varen-17)  
+[Hösten 16](/p/pj-statistik/statistik-hosten-16)  
+[Våren 16](/p/pj-statistik/statistik-varen-16)  
+[Hösten 15](/p/pj-statistik/statistik-hosten-15)  
+[Våren 15](/p/pj-statistik/statistik-varen-15)  
+[Hösten 14](/p/pj-statistik/statistik-hosten-14)  
+[Våren 14](/p/pj-statistik/statistik-varen-14)  
+[Hösten 13](/p/pj-statistik/statistik-hosten-13)  
+[Våren 13](/p/pj-statistik/statistik-varen-13)  
+[Hösten 12](/p/pj-statistik/statistik-hosten-12)  
+[Våren 12](/p/pj-statistik/statistik-varen-12)  
+[Hösten 11](/p/pj-statistik/statistik-hosten-11)  
+[Våren 11](/p/pj-statistik/statistik-varen-11)  
+[Hösten 10](/p/pj-statistik/statistik-hosten-10)  
+[Våren 10](/p/pj-statistik/statistik-varen-10)  
+[Hösten 09](/p/pj-statistik/statistik-hosten-09)  
+[Våren 09](/p/pj-statistik/statistik-varen-09)  
+[Hösten 08](/p/pj-statistik/statistik-hosten-08)  
+[Våren 08](/p/pj-statistik/statistik-varen-08)  
+[Hösten 07](/p/pj-statistik/statistik-hosten-07)  
+[Våren 07](/p/pj-statistik/statistik-varen-07)  
+[Hösten 06](/p/pj-statistik/statistik-hosten-06)  
+[Våren 06](/p/pj-statistik/statistik-varen-06)  
+[Hösten 05](/p/pj-statistik/statistik-hosten-2005)  
+[Våren 05](/p/pj-statistik/statistik-varen-05)
 
 * * *
 
@@ -51,7 +51,7 @@ visibility: public
 
 | **Ranking** | **Namn** | **Poäng** | **T** | **M** | **V** | **1:a** | **2:a** | **%** | **V/T** | **P/T** |  | **Matcher** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Cilla](http://ubgf.se/Spelarprofiler/cilla.htm) | 39 | 12 | 28 | 17 | 1 | 3 | 61% | 1,4 | 3,2 |  | ... |
+| 1 | [Cilla](/p/spelarprofiler/cilla) | 39 | 12 | 28 | 17 | 1 | 3 | 61% | 1,4 | 3,2 |  | ... |
 |  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
 |  | 2026-11-19 | 1 | Dan | 1 | Vinst |  | | | | | | |
 |  | 2026-11-19 | 2 | Ruzmik | 1 |  |  | | | | | | |
@@ -141,7 +141,7 @@ visibility: public
 |  | 2026-09-10 | 1 | Zou | 1 |  |  | | | | | | |
 |  | 2026-08-27 | 1 | Bijan | 1 | Vinst |  | | | | | | |
 |  | 2026-08-27 | 2 | Patrick | 1 |  |  | | | | | | |
-| 4 | [Robert](http://ubgf.se/Spelarprofiler/robertk.htm) | 31 | 11 | 24 | 14 | 1 | 1 | 58% | 1,3 | 2,8 |  | ... |
+| 4 | [Robert](/p/spelarprofiler/robertk) | 31 | 11 | 24 | 14 | 1 | 1 | 58% | 1,3 | 2,8 |  | ... |
 |  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
 |  | 2026-11-19 | 1 | Jon Brewer | 1 | Vinst |  | | | | | | |
 |  | 2026-11-19 | 2 | Johan | 1 | Vinst |  | | | | | | |
@@ -337,7 +337,7 @@ visibility: public
 |  | 2026-09-10 | 3 | Charlie | 1 |  |  | | | | | | |
 |  | 2026-09-03 | 1 | Andreas | 1 |  |  | | | | | | |
 |  | 2026-08-27 | 1 | Andreas | 1 |  |  | | | | | | |
-| 12 | [Charlie](http://ubgf.se/Spelarprofiler/charlie.htm) | 16 | 7 | 11 | 5 | 1 | 0 | 45% | 0,7 | 2,3 |  | ... |
+| 12 | [Charlie](/p/spelarprofiler/charlie) | 16 | 7 | 11 | 5 | 1 | 0 | 45% | 0,7 | 2,3 |  | ... |
 |  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
 |  | 2026-10-22 | 1 | Andreas | 1 |  |  | | | | | | |
 |  | 2026-10-01 | 1 | Ruzmik | 1 | Vinst |  | | | | | | |
@@ -370,7 +370,7 @@ visibility: public
 |  | 2026-09-03 | 3 | Andreas | 1 |  |  | | | | | | |
 |  | 2026-08-27 | 1 | Dan | 1 | Vinst |  | | | | | | |
 |  | 2026-08-27 | 2 | Linnea | 1 |  |  | | | | | | |
-|  | [Albert](http://ubgf.se/Spelarprofiler/albertb.htm) | 15 | 9 | 15 | 6 | 0 | 0 | 40% | 0,7 | 1,7 |  | ... |
+|  | [Albert](/p/spelarprofiler/albertb) | 15 | 9 | 15 | 6 | 0 | 0 | 40% | 0,7 | 1,7 |  | ... |
 |  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
 |  | 2026-11-05 | 1 | Ruzmik | 1 |  |  | | | | | | |
 |  | 2026-10-29 | 1 | Bijan | 1 |  |  | | | | | | |
@@ -389,7 +389,7 @@ visibility: public
 |  | 2026-09-10 | 3 | Jon Brewer | 1 | Vinst |  | | | | | | |
 |  | 2026-09-10 | 4 | Cilla | 1 |  |  | | | | | | |
 |  | 2026-09-03 | 1 | Jonael | 1 |  |  | | | | | | |
-| 15 | [Patrick](http://ubgf.se/Spelarprofiler/patrick.htm) | 11 | 6 | 11 | 5 | 0 | 0 | 45% | 0,8 | 1,8 |  | ... |
+| 15 | [Patrick](/p/spelarprofiler/patrick) | 11 | 6 | 11 | 5 | 0 | 0 | 45% | 0,8 | 1,8 |  | ... |
 |  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
 |  | 2026-11-12 | 1 | Dan | 1 |  |  | | | | | | |
 |  | 2026-10-22 | 1 | Jonael | 1 | Vinst |  | | | | | | |
@@ -424,7 +424,7 @@ visibility: public
 |  | 2026-10-08 | 1 | Anders | 1 |  |  | | | | | | |
 |  | 2026-09-17 | 1 | Albert | 1 |  |  | | | | | | |
 |  | 2026-09-10 | 1 | Jon Brewer | 1 |  |  | | | | | | |
-|  | [Fredrik](http://ubgf.se/Spelarprofiler/fredrika.htm) | 8 | 5 | 8 | 3 | 0 | 0 | 38% | 0,6 | 1,6 |  | ... |
+|  | [Fredrik](/p/spelarprofiler/fredrika) | 8 | 5 | 8 | 3 | 0 | 0 | 38% | 0,6 | 1,6 |  | ... |
 |  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
 |  | 2026-11-05 | 1 | Cilla | 1 |  |  | | | | | | |
 |  | 2026-10-29 | 1 | Dan | 1 |  |  | | | | | | |
@@ -435,7 +435,7 @@ visibility: public
 |  | 2026-09-17 | 2 | Bye |  |  |  | | | | | | |
 |  | 2026-09-17 | 3 | Ruzmik | 1 |  |  | | | | | | |
 |  | 2026-09-03 | 1 | Sara | 1 |  |  | | | | | | |
-| 19 | [Johan](http://ubgf.se/Spelarprofiler/johan.htm) | 6 | 5 | 6 | 1 | 0 | 0 | 17% | 0,2 | 1,2 |  | ... |
+| 19 | [Johan](/p/spelarprofiler/johan) | 6 | 5 | 6 | 1 | 0 | 0 | 17% | 0,2 | 1,2 |  | ... |
 |  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
 |  | 2026-11-19 | 1 | Martin W | 1 | Vinst |  | | | | | | |
 |  | 2026-11-19 | 2 | Robert | 1 |  |  | | | | | | |
@@ -465,7 +465,7 @@ visibility: public
 |  | 2026-09-03 | 1 | Robert | 1 | Vinst |  | | | | | | |
 |  | 2026-09-03 | 2 | Gal | 1 | Vinst |  | | | | | | |
 |  | 2026-09-03 | 3 | Jonael | 1 |  |  | | | | | | |
-| 23 | [Simon](http://ubgf.se/Spelarprofiler/simono.htm) | 4 | 3 | 4 | 1 | 0 | 0 | 25% | 0,3 | 1,3 |  | ... |
+| 23 | [Simon](/p/spelarprofiler/simono) | 4 | 3 | 4 | 1 | 0 | 0 | 25% | 0,3 | 1,3 |  | ... |
 |  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
 |  | 2026-09-10 | 1 | Jonael | 1 | Vinst |  | | | | | | |
 |  | 2026-09-10 | 2 | Bye |  |  |  | | | | | | |
@@ -487,7 +487,7 @@ visibility: public
 |  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
 |  | 2026-10-08 | 1 | Johan | 1 | Vinst |  | | | | | | |
 |  | 2026-10-08 | 2 | Anders | 1 |  |  | | | | | | |
-|  | [Mattias](http://ubgf.se/Spelarprofiler/mattias.htm) | 2 | 1 | 2 | 1 | 0 | 0 | 50% | 1 | 2 |  | ... |
+|  | [Mattias](/p/spelarprofiler/mattias) | 2 | 1 | 2 | 1 | 0 | 0 | 50% | 1 | 2 |  | ... |
 |  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
 |  | 2026-09-10 | 1 | Dan | 1 | Vinst |  | | | | | | |
 |  | 2026-09-10 | 2 | Cilla | 1 |  |  | | | | | | |
@@ -500,7 +500,7 @@ visibility: public
 |  | Julia Brzezinska | 1 | 1 | 1 | 0 | 0 | 0 | 0% | 0 | 1 |  | ... |
 |  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
 |  | 2026-10-08 | 1 | Jonael | 1 |  |  | | | | | | |
-|  | [Stefan Hö](http://ubgf.se/Spelarprofiler/stefanhor.htm) | 1 | 1 | 1 | 0 | 0 | 0 | 0% | 0 | 1 |  | ... |
+|  | [Stefan Hö](/p/spelarprofiler/stefanhor) | 1 | 1 | 1 | 0 | 0 | 0 | 0% | 0 | 1 |  | ... |
 |  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
 |  | 2026-09-24 | 1 | Jon Brewer | 1 |  |  | | | | | | |
 

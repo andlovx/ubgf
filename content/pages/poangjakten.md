@@ -8,14 +8,14 @@ För detaljer kring format och krav för deltagande i torsdagsturneringarna/poä
 
 För grundläggande regler om hur backgammon spelas, se avsnittet om [Grundläggande backgammonregler](/p/regler).
 
-[Här kan ni se resultaten från de enskilda torsdagsturneringarna.](http://ubgf.se/jaktresultat.htm)
+[Här kan ni se resultaten från de enskilda torsdagsturneringarna.](/p/ovrigt/jaktresultat)
 
 <table>
 <thead>
 <tr><th>Ranking</th><th>Namn</th><th>Poäng</th><th>T</th><th>M</th><th>V</th><th>1:a</th><th>2:a</th><th>%</th><th>V/T</th><th>P/T</th><th>Matcher</th></tr>
 </thead>
 <tbody>
-<tr><td>1</td><td><a href="http://ubgf.se/Spelarprofiler/cilla.htm">Cilla</a></td><td>39</td><td>12</td><td>28</td><td>17</td><td>1</td><td>3</td><td>61%</td><td>1,4</td><td>3,2</td><td><details><summary>...</summary></details></td></tr>
+<tr><td>1</td><td><a href="/p/spelarprofiler/cilla">Cilla</a></td><td>39</td><td>12</td><td>28</td><td>17</td><td>1</td><td>3</td><td>61%</td><td>1,4</td><td>3,2</td><td><details><summary>...</summary></details></td></tr>
 <tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
 <tr class="shaded"><td></td><td>2026-11-19</td><td>1</td><td>Dan</td><td>1</td><td>Vinst</td><td></td></tr>
 <tr class="shaded"><td></td><td>2026-11-19</td><td>2</td><td>Ruzmik</td><td>1</td><td></td><td></td></tr>
@@ -111,7 +111,7 @@ För grundläggande regler om hur backgammon spelas, se avsnittet om [Grundlägg
 <tr class="shaded"><td></td><td>2026-08-27</td><td>2</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
 </tbody>
 <tbody>
-<tr><td>4</td><td><a href="http://ubgf.se/Spelarprofiler/robertk.htm">Robert</a></td><td>31</td><td>11</td><td>24</td><td>14</td><td>1</td><td>1</td><td>58%</td><td>1,3</td><td>2,8</td><td><details><summary>...</summary></details></td></tr>
+<tr><td>4</td><td><a href="/p/spelarprofiler/robertk">Robert</a></td><td>31</td><td>11</td><td>24</td><td>14</td><td>1</td><td>1</td><td>58%</td><td>1,3</td><td>2,8</td><td><details><summary>...</summary></details></td></tr>
 <tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
 <tr class="shaded"><td></td><td>2026-11-19</td><td>1</td><td>Jon Brewer</td><td>1</td><td>Vinst</td><td></td></tr>
 <tr class="shaded"><td></td><td>2026-11-19</td><td>2</td><td>Johan</td><td>1</td><td>Vinst</td><td></td></tr>
@@ -323,7 +323,7 @@ För grundläggande regler om hur backgammon spelas, se avsnittet om [Grundlägg
 <tr><td></td><td>2026-08-27</td><td>1</td><td>Andreas</td><td>1</td><td></td><td></td></tr>
 </tbody>
 <tbody>
-<tr><td>12</td><td><a href="http://ubgf.se/Spelarprofiler/charlie.htm">Charlie</a></td><td>16</td><td>7</td><td>11</td><td>5</td><td>1</td><td>0</td><td>45%</td><td>0,7</td><td>2,3</td><td><details><summary>...</summary></details></td></tr>
+<tr><td>12</td><td><a href="/p/spelarprofiler/charlie">Charlie</a></td><td>16</td><td>7</td><td>11</td><td>5</td><td>1</td><td>0</td><td>45%</td><td>0,7</td><td>2,3</td><td><details><summary>...</summary></details></td></tr>
 <tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
 <tr class="shaded"><td></td><td>2026-10-22</td><td>1</td><td>Andreas</td><td>1</td><td></td><td></td></tr>
 <tr><td></td><td>2026-10-01</td><td>1</td><td>Ruzmik</td><td>1</td><td>Vinst</td><td></td></tr>
@@ -368,7 +368,7 @@ För grundläggande regler om hur backgammon spelas, se avsnittet om [Grundlägg
 <tr><td></td><td>2026-08-27</td><td>2</td><td>Linnea</td><td>1</td><td></td><td></td></tr>
 </tbody>
 <tbody>
-<tr><td></td><td><a href="http://ubgf.se/Spelarprofiler/albertb.htm">Albert</a></td><td>15</td><td>9</td><td>15</td><td>6</td><td>0</td><td>0</td><td>40%</td><td>0,7</td><td>1,7</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><td><a href="/p/spelarprofiler/albertb">Albert</a></td><td>15</td><td>9</td><td>15</td><td>6</td><td>0</td><td>0</td><td>40%</td><td>0,7</td><td>1,7</td><td><details><summary>...</summary></details></td></tr>
 <tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
 <tr class="shaded"><td></td><td>2026-11-05</td><td>1</td><td>Ruzmik</td><td>1</td><td></td><td></td></tr>
 <tr><td></td><td>2026-10-29</td><td>1</td><td>Bijan</td><td>1</td><td></td><td></td></tr>
@@ -389,7 +389,7 @@ För grundläggande regler om hur backgammon spelas, se avsnittet om [Grundlägg
 <tr class="shaded"><td></td><td>2026-09-03</td><td>1</td><td>Jonael</td><td>1</td><td></td><td></td></tr>
 </tbody>
 <tbody>
-<tr><td>15</td><td><a href="http://ubgf.se/Spelarprofiler/patrick.htm">Patrick</a></td><td>11</td><td>6</td><td>11</td><td>5</td><td>0</td><td>0</td><td>45%</td><td>0,8</td><td>1,8</td><td><details><summary>...</summary></details></td></tr>
+<tr><td>15</td><td><a href="/p/spelarprofiler/patrick">Patrick</a></td><td>11</td><td>6</td><td>11</td><td>5</td><td>0</td><td>0</td><td>45%</td><td>0,8</td><td>1,8</td><td><details><summary>...</summary></details></td></tr>
 <tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
 <tr class="shaded"><td></td><td>2026-11-12</td><td>1</td><td>Dan</td><td>1</td><td></td><td></td></tr>
 <tr><td></td><td>2026-10-22</td><td>1</td><td>Jonael</td><td>1</td><td>Vinst</td><td></td></tr>
@@ -430,7 +430,7 @@ För grundläggande regler om hur backgammon spelas, se avsnittet om [Grundlägg
 <tr><td></td><td>2026-09-10</td><td>1</td><td>Jon Brewer</td><td>1</td><td></td><td></td></tr>
 </tbody>
 <tbody>
-<tr><td></td><td><a href="http://ubgf.se/Spelarprofiler/fredrika.htm">Fredrik</a></td><td>8</td><td>5</td><td>8</td><td>3</td><td>0</td><td>0</td><td>38%</td><td>0,6</td><td>1,6</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><td><a href="/p/spelarprofiler/fredrika">Fredrik</a></td><td>8</td><td>5</td><td>8</td><td>3</td><td>0</td><td>0</td><td>38%</td><td>0,6</td><td>1,6</td><td><details><summary>...</summary></details></td></tr>
 <tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
 <tr class="shaded"><td></td><td>2026-11-05</td><td>1</td><td>Cilla</td><td>1</td><td></td><td></td></tr>
 <tr><td></td><td>2026-10-29</td><td>1</td><td>Dan</td><td>1</td><td></td><td></td></tr>
@@ -443,7 +443,7 @@ För grundläggande regler om hur backgammon spelas, se avsnittet om [Grundlägg
 <tr class="shaded"><td></td><td>2026-09-03</td><td>1</td><td>Sara</td><td>1</td><td></td><td></td></tr>
 </tbody>
 <tbody>
-<tr><td>19</td><td><a href="http://ubgf.se/Spelarprofiler/johan.htm">Johan</a></td><td>6</td><td>5</td><td>6</td><td>1</td><td>0</td><td>0</td><td>17%</td><td>0,2</td><td>1,2</td><td><details><summary>...</summary></details></td></tr>
+<tr><td>19</td><td><a href="/p/spelarprofiler/johan">Johan</a></td><td>6</td><td>5</td><td>6</td><td>1</td><td>0</td><td>0</td><td>17%</td><td>0,2</td><td>1,2</td><td><details><summary>...</summary></details></td></tr>
 <tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
 <tr class="shaded"><td></td><td>2026-11-19</td><td>1</td><td>Martin W</td><td>1</td><td>Vinst</td><td></td></tr>
 <tr class="shaded"><td></td><td>2026-11-19</td><td>2</td><td>Robert</td><td>1</td><td></td><td></td></tr>
@@ -481,7 +481,7 @@ För grundläggande regler om hur backgammon spelas, se avsnittet om [Grundlägg
 <tr><td></td><td>2026-09-03</td><td>3</td><td>Jonael</td><td>1</td><td></td><td></td></tr>
 </tbody>
 <tbody>
-<tr><td>23</td><td><a href="http://ubgf.se/Spelarprofiler/simono.htm">Simon</a></td><td>4</td><td>3</td><td>4</td><td>1</td><td>0</td><td>0</td><td>25%</td><td>0,3</td><td>1,3</td><td><details><summary>...</summary></details></td></tr>
+<tr><td>23</td><td><a href="/p/spelarprofiler/simono">Simon</a></td><td>4</td><td>3</td><td>4</td><td>1</td><td>0</td><td>0</td><td>25%</td><td>0,3</td><td>1,3</td><td><details><summary>...</summary></details></td></tr>
 <tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
 <tr class="shaded"><td></td><td>2026-09-10</td><td>1</td><td>Jonael</td><td>1</td><td>Vinst</td><td></td></tr>
 <tr class="shaded"><td></td><td>2026-09-10</td><td>2</td><td>Bye</td><td></td><td></td><td></td></tr>
@@ -511,7 +511,7 @@ För grundläggande regler om hur backgammon spelas, se avsnittet om [Grundlägg
 <tr class="shaded"><td></td><td>2026-10-08</td><td>2</td><td>Anders</td><td>1</td><td></td><td></td></tr>
 </tbody>
 <tbody>
-<tr><td></td><td><a href="http://ubgf.se/Spelarprofiler/mattias.htm">Mattias</a></td><td>2</td><td>1</td><td>2</td><td>1</td><td>0</td><td>0</td><td>50%</td><td>1</td><td>2</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><td><a href="/p/spelarprofiler/mattias">Mattias</a></td><td>2</td><td>1</td><td>2</td><td>1</td><td>0</td><td>0</td><td>50%</td><td>1</td><td>2</td><td><details><summary>...</summary></details></td></tr>
 <tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
 <tr class="shaded"><td></td><td>2026-09-10</td><td>1</td><td>Dan</td><td>1</td><td>Vinst</td><td></td></tr>
 <tr class="shaded"><td></td><td>2026-09-10</td><td>2</td><td>Cilla</td><td>1</td><td></td><td></td></tr>
@@ -532,7 +532,7 @@ För grundläggande regler om hur backgammon spelas, se avsnittet om [Grundlägg
 <tr class="shaded"><td></td><td>2026-10-08</td><td>1</td><td>Jonael</td><td>1</td><td></td><td></td></tr>
 </tbody>
 <tbody>
-<tr><td></td><td><a href="http://ubgf.se/Spelarprofiler/stefanhor.htm">Stefan Hö</a></td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0%</td><td>0</td><td>1</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><td><a href="/p/spelarprofiler/stefanhor">Stefan Hö</a></td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0%</td><td>0</td><td>1</td><td><details><summary>...</summary></details></td></tr>
 <tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
 <tr class="shaded"><td></td><td>2026-09-24</td><td>1</td><td>Jon Brewer</td><td>1</td><td></td><td></td></tr>
 </tbody>
