@@ -105,6 +105,7 @@ React code and other code are kept apart:
 - `auth/`: `Permissions`, the client's copy of the server's role rules.
 - `menu/`: `Menu`, which splits the visible pages into main and other links.
 - `charts/`: `ChartSpec`, which parses and checks the data of a `chart` block.
+- `markdown/`: `MarkdownLayout`, which decides from a page's HTML whether it needs the wide column.
 
 New non-React code goes in its own folder beside these, never in `react/`.
 
@@ -116,7 +117,7 @@ Routes: `/` shows the page named by the `home_page` setting, `/p/*` shows a page
 
 ### UI components and theme
 
-The interface is built with MUI (`@mui/material`, icons from `@mui/icons-material`). Use MUI components for buttons, form fields, dialogs, tables, alerts and layout rather than hand-written HTML and CSS, and style them through the theme or the `sx` prop. Each view wraps its content in `react/Page.tsx`, which sets the column width.
+The interface is built with MUI (`@mui/material`, icons from `@mui/icons-material`). Use MUI components for buttons, form fields, dialogs, tables, alerts and layout rather than hand-written HTML and CSS, and style them through the theme or the `sx` prop. Each view wraps its content in `react/Page.tsx`, which sets the column width: a narrow reading column, or a wide one for the admin pages and for pages with a table of five or more columns (`MarkdownLayout.wantsWideColumn`).
 
 `react/theme.ts` holds the MUI theme: Uppsala's blue and gold, with separate light and dark palettes, and Swedish texts for MUI's own components. Its `brand` object has the colours that stay the same in both modes: the night-blue band used by the header, the menu drawer and the home page hero (`react/Hero.tsx`, shown only on `/`). Take colours from the theme or `brand`, never literal values in components.
 
