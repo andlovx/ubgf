@@ -37,14 +37,14 @@ Add dependencies to a workspace with `npm install <pkg> -w server` (or `-w clien
 
 Configuration is environment variables, loaded from `.env` in the repository root; `.env.example` documents all of them. For local work without OAuth credentials, set `DEV_LOGIN=1` and list yourself in `SUPER_USERS` (`Name <email>`): the login page then offers a password-less login for any existing user.
 
-`tools/` has maintenance scripts, one directory per tool, each with its own README. `tools/import/` (`npm run import:ubgf`) imports the menu pages of the old site, http://ubgf.se/, as Markdown pages and images; `docs/importing-the-old-site.md` covers the procedure and the conversion rules. `tools/certificate/renew-certificate.sh` obtains and renews the Let's Encrypt certificate for the web server in front of the Node server; it is run daily from cron on the production host. The import tool imports code from `server/src` (for example `PageFile`), so it writes the same formats as the server.
+`tools/` has maintenance scripts, one directory per tool, each with its own README. `tools/import/` (`npm run import:ubgf`) imports the menu pages of the old site, http://ubgf.se/, as Markdown pages and images, and with `--links` the pages and files those link to, into sub directories; `docs/importing-the-old-site.md` covers the procedure and the conversion rules. `tools/certificate/renew-certificate.sh` obtains and renews the Let's Encrypt certificate for the web server in front of the Node server; it is run daily from cron on the production host. The import tool imports code from `server/src` (for example `PageFile`), so it writes the same formats as the server.
 
 ## Architecture
 
 ### Where data lives
 
 - **SQLite** (`data/ubgf.sqlite`, git-ignored) holds settings, users and sessions. Schema changes go in the `MIGRATIONS` array in `server/src/Db.ts`: append a new entry, never edit an existing one (`PRAGMA user_version` tracks how many have run).
-- **Uploaded images are files** too: `content/images/` (`IMAGES_DIR`), written by `ImageStore` and served publicly under `/media/`.
+- **Uploaded images are files** too: `content/images/` (`IMAGES_DIR`), written by `ImageStore` and served publicly under `/media/`. Its `files/` folder holds documents (PDF, Word, Excel) copied from the old site by the import tool; the server only serves them, and the image dialog does not list them.
 - **Pages are files**, not database rows: `content/pages/<slug>.md` with YAML front matter (`title`, `visibility`). They are committed to git and may be edited outside the app.
 - Settings are a fixed set of keys defined by `SETTING_DEFAULTS` in `Db.ts`. They are all readable without login, so secrets do not belong there. Adding a setting means adding it there and to the `Settings` type in `client/src/api/types.ts`.
 
