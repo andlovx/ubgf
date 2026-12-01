@@ -75,34 +75,53 @@
 }
 
 /* Collapsible sections (<details>), such as each player's matches on Poängjakten. */
+/* The toggle looks like a link whether the section is open or closed. */
 .markdown summary {
   cursor: pointer;
   color: var(--mui-palette-primary-main);
   font-weight: 600;
+  text-decoration: underline;
+  white-space: nowrap;
 }
 
 /*
  * A table section (<tbody>) whose first row has a <details> toggle is a collapsible group,
  * such as a player and their matches on Poängjakten: the rows below the first show only
  * while the toggle is open. Pages cannot run scripts, so this is done with :has().
+ * The rows are collapsed rather than removed, so they count towards the column widths
+ * either way and the toggle stays in place when it is opened or closed.
  */
 .markdown tbody:has(> tr:first-child details) > tr:not(:first-child) {
-  display: none;
+  visibility: collapse;
   font-size: 0.9em;
 }
 
 .markdown tbody:has(> tr:first-child details[open]) > tr:not(:first-child) {
-  display: table-row;
+  visibility: visible;
 }
 
-.markdown tbody:has(> tr:first-child details) > tr:not(:first-child) > :not(:first-child) {
+/* Smaller and tighter, so that the opened rows do not push the toggle column out of view. */
+.markdown table:has(> tbody > tr:first-child details) {
+  font-size: 0.95em;
+}
+
+.markdown table:has(> tbody > tr:first-child details) :is(th, td) {
+  padding-left: 0.35rem;
+  padding-right: 0.35rem;
+}
+
+.markdown tbody:has(> tr:first-child details) > tr:not(:first-child) > * {
   padding-top: 0.25rem;
   padding-bottom: 0.25rem;
+}
+
+/* The dates in the opened rows stay on one line. */
+.markdown tbody:has(> tr:first-child details) > tr:not(:first-child) > :nth-child(2) {
   white-space: nowrap;
 }
 
 /* Shaded rows (class "shaded"), used on Poängjakten to set every other date apart. */
-.markdown tr.shaded > td:not(:empty) {
+.markdown tr.shaded > td:not(:first-child) {
   background: var(--mui-palette-action-hover);
 }
 
