@@ -31,6 +31,7 @@ export class MarkdownConverter {
     bulletListMarker: '-',
     codeBlockStyle: 'fenced',
     emDelimiter: '*',
+    blankReplacement: (content, node) => this.blank(node),
   });
   private readonly dataTables = new WeakMap<Node, boolean>();
 
@@ -61,6 +62,8 @@ export class MarkdownConverter {
       replacement: (content, node) => {
         const table = MarkdownConverter.tableOf(node);
         if (!table || !this.isDataTable(table)) return content;
+        // A spacer row, such as <tr><td>&nbsp;</td></tr>, has nothing to show.
+        if (MarkdownConverter.isEmptyRow(node as Element)) return '';
         const columns = MarkdownConverter.columns(table);
         const padding = ' |'.repeat(columns - MarkdownConverter.width(node as Element));
         const row = `|${content}${padding}\n`;
@@ -112,11 +115,36 @@ export class MarkdownConverter {
     return null;
   }
 
-  /** The rows of this table itself, not of tables nested inside it. */
+  /** The rows of this table itself, not of tables nested inside it, without empty spacer rows. */
   private static rows(table: Element): Element[] {
     return MarkdownConverter.descendants(table).filter(
-      (row) => row.nodeName === 'TR' && MarkdownConverter.tableOf(row) === table,
+      (row) =>
+        row.nodeName === 'TR' &&
+        MarkdownConverter.tableOf(row) === table &&
+        !MarkdownConverter.isEmptyRow(row),
     );
+  }
+
+  /** A row with no text and no image in any cell. */
+  private static isEmptyRow(row: Element): boolean {
+    return (
+      !(row.textContent ?? '').replace(/\u00a0/g, ' ').trim() &&
+      MarkdownConverter.descendants(row).every((child) => child.nodeName !== 'IMG')
+    );
+  }
+
+  /**
+   * What turndown writes for an element with nothing in it. By default a block
+   * becomes a paragraph break, but inside a Markdown table a break ends the
+   * table. The old pages have rows with no cells at all, from markup such as
+   * `<tr><td>&nbsp;</td><tr>`, so those rows must become nothing.
+   */
+  private blank(node: Node): string {
+    if (node.nodeName === 'TR') {
+      const table = MarkdownConverter.tableOf(node);
+      if (table && this.isDataTable(table)) return '';
+    }
+    return (node as Node & { isBlock?: boolean }).isBlock ? '\n\n' : '';
   }
 
   private static cells(row: Element): Element[] {
