@@ -74,6 +74,15 @@
   text-align: left;
 }
 
+/*
+ * The first column is short in practice (a date, a rank, a year). Kept on one
+ * line, a date such as 2026-11-19 does not break at its hyphens.
+ */
+.markdown td:first-child,
+.markdown th:first-child {
+  white-space: nowrap;
+}
+
 /* Collapsible sections (<details>), such as each player's matches on Poängjakten. */
 /* The toggle looks like a link whether the section is open or closed. */
 .markdown summary {

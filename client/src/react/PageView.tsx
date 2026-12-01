@@ -4,12 +4,13 @@ import Alert from '@mui/material/Alert';
 import Button from '@mui/material/Button';
 import Chip from '@mui/material/Chip';
 import Stack from '@mui/material/Stack';
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../api/ApiClient';
 import { ApiError } from '../api/ApiError';
 import type { RenderedPage } from '../api/types';
 import { Permissions } from '../auth/Permissions';
+import { MarkdownLayout } from '../markdown/MarkdownLayout';
 import { VISIBILITY_NAMES } from '../text/labels';
 import { Loading } from './Loading';
 import { Login } from './Login';
@@ -45,6 +46,12 @@ export function PageView({ slug }: { slug: string }) {
       cancelled = true;
     };
   }, [slug, user?.id]);
+
+  // Pages with wide tables get the wide column.
+  const wide = useMemo(
+    () => state.status === 'ready' && MarkdownLayout.wantsWideColumn(state.page.html),
+    [state],
+  );
 
   if (state.status === 'loading') return <Loading />;
 
@@ -86,7 +93,7 @@ export function PageView({ slug }: { slug: string }) {
     ? pages.find((other) => other.slug === page.slug.split('/')[0])
     : undefined;
   return (
-    <Page>
+    <Page wide={wide}>
       <article>
         {isAdmin && (
           <Stack direction="row" spacing={1} sx={{ justifyContent: 'flex-end', mb: 1 }}>
