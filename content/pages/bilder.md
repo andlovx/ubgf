@@ -2,53 +2,53 @@
 title: Bilder
 visibility: public
 ---
-[Spelarprofiler](http://ubgf.se/spelarprofiler.htm)
+[Spelarprofiler](/p/ovrigt/spelarprofiler)
 
-[KM 2006](http://ubgf.se/KM/kmbilder2006.htm)
+[KM 2006](/p/km/kmbilder2006)
 
-[KM 2007](http://ubgf.se/KM/kmbilder2006.htm)
+[KM 2007](/p/km/kmbilder2006)
 
-[Nordic Open 2001](http://ubgf.se/no01.htm)
+[Nordic Open 2001](/p/ovrigt/no01)
 
-[Nyårsrullen 2006](http://ubgf.se/NR/nrbilder2006.htm)
+[Nyårsrullen 2006](/p/nr/nrbilder2006)
 
-[Nyårsrullen 2007](http://ubgf.se/NR/nr2007.htm)
+[Nyårsrullen 2007](/p/nr/nr2007)
 
-[Nyårsrullen 2008](http://ubgf.se/NR/nr2008.htm)
+[Nyårsrullen 2008](/p/nr/nr2008)
 
-[Slutspelet Hösten 2002](http://ubgf.se/PJ-Slutspel/slutspel_hosten_02.htm)
+[Slutspelet Hösten 2002](/p/pj-slutspel/slutspel-hosten-02)
 
-[Slutspelet Hösten 2005](http://ubgf.se/PJ-Slutspel/slutspel_hosten_05.htm)
+[Slutspelet Hösten 2005](/p/pj-slutspel/slutspel-hosten-05)
 
-[Slutspelet Hösten 2007](http://ubgf.se/PJ-Slutspel/pjslutspelsbilder_h07.htm)
+[Slutspelet Hösten 2007](/p/pj-slutspel/pjslutspelsbilder-h07)
 
-[Slutspelet Våren 2003](http://ubgf.se/PJ-Slutspel/slutspel_varen_03.htm)
+[Slutspelet Våren 2003](/p/pj-slutspel/slutspel-varen-03)
 
-[Slutspelet Våren 2005](http://ubgf.se/PJ-Slutspel/slutspel_varen_05.htm)
+[Slutspelet Våren 2005](/p/pj-slutspel/slutspel-varen-05)
 
-[Slutspelet Våren 2006](http://ubgf.se/PJ-Slutspel/pjslutspelsbildervar2006.htm)
+[Slutspelet Våren 2006](/p/pj-slutspel/pjslutspelsbildervar2006)
 
-[Slutspelet Våren 2007](http://ubgf.se/PJ-Slutspel/pjslutspelsbildervar2007.htm)
+[Slutspelet Våren 2007](/p/pj-slutspel/pjslutspelsbildervar2007)
 
-[Slutspelet Våren 2008](http://ubgf.se/PJ-Slutspel/pjslutspelsbilder_v08.htm)
+[Slutspelet Våren 2008](/p/pj-slutspel/pjslutspelsbilder-v08)
 
-[Swedish Open 2002](http://ubgf.se/so02.htm)
+[Swedish Open 2002](/p/ovrigt/so02)
 
-[Swedish Open 2001](http://ubgf.se/so01.htm)
+[Swedish Open 2001](/p/ovrigt/so01)
 
-[UM 2006](http://ubgf.se/UM/umbilder2006.htm)
+[UM 2006](/p/um/umbilder2006)
 
-[UM 2007](http://ubgf.se/UM/um2007.htm)
+[UM 2007](/p/um/um2007)
 
-[UM 2008](http://ubgf.se/UM/um2008.htm)
+[UM 2008](/p/um/um2008)
 
-[Williams](http://ubgf.se/williams.htm)
+[Williams](/p/ovrigt/williams)
 
-[Williams Cup hösten 2007](http://ubgf.se/WC/williamscup2007_bilder.htm)
+[Williams Cup hösten 2007](/p/wc/williamscup2007-bilder)
 
-[Williams Cup hösten 2005](http://ubgf.se/WC/williamscup2005_bilder.htm)
+[Williams Cup hösten 2005](/p/wc/williamscup2005-bilder)
 
-[Williams Cup hösten 2004](http://ubgf.se/WC/williamscup2004.htm)
+[Williams Cup hösten 2004](/p/wc/williamscup2004)
 
 * * *
 

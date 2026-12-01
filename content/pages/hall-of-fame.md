@@ -12,43 +12,43 @@ visibility: public
 
 | | | |
 | --- | --- | --- |
-| [2025](http://ubgf.se/Turneringar/2025/2025-10-18-1230-UBGF%20Klubbm%C3%A4sterskap.html) | [Main](http://ubgf.se/Turneringar/2025/2025-10-18-1230-UBGF%20Klubbm%C3%A4sterskap.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2024](http://ubgf.se/KM/KM2024/KM2024.html) | [Main](http://ubgf.se/KM/KM2024/KM2024.html) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2024](http://ubgf.se/KM/KM2024/KM2024.html) | [Consolation](http://ubgf.se/KM/KM2024/KM2024.html) | [Andreas Gidlöf](http://ubgf.se/Spelarprofiler/andreas.htm) |
-| [2023](http://ubgf.se/KM/KM2023/KM2023.html) | [Main](http://ubgf.se/KM/KM2023/KM2023.html) | [Dan Sandberg](http://ubgf.se/Spelarprofiler/dan.htm) |
-| [2023](http://ubgf.se/KM/KM2023/KM2023.html) | [Consolation](http://ubgf.se/KM/KM2023/KM2023.html) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2022](http://ubgf.se/KM/KM2022/KM2022.html) | [Main](http://ubgf.se/KM/KM2022/KM2022.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2022](http://ubgf.se/KM/KM2022/KM2022.html) | [Consolation](http://ubgf.se/KM/KM2022/KM2022.html) | [Dan Sandberg](http://ubgf.se/Spelarprofiler/dan.htm) |
-| [2019](http://ubgf.se/KM/KM2019/KM2019.html) | [Main](http://ubgf.se/KM/KM2019/KM2019.html) | [Patrick Kimari](http://ubgf.se/Spelarprofiler/patrick.htm) |
-| [2019](http://ubgf.se/KM/KM2019/KM2019.html) | [Consolation](http://ubgf.se/KM/KM2019/KM2019.html) | [Cilla Clark](http://ubgf.se/Spelarprofiler/cilla.htm) |
-| [2018](http://ubgf.se/KM/KM2018/KM2018.html) | [Main](http://ubgf.se/KM/KM2018/KM2018.html) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2018](http://ubgf.se/KM/KM2018/KM2018.html) | [Consolation](http://ubgf.se/KM/KM2018/KM2018.html) | [Albert Baghdasarian](http://ubgf.se/Spelarprofiler/albertb.htm) |
-| [2017](http://ubgf.se/KM/KM2017/KM2017.html) | [Main](http://ubgf.se/KM/KM2017/KM2017.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2017](http://ubgf.se/KM/KM2017/KM2017.html) | [Consolation](http://ubgf.se/KM/KM2017/KM2017.html) | [Lars Järdö](http://ubgf.se/Spelarprofiler/larsj.htm) |
-| [2016](http://ubgf.se/KM/KM2016/KM2016.html) | [Main](http://ubgf.se/KM/KM2016/KM2016.html) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2015](http://ubgf.se/KM/KM2015/KM2015.html) | [Main](http://ubgf.se/KM/KM2015/KM2015.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2015](http://ubgf.se/KM/KM2015/KM2015.html) | [Consolation](http://ubgf.se/KM/KM2015/KM2015.html) | [A T Karaman](http://ubgf.se/Spelarprofiler/karaman.htm) |
-| [2014](http://ubgf.se/KM/KM2014/KM2014.html) | [Main](http://ubgf.se/KM/KM2014/KM2014.html) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2013](http://ubgf.se/KM/KM2013/KM2013.html) | [Main](http://ubgf.se/KM/KM2013/KM2013.html) | [Niklas Farhat](http://ubgf.se/Spelarprofiler/niklasf.htm) |
-| [2013](http://ubgf.se/KM/KM2013/KM2013.html) | [Consolation](http://ubgf.se/KM/KM2013/KM2013.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2012](http://ubgf.se/KM/KM2012/KM2012.html) | [Main](http://ubgf.se/KM/KM2012/kmbracket2012.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2012](http://ubgf.se/KM/KM2012/KM2012.html) | [Consolation](http://ubgf.se/KM/KM2012/kmbracket2012.html) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2010](http://ubgf.se/KM/kmbilder2010.html) | [Main](http://ubgf.se/KM/kmbracket2010.html) | [Mahmoud Gramin](http://ubgf.se/Spelarprofiler/mahmoud.htm) |
-| [2009](http://ubgf.se/KM/kmbilder2009.htm) | [Main](http://ubgf.se/KM/kmbracket2009.htm) | [Rizgar Kurdi](http://ubgf.se/Spelarprofiler/rizgar.htm) |
-| [2009](http://ubgf.se/KM/kmbilder2009.htm) | [Consolation](http://ubgf.se/KM/kmconsbracket2009.htm) | [Elias Håkansson](http://ubgf.se/Spelarprofiler/elias.htm) |
-| [2008](http://ubgf.se/KM/kmbilder2008.htm) | [Main](http://ubgf.se/KM/kmbracket2008.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2008](http://ubgf.se/KM/kmbilder2008.htm) | [Consolation](http://ubgf.se/KM/kmconsbracket2008.htm) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2007](http://ubgf.se/KM/kmrecap2007.htm) | [Main](http://ubgf.se/KM/kmbracket2007.htm) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2007](http://ubgf.se/KM/kmrecap2007.htm) | [Consolation](http://ubgf.se/KM/kmconsbracket2007.htm) | [Dennis Nilsson](http://ubgf.se/Spelarprofiler/dennis.htm) |
-| [2006](http://ubgf.se/KM/kmrecap2006.htm) | [Main](http://ubgf.se/KM/kmrecap2006.htm) | [Ulf Kristiansson](http://ubgf.se/Spelarprofiler/ulf.htm) |
-| [2006](http://ubgf.se/KM/kmrecap2006.htm) | [Consolation](http://ubgf.se/KM/kmrecap2006.htm) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
+| [2025](/p/turneringar/2025-2025-10-18-1230-ubgf-klubbmasterskap) | [Main](/p/turneringar/2025-2025-10-18-1230-ubgf-klubbmasterskap) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2024](/p/km/km2024-km2024) | [Main](/p/km/km2024-km2024) | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2024](/p/km/km2024-km2024) | [Consolation](/p/km/km2024-km2024) | [Andreas Gidlöf](/p/spelarprofiler/andreas) |
+| [2023](/p/km/km2023-km2023) | [Main](/p/km/km2023-km2023) | [Dan Sandberg](/p/spelarprofiler/dan) |
+| [2023](/p/km/km2023-km2023) | [Consolation](/p/km/km2023-km2023) | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2022](/p/km/km2022-km2022) | [Main](/p/km/km2022-km2022) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2022](/p/km/km2022-km2022) | [Consolation](/p/km/km2022-km2022) | [Dan Sandberg](/p/spelarprofiler/dan) |
+| [2019](/p/km/km2019-km2019) | [Main](/p/km/km2019-km2019) | [Patrick Kimari](/p/spelarprofiler/patrick) |
+| [2019](/p/km/km2019-km2019) | [Consolation](/p/km/km2019-km2019) | [Cilla Clark](/p/spelarprofiler/cilla) |
+| [2018](/p/km/km2018-km2018) | [Main](/p/km/km2018-km2018) | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2018](/p/km/km2018-km2018) | [Consolation](/p/km/km2018-km2018) | [Albert Baghdasarian](/p/spelarprofiler/albertb) |
+| [2017](/p/km/km2017-km2017) | [Main](/p/km/km2017-km2017) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2017](/p/km/km2017-km2017) | [Consolation](/p/km/km2017-km2017) | [Lars Järdö](/p/spelarprofiler/larsj) |
+| [2016](/p/km/km2016-km2016) | [Main](/p/km/km2016-km2016) | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2015](/p/km/km2015-km2015) | [Main](/p/km/km2015-km2015) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2015](/p/km/km2015-km2015) | [Consolation](/p/km/km2015-km2015) | [A T Karaman](/p/spelarprofiler/karaman) |
+| [2014](/p/km/km2014-km2014) | [Main](/p/km/km2014-km2014) | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2013](/p/km/km2013-km2013) | [Main](/p/km/km2013-km2013) | [Niklas Farhat](/p/spelarprofiler/niklasf) |
+| [2013](/p/km/km2013-km2013) | [Consolation](/p/km/km2013-km2013) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2012](/p/km/km2012-km2012) | [Main](/p/km/km2012-kmbracket2012) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2012](/p/km/km2012-km2012) | [Consolation](/p/km/km2012-kmbracket2012) | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2010](/p/km/kmbilder2010) | [Main](/p/km/kmbracket2010) | [Mahmoud Gramin](/p/spelarprofiler/mahmoud) |
+| [2009](/p/km/kmbilder2009) | [Main](/p/km/kmbracket2009) | [Rizgar Kurdi](/p/spelarprofiler/rizgar) |
+| [2009](/p/km/kmbilder2009) | [Consolation](/p/km/kmconsbracket2009) | [Elias Håkansson](/p/spelarprofiler/elias) |
+| [2008](/p/km/kmbilder2008) | [Main](/p/km/kmbracket2008) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2008](/p/km/kmbilder2008) | [Consolation](/p/km/kmconsbracket2008) | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2007](/p/km/kmrecap2007) | [Main](/p/km/kmbracket2007) | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2007](/p/km/kmrecap2007) | [Consolation](/p/km/kmconsbracket2007) | [Dennis Nilsson](/p/spelarprofiler/dennis) |
+| [2006](/p/km/kmrecap2006) | [Main](/p/km/kmrecap2006) | [Ulf Kristiansson](/p/spelarprofiler/ulf) |
+| [2006](/p/km/kmrecap2006) | [Consolation](/p/km/kmrecap2006) | [Micke Nilsson](/p/spelarprofiler/micke) |
 
 ### Klubbmästerskapet - Speed
 
 | | | |
 | --- | --- | --- |
-| 2025 |  | [Andreas Gidlöf](http://ubgf.se/Spelarprofiler/andreas.htm) |
-| [2024](http://ubgf.se/KM/KM2024/KM_Speed_2024.jpg) |  | Eva Castensson |
+| 2025 |  | [Andreas Gidlöf](/p/spelarprofiler/andreas) |
+| [2024](/media/km-km2024-km-speed-2024.jpg) |  | Eva Castensson |
 
 ### Nyårsrullen
 
@@ -56,28 +56,28 @@ visibility: public
 
 | | |
 | --- | --- |
-| [2026 Main](http://ubgf.se/NR/NR2026/NR_2026_Main.html) | Mohamad Omid Badiei |
-| [2026 Consolation](http://ubgf.se/NR/NR2026/NR_2026_Consolation.html) | Sara Nygren |
-| [2025 Main](http://ubgf.se/NR/NR2025/NR_2025_Main.html) | [Patrick Kimari](http://ubgf.se/Spelarprofiler/patrick.htm) |
-| [2025 Consolation](http://ubgf.se/NR/NR2025/NR_2025_Consolation.html) | [Mehmet Özkan](http://ubgf.se/Spelarprofiler/mehmet.htm) |
-| [2024 Main](http://ubgf.se/NR/NR2023/NR2024_Main.html) | Ola Hamring (Stockholm) |
-| [2024 Consolation](http://ubgf.se/NR/NR2023/NR2024_Consolation.html) | Mats Sandberg (Stockholm) |
-| [2023 Main](http://ubgf.se/Turneringar/2023/2023-01-14-1900-ny%C3%A5rsrullen-main.html) | [Dennis Nilsson](http://ubgf.se/Spelarprofiler/dennis.htm) |
-| [2023 Consolation](http://ubgf.se/Turneringar/2023/2023-01-14-2000-ny%C3%A5rsrullen-consolation.html) | Roland Sahlén (Stockholm) |
-| [2022](http://ubgf.se/Turneringar/2022/w01-2022-01-08-1200-ny%C3%A5rsrullen-2022-main.html) Main | Thomas Rönn (Stockholm) |
-| [2022](http://ubgf.se/Turneringar/2022/w01-2022-01-08-1400-ny%C3%A5rsrullen-2022-consolation.html) Consolation | Annelie Skoglund (Stockholm) |
-| [2020](http://ubgf.se/NR/NR2020/Ny%C3%A5rsrullen20.htm) | Roland Sahlén (Stockholm) |
-| [2019](http://ubgf.se/NR/NR2019/Ny%C3%A5rsrullen19.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2018](http://ubgf.se/NR/NR2018/NR2018.html) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2017](http://ubgf.se/NR/NR2017/NR2017.html) | [Patrick Kimari](http://ubgf.se/Spelarprofiler/patrick.htm) |
-| [2016](http://sbgf.se/kalender/resultat.aspx?id=1831&type=0&apart=11) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
+| [2026 Main](/p/nr/nr2026-nr-2026-main) | Mohamad Omid Badiei |
+| [2026 Consolation](/p/nr/nr2026-nr-2026-consolation) | Sara Nygren |
+| [2025 Main](/p/nr/nr2025-nr-2025-main) | [Patrick Kimari](/p/spelarprofiler/patrick) |
+| [2025 Consolation](/p/nr/nr2025-nr-2025-consolation) | [Mehmet Özkan](/p/spelarprofiler/mehmet) |
+| [2024 Main](/p/nr/nr2023-nr2024-main) | Ola Hamring (Stockholm) |
+| [2024 Consolation](/p/nr/nr2023-nr2024-consolation) | Mats Sandberg (Stockholm) |
+| [2023 Main](/p/turneringar/2023-2023-01-14-1900-nyarsrullen-main) | [Dennis Nilsson](/p/spelarprofiler/dennis) |
+| [2023 Consolation](/p/turneringar/2023-2023-01-14-2000-nyarsrullen-consolation) | Roland Sahlén (Stockholm) |
+| [2022](/p/turneringar/2022-w01-2022-01-08-1200-nyarsrullen-2022-main) Main | Thomas Rönn (Stockholm) |
+| [2022](/p/turneringar/2022-w01-2022-01-08-1400-nyarsrullen-2022-consolation) Consolation | Annelie Skoglund (Stockholm) |
+| [2020](/p/nr/nr2020-nyarsrullen20) | Roland Sahlén (Stockholm) |
+| [2019](/p/nr/nr2019-nyarsrullen19) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2018](/p/nr/nr2018-nr2018) | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2017](/p/nr/nr2017-nr2017) | [Patrick Kimari](/p/spelarprofiler/patrick) |
+| [2016](http://sbgf.se/kalender/resultat.aspx?id=1831&type=0&apart=11) | [Ali Marankoz](/p/spelarprofiler/ali) |
 | [2015](http://www.sbgf.se/kalender/resultat.aspx?id=1661&type=0&apart=7) | Joakim Roggentin (Stockholm) |
-| [2014](http://www.sbgf.se/kalender/resultat.aspx?id=1388&type=0&aPart=6) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2013](http://ubgf.se/NR/NR2013/NR2013.htm) | [Dennis Nilsson](http://ubgf.se/Spelarprofiler/dennis.htm) |
-| [2009](http://ubgf.se/NR/NR2009/NR2009.htm) | Jon Jarl (Stockholm) |
-| [2008](http://ubgf.se/NR/nr2008.htm) | [Mehmet Özkan](http://ubgf.se/Spelarprofiler/mehmet.htm) |
-| [2007](http://ubgf.se/NR/nr2007.htm) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2006](http://ubgf.se/NR/nyarsrullen2006.htm) | Sven-Olav"Svempa" Norén (Stockholm) |
+| [2014](http://www.sbgf.se/kalender/resultat.aspx?id=1388&type=0&aPart=6) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2013](/p/nr/nr2013-nr2013) | [Dennis Nilsson](/p/spelarprofiler/dennis) |
+| [2009](/p/nr/nr2009-nr2009) | Jon Jarl (Stockholm) |
+| [2008](/p/nr/nr2008) | [Mehmet Özkan](/p/spelarprofiler/mehmet) |
+| [2007](/p/nr/nr2007) | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2006](/p/nr/nyarsrullen2006) | Sven-Olav"Svempa" Norén (Stockholm) |
 
 ### Poängjakten
 
@@ -85,100 +85,100 @@ visibility: public
 
 | | | |
 | --- | --- | --- |
-| [2026](http://ubgf.se/Statistikhistorik/Statistik_varen_26.htm) | [Våren](http://ubgf.se/Statistikhistorik/Statistik_varen_26.htm) | [Robert Karlsson](http://ubgf.se/Spelarprofiler/robertk.htm) |
-| [2025](http://ubgf.se/PJ-historik/jakten_hosten_25.htm) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_25.htm) | [Andreas Gidlöf](http://ubgf.se/Spelarprofiler/andreas.htm) |
-| [2025](http://ubgf.se/PJ-historik/Jakten%20V%C3%A5ren%202025.jpg) | [Våren](http://ubgf.se/PJ-historik/Jakten%20V%C3%A5ren%202025.jpg) | [Dan Sandberg](http://ubgf.se/Spelarprofiler/dan.htm) |
-| [2024](http://ubgf.se/PJ-historik/jakten_hosten_24.htm) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_24.htm) | [Patrick Kimari](http://ubgf.se/Spelarprofiler/patrick.htm) |
-| [2024](http://ubgf.se/PJ-historik/jakten_varen_24.htm) | [Våren](http://ubgf.se/PJ-historik/jakten_varen_24.htm) | [Robert Karlsson](http://ubgf.se/Spelarprofiler/robertk.htm) |
-| [2023](http://ubgf.se/PJ-historik/jakten_hosten_23.htm) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_23.htm) | [Patrick Kimari](http://ubgf.se/Spelarprofiler/patrick.htm) |
-| [2023](http://ubgf.se/PJ-historik/jakten_varen_23.htm) | [Våren](http://ubgf.se/PJ-historik/jakten_varen_23.htm) | [Joakim Tengstrand](http://ubgf.se/Spelarprofiler/joakim.htm) |
-| [2022](http://ubgf.se/PJ-historik/jakten_hosten_22.htm) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_22.htm) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2022](http://ubgf.se/PJ-historik/jakten_varen_22.htm) | [Våren](http://ubgf.se/PJ-historik/jakten_varen_22.htm) | [Joakim Tengstrand](http://ubgf.se/Spelarprofiler/joakim.htm) |
-| [2021](http://ubgf.se/PJ-historik/jakten_hosten_21.htm) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_21.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| 2020 | Våren (förkortad) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2019](http://ubgf.se/PJ-historik/jakten_hosten_19.htm) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_19.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2019](http://ubgf.se/PJ-historik/jakten_varen_19.htm) | [Våren](http://ubgf.se/PJ-historik/jakten_varen_19.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2018](http://ubgf.se/PJ-historik/jakten_hosten_18.htm) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_18.htm) | [Joakim Tengstrand](http://ubgf.se/Spelarprofiler/joakim.htm) |
-| [2018](http://ubgf.se/PJ-historik/jakten_varen_18.htm) | [Våren](http://ubgf.se/PJ-historik/jakten_varen_18.htm) | [Patrick Kimari](http://ubgf.se/Spelarprofiler/patrick.htm) |
-| [2017](http://ubgf.se/PJ-historik/jakten_hosten_17.htm) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_17.htm) | [Joakim Tengstrand](http://ubgf.se/Spelarprofiler/joakim.htm) |
-| [2017](http://ubgf.se/PJ-historik/jakten_varen_17.htm) | [Våren](http://ubgf.se/PJ-historik/jakten_varen_17.htm) | [Patrick Kimari](http://ubgf.se/Spelarprofiler/patrick.htm) |
-| [2016](http://ubgf.se/PJ-historik/jakten_hosten_16.htm) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_16.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2016](http://ubgf.se/PJ-historik/jakten_varen_16.htm) | [Våren](http://ubgf.se/PJ-historik/jakten_varen_16.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2015](http://ubgf.se/PJ-historik/jakten_hosten_15.htm) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_15.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [201](http://ubgf.se/PJ-historik/jakten_varen_15.htm)5 | [Våren](http://ubgf.se/PJ-historik/jakten_varen_15.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2014](http://ubgf.se/PJ-historik/jakten_hosten_14.html) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_14.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2014](http://ubgf.se/PJ-historik/jakten_varen_14.html) | [Våren](http://ubgf.se/PJ-historik/jakten_varen_14.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2013](http://ubgf.se/PJ-historik/jakten_hosten_13.html) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_13.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2013](http://ubgf.se/PJ-historik/jakten_varen_13.html) | [Våren](http://ubgf.se/PJ-historik/jakten_varen_13.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2012](http://ubgf.se/PJ-historik/jakten_hosten_12.html) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_12.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2012](http://ubgf.se/PJ-historik/jakten_varen_12.html) | [Våren](http://ubgf.se/PJ-historik/jakten_varen_12.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2011](http://ubgf.se/PJ-historik/jakten_hosten_11.html) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_11.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2011](http://ubgf.se/PJ-historik/jakten_varen11.html) | [Våren](http://ubgf.se/PJ-historik/jakten_varen_11.html) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2010](http://ubgf.se/PJ-historik/jakten_hosten_10.html) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_10.html) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2010](http://ubgf.se/PJ-historik/jakten_varen_10.htm) | [Våren](http://ubgf.se/PJ-historik/jakten_varen_10.htm) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2009](http://ubgf.se/PJ-historik/jakten_hosten_09.htm) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_09.htm) | [Rizgar Kurdi](http://ubgf.se/Spelarprofiler/rizgar.htm) |
-| [2009](http://ubgf.se/PJ-historik/jakten_varen_09.htm) | [Våren](http://ubgf.se/PJ-historik/jakten_varen_09.htm) | [Rizgar Kurdi](http://ubgf.se/Spelarprofiler/rizgar.htm) |
-| [2008](http://ubgf.se/PJ-historik/jakten_hosten_08.htm) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_08.htm) | [Rizgar Kurdi](http://ubgf.se/Spelarprofiler/rizgar.htm) |
-| [2008](http://ubgf.se/PJ-historik/jakten_varen_08.htm) | [Våren](http://ubgf.se/PJ-historik/jakten_varen_08.htm) | [Rizgar Kurdi](http://ubgf.se/Spelarprofiler/rizgar.htm) |
-| [2007](http://ubgf.se/PJ-historik/jakten_hosten_07.htm) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_07.htm) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2007](http://ubgf.se/PJ-historik/jakten_varen_07.htm) | [Våren](http://ubgf.se/PJ-historik/jakten_varen_07.htm) | [Martin Alm](http://ubgf.se/Spelarprofiler/martin.htm) |
-| [2006](http://ubgf.se/PJ-historik/jakten_hosten_06.htm) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_06.htm) | [Said Haffo](http://ubgf.se/Spelarprofiler/said.htm) |
-| [2006](http://ubgf.se/PJ-historik/jakten_varen_06.htm) | [Våren](http://ubgf.se/PJ-historik/jakten_varen_06.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2005](http://ubgf.se/PJ-historik/jakten_hosten_05.htm) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_05.htm) | [Nicolas Lysandrides](http://ubgf.se/Spelarprofiler/nicolas.htm) |
-| [2005](http://ubgf.se/PJ-historik/jakten_varen_05.htm) | [Våren](http://ubgf.se/PJ-historik/jakten_varen_05.htm) | [Einar Tryggvasson](http://ubgf.se/Spelarprofiler/einar.htm) |
-| [2004](http://ubgf.se/PJ-historik/jakten_hosten_04.htm) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_04.htm) | [Said Haffo](http://ubgf.se/Spelarprofiler/said.htm) |
-| [2004](http://ubgf.se/PJ-historik/jakten_varen_04.htm) | [Våren](http://ubgf.se/PJ-historik/jakten_varen_04.htm) | [Denho Haffo](http://ubgf.se/Spelarprofiler/denho.htm) |
-| 2003 | Hösten | [Dennis Nilsson](http://ubgf.se/Spelarprofiler/dennis.htm) |
-| [2003](http://ubgf.se/PJ-historik/jakten_varen_03.htm) | [Våren](http://ubgf.se/PJ-historik/jakten_varen_03.htm) | [Denho Haffo](http://ubgf.se/Spelarprofiler/denho.htm) |
-| [2002](http://ubgf.se/PJ-historik/jakten_hosten_02.htm) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_02.htm) | [Dan Sandberg](http://ubgf.se/Spelarprofiler/dan.htm) |
+| [2026](/p/pj-statistik/statistik-varen-26) | [Våren](/p/pj-statistik/statistik-varen-26) | [Robert Karlsson](/p/spelarprofiler/robertk) |
+| [2025](/p/pj-historik/jakten-hosten-25) | [Hösten](/p/pj-historik/jakten-hosten-25) | [Andreas Gidlöf](/p/spelarprofiler/andreas) |
+| [2025](/media/pj-historik-jakten-varen-2025.jpg) | [Våren](/media/pj-historik-jakten-varen-2025.jpg) | [Dan Sandberg](/p/spelarprofiler/dan) |
+| [2024](/p/pj-historik/jakten-hosten-24) | [Hösten](/p/pj-historik/jakten-hosten-24) | [Patrick Kimari](/p/spelarprofiler/patrick) |
+| [2024](/p/pj-historik/jakten-varen-24) | [Våren](/p/pj-historik/jakten-varen-24) | [Robert Karlsson](/p/spelarprofiler/robertk) |
+| [2023](/p/pj-historik/jakten-hosten-23) | [Hösten](/p/pj-historik/jakten-hosten-23) | [Patrick Kimari](/p/spelarprofiler/patrick) |
+| [2023](/p/pj-historik/jakten-varen-23) | [Våren](/p/pj-historik/jakten-varen-23) | [Joakim Tengstrand](/p/spelarprofiler/joakim) |
+| [2022](/p/pj-historik/jakten-hosten-22) | [Hösten](/p/pj-historik/jakten-hosten-22) | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2022](/p/pj-historik/jakten-varen-22) | [Våren](/p/pj-historik/jakten-varen-22) | [Joakim Tengstrand](/p/spelarprofiler/joakim) |
+| [2021](/p/pj-historik/jakten-hosten-21) | [Hösten](/p/pj-historik/jakten-hosten-21) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| 2020 | Våren (förkortad) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2019](/p/pj-historik/jakten-hosten-19) | [Hösten](/p/pj-historik/jakten-hosten-19) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2019](/p/pj-historik/jakten-varen-19) | [Våren](/p/pj-historik/jakten-varen-19) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2018](/p/pj-historik/jakten-hosten-18) | [Hösten](/p/pj-historik/jakten-hosten-18) | [Joakim Tengstrand](/p/spelarprofiler/joakim) |
+| [2018](/p/pj-historik/jakten-varen-18) | [Våren](/p/pj-historik/jakten-varen-18) | [Patrick Kimari](/p/spelarprofiler/patrick) |
+| [2017](/p/pj-historik/jakten-hosten-17) | [Hösten](/p/pj-historik/jakten-hosten-17) | [Joakim Tengstrand](/p/spelarprofiler/joakim) |
+| [2017](/p/pj-historik/jakten-varen-17) | [Våren](/p/pj-historik/jakten-varen-17) | [Patrick Kimari](/p/spelarprofiler/patrick) |
+| [2016](/p/pj-historik/jakten-hosten-16) | [Hösten](/p/pj-historik/jakten-hosten-16) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2016](/p/pj-historik/jakten-varen-16) | [Våren](/p/pj-historik/jakten-varen-16) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2015](/p/pj-historik/jakten-hosten-15) | [Hösten](/p/pj-historik/jakten-hosten-15) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [201](/p/pj-historik/jakten-varen-15)5 | [Våren](/p/pj-historik/jakten-varen-15) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2014](/p/pj-historik/jakten-hosten-14) | [Hösten](/p/pj-historik/jakten-hosten-14) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2014](/p/pj-historik/jakten-varen-14) | [Våren](/p/pj-historik/jakten-varen-14) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2013](/p/pj-historik/jakten-hosten-13) | [Hösten](/p/pj-historik/jakten-hosten-13) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2013](/p/pj-historik/jakten-varen-13) | [Våren](/p/pj-historik/jakten-varen-13) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2012](/p/pj-historik/jakten-hosten-12) | [Hösten](/p/pj-historik/jakten-hosten-12) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2012](/p/pj-historik/jakten-varen-12) | [Våren](/p/pj-historik/jakten-varen-12) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2011](/p/pj-historik/jakten-hosten-11) | [Hösten](/p/pj-historik/jakten-hosten-11) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2011](/p/pj-historik/jakten-varen11) | [Våren](/p/pj-historik/jakten-varen-11) | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2010](/p/pj-historik/jakten-hosten-10) | [Hösten](/p/pj-historik/jakten-hosten-10) | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2010](/p/pj-historik/jakten-varen-10) | [Våren](/p/pj-historik/jakten-varen-10) | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2009](/p/pj-historik/jakten-hosten-09) | [Hösten](/p/pj-historik/jakten-hosten-09) | [Rizgar Kurdi](/p/spelarprofiler/rizgar) |
+| [2009](/p/pj-historik/jakten-varen-09) | [Våren](/p/pj-historik/jakten-varen-09) | [Rizgar Kurdi](/p/spelarprofiler/rizgar) |
+| [2008](/p/pj-historik/jakten-hosten-08) | [Hösten](/p/pj-historik/jakten-hosten-08) | [Rizgar Kurdi](/p/spelarprofiler/rizgar) |
+| [2008](/p/pj-historik/jakten-varen-08) | [Våren](/p/pj-historik/jakten-varen-08) | [Rizgar Kurdi](/p/spelarprofiler/rizgar) |
+| [2007](/p/pj-historik/jakten-hosten-07) | [Hösten](/p/pj-historik/jakten-hosten-07) | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2007](/p/pj-historik/jakten-varen-07) | [Våren](/p/pj-historik/jakten-varen-07) | [Martin Alm](/p/spelarprofiler/martin) |
+| [2006](/p/pj-historik/jakten-hosten-06) | [Hösten](/p/pj-historik/jakten-hosten-06) | [Said Haffo](/p/spelarprofiler/said) |
+| [2006](/p/pj-historik/jakten-varen-06) | [Våren](/p/pj-historik/jakten-varen-06) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2005](/p/pj-historik/jakten-hosten-05) | [Hösten](/p/pj-historik/jakten-hosten-05) | [Nicolas Lysandrides](/p/spelarprofiler/nicolas) |
+| [2005](/p/pj-historik/jakten-varen-05) | [Våren](/p/pj-historik/jakten-varen-05) | [Einar Tryggvasson](/p/spelarprofiler/einar) |
+| [2004](/p/pj-historik/jakten-hosten-04) | [Hösten](/p/pj-historik/jakten-hosten-04) | [Said Haffo](/p/spelarprofiler/said) |
+| [2004](/p/pj-historik/jakten-varen-04) | [Våren](/p/pj-historik/jakten-varen-04) | [Denho Haffo](/p/spelarprofiler/denho) |
+| 2003 | Hösten | [Dennis Nilsson](/p/spelarprofiler/dennis) |
+| [2003](/p/pj-historik/jakten-varen-03) | [Våren](/p/pj-historik/jakten-varen-03) | [Denho Haffo](/p/spelarprofiler/denho) |
+| [2002](/p/pj-historik/jakten-hosten-02) | [Hösten](/p/pj-historik/jakten-hosten-02) | [Dan Sandberg](/p/spelarprofiler/dan) |
 
 ### Poängjakten - slutspelet
 
 | | | |
 | --- | --- | --- |
-| [2026](http://ubgf.se/Turneringar/2026/2026-06-11-1830-torsdagsturnering.html) | [Våren](http://ubgf.se/Turneringar/2026/2026-06-11-1830-torsdagsturnering.html) | [Albert Baghdasarian](http://ubgf.se/Spelarprofiler/albertb.htm) |
-| [2025](http://ubgf.se/Turneringar/2025/2025-12-11-1830-po%C3%A4ngjaktslutspel.html) | [Hösten](http://ubgf.se/Turneringar/2025/2025-12-11-1830-po%C3%A4ngjaktslutspel.html) | [Andreas Gidlöf](http://ubgf.se/Spelarprofiler/andreas.htm) |
-| [2025](http://ubgf.se/Turneringar/2025/2025-06-05-1830-po%C3%A4ngjaktslutspel.html) | [Våren](http://ubgf.se/Turneringar/2025/2025-06-05-1830-po%C3%A4ngjaktslutspel.html) | [Patrick Kimari](http://ubgf.se/Spelarprofiler/patrick.htm) |
-| [2024](http://ubgf.se/PJ-Slutspel/PJslutspelHost24/po%C3%A4ngjaktsslutspeletht24.html) | [Hösten](http://ubgf.se/PJ-Slutspel/PJslutspelHost24/po%C3%A4ngjaktsslutspeletht24.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2024](http://ubgf.se/PJ-Slutspel/PJSlutspelVar24/Slutspel_var24.html) | [Våren](http://ubgf.se/PJ-Slutspel/PJSlutspelVar24/Slutspel_var24.html) | [Albert Baghdasarian](http://ubgf.se/Spelarprofiler/albertb.htm) |
-| [2023](http://ubgf.se/PJ-Slutspel/PJslutspelHost23/po%C3%A4ngjaktsslutspeletht23.html) | [Hösten](http://ubgf.se/PJ-Slutspel/PJslutspelHost23/po%C3%A4ngjaktsslutspeletht23.html) | [Johan Norberg](http://ubgf.se/Spelarprofiler/johan.htm) |
-| [2023](http://ubgf.se/PJ-Slutspel/PJSlutspelVar23/Slutspel_var23.html) | [Våren](http://ubgf.se/PJ-Slutspel/PJSlutspelVar23/Slutspel_var23.html) | [Joakim Tengstrand](http://ubgf.se/Spelarprofiler/joakim.htm) |
-| [2022](http://ubgf.se/PJ-Slutspel/PJslutspelHost22/po%C3%A4ngjaktsslutspeletht22.html) | [Hösten](http://ubgf.se/PJ-Slutspel/PJslutspelHost22/po%C3%A4ngjaktsslutspeletht22.html) | [Siavash Hooshmand](http://ubgf.se/Spelarprofiler/sia.htm) |
-| [2022](http://ubgf.se/PJ-Slutspel/PJSlutspelVar22/Slutspel_var22.htm) | [Våren](http://ubgf.se/PJ-Slutspel/PJSlutspelVar22/Slutspel_var22.htm) | [Joakim Tengstrand](http://ubgf.se/Spelarprofiler/joakim.htm) |
-| [2021](http://ubgf.se/Turneringar/2021/w50-2021-12-16-1900-po%C3%A4ngjaktsslutspel.html) | [Hösten](http://ubgf.se/Turneringar/2021/w50-2021-12-16-1900-po%C3%A4ngjaktsslutspel.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [201](http://ubgf.se/PJ-Slutspel/PJSlutspelHost19/PJSlutspelHost19.htm)9 | [Hösten](http://ubgf.se/PJ-Slutspel/PJSlutspelHost19/PJSlutspelHost19.htm) | [Johan Norberg](http://ubgf.se/Spelarprofiler/johan.htm) |
-| [2019](http://ubgf.se/PJ-Slutspel/PJSlutspelVar19/Slutspel_var19.htm) | [Våren](http://ubgf.se/PJ-Slutspel/PJSlutspelVar19/Slutspel_var19.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [201](http://ubgf.se/PJ-Slutspel/PJSlutspelHost18/PJSlutspelHost18.htm)8 | [Hösten](http://ubgf.se/PJ-Slutspel/PJSlutspelHost18/PJSlutspelHost18.htm) | [Mahmoud Gramin](http://ubgf.se/Spelarprofiler/mahmoud.htm) |
-| [2](http://ubgf.se/PJ-Slutspel/PJSlutspelVar18/Slutspel_var18.htm)[018](http://ubgf.se/PJ-Slutspel/PJSlutspelVar18/Slutspel_var18.htm) | [V](http://ubgf.se/PJ-Slutspel/PJSlutspelVar18/Slutspel_var18.htm)[åren](http://ubgf.se/PJ-Slutspel/PJSlutspelVar18/Slutspel_var18.htm) | [Joakim Tengstrand](http://ubgf.se/Spelarprofiler/joakim.htm) |
-| [2017](http://ubgf.se/PJ-Slutspel/PJSlutspelHost17/Slutspel_host17.htm) | [Hösten](http://ubgf.se/PJ-Slutspel/PJSlutspelHost17/Slutspel_host17.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2017](http://ubgf.se/PJ-Slutspel/PJSlutspelVar17/Slutspel_var17.htm) | [Våren](http://ubgf.se/PJ-Slutspel/PJSlutspelVar17/Slutspel_var17.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2016](http://ubgf.se/PJ-Slutspel/PJSlutspelHost16/Slutspel_host16.htm) | [Hösten](http://ubgf.se/PJ-Slutspel/PJSlutspelHost16/Slutspel_host16.htm) | [Mahmoud Gramin](http://ubgf.se/Spelarprofiler/mahmoud.htm) |
-| [2016](http://ubgf.se/PJ-Slutspel/PJSlutspelVar16/Slutspel_var16.htm) | [Våren](http://ubgf.se/PJ-Slutspel/PJSlutspelVar16/Slutspel_var16.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2015](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_h15.html) | [Hösten](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_h15.html) | [Mattias Rosendahl](http://ubgf.se/Spelarprofiler/mattias.htm) |
-| [2015](http://ubgf.se/PJ/PJ2015/PJslutspeletv15.html) | [Våren](http://www.sbgf.se/kalender/resultat.aspx?id=1713&type=0&aPart=9) | [Mahmoud Gramin](http://ubgf.se/Spelarprofiler/mahmoud.htm) |
-| [2014](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_h14.html) | [Hösten](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_h14.html) | [Niklas Farhat](http://ubgf.se/Spelarprofiler/niklasf.htm) |
-| [2014](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_v14.html) | [Våren](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_v14.html) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2013](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_h13.html) | [Hösten](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_h13.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2013](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_v13.html) | [Våren](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_v13.html) | [Niklas Farhat](http://ubgf.se/Spelarprofiler/niklasf.htm) |
-| [2012](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_h12.html) | [Hösten](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_h12.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2012](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_v12.html) | [Våren](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_v12.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2011](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_h11.html) | [Hösten](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_h11.html) | [Mahmoud Gramin](http://ubgf.se/Spelarprofiler/mahmoud.htm) |
-| [2011](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_v11.html) | [Våren](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_v11.html) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2010](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_h10.html) | [Hösten](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_h10.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2010](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_v10.html) | [Våren](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_v10.html) | [Mahmoud Gramin](http://ubgf.se/Spelarprofiler/mahmoud.htm) |
-| [2009](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_v09.html) | [Våren](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_v09.html) | [Dennis Nilsson](http://ubgf.se/Spelarprofiler/dennis.htm) |
-| [2008](http://ubgf.se/PJ-Slutspel/pjslutspelsbilder_h08.htm) | [Hösten](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_h08.htm) | [Göran Karlsson](http://ubgf.se/Spelarprofiler/goran.htm) |
-| [2008](http://ubgf.se/PJ-Slutspel/pjslutspelsbilder_v08.htm) | [Våren](http://ubgf.se/PJ-Slutspel/pjslutspelbracket_v08.htm) | [Mehmet Özkan](http://ubgf.se/Spelarprofiler/mehmet.htm) |
-| [2007](http://ubgf.se/PJ-Slutspel/pjslutspelet_h07.htm) | [Hösten](http://ubgf.se/PJ-Slutspel/pjslutspelet_h07.htm) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2007](http://ubgf.se/PJ-Slutspel/pjslutspelsbildervar2007.htm) | [Våren](http://ubgf.se/PJ-Slutspel/pjslutspelsbildervar2007.htm) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2006](http://ubgf.se/PJ-Slutspel/pjslutspelhosten2006.htm) | [Hösten](http://ubgf.se/PJ-Slutspel/pjslutspelhosten2006.htm) | [Rizgar Kurdi](http://ubgf.se/Spelarprofiler/rizgar.htm) |
-| [2006](http://ubgf.se/PJ-Slutspel/pjslutspeletvaren2006.htm) | [Våren](http://ubgf.se/PJ-Slutspel/pjslutspeletvaren2006.htm) | Mats Lindberg |
-| [2005](http://ubgf.se/PJ-Slutspel/slutspelhost05.htm) | [Hösten](http://ubgf.se/PJ-Slutspel/slutspelhost05.htm) | [Mahmoud Gramin](http://ubgf.se/Spelarprofiler/mahmoud.htm) |
-| [2005](http://ubgf.se/PJ-Slutspel/slutspelvar05.htm) | [Våren](http://ubgf.se/PJ-Slutspel/slutspelvar05.htm) | [Denho Haffo](http://ubgf.se/Spelarprofiler/denho.htm) |
-| [2004](http://ubgf.se/PJ-historik/jakten_hosten_04.htm) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_04.htm) | [Einar Tryggvason](http://ubgf.se/Spelarprofiler/einar.htm) |
-| [2004](http://ubgf.se/PJ-historik/jakten_varen_04.htm) | [Våren](http://ubgf.se/PJ-historik/jakten_varen_04.htm) | [Martin Alm](http://ubgf.se/Spelarprofiler/martin.htm) |
-| [2003](http://ubgf.se/PJ-historik/jakten_varen_03.htm) | [Våren](http://ubgf.se/PJ-historik/jakten_varen_03.htm) | [Johan Eriksson](http://ubgf.se/Spelarprofiler/johane.htm) |
-| [2002](http://ubgf.se/PJ-historik/jakten_hosten_02.htm) | [Hösten](http://ubgf.se/PJ-historik/jakten_hosten_02.htm) | [Mahmoud Soltani](http://ubgf.se/Spelarprofiler/mahmoud.htm) |
+| [2026](/p/turneringar/2026-2026-06-11-1830-torsdagsturnering) | [Våren](/p/turneringar/2026-2026-06-11-1830-torsdagsturnering) | [Albert Baghdasarian](/p/spelarprofiler/albertb) |
+| [2025](/p/turneringar/2025-2025-12-11-1830-poangjaktslutspel) | [Hösten](/p/turneringar/2025-2025-12-11-1830-poangjaktslutspel) | [Andreas Gidlöf](/p/spelarprofiler/andreas) |
+| [2025](/p/turneringar/2025-2025-06-05-1830-poangjaktslutspel) | [Våren](/p/turneringar/2025-2025-06-05-1830-poangjaktslutspel) | [Patrick Kimari](/p/spelarprofiler/patrick) |
+| [2024](/p/pj-slutspel/pjslutspelhost24-poangjaktsslutspeletht24) | [Hösten](/p/pj-slutspel/pjslutspelhost24-poangjaktsslutspeletht24) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2024](/p/pj-slutspel/pjslutspelvar24-slutspel-var24) | [Våren](/p/pj-slutspel/pjslutspelvar24-slutspel-var24) | [Albert Baghdasarian](/p/spelarprofiler/albertb) |
+| [2023](/p/pj-slutspel/pjslutspelhost23-poangjaktsslutspeletht23) | [Hösten](/p/pj-slutspel/pjslutspelhost23-poangjaktsslutspeletht23) | [Johan Norberg](/p/spelarprofiler/johan) |
+| [2023](/p/pj-slutspel/pjslutspelvar23-slutspel-var23) | [Våren](/p/pj-slutspel/pjslutspelvar23-slutspel-var23) | [Joakim Tengstrand](/p/spelarprofiler/joakim) |
+| [2022](/p/pj-slutspel/pjslutspelhost22-poangjaktsslutspeletht22) | [Hösten](/p/pj-slutspel/pjslutspelhost22-poangjaktsslutspeletht22) | [Siavash Hooshmand](/p/spelarprofiler/sia) |
+| [2022](/p/pj-slutspel/pjslutspelvar22-slutspel-var22) | [Våren](/p/pj-slutspel/pjslutspelvar22-slutspel-var22) | [Joakim Tengstrand](/p/spelarprofiler/joakim) |
+| [2021](/p/turneringar/2021-w50-2021-12-16-1900-poangjaktsslutspel) | [Hösten](/p/turneringar/2021-w50-2021-12-16-1900-poangjaktsslutspel) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [201](/p/pj-slutspel/pjslutspelhost19-pjslutspelhost19)9 | [Hösten](/p/pj-slutspel/pjslutspelhost19-pjslutspelhost19) | [Johan Norberg](/p/spelarprofiler/johan) |
+| [2019](/p/pj-slutspel/pjslutspelvar19-slutspel-var19) | [Våren](/p/pj-slutspel/pjslutspelvar19-slutspel-var19) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [201](/p/pj-slutspel/pjslutspelhost18-pjslutspelhost18)8 | [Hösten](/p/pj-slutspel/pjslutspelhost18-pjslutspelhost18) | [Mahmoud Gramin](/p/spelarprofiler/mahmoud) |
+| [2](/p/pj-slutspel/pjslutspelvar18-slutspel-var18)[018](/p/pj-slutspel/pjslutspelvar18-slutspel-var18) | [V](/p/pj-slutspel/pjslutspelvar18-slutspel-var18)[åren](/p/pj-slutspel/pjslutspelvar18-slutspel-var18) | [Joakim Tengstrand](/p/spelarprofiler/joakim) |
+| [2017](/p/pj-slutspel/pjslutspelhost17-slutspel-host17) | [Hösten](/p/pj-slutspel/pjslutspelhost17-slutspel-host17) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2017](/p/pj-slutspel/pjslutspelvar17-slutspel-var17) | [Våren](/p/pj-slutspel/pjslutspelvar17-slutspel-var17) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2016](/p/pj-slutspel/pjslutspelhost16-slutspel-host16) | [Hösten](/p/pj-slutspel/pjslutspelhost16-slutspel-host16) | [Mahmoud Gramin](/p/spelarprofiler/mahmoud) |
+| [2016](/p/pj-slutspel/pjslutspelvar16-slutspel-var16) | [Våren](/p/pj-slutspel/pjslutspelvar16-slutspel-var16) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2015](/p/pj-slutspel/pjslutspelbracket-h15) | [Hösten](/p/pj-slutspel/pjslutspelbracket-h15) | [Mattias Rosendahl](/p/spelarprofiler/mattias) |
+| [2015](/p/pj/pj2015-pjslutspeletv15) | [Våren](http://www.sbgf.se/kalender/resultat.aspx?id=1713&type=0&aPart=9) | [Mahmoud Gramin](/p/spelarprofiler/mahmoud) |
+| [2014](/p/pj-slutspel/pjslutspelbracket-h14) | [Hösten](/p/pj-slutspel/pjslutspelbracket-h14) | [Niklas Farhat](/p/spelarprofiler/niklasf) |
+| [2014](/p/pj-slutspel/pjslutspelbracket-v14) | [Våren](/p/pj-slutspel/pjslutspelbracket-v14) | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2013](/p/pj-slutspel/pjslutspelbracket-h13) | [Hösten](/p/pj-slutspel/pjslutspelbracket-h13) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2013](/p/pj-slutspel/pjslutspelbracket-v13) | [Våren](/p/pj-slutspel/pjslutspelbracket-v13) | [Niklas Farhat](/p/spelarprofiler/niklasf) |
+| [2012](/p/pj-slutspel/pjslutspelbracket-h12) | [Hösten](/p/pj-slutspel/pjslutspelbracket-h12) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2012](/p/pj-slutspel/pjslutspelbracket-v12) | [Våren](/p/pj-slutspel/pjslutspelbracket-v12) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2011](/p/pj-slutspel/pjslutspelbracket-h11) | [Hösten](/p/pj-slutspel/pjslutspelbracket-h11) | [Mahmoud Gramin](/p/spelarprofiler/mahmoud) |
+| [2011](/p/pj-slutspel/pjslutspelbracket-v11) | [Våren](/p/pj-slutspel/pjslutspelbracket-v11) | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2010](/p/pj-slutspel/pjslutspelbracket-h10) | [Hösten](/p/pj-slutspel/pjslutspelbracket-h10) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2010](/p/pj-slutspel/pjslutspelbracket-v10) | [Våren](/p/pj-slutspel/pjslutspelbracket-v10) | [Mahmoud Gramin](/p/spelarprofiler/mahmoud) |
+| [2009](/p/pj-slutspel/pjslutspelbracket-v09) | [Våren](/p/pj-slutspel/pjslutspelbracket-v09) | [Dennis Nilsson](/p/spelarprofiler/dennis) |
+| [2008](/p/pj-slutspel/pjslutspelsbilder-h08) | [Hösten](/p/pj-slutspel/pjslutspelbracket-h08) | [Göran Karlsson](/p/spelarprofiler/goran) |
+| [2008](/p/pj-slutspel/pjslutspelsbilder-v08) | [Våren](/p/pj-slutspel/pjslutspelbracket-v08) | [Mehmet Özkan](/p/spelarprofiler/mehmet) |
+| [2007](/p/pj-slutspel/pjslutspelet-h07) | [Hösten](/p/pj-slutspel/pjslutspelet-h07) | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2007](/p/pj-slutspel/pjslutspelsbildervar2007) | [Våren](/p/pj-slutspel/pjslutspelsbildervar2007) | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2006](/p/pj-slutspel/pjslutspelhosten2006) | [Hösten](/p/pj-slutspel/pjslutspelhosten2006) | [Rizgar Kurdi](/p/spelarprofiler/rizgar) |
+| [2006](/p/pj-slutspel/pjslutspeletvaren2006) | [Våren](/p/pj-slutspel/pjslutspeletvaren2006) | Mats Lindberg |
+| [2005](/p/pj-slutspel/slutspelhost05) | [Hösten](/p/pj-slutspel/slutspelhost05) | [Mahmoud Gramin](/p/spelarprofiler/mahmoud) |
+| [2005](/p/pj-slutspel/slutspelvar05) | [Våren](/p/pj-slutspel/slutspelvar05) | [Denho Haffo](/p/spelarprofiler/denho) |
+| [2004](/p/pj-historik/jakten-hosten-04) | [Hösten](/p/pj-historik/jakten-hosten-04) | [Einar Tryggvason](/p/spelarprofiler/einar) |
+| [2004](/p/pj-historik/jakten-varen-04) | [Våren](/p/pj-historik/jakten-varen-04) | [Martin Alm](/p/spelarprofiler/martin) |
+| [2003](/p/pj-historik/jakten-varen-03) | [Våren](/p/pj-historik/jakten-varen-03) | [Johan Eriksson](/p/spelarprofiler/johane) |
+| [2002](/p/pj-historik/jakten-hosten-02) | [Hösten](/p/pj-historik/jakten-hosten-02) | [Mahmoud Soltani](/p/spelarprofiler/mahmoud) |
 
 ### Rackis
 
@@ -190,41 +190,41 @@ Robert Ricciutti
 
 | | |
 | --- | --- |
-| [2025](http://ubgf.se/Rankinghistorik/ranking_251231_UM.htm) | [Johan Norberg](http://ubgf.se/Spelarprofiler/johan.htm) |
-| [2024](http://ubgf.se/Rankinghistorik/ranking_241231.htm) | [Johan Norberg](http://ubgf.se/Spelarprofiler/johan.htm) |
-| [2023](http://ubgf.se/Rankinghistorik/ranking_231231.htm) | [Dennis Nilsson](http://ubgf.se/Spelarprofiler/dennis.htm) |
-| [2022](http://ubgf.se/Rankinghistorik/ranking_221231.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| 2021 | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| 2020 | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm)s |
-| [2019](http://ubgf.se/Rankinghistorik/ranking_191231.htm) | [Patrick Kimari](http://ubgf.se/Spelarprofiler/patrick.htm) |
-| [2018](http://ubgf.se/Rankinghistorik/ranking_181231.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2017](http://ubgf.se/Rankinghistorik/ranking_171231.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2016](http://ubgf.se/Rankinghistorik/ranking_161231.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2015](http://ubgf.se/Rankinghistorik/ranking_151231.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2014](http://ubgf.se/Rankinghistorik/ranking_141231.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2013](http://ubgf.se/Rankinghistorik/ranking_131231.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2012](http://ubgf.se/Rankinghistorik/ranking_121231.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2011](http://ubgf.se/Rankinghistorik/ranking_111231.htm) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2010](http://ubgf.se/Rankinghistorik/ranking_101231.htm) | [Rizgar Kurdi](http://ubgf.se/Spelarprofiler/rizgar.htm) |
-| [2009](http://ubgf.se/Rankinghistorik/ranking_091231.htm) | [Rizgar Kurdi](http://ubgf.se/Spelarprofiler/rizgar.htm) |
-| [2008](http://ubgf.se/Rankinghistorik/ranking_081231.htm) | [Göran Karlsson](http://ubgf.se/Spelarprofiler/goran.htm) |
-| [2007](http://ubgf.se/Rankinghistorik/ranking_071231.htm) | [Ulf Kristiansson](http://ubgf.se/Spelarprofiler/ulf.htm) |
-| [2006](http://ubgf.se/Rankinghistorik/ranking_061231.htm) | [Ulf Kristiansson](http://ubgf.se/Spelarprofiler/ulf.htm) |
-| [2005](http://ubgf.se/Rankinghistorik/ranking_051231.htm) | [Ulf Kristiansson](http://ubgf.se/Spelarprofiler/ulf.htm) |
-| [2004](http://ubgf.se/Rankinghistorik/ranking_041231.htm) | [Einar Tryggvason](http://ubgf.se/Spelarprofiler/einar.htm) |
+| [2025](/p/rankinghistorik/ranking-251231-um) | [Johan Norberg](/p/spelarprofiler/johan) |
+| [2024](/p/rankinghistorik/ranking-241231) | [Johan Norberg](/p/spelarprofiler/johan) |
+| [2023](/p/rankinghistorik/ranking-231231) | [Dennis Nilsson](/p/spelarprofiler/dennis) |
+| [2022](/p/rankinghistorik/ranking-221231) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| 2021 | [Ali Marankoz](/p/spelarprofiler/ali) |
+| 2020 | [Ali Marankoz](/p/spelarprofiler/ali)s |
+| [2019](/p/rankinghistorik/ranking-191231) | [Patrick Kimari](/p/spelarprofiler/patrick) |
+| [2018](/p/rankinghistorik/ranking-181231) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2017](/p/rankinghistorik/ranking-171231) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2016](/p/rankinghistorik/ranking-161231) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2015](/p/rankinghistorik/ranking-151231) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2014](/p/rankinghistorik/ranking-141231) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2013](/p/rankinghistorik/ranking-131231) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2012](/p/rankinghistorik/ranking-121231) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2011](/p/rankinghistorik/ranking-111231) | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2010](/p/rankinghistorik/ranking-101231) | [Rizgar Kurdi](/p/spelarprofiler/rizgar) |
+| [2009](/p/rankinghistorik/ranking-091231) | [Rizgar Kurdi](/p/spelarprofiler/rizgar) |
+| [2008](/p/rankinghistorik/ranking-081231) | [Göran Karlsson](/p/spelarprofiler/goran) |
+| [2007](/p/rankinghistorik/ranking-071231) | [Ulf Kristiansson](/p/spelarprofiler/ulf) |
+| [2006](/p/rankinghistorik/ranking-061231) | [Ulf Kristiansson](/p/spelarprofiler/ulf) |
+| [2005](/p/rankinghistorik/ranking-051231) | [Ulf Kristiansson](/p/spelarprofiler/ulf) |
+| [2004](/p/rankinghistorik/ranking-041231) | [Einar Tryggvason](/p/spelarprofiler/einar) |
 
 ### Uppsala Open
 
 | | | |
 | --- | --- | --- |
 | [2024](https://challonge.com/sv/UppsalaOpen2024) | [Main](https://challonge.com/sv/UppsalaOpen2024Doubles) | Henri Virta (Stockholm) |
-| [2024](https://challonge.com/sv/UppsalaOpen2024Doubles) | [Dubbel](https://challonge.com/sv/UppsalaOpen2024Doubles) | [Patrick Kimari](http://ubgf.se/Spelarprofiler/patrick.htm) och [Linnea Edlund](http://ubgf.se/Spelarprofiler/linnea.htm)) |
-| 2024 | LaGammon | [Charlie Victor](http://ubgf.se/Spelarprofiler/charlie.htm) |
-| [2013](http://ubgf.se/UM/UO2013/UO13.html) | Main | Janne Bergström (Stockholm) |
-| [2013](http://ubgf.se/UM/UO2013/UO13.html) | Consolation | Mehmet Kirik |
-| [2012](http://ubgf.se/UM/UO2012/UO12.html) | Main | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2012](http://ubgf.se/UM/UO2012/UO12.html) | Consolation | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2009](http://ubgf.se/UM/UO2009/UO09.html) |  | [Dennis Nilsson](http://ubgf.se/Spelarprofiler/dennis.htm) |
+| [2024](https://challonge.com/sv/UppsalaOpen2024Doubles) | [Dubbel](https://challonge.com/sv/UppsalaOpen2024Doubles) | [Patrick Kimari](/p/spelarprofiler/patrick) och [Linnea Edlund](/p/spelarprofiler/linnea)) |
+| 2024 | LaGammon | [Charlie Victor](/p/spelarprofiler/charlie) |
+| [2013](/p/um/uo2013-uo13) | Main | Janne Bergström (Stockholm) |
+| [2013](/p/um/uo2013-uo13) | Consolation | Mehmet Kirik |
+| [2012](/p/um/uo2012-uo12) | Main | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2012](/p/um/uo2012-uo12) | Consolation | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2009](/p/um/uo2009-uo09) |  | [Dennis Nilsson](/p/spelarprofiler/dennis) |
 | 2000 |  | Michael Löfblad (Stockholm) |
 | 1999 |  | Johan Aschan (Stockholm)) |
 | 1998 |  | Staffan Lundh |
@@ -235,39 +235,39 @@ Robert Ricciutti
 
 | | |
 | --- | --- |
-| 2025 | [Mehmet Özkan](http://ubgf.se/Spelarprofiler/mehmet.htm) |
-| [2024](http://ubgf.se/UM/UM2024/UM2024.html) | [Dan Sandberg](http://ubgf.se/Spelarprofiler/dan.htm) |
-| [2023](http://ubgf.se/UM/UM2023/UM2023.html) | [Johan Norberg](http://ubgf.se/Spelarprofiler/johan.htm) |
-| [2020](http://ubgf.se/UM/UM2020/UM2020.html) | [Johan Norberg](http://ubgf.se/Spelarprofiler/johan.htm) |
-| [2019](http://ubgf.se/UM/UM2019/UM2019.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2018](http://ubgf.se/UM/UM2018/UM2018.html) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2017](http://ubgf.se/UM/UM2017/UM2017.html) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |
-| [2016](http://ubgf.se/UM/UM2016/UM2016.html) | [Mahmoud Gramin](http://ubgf.se/Spelarprofiler/mahmoud.htm) |
-| [2015](http://ubgf.se/UM/UM2015/UM2015.html) | [Martin Alm](http://ubgf.se/Spelarprofiler/martin.htm) |
-| [2014](http://ubgf.se/UM/UM2014/UM2014.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2013](http://ubgf.se/UM/UM2013/UM2013.htm) | [Dennis Nilsson](http://ubgf.se/Spelarprofiler/dennis.htm) |
-| [2012](http://ubgf.se/UM/UM2012/UM2012.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2011](http://ubgf.se/UM/UM2011/UM2011.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2010](http://ubgf.se/UM/UM2010/UM2010.htm) | [Rizgar Kurdi](http://ubgf.se/Spelarprofiler/rizgar.htm) |
-| [2009](http://ubgf.se/UM/UM2009/UM2009.htm) | [Dennis Nilsson](http://ubgf.se/Spelarprofiler/dennis.htm) |
-| [2008](http://ubgf.se/UM/um2008.htm) | [Ulf Kristiansson](http://ubgf.se/Spelarprofiler/ulf.htm) |
-| [2007](http://ubgf.se/UM/um2007.htm) | [Martin Alm](http://ubgf.se/Spelarprofiler/martin.htm) |
-| [2006](http://ubgf.se/UM/um2006.htm) | [Göran Karlsson](http://ubgf.se/Spelarprofiler/goran.htm) |
-| 2005 | [Ulf Kristiansson](http://ubgf.se/Spelarprofiler/ulf.htm) |
-| 2004 | [Einar Tryggvason](http://ubgf.se/Spelarprofiler/einar.htm) |
-| 2003 | [Dennis Nilsson](http://ubgf.se/Spelarprofiler/dennis.htm) |
-| 2002 | [Örjan Nordhage](http://ubgf.se/Spelarprofiler/orjan.htm) |
-| 2001 | [Ulf Kristiansson](http://ubgf.se/Spelarprofiler/ulf.htm) |
-| 2000 | [Martin Alm](http://ubgf.se/Spelarprofiler/martin.htm) |
-| 1999 | [Einar Tryggvason](http://ubgf.se/Spelarprofiler/einar.htm) |
-| 1998 | [Martin Alm](http://ubgf.se/Spelarprofiler/martin.htm) |
-| 1997 | [Joakim Tengstrand](http://ubgf.se/Spelarprofiler/joakim.htm) |
-| 1996 | [Dan Sandberg](http://ubgf.se/Spelarprofiler/dan.htm) |
-| 1995 | [Göran Karlsson](http://ubgf.se/Spelarprofiler/goran.htm) |
-| 1994 | [Einar Tryggvason](http://ubgf.se/Spelarprofiler/einar.htm) |
-| 1993 | [Göran Karlsson](http://ubgf.se/Spelarprofiler/goran.htm) |
+| 2025 | [Mehmet Özkan](/p/spelarprofiler/mehmet) |
+| [2024](/p/um/um2024-um2024) | [Dan Sandberg](/p/spelarprofiler/dan) |
+| [2023](/p/um/um2023-um2023) | [Johan Norberg](/p/spelarprofiler/johan) |
+| [2020](/p/um/um2020-um2020) | [Johan Norberg](/p/spelarprofiler/johan) |
+| [2019](/p/um/um2019-um2019) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2018](/p/um/um2018-um2018) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2017](/p/um/um2017-um2017) | [Micke Nilsson](/p/spelarprofiler/micke) |
+| [2016](/p/um/um2016-um2016) | [Mahmoud Gramin](/p/spelarprofiler/mahmoud) |
+| [2015](/p/um/um2015-um2015) | [Martin Alm](/p/spelarprofiler/martin) |
+| [2014](/p/um/um2014-um2014) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2013](/p/um/um2013-um2013) | [Dennis Nilsson](/p/spelarprofiler/dennis) |
+| [2012](/p/um/um2012-um2012) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2011](/p/um/um2011-um2011) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2010](/p/um/um2010-um2010) | [Rizgar Kurdi](/p/spelarprofiler/rizgar) |
+| [2009](/p/um/um2009-um2009) | [Dennis Nilsson](/p/spelarprofiler/dennis) |
+| [2008](/p/um/um2008) | [Ulf Kristiansson](/p/spelarprofiler/ulf) |
+| [2007](/p/um/um2007) | [Martin Alm](/p/spelarprofiler/martin) |
+| [2006](/p/um/um2006) | [Göran Karlsson](/p/spelarprofiler/goran) |
+| 2005 | [Ulf Kristiansson](/p/spelarprofiler/ulf) |
+| 2004 | [Einar Tryggvason](/p/spelarprofiler/einar) |
+| 2003 | [Dennis Nilsson](/p/spelarprofiler/dennis) |
+| 2002 | [Örjan Nordhage](/p/spelarprofiler/orjan) |
+| 2001 | [Ulf Kristiansson](/p/spelarprofiler/ulf) |
+| 2000 | [Martin Alm](/p/spelarprofiler/martin) |
+| 1999 | [Einar Tryggvason](/p/spelarprofiler/einar) |
+| 1998 | [Martin Alm](/p/spelarprofiler/martin) |
+| 1997 | [Joakim Tengstrand](/p/spelarprofiler/joakim) |
+| 1996 | [Dan Sandberg](/p/spelarprofiler/dan) |
+| 1995 | [Göran Karlsson](/p/spelarprofiler/goran) |
+| 1994 | [Einar Tryggvason](/p/spelarprofiler/einar) |
+| 1993 | [Göran Karlsson](/p/spelarprofiler/goran) |
 | 1992 | Jonas Enermo |
-| 1991 | [Göran Karlsson](http://ubgf.se/Spelarprofiler/goran.htm) |
+| 1991 | [Göran Karlsson](/p/spelarprofiler/goran) |
 
 ### Williams Cup
 
@@ -275,44 +275,44 @@ Robert Ricciutti
 
 | | | |
 | --- | --- | --- |
-| [2008](http://ubgf.se/WC/williamscup2008.htm) | [Main](http://ubgf.se/WC/williamscup2008.htm) | Manoucher Parchami |
-| [2008](http://ubgf.se/WC/williamscup2008.htm) | [Consolation](http://ubgf.se/WC/williamscup2008.htm) | [Joakim Nordlindh](http://ubgf.se/Spelarprofiler/jocke.htm) |
-| [2007](http://ubgf.se/WC/williamscup2007.htm) | [Main](http://ubgf.se/WC/WC07_Main.htm) | [Dennis Nilsson](http://ubgf.se/Spelarprofiler/dennis.htm) |
-| [2007](http://ubgf.se/WC/williamscup2007.htm) | [Consolation](http://ubgf.se/WC/WC06_Consolation.htm) | [Göran Karlsson](http://ubgf.se/Spelarprofiler/goran.htm) |
-| [2006](http://ubgf.se/WC/williamscup2006.htm) | [Main](http://ubgf.se/WC/WC06_Main.htm) | [Ulf Kristiansson](http://ubgf.se/Spelarprofiler/ulf.htm) |
-| [2006](http://ubgf.se/WC/williamscup2006.htm) | [Consolation](http://ubgf.se/WC/WC06_Consolation.htm) | [Göran Karlsson](http://ubgf.se/Spelarprofiler/goran.htm) |
-| [2005](http://ubgf.se/WC/williamscup2005.htm) | [Main](http://ubgf.se/WC/williamscup2005.htm) | Sven-Olav "Svempa" Norén (Stockholm) |
-| [2005](http://ubgf.se/WC/williamscup2005.htm) | [Consolation](http://ubgf.se/WC/williamscup2005.htm) | Jon Jarl (Stockholm) |
+| [2008](/p/wc/williamscup2008) | [Main](/p/wc/williamscup2008) | Manoucher Parchami |
+| [2008](/p/wc/williamscup2008) | [Consolation](/p/wc/williamscup2008) | [Joakim Nordlindh](/p/spelarprofiler/jocke) |
+| [2007](/p/wc/williamscup2007) | [Main](/p/wc/wc07-main) | [Dennis Nilsson](/p/spelarprofiler/dennis) |
+| [2007](/p/wc/williamscup2007) | [Consolation](/p/wc/wc06-consolation) | [Göran Karlsson](/p/spelarprofiler/goran) |
+| [2006](/p/wc/williamscup2006) | [Main](/p/wc/wc06-main) | [Ulf Kristiansson](/p/spelarprofiler/ulf) |
+| [2006](/p/wc/williamscup2006) | [Consolation](/p/wc/wc06-consolation) | [Göran Karlsson](/p/spelarprofiler/goran) |
+| [2005](/p/wc/williamscup2005) | [Main](/p/wc/williamscup2005) | Sven-Olav "Svempa" Norén (Stockholm) |
+| [2005](/p/wc/williamscup2005) | [Consolation](/p/wc/williamscup2005) | Jon Jarl (Stockholm) |
 | 2004 | Main | Rikard Åberg (Stockholm) |
-| 2004 | Consolation | [Ulf Kristiansson](http://ubgf.se/Spelarprofiler/ulf.htm) |
-| 2002 | Juni | [Dennis Nilsson](http://ubgf.se/Spelarprofiler/dennis.htm) |
-| 2001 | Maj | [Dan Sandberg](http://ubgf.se/Spelarprofiler/dan.htm) |
+| 2004 | Consolation | [Ulf Kristiansson](/p/spelarprofiler/ulf) |
+| 2002 | Juni | [Dennis Nilsson](/p/spelarprofiler/dennis) |
+| 2001 | Maj | [Dan Sandberg](/p/spelarprofiler/dan) |
 | 2000 | Mars | Jonas Stenmark (Stockholm) |
 | 1999 | November | Teo Hjerten (Stockholm)) |
-| 1999 | April | [Dennis Nilsson](http://ubgf.se/Spelarprofiler/dennis.htm) |
+| 1999 | April | [Dennis Nilsson](/p/spelarprofiler/dennis) |
 
 ### Västertorgbaren Open
 
 | | | |
 | --- | --- | --- |
-| [2018](http://ubgf.se/VTOpen2018/VTOpen2018.htm) | [Main](http://ubgf.se/VTOpen2018/VTOpen2018.htm) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) |
-| [2018](http://ubgf.se/VTOpen2018/VTOpen2018.htm) | [Consolation](http://ubgf.se/VTOpen2018/VTOpen2018.htm) | [Micke Nilsson](http://ubgf.se/mickenilsson.htm) |
+| [2018](/p/vtopen2018/vtopen2018) | [Main](/p/vtopen2018/vtopen2018) | [Ali Marankoz](/p/spelarprofiler/ali) |
+| [2018](/p/vtopen2018/vtopen2018) | [Consolation](/p/vtopen2018/vtopen2018) | Micke Nilsson |
 |  | | |
 
 ## Pallplaceringar mm i andra turneringar
 
 S**pelare som varit rankade som nummer ett på Svenska Backgammonförbundets rankinglista:**
 
-[Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm)  
-[Dennis Nilsson](http://ubgf.se/Spelarprofiler/dennis.htm)  
-[Johan Norberg](http://ubgf.se/Spelarprofiler/johan.htm)  
+[Ali Marankoz](/p/spelarprofiler/ali)  
+[Dennis Nilsson](/p/spelarprofiler/dennis)  
+[Johan Norberg](/p/spelarprofiler/johan)  
 **  
 WBGF World National Teams Championship (Lag-VM)  
 **
 
 | **År** | **Namn** | **Klass** | **Placering** |
 | --- | --- | --- | --- |
-| 2025 | [Johan Norberg](http://ubgf.se/Spelarprofiler/johan.htm) | Lag | Vinnare |
+| 2025 | [Johan Norberg](/p/spelarprofiler/johan) | Lag | Vinnare |
 
 **
 
@@ -320,163 +320,163 @@ SM**
 
 | **År** | **Namn** | **Klass** | **Placering** |
 | --- | --- | --- | --- |
-| 2024 | [Patrick Kimari](http://ubgf.se/Spelarprofiler/patrick.htm) |  | Vinnare |
-| 2024 | [Johan Norberg](http://ubgf.se/Spelarprofiler/johan.htm) |  | Semifinalist |
-| 2011 | [Rizgar Kurdi](http://ubgf.se/Spelarprofiler/rizgar.htm) |  | Vinnare, Consolation |
-| 2009 | [Rizgar Kurdi](http://ubgf.se/Spelarprofiler/rizgar.htm) |  | Vinnare, Consolation |
-| 2008 | [Dennis Nilsson](http://ubgf.se/Spelarprofiler/dennis.htm) |  | Vinnare |
-| 2004 | [Robert Ricciutti](http://ubgf.se/Spelarprofiler/robertr.htm) | A | Vinnare, Consolation |
-| 1999 | [Einar Tryggvason](http://ubgf.se/Spelarprofiler/einar.htm) |  | Vinnare |
+| 2024 | [Patrick Kimari](/p/spelarprofiler/patrick) |  | Vinnare |
+| 2024 | [Johan Norberg](/p/spelarprofiler/johan) |  | Semifinalist |
+| 2011 | [Rizgar Kurdi](/p/spelarprofiler/rizgar) |  | Vinnare, Consolation |
+| 2009 | [Rizgar Kurdi](/p/spelarprofiler/rizgar) |  | Vinnare, Consolation |
+| 2008 | [Dennis Nilsson](/p/spelarprofiler/dennis) |  | Vinnare |
+| 2004 | [Robert Ricciutti](/p/spelarprofiler/robertr) | A | Vinnare, Consolation |
+| 1999 | [Einar Tryggvason](/p/spelarprofiler/einar) |  | Vinnare |
 
 ### SM Speedgammon
 
 | **År** | **Namn** | **Klass** | **Placering** |
 | --- | --- | --- | --- |
-| 2022 | [Micke Nilsson](http://ubgf.se/mickenilsson.htm) |  | Trea |
-| 2019 | [Micke Nilsson](http://ubgf.se/mickenilsson.htm) |  | Tvåa |
-| 2019 | [Laila Leonhardt](http://ubgf.se/Spelarprofiler/laila.htm) |  | Semifinalist |
-| 2018 | [Laila Leonhardt](http://ubgf.se/Spelarprofiler/laila.htm) |  | Vinnare |
+| 2022 | Micke Nilsson |  | Trea |
+| 2019 | Micke Nilsson |  | Tvåa |
+| 2019 | [Laila Leonhardt](/p/spelarprofiler/laila) |  | Semifinalist |
+| 2018 | [Laila Leonhardt](/p/spelarprofiler/laila) |  | Vinnare |
 
 ### SM Dubbel (Double Consultation)
 
 | **År** | **Namn** | **Namn** | **Placering** |
 | --- | --- | --- | --- |
-| 2019 | [Johan Norberg](http://ubgf.se/Spelarprofiler/johan.htm) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) | Semifinalist |
-| 2008 | [Rizgar Kurdi](http://ubgf.se/Spelarprofiler/rizgar.htm) | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) | Vinnare |
+| 2019 | [Johan Norberg](/p/spelarprofiler/johan) | [Micke Nilsson](/p/spelarprofiler/micke) | Semifinalist |
+| 2008 | [Rizgar Kurdi](/p/spelarprofiler/rizgar) | [Micke Nilsson](/p/spelarprofiler/micke) | Vinnare |
 
 ### SM Lag Tre-manna
 
 | **År** | **Namn** | **Klass** | **Placering** |
 | --- | --- | --- | --- |
-| 2022 | [Johan Norberg](http://ubgf.se/Spelarprofiler/johan.htm) |  | Semifinalist |
-| 2022 | [Patrick Kimari](http://ubgf.se/Spelarprofiler/patrick.htm) |  | Semifinalist |
-| 2022 | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |  | Semifinalist |
-| 2019 | [Laila Leonhardt](http://ubgf.se/Spelarprofiler/laila.htm) |  | Vinnare |
-| 2019 | [Johan Norberg](http://ubgf.se/Spelarprofiler/johan.htm) |  | Tvåa |
-| 2019 | [Micke Nilsson](http://ubgf.se/Spelarprofiler/micke.htm) |  | Tvåa |
-| 2018 | [Laila Leonhardt](http://ubgf.se/Spelarprofiler/laila.htm) |  | Vinnare |
+| 2022 | [Johan Norberg](/p/spelarprofiler/johan) |  | Semifinalist |
+| 2022 | [Patrick Kimari](/p/spelarprofiler/patrick) |  | Semifinalist |
+| 2022 | [Micke Nilsson](/p/spelarprofiler/micke) |  | Semifinalist |
+| 2019 | [Laila Leonhardt](/p/spelarprofiler/laila) |  | Vinnare |
+| 2019 | [Johan Norberg](/p/spelarprofiler/johan) |  | Tvåa |
+| 2019 | [Micke Nilsson](/p/spelarprofiler/micke) |  | Tvåa |
+| 2018 | [Laila Leonhardt](/p/spelarprofiler/laila) |  | Vinnare |
 
 ### SM Lag Fem-manna
 
 | **År** | **Namn** | **Klass** | **Placering** |
 | --- | --- | --- | --- |
-| 1997 | [Robert Ricciutti](http://ubgf.se/Spelarprofiler/robertr.htm) |  | Vinnare |
+| 1997 | [Robert Ricciutti](/p/spelarprofiler/robertr) |  | Vinnare |
 
 ### SM Mixed (Double Consultation)
 
 | **År** | **Namn** | **Namn** | **Placering** |
 | --- | --- | --- | --- |
-| [1999](https://www.sbgf.se/sbgf_files/gammonnytt/Gammonnytt-2000-1.pdf) | [Einar Tryggvason](http://ubgf.se/Spelarprofiler/einar.htm) | Ingunn Tryggvadottir | Vinnare |
+| [1999](https://www.sbgf.se/sbgf_files/gammonnytt/Gammonnytt-2000-1.pdf) | [Einar Tryggvason](/p/spelarprofiler/einar) | Ingunn Tryggvadottir | Vinnare |
 
 ### SM by night
 
 | **År** | **Namn** | **Klass** | **Placering** |
 | --- | --- | --- | --- |
-| 2019 | [Laila Leonhardt](http://ubgf.se/Spelarprofiler/laila.htm) |  | Semifinalist |
+| 2019 | [Laila Leonhardt](/p/spelarprofiler/laila) |  | Semifinalist |
 
 ### Swedish Open
 
 | **År** | **Namn** | **Klass** | **Placering** |
 | --- | --- | --- | --- |
-| 2017 | [Laila Leonhardt](http://ubgf.se/Spelarprofiler/laila.htm) | [Champ](http://sbgf.se/kalender/resultat.aspx?id=2100&type=0&apart=51) | Vinnare |
-| 2017 | [Patrick Kimari](http://ubgf.se/Spelarprofiler/patrick.htm) | [Talent](http://sbgf.se/kalender/resultat.aspx?id=2101&type=0&apart=55) | Vinnare |
-| 2017 | [Charlie Victor](http://ubgf.se/Spelarprofiler/charlie.htm) | [Captain's Trophy (consolation)](http://sbgf.se/kalender/resultat.aspx?id=2107&type=0&apart=7) | Tvåa |
-| 2008 | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) | Intermediate | Tvåa |
-| 2008 | [Dennis Nilsson](http://ubgf.se/Spelarprofiler/dennis.htm) | Championship | Semifinalist, consolation |
-| 2008 | [Micke Nilsson](http://ubgf.se/mickenilsson.htm) | Intermediate | Semifinalist, consolation |
-| [2007](http://www.sbgf.se/turneringar/tradC.aspx?tId=296) | [Ali Marankoz](http://ubgf.se/Spelarprofiler/ali.htm) | Advanced | Vinnare |
-| [2007](http://www.sbgf.se/turneringar/tradP.aspx?tId=299) | [Nicolas Lysandrides](http://ubgf.se/Spelarprofiler/nicolas.htm) | Advanced | Vinnare, consolation |
-| [2007](http://www.sbgf.se/turneringar/tradP.aspx?tId=299) | [Micke Nilsson](http://ubgf.se/mickenilsson.htm) | Advanced | Semifinalist, consolation |
-| [2004](http://www.sbgf.se/so2004/) | [Robert Ricciutti](http://ubgf.se/Spelarprofiler/robertr.htm) | Advanced intermediate | Tvåa |
+| 2017 | [Laila Leonhardt](/p/spelarprofiler/laila) | [Champ](http://sbgf.se/kalender/resultat.aspx?id=2100&type=0&apart=51) | Vinnare |
+| 2017 | [Patrick Kimari](/p/spelarprofiler/patrick) | [Talent](http://sbgf.se/kalender/resultat.aspx?id=2101&type=0&apart=55) | Vinnare |
+| 2017 | [Charlie Victor](/p/spelarprofiler/charlie) | [Captain's Trophy (consolation)](http://sbgf.se/kalender/resultat.aspx?id=2107&type=0&apart=7) | Tvåa |
+| 2008 | [Ali Marankoz](/p/spelarprofiler/ali) | Intermediate | Tvåa |
+| 2008 | [Dennis Nilsson](/p/spelarprofiler/dennis) | Championship | Semifinalist, consolation |
+| 2008 | Micke Nilsson | Intermediate | Semifinalist, consolation |
+| [2007](http://www.sbgf.se/turneringar/tradC.aspx?tId=296) | [Ali Marankoz](/p/spelarprofiler/ali) | Advanced | Vinnare |
+| [2007](http://www.sbgf.se/turneringar/tradP.aspx?tId=299) | [Nicolas Lysandrides](/p/spelarprofiler/nicolas) | Advanced | Vinnare, consolation |
+| [2007](http://www.sbgf.se/turneringar/tradP.aspx?tId=299) | Micke Nilsson | Advanced | Semifinalist, consolation |
+| [2004](http://www.sbgf.se/so2004/) | [Robert Ricciutti](/p/spelarprofiler/robertr) | Advanced intermediate | Tvåa |
 | [2002](http://www.sbgf.se/sweo02.htm) | Daniel Hök | Beginner | Tvåa |
-| [2002](http://www.sbgf.se/sweo02.htm) | [Martin Alm](http://ubgf.se/Spelarprofiler/martin.htm) | Intermediate | Tvåa, consolation |
-| [2001](http://www.sbgf.se/sweo01.htm) | [Micke Nilsson](http://ubgf.se/mickenilsson.htm) | Beginner | Vinnare |
-| [2000](http://www.sbgf.se/sweo00.htm) | [Martin Alm](http://ubgf.se/Spelarprofiler/martin.htm) | Intermediate | Semifinalist |
-| 1996 | [Robert Ricciutti](http://ubgf.se/Spelarprofiler/robertr.htm) | Intermediate | Semifinalist |
+| [2002](http://www.sbgf.se/sweo02.htm) | [Martin Alm](/p/spelarprofiler/martin) | Intermediate | Tvåa, consolation |
+| [2001](http://www.sbgf.se/sweo01.htm) | Micke Nilsson | Beginner | Vinnare |
+| [2000](http://www.sbgf.se/sweo00.htm) | [Martin Alm](/p/spelarprofiler/martin) | Intermediate | Semifinalist |
+| 1996 | [Robert Ricciutti](/p/spelarprofiler/robertr) | Intermediate | Semifinalist |
 
 ### Swedish Open Mixed (Double Consultation)
 
 | **År** | **Namn** | **Namn** | **Placering** |
 | --- | --- | --- | --- |
-| [1998](https://www.sbgf.se/sbgf_files/gammonnytt/Gammonnytt-1999-1.pdf) | [Einar Tryggvason](http://ubgf.se/Spelarprofiler/einar.htm) | Sandra Vogel (DK) | Vinnare |
+| [1998](https://www.sbgf.se/sbgf_files/gammonnytt/Gammonnytt-1999-1.pdf) | [Einar Tryggvason](/p/spelarprofiler/einar) | Sandra Vogel (DK) | Vinnare |
 
 ### Masters-slutspelet
 
 | **År** | **Namn** | **Klass** | **Placering** |
 | --- | --- | --- | --- |
-| 1999 | [Einar Tryggvason](http://ubgf.se/Spelarprofiler/einar.htm) |  | Vinnare |
+| 1999 | [Einar Tryggvason](/p/spelarprofiler/einar) |  | Vinnare |
 
 **[Nordic Open](http://www.bg.nordicopen.dk/)**
 
 | **År** | **Namn** | **Klass** | **Placering** |
 | --- | --- | --- | --- |
-| [2002](http://www.bg.nordicopen.dk/results/2002/resultsnordicopen2002.html) | [Johan Eriksson](http://ubgf.se/Spelarprofiler/johane.htm) | Intermediate | Tvåa, Last Chance |
+| [2002](http://www.bg.nordicopen.dk/results/2002/resultsnordicopen2002.html) | [Johan Eriksson](/p/spelarprofiler/johane) | Intermediate | Tvåa, Last Chance |
 
 **[Oslo Open](http://www.nbgf.no/obgk/OsloOpen/OsloOpen.html)**
 
 | **År** | **Namn** | **Klass** | **Placering** |
 | --- | --- | --- | --- |
-| 2003 | [Martin Alm](http://ubgf.se/Spelarprofiler/martin.htm) | Advanced Intermediate | Vinnare, consolation |
-| 2002 | [Johan Eriksson](http://ubgf.se/Spelarprofiler/johane.htm) | Advanced Intermediate | Vinnare |
+| 2003 | [Martin Alm](/p/spelarprofiler/martin) | Advanced Intermediate | Vinnare, consolation |
+| 2002 | [Johan Eriksson](/p/spelarprofiler/johane) | Advanced Intermediate | Vinnare |
 
 [**Gibraltar Backgammon Championship**](http://www.gibraltarbackgammon.com/)
 
 | **År** | **Namn** | **Klass** | **Placering** |
 | --- | --- | --- | --- |
-| 2018 | [Charlie Victor](http://ubgf.se/Spelarprofiler/charlie.htm) | Consultation Doubles | Tvåa (med Conny Eriksson) |
+| 2018 | [Charlie Victor](/p/spelarprofiler/charlie) | Consultation Doubles | Tvåa (med Conny Eriksson) |
 
 ### Lions Cup
 
 | **År** | **Namn** | **Klass** | **Placering** |
 | --- | --- | --- | --- |
-| 2019 | [Laila Leonhardt](http://ubgf.se/Spelarprofiler/laila.htm) | Super Jackpot | Vinnare |
+| 2019 | [Laila Leonhardt](/p/spelarprofiler/laila) | Super Jackpot | Vinnare |
 
 ### Danske Mesterskab
 
 | **År** | **Namn** | **Klass** | **Placering** |
 | --- | --- | --- | --- |
-| [2022](https://www.backgammon.dk/Nyheder/Nyheder?view=Vis&id=407) | [Laila Leonhardt](http://ubgf.se/Spelarprofiler/laila.htm) |  | Vinnare |
+| [2022](https://www.backgammon.dk/Nyheder/Nyheder?view=Vis&id=407) | [Laila Leonhardt](/p/spelarprofiler/laila) |  | Vinnare |
 
 ### Malmö Open
 
 | **År** | **Namn** | **Klass** | **Placering** |
 | --- | --- | --- | --- |
-| 2018 | [Laila Leonhardt](http://ubgf.se/Spelarprofiler/laila.htm) | Super Jackpot | Vinnare |
+| 2018 | [Laila Leonhardt](/p/spelarprofiler/laila) | Super Jackpot | Vinnare |
 
 ### "Beaulieu Challenge " Backgammon Championship
 
 | **År** | **Namn** | **Klass** | **Placering** |
 | --- | --- | --- | --- |
-| 2022 | [Laila Leonhardt](http://ubgf.se/Spelarprofiler/laila.htm) | Seniors | Vinnare |
+| 2022 | [Laila Leonhardt](/p/spelarprofiler/laila) | Seniors | Vinnare |
 
 ### Malta Relax Tournament
 
 | **År** | **Namn** | **Klass** | **Placering** |
 | --- | --- | --- | --- |
-| 2011 | [Rizgar Kurdi](http://ubgf.se/Spelarprofiler/rizgar.htm) | Main | Vinnare |
+| 2011 | [Rizgar Kurdi](/p/spelarprofiler/rizgar) | Main | Vinnare |
 
 ### Backgammon Olympiad/City of Venice
 
 | **År** | **Namn** | **Klass** | **Placering** |
 | --- | --- | --- | --- |
-| 1992 | [Göran Karlsson](http://ubgf.se/Spelarprofiler/goran.htm) | Intermediate | Tvåa |
+| 1992 | [Göran Karlsson](/p/spelarprofiler/goran) | Intermediate | Tvåa |
 
 ### Finnish Open
 
 | **År** | **Namn** | **Klass** | **Placering** |
 | --- | --- | --- | --- |
-| 1993 | [Robert Ricciutti](http://ubgf.se/Spelarprofiler/robertr.htm) | 3-man | Vinnare |
+| 1993 | [Robert Ricciutti](/p/spelarprofiler/robertr) | 3-man | Vinnare |
 
 ### Broadcast Classic
 
 | **År** | **Namn** | **Klass** | **Placering** |
 | --- | --- | --- | --- |
-| 1993 | [Robert Ricciutti](http://ubgf.se/Spelarprofiler/robertr.htm) |  | Vinnare |
+| 1993 | [Robert Ricciutti](/p/spelarprofiler/robertr) |  | Vinnare |
 
 ### Cup Alpha
 
 | **År** | **Namn** | **Klass** | **Placering** |
 | --- | --- | --- | --- |
-| 1998 | [Göran Karlsson](http://ubgf.se/Spelarprofiler/goran.htm) |  | Vinnare |
+| 1998 | [Göran Karlsson](/p/spelarprofiler/goran) |  | Vinnare |
 
 Uppdaterad

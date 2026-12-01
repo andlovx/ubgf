@@ -2,13 +2,13 @@
 title: Länkar
 visibility: public
 ---
-**[Backgammonshopping](http://ubgf.se/shopping.htm)**
+**[Backgammonshopping](/p/ovrigt/shopping)**
 
-**[Föreningar/förbund](http://ubgf.se/foreningar.htm)**
+**[Föreningar/förbund](/p/ovrigt/foreningar)**
 
-**[Online-spel](http://ubgf.se/online.htm)**
+**[Online-spel](/p/ovrigt/online)**
 
-**[Övrigt](http://ubgf.se/ovrigt.htm)**
+**[Övrigt](/p/ovrigt/ovrigt)**
 
 Tips på länkar skickas till [Micke Nilsson](mailto:ubgf@sbgf.se)
 

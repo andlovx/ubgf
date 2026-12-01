@@ -2,7 +2,7 @@
 title: Regler
 visibility: public
 ---
-**Grundläggande regler** [Wordformat](http://ubgf.se/Grundlaggande_backgammonregler.doc) [PDF](http://ubgf.se/Grundlaggande_backgammonregler.pdf)
+**Grundläggande regler** [Wordformat](/media/files/grundlaggande-backgammonregler.doc) [PDF](/media/files/grundlaggande-backgammonregler.pdf)
 
 **Kompletterande tävlingsregler**  
 [PDF-format](https://wbgf.info/tournament-rules/)
