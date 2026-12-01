@@ -92,7 +92,7 @@ And three page visibilities:
 
 `PageStore.get` renders Markdown with `marked`, sanitizes the HTML with `sanitize-html`, and caches the result in memory per slug. Each read stats the file and re-renders when the mtime changed, which is what lets pages be edited on disk without a restart. The client injects this HTML with `dangerouslySetInnerHTML`, so the sanitizing step in `MarkdownRenderer.render` is what makes that safe; widen its `SANITIZE_OPTIONS` with care. Beyond the library defaults it allows images, `<details>`/`<summary>` for collapsible sections, the `shaded` class on table rows (both used on Poängjakten, styled in `react/styles.css`) and task-list checkboxes.
 
-Slugs are file names. `PageStore.isValidSlug` (lower-case letters, digits, single hyphens) is what keeps page paths inside the pages directory, so pages are flat: no nested paths.
+A slug is a file name, or a directory and a file name: `regler` is `content/pages/regler.md` and `pj-statistik/statistik-varen-26` is `content/pages/pj-statistik/statistik-varen-26.md`. One level of sub directory is the limit. `PageStore.isValidSlug` (each part lower-case letters, digits and single hyphens) is what keeps page paths inside the pages directory. Because a slug can contain a slash, the page routes take it as a wildcard: `/api/pages/*slug`, and `/api/page-sources/*slug` for the Markdown source.
 
 ### Client (`client/src`)
 
@@ -109,9 +109,9 @@ New non-React code goes in its own folder beside these, never in `react/`.
 
 `react/session.tsx` provides one context with the current user, enabled login providers, settings and the list of visible pages. Call its `refresh()` after anything that changes them (login, logout, saving a page or settings).
 
-Navigation comes in two groups. The `main_menu` setting lists the slugs of the most important pages, in order; `react/Header.tsx` shows those in the header. All other visible pages are secondary: `react/Footer.tsx` lists them on wide screens, and on narrow screens the header's menu drawer lists both groups with a separator between them (the footer is hidden there). The setting is edited as "Huvudmeny" under Admin.
+Navigation comes in two groups. The `main_menu` setting lists the slugs of the most important pages, in order; `react/Header.tsx` shows those in the header. All other visible pages are secondary: `react/Footer.tsx` lists them on wide screens, and on narrow screens the header's menu drawer lists both groups with a separator between them (the footer is hidden there). Pages in sub directories are in neither group: they are reached through links on other pages, and `react/PageView.tsx` gives each a link back to the top-level page its directory is named after, when there is one. The setting is edited as "Huvudmeny" under Admin.
 
-Routes: `/` shows the page named by the `home_page` setting, `/p/:slug` shows a page, `/p/:slug/edit` and `/new` are the editor, `/admin` has settings and user management.
+Routes: `/` shows the page named by the `home_page` setting, `/p/*` shows a page, `/edit/*` and `/new` are the editor, `/admin` has settings and user management. The `*` is the slug, with its slash for a page in a sub directory.
 
 ### UI components and theme
 

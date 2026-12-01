@@ -42,7 +42,7 @@ export class ApiClient {
   }
 
   pageSource(slug: string): Promise<PageSourceDocument> {
-    return this.call('GET', `${this.pageUrl(slug)}/source`);
+    return this.call('GET', `/api/page-sources/${ApiClient.slugPath(slug)}`);
   }
 
   savePage(slug: string, input: PageInput): Promise<RenderedPage> {
@@ -91,7 +91,12 @@ export class ApiClient {
   }
 
   private pageUrl(slug: string): string {
-    return `/api/pages/${encodeURIComponent(slug)}`;
+    return `/api/pages/${ApiClient.slugPath(slug)}`;
+  }
+
+  /** A slug as part of an address. Its slash, for a page in a sub directory, is kept. */
+  private static slugPath(slug: string): string {
+    return slug.split('/').map(encodeURIComponent).join('/');
   }
 
   /** A request with an optional JSON body. */

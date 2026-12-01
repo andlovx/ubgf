@@ -29,10 +29,11 @@ export class Api {
     router.put('/settings', admin, this.putSettings);
 
     router.get('/pages', this.listPages);
-    router.get('/pages/:slug', this.getPage);
-    router.get('/pages/:slug/source', admin, this.getPageSource);
-    router.put('/pages/:slug', admin, this.putPage);
-    router.delete('/pages/:slug', admin, this.deletePage);
+    // A slug may contain one slash (a page in a sub directory), hence the wildcards.
+    router.get('/pages/*slug', this.getPage);
+    router.get('/page-sources/*slug', admin, this.getPageSource);
+    router.put('/pages/*slug', admin, this.putPage);
+    router.delete('/pages/*slug', admin, this.deletePage);
     router.post('/preview', admin, this.preview);
 
     router.get('/images', admin, this.listImages);
@@ -106,6 +107,12 @@ export class Api {
 
   // --- pages --------------------------------------------------------------
 
+  /** The slug from a `*slug` route, whose parts arrive as a list. */
+  private static slugOf(req: { params: Record<string, unknown> }): string {
+    const { slug } = req.params;
+    return Array.isArray(slug) ? slug.join('/') : String(slug);
+  }
+
   private readonly listPages: RequestHandler = async (req, res) => {
     const all = await this.pages.list();
     res.json(
@@ -114,7 +121,7 @@ export class Api {
   };
 
   private readonly getPage: RequestHandler = async (req, res) => {
-    const page = await this.pages.get(String(req.params.slug));
+    const page = await this.pages.get(Api.slugOf(req));
     if (page && PageAccess.canView(page.visibility, req.user)) {
       res.json({ ...Api.pageSummary(page), html: page.html });
     } else if (page?.visibility === 'users') {
@@ -126,7 +133,7 @@ export class Api {
   };
 
   private readonly getPageSource: RequestHandler = async (req, res) => {
-    const page = await this.pages.get(String(req.params.slug));
+    const page = await this.pages.get(Api.slugOf(req));
     if (!page) {
       res.status(404).json({ error: 'Sidan hittades inte' });
       return;
@@ -135,10 +142,11 @@ export class Api {
   };
 
   private readonly putPage: RequestHandler = async (req, res) => {
-    const slug = String(req.params.slug);
+    const slug = Api.slugOf(req);
     if (!PageStore.isValidSlug(slug)) {
       res.status(400).json({
-        error: 'Adressnamnet får bara innehålla små bokstäver (a–z), siffror och enkla bindestreck',
+        error:
+          'Adressnamnet får bara innehålla små bokstäver (a–z), siffror och enkla bindestreck, med högst en undermapp (mapp/sida)',
       });
       return;
     }
@@ -152,7 +160,7 @@ export class Api {
   };
 
   private readonly deletePage: RequestHandler = async (req, res) => {
-    if (await this.pages.delete(String(req.params.slug))) res.status(204).end();
+    if (await this.pages.delete(Api.slugOf(req))) res.status(204).end();
     else res.status(404).json({ error: 'Sidan hittades inte' });
   };
 

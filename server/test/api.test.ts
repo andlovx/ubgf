@@ -58,7 +58,7 @@ describe('API permissions', () => {
 
     await anon.get('/api/pages/members').expect(401);
     await anon.get('/api/pages/draft').expect(404);
-    await anon.get('/api/pages/index/source').expect(401);
+    await anon.get('/api/page-sources/index').expect(401);
     expect((await anon.get('/api/me').expect(200)).body.user).toBeNull();
   });
 
@@ -87,7 +87,19 @@ describe('API permissions', () => {
       .send({ title: 'News', visibility: 'public', markdown: '**new**' })
       .expect(200);
     expect(saved.body.html).toContain('<strong>new</strong>');
-    expect((await admin.get('/api/pages/news/source')).body.markdown).toBe('**new**');
+    expect((await admin.get('/api/page-sources/news')).body.markdown).toBe('**new**');
+
+    // A page in a sub directory.
+    const nested = { title: 'Spring', visibility: 'users', markdown: 'nested' };
+    await admin.put('/api/pages/archive/spring-2026').send(nested).expect(200);
+    expect((await admin.get('/api/pages/archive/spring-2026').expect(200)).body.slug).toBe('archive/spring-2026');
+    expect((await admin.get('/api/page-sources/archive/spring-2026')).body.markdown).toBe('nested');
+    const slugs = (await admin.get('/api/pages')).body.map((page: { slug: string }) => page.slug);
+    expect(slugs).toContain('archive/spring-2026');
+    await request(app).get('/api/pages/archive/spring-2026').expect(401);
+    await admin.put('/api/pages/a/b/c').send(nested).expect(400);
+    await admin.put('/api/pages/archive/..').send(nested).expect(400);
+    await admin.delete('/api/pages/archive/spring-2026').expect(204);
 
     await admin.put('/api/pages/Bad_Slug').send(saved.body).expect(400);
     await admin.put('/api/pages/news').send({ title: '', markdown: '' }).expect(400);
