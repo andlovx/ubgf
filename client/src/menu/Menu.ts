@@ -10,7 +10,7 @@ export interface MenuLink {
  * The site's navigation, split in two. The main links are the pages named by
  * the `main_menu` setting, in that order; they sit in the header. All other
  * pages are secondary: in the footer on wide screens, and below a separator in
- * the menu drawer on narrow ones.
+ * the menu drawer on narrow ones. Pages in sub directories are in neither.
  */
 export class Menu {
   readonly main: MenuLink[];
@@ -18,7 +18,10 @@ export class Menu {
 
   /** `pages` are the pages the visitor may see; the home page is reached through the logo. */
   constructor(pages: PageSummary[], settings: Settings) {
-    const listed = pages.filter((page) => page.slug !== settings.home_page);
+    // Pages in sub directories are reached through links on other pages, not through the menu.
+    const listed = pages.filter(
+      (page) => page.slug !== settings.home_page && !page.slug.includes('/'),
+    );
     const order = Menu.slugs(settings.main_menu);
     // A slug in the setting that names no visible page is skipped.
     const main = order

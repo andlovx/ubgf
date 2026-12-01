@@ -1,3 +1,4 @@
+import ArrowBack from '@mui/icons-material/ArrowBack';
 import EditOutlined from '@mui/icons-material/EditOutlined';
 import Alert from '@mui/material/Alert';
 import Button from '@mui/material/Button';
@@ -21,7 +22,7 @@ type State =
   | { status: 'error'; code: number; message: string };
 
 export function PageView({ slug }: { slug: string }) {
-  const { user } = useSession();
+  const { user, pages } = useSession();
   const [state, setState] = useState<State>({ status: 'loading' });
   const isAdmin = Permissions.isAdmin(user);
 
@@ -79,6 +80,10 @@ export function PageView({ slug }: { slug: string }) {
   }
 
   const { page } = state;
+  // A page in a sub directory links back to the page the directory is named after, if there is one.
+  const parent = page.slug.includes('/')
+    ? pages.find((other) => other.slug === page.slug.split('/')[0])
+    : undefined;
   return (
     <Page>
       <article>
@@ -87,13 +92,18 @@ export function PageView({ slug }: { slug: string }) {
             <Chip label={VISIBILITY_NAMES[page.visibility]} size="small" variant="outlined" />
             <Button
               component={Link}
-              to={`/p/${page.slug}/edit`}
+              to={`/edit/${page.slug}`}
               size="small"
               startIcon={<EditOutlined />}
             >
               Redigera
             </Button>
           </Stack>
+        )}
+        {parent && (
+          <Button component={Link} to={`/p/${parent.slug}`} size="small" startIcon={<ArrowBack />}>
+            {parent.title}
+          </Button>
         )}
         {/* The server sanitizes rendered markdown (server/src/MarkdownRenderer.ts). */}
         <div className="markdown" dangerouslySetInnerHTML={{ __html: page.html }} />

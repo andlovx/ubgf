@@ -30,13 +30,16 @@ function Home() {
   return <PageView slug={useSession().settings.home_page} />;
 }
 
+// A slug may contain a slash (a page in a sub directory), so these routes
+// take the whole rest of the address as the slug.
+
 function PageRoute() {
-  const { slug = '' } = useParams();
+  const { '*': slug = '' } = useParams();
   return <PageView slug={slug} />;
 }
 
 function EditRoute() {
-  const { slug = '' } = useParams();
+  const { '*': slug = '' } = useParams();
   return <PageEditor key={slug} slug={slug} />;
 }
 
@@ -58,9 +61,9 @@ export function App() {
       <Box component="main" sx={{ flex: 1 }}>
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/p/:slug" element={<PageRoute />} />
+          <Route path="/p/*" element={<PageRoute />} />
           <Route
-            path="/p/:slug/edit"
+            path="/edit/*"
             element={
               <AdminOnly>
                 <EditRoute />

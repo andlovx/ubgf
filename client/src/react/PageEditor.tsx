@@ -166,8 +166,13 @@ export function PageEditor({ slug }: { slug?: string }) {
     // The file name makes a starting point for the description; the editor should improve it.
     const description = image.name.replace(/\.[a-z]+$/, '').replaceAll('-', ' ');
     // Blank lines around it, without adding to the ones already there.
-    const lead = before === '' || before.endsWith('\n\n') ? '' : before.endsWith('\n') ? '\n' : '\n\n';
-    const trail = after.startsWith('\n\n') ? '' : after === '' || after.startsWith('\n') ? '\n' : '\n\n';
+    const lead =
+      before === '' || before.endsWith('\n\n') ? '' : before.endsWith('\n') ? '\n' : '\n\n';
+    const trail = after.startsWith('\n\n')
+      ? ''
+      : after === '' || after.startsWith('\n')
+        ? '\n'
+        : '\n\n';
     setMarkdown(`${before}${lead}![${description}](${image.url})${trail}${after}`);
   }
 
@@ -237,10 +242,12 @@ export function PageEditor({ slug }: { slug?: string }) {
               <TextField
                 label="Adressnamn (slug)"
                 placeholder="om-oss"
-                helperText="Små bokstäver (a–z), siffror och enkla bindestreck"
+                helperText="Små bokstäver (a–z), siffror och enkla bindestreck. En undersida skrivs som mapp/sida."
                 value={newSlug}
                 onChange={(event) => setNewSlug(event.target.value)}
-                slotProps={{ htmlInput: { pattern: '[a-z0-9]+(-[a-z0-9]+)*' } }}
+                slotProps={{
+                  htmlInput: { pattern: '[a-z0-9]+(-[a-z0-9]+)*(/[a-z0-9]+(-[a-z0-9]+)*)?' },
+                }}
                 required
               />
             )}
@@ -313,7 +320,10 @@ export function PageEditor({ slug }: { slug?: string }) {
                 maxRows={40}
                 inputRef={markdownInput}
                 slotProps={{
-                  htmlInput: { spellCheck: true, style: { fontFamily: MONOSPACE, fontSize: '0.95rem' } },
+                  htmlInput: {
+                    spellCheck: true,
+                    style: { fontFamily: MONOSPACE, fontSize: '0.95rem' },
+                  },
                 }}
               />
             )}

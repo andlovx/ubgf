@@ -7,11 +7,11 @@ import { PageFile } from '../src/PageFile.js';
 import { PageStore } from '../src/PageStore.js';
 
 describe('PageStore.isValidSlug', () => {
-  it.each(['index', 'about-us', 'page-2'])('accepts %s', (slug) => {
+  it.each(['index', 'about-us', 'page-2', 'pj-statistik/varen-2026'])('accepts %s', (slug) => {
     expect(PageStore.isValidSlug(slug)).toBe(true);
   });
 
-  it.each(['', '..', '../etc', 'a/b', 'a.b', 'Upper', '-a', 'a--b', 'a-'])(
+  it.each(['', '..', '../etc', 'a/b/c', 'a/', '/a', 'a//b', 'a/..', 'a.b', 'Upper', '-a', 'a--b', 'a-'])(
     'rejects %j',
     (slug) => {
       expect(PageStore.isValidSlug(slug)).toBe(false);
@@ -88,6 +88,18 @@ describe('PageStore', () => {
     expect(await store.delete('about')).toBe(true);
     expect(await store.get('about')).toBeUndefined();
     expect(await store.delete('about')).toBe(false);
+  });
+
+  it('keeps pages in sub directories', async () => {
+    await store.save('top', { title: 'Top', visibility: 'public', markdown: 't' });
+    await store.save('archive/old', { title: 'Old', visibility: 'public', markdown: 'o' });
+    await fs.mkdir(path.join(dir, 'archive', 'deeper'));
+    await fs.writeFile(path.join(dir, 'archive', 'deeper', 'x.md'), 'too deep');
+
+    expect((await store.get('archive/old'))!.html).toContain('o');
+    expect((await store.list()).map((page) => page.slug).sort()).toEqual(['archive/old', 'top']);
+    expect(await store.delete('archive/old')).toBe(true);
+    expect(await store.get('archive/old')).toBeUndefined();
   });
 
   it('serves the cached page until the file changes', async () => {

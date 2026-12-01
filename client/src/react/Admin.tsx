@@ -49,15 +49,20 @@ function SettingsForm() {
           {!pages.some((page) => page.slug === values.home_page) && (
             <MenuItem value={values.home_page}>{values.home_page} (saknas)</MenuItem>
           )}
-          {pages.map((page) => (
-            <MenuItem key={page.slug} value={page.slug}>
-              {page.title} ({page.slug})
-            </MenuItem>
-          ))}
+          {/* Pages in sub directories are left out to keep the list short. */}
+          {pages
+            .filter((page) => !page.slug.includes('/') || page.slug === values.home_page)
+            .map((page) => (
+              <MenuItem key={page.slug} value={page.slug}>
+                {page.title} ({page.slug})
+              </MenuItem>
+            ))}
         </TextField>
         <Autocomplete
           multiple
-          options={pages.filter((page) => page.slug !== values.home_page).map((page) => page.slug)}
+          options={pages
+            .filter((page) => page.slug !== values.home_page && !page.slug.includes('/'))
+            .map((page) => page.slug)}
           getOptionLabel={(slug) => pages.find((page) => page.slug === slug)?.title ?? slug}
           value={Menu.slugs(values.main_menu)}
           onChange={(_event, slugs) => setValues({ ...values, main_menu: slugs.join(',') })}

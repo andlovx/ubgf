@@ -14,14 +14,21 @@ interface CacheEntry {
   page: Page;
 }
 
-/**
- * Slugs are the file names, so this pattern is also what keeps page paths
- * inside the pages directory. Do not loosen it to allow dots or slashes.
- */
-const SLUG_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+/** One part of a slug: lower-case letters and digits, with single hyphens between them. */
+const SEGMENT = '[a-z0-9]+(?:-[a-z0-9]+)*';
+const MAX_SEGMENT_LENGTH = 100;
 
 /**
- * Pages live as `<slug>.md` files. Rendered pages are cached in memory and
+ * A slug is a file name, or a directory and a file name: `regler` or
+ * `pj-statistik/varen-2026`. Slugs become file paths, so this pattern is also
+ * what keeps pages inside the pages directory. Do not loosen it to allow dots,
+ * and do not let it accept more levels without revisiting `list`.
+ */
+const SLUG_PATTERN = new RegExp(`^${SEGMENT}(?:/${SEGMENT})?$`);
+
+/**
+ * Pages live as `<slug>.md` files, directly in the pages directory or one
+ * directory down. Rendered pages are cached in memory and
  * revalidated against the file's mtime on every read, so files edited outside
  * the application (an editor, git pull) are picked up without a restart.
  */
@@ -34,12 +41,31 @@ export class PageStore {
   ) {}
 
   static isValidSlug(slug: string): boolean {
-    return slug.length <= 100 && SLUG_PATTERN.test(slug);
+    return (
+      SLUG_PATTERN.test(slug) && slug.split('/').every((part) => part.length <= MAX_SEGMENT_LENGTH)
+    );
   }
 
   private file(slug: string): string {
     if (!PageStore.isValidSlug(slug)) throw new Error(`Invalid page slug: ${slug}`);
-    return path.join(this.dir, `${slug}.md`);
+    return `${path.join(this.dir, ...slug.split('/'))}.md`;
+  }
+
+  /** The slugs of the page files directly in `dir`, each prefixed with `prefix`. */
+  private static async slugsIn(dir: string, prefix: string): Promise<string[]> {
+    let names: string[];
+    try {
+      names = await fs.readdir(dir);
+    } catch (err) {
+      // Missing, or (for a sub directory) not a directory after all.
+      const code = (err as NodeJS.ErrnoException).code;
+      if (code !== 'ENOENT' && code !== 'ENOTDIR') throw err;
+      return [];
+    }
+    return names
+      .filter((name) => name.endsWith('.md'))
+      .map((name) => prefix + name.slice(0, -'.md'.length))
+      .filter((slug) => PageStore.isValidSlug(slug));
   }
 
   async get(slug: string): Promise<Page | undefined> {
@@ -70,18 +96,20 @@ export class PageStore {
   }
 
   async list(): Promise<Page[]> {
-    let names: string[];
+    const top = await PageStore.slugsIn(this.dir, '');
+    // Every other valid name in the pages directory may be a directory of pages.
+    let names: string[] = [];
     try {
       names = await fs.readdir(this.dir);
     } catch (err) {
       if ((err as NodeJS.ErrnoException).code !== 'ENOENT') throw err;
-      return [];
     }
-    const slugs = names
-      .filter((name) => name.endsWith('.md'))
-      .map((name) => name.slice(0, -'.md'.length))
-      .filter((slug) => PageStore.isValidSlug(slug));
-    const pages = await Promise.all(slugs.map((slug) => this.get(slug)));
+    const nested = await Promise.all(
+      names
+        .filter((name) => PageStore.isValidSlug(name))
+        .map((name) => PageStore.slugsIn(path.join(this.dir, name), `${name}/`)),
+    );
+    const pages = await Promise.all([...top, ...nested.flat()].map((slug) => this.get(slug)));
     return pages
       .filter((page) => page !== undefined)
       .sort((a, b) => a.title.localeCompare(b.title));
@@ -89,7 +117,7 @@ export class PageStore {
 
   async save(slug: string, source: PageSource): Promise<Page> {
     const file = this.file(slug);
-    await fs.mkdir(this.dir, { recursive: true });
+    await fs.mkdir(path.dirname(file), { recursive: true });
     // Write-then-rename so readers never see a half-written page.
     const temp = `${file}.${process.pid}.tmp`;
     await fs.writeFile(temp, PageFile.serialize(source), 'utf8');
