@@ -2,14 +2,12 @@
 title: Rankinghistorik
 visibility: public
 ---
-**Rankinghistorik UBGF (per 2020-01-30)**
+## Rankinghistorik UBGF (per 2020-01-30)
 
 Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+ om vinst, - om förlust) och sedanr en procentsiffra som visar hur många procent av matcherna man måste vinna mot sin motståndaren för att bibehålla rankingskillnaden. Om matchen har filmats följer även en länk till den streamade matchen på Youtube. Om XG-fil finns ([eXtreme Gammon](http://www.extremegammon.com/)), följer en länk till filen + PR (Performance Rating) för spelarna.
 
 | **Datum** | **Vecka** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | | | | | | |
-
 | 2020-01-30 | 5 | UBGF Torsdagsturnering VT#4 | 1 | 7 | Johan 1679,23 +3,91 (64%) | Razmik 1496,09 -3,91 (36%) [XG](https://bitbucket.org/tengstrand/bgrating-uppsala/src/master/tournaments/2020/xg/w05-2020-01-30-Johan-Razmik-torsdagsturnering-7p-048-vs-314.xg) (4,8 vs 31,4) |
 | 2020-01-30 | 5 | UBGF Torsdagsturnering VT#4 | 1 | 7 | Micke 1632,38 +6,2 (42%) [Stream](https://www.youtube.com/watch?v=IGTf_u_T8qU&fbclid=IwAR2988Qm5C69ypV2nt7B1SOE0272ZHJR6-i7WE05UvDb3Widy05fSk8CfPE) | Ali 1734,32 -6,2 (58%) [XG](https://bitbucket.org/tengstrand/bgrating-uppsala/src/master/tournaments/2020/xg/w05-2020-01-30-Micke-Ali-torsdagsturnering-7p-027-vs-061.xg) (2,7 vs 6,1) |
 | 2020-01-30 | 5 | UBGF Torsdagsturnering VT#4 | 1 | 7 | Robert 1435,82 +5,55 (48%) | Albert 1456,92 -5,55 (52%) |
@@ -22,8 +20,6 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2020-01-30 | 5 | UBGF Torsdagsturnering VT#4 | 3 | 7 | Micke 1644 +5,95 (45%) [Stream](https://www.youtube.com/watch?v=W3HrsuNnFG8) | Patrick 1714,79 -5,95 (55%) [XG](https://bitbucket.org/tengstrand/bgrating-uppsala/src/master/tournaments/2020/xg/w05-2020-01-30-Micke-Patrick-torsdagsturnering-7p-048-vs-051.xg) (4,8 vs 5,1) |
 | 2020-01-30 | 5 | UBGF Torsdagsturnering VT#4 | 3 | 7 | Jocke 1673,53 +4,32 (60%) [Stream](https://www.youtube.com/watch?v=YBXQHPASPTc) | Mahmoud 1543,09 -4,32 (40%) [XG](https://bitbucket.org/tengstrand/bgrating-uppsala/src/master/tournaments/2020/xg/w05-2020-01-30-Jocke-Mahmoud-torsdagsturnering-7p-069-vs-141.xg) (6,9 vs 14,1) |
 | 2020-01-30 | 5 | UBGF Torsdagsturnering VT#4 | 4 | 9 | Jocke 1679,22 +5,69 (53%) [Stream](https://www.youtube.com/watch?v=UfokCwEtSHo) | Micke 1638,31 -5,69 (47%) [XG](https://bitbucket.org/tengstrand/bgrating-uppsala/src/master/tournaments/2020/xg/w05-2020-01-30-Jocke-Micke-torsdagsturnering-9p-175-vs-084.xg) (17,5 vs 8,4) |
-|  | | | | | | |
-
 | 2020-01-25 | 4 | Uppsalamästerskapet 2020 | 1 | 15 | Mattias 1539,28 +10,96 (31%) | Patrick 1715,24 -10,96 (69%) [XG](https://bitbucket.org/tengstrand/bgrating-uppsala/src/master/tournaments/2020/xg/w04-2020-01-25-Mattias-Patrick-uppsalam%C3%A4sterskapet-15p-111-vs-068.xg) (11,1 vs 6,8) |
 | 2020-01-25 | 4 | Uppsalamästerskapet 2020 | 1 | 15 | Johan 1658,77 +7,44 (54%) [Stream](https://www.youtube.com/watch?v=G1wbUyU-3-A) | Micke 1626,18 -7,44 (46%) [XG](https://bitbucket.org/tengstrand/bgrating-uppsala/src/master/tournaments/2020/xg/w04-2020-01-25-Johan-Micke-uppsalam%C3%A4sterskapet-15p-602-vs-699.xg) (60,2 vs 69,9) |
 | 2020-01-25 | 4 | Uppsalamästerskapet 2020 | 1 | 15 | Ali 1744,25 +4,55 (72%) | Mahmoud 1538,11 -4,55 (28%) |
@@ -31,8 +27,6 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2020-01-25 | 4 | Uppsalamästerskapet 2020 | 2 | 17 | Johan 1664,74 +5,97 (65%) [Stream](https://www.youtube.com/watch?v=GasWrSJnk_s) | Mattias 1533,31 -5,97 (35%) [XG](https://bitbucket.org/tengstrand/bgrating-uppsala/src/master/tournaments/2020/xg/w04-2020-01-25-Johan-Mattias-uppsalam%C3%A4sterskapet-17p-071-vs-093.xg) (7,1 vs 9,3) |
 | 2020-01-25 | 4 | Uppsalamästerskapet 2020 | 2 | 17 | Ali 1751,1 +6,85 (60%) | Jocke 1665,33 -6,85 (40%) [XG](https://bitbucket.org/tengstrand/bgrating-uppsala/src/master/tournaments/2020/xg/w04-2020-01-25-Ali-Jocke-uppsalam%C3%A4sterskapet-17p-102-vs-126.xg) (10,2 vs 12,6) |
 | 2020-01-25 | 4 | Uppsalamästerskapet 2020 | 3 | 19 | Johan 1675,32 +10,58 (42%) [Stream](https://www.youtube.com/watch?v=lXoTHg7IrCA) | Ali 1740,52 -10,58 (58%) [XG](https://bitbucket.org/tengstrand/bgrating-uppsala/src/master/tournaments/2020/xg/w04-2020-01-25-Johan-Ali-uppsalam%C3%A4sterskapet-19p-054-vs-035.xg) (5,4 vs 3,5) |
-|  | | | | | | |
-
 | 2020-01-23 | 4 | UBGF Torsdagsturnering VT#3 | 1 | 7 | Albert 1465,65 +6 (44%) | Mahmoud 1542,66 -6 (56%) |
 | 2020-01-23 | 4 | UBGF Torsdagsturnering VT#3 | 1 | 7 | Ali 1742,65 +3,27 (70%) | Grishan 1471,51 -3,27 (30%) |
 | 2020-01-23 | 4 | UBGF Torsdagsturnering VT#3 | 1 | 7 | Micke 1638,94 +3,72 (65%) [Stream](https://www.youtube.com/watch?v=oIbozji9PGM) | Robert 1430,27 -3,72 (35%) [XG](https://bitbucket.org/tengstrand/bgrating-uppsala/src/master/tournaments/2020/xg/w04-2020-01-23-Micke-Robert-torsdagsturnering-7p-089-vs-218.xg) (8,9 vs 21,8) |
@@ -45,8 +39,6 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2020-01-23 | 4 | UBGF Torsdagsturnering VT#3 | 3 | 7 | Johan 1646,91 +6,13 (43%) [Stream](https://www.youtube.com/watch?v=aomK-iNTeOc) | Ali 1739,7 -6,13 (57%) [XG](https://bitbucket.org/tengstrand/bgrating-uppsala/src/master/tournaments/2020/xg/w04-2020-01-23-Johan-Ali-torsdagsturnering-7p-071-vs-084.xg) (7,1 vs 8,4) |
 | 2020-01-23 | 4 | UBGF Torsdagsturnering VT#3 | 3 | 7 | Garnik S 1490,33 +5,5 (49%) | Fredrik Å 1504,6 -5,5 (51%) |
 | 2020-01-23 | 4 | UBGF Torsdagsturnering VT#3 | 4 | 9 | Johan 1651,33 +4,42 (64%) [Stream](https://www.youtube.com/watch?v=fyTN0rmTTE0) | Garnik S 1485,91 -4,42 (36%) [XG](https://bitbucket.org/tengstrand/bgrating-uppsala/src/master/tournaments/2020/xg/w04-2020-01-23-Johan-Garnik-S-torsdagsturnering-9p-062-vs-167.xg) (6,2 vs 16,7) |
-|  | | | | | | |
-
 | 2020-01-16 | 3 | UBGF Torsdagsturnering VT#2 | 1 | 7 | Albert 1465,08 +6,73 (37%) | Micke 1635,22 -6,73 (63%) [XG](https://bitbucket.org/tengstrand/bgrating-uppsala/src/master/tournaments/2020/xg/w03-2020-01-16-Albert-Micke-torsdagsturnering-7p-220-vs-125.xg) (22 vs 12,5) |
 | 2020-01-16 | 3 | UBGF Torsdagsturnering VT#2 | 1 | 7 | Cilla 1447,65 +5,6 (48%) | Grishan 1474,78 -5,6 (52%) |
 | 2020-01-16 | 3 | UBGF Torsdagsturnering VT#2 | 1 | 7 | Simon 1335,25 +8,21 (23%) | Patrick 1726,2 -8,21 (77%) [XG](https://bitbucket.org/tengstrand/bgrating-uppsala/src/master/tournaments/2020/xg/w03-2020-01-16-Simon-Patrick-torsdagsturnering-7p-137-vs-085.xg) (13,7 vs 8,5) |
@@ -61,8 +53,6 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2020-01-16 | 3 | UBGF Torsdagsturnering VT#2 | 3 | 7 | Cilla 1457,49 +4,41 (59%) | Simon 1338,69 -4,41 (41%) |
 | 2020-01-16 | 3 | UBGF Torsdagsturnering VT#2 | 3 | 7 | Ali 1736,06 +3,21 (70%) | Alex 1456,68 -3,21 (30%) |
 | 2020-01-16 | 3 | UBGF Torsdagsturnering VT#2 | 4 | 9 | Ali 1739,38 +3,32 (73%) | Cilla 1454,17 -3,32 (27%) |
-|  | | | | | | |
-
 | 2020-01-09 | 2 | UBGF Torsdagsturnering VT#1 | 1 | 7 | Patrick 1735,4 +3,5 (67%) | Åsa G 1496,5 -3,5 (33%) |
 | 2020-01-09 | 2 | UBGF Torsdagsturnering VT#1 | 1 | 7 | Johan 1622,39 +4,35 (60%) Stream | Anders L 1495,65 -4,35 (40%) |
 | 2020-01-09 | 2 | UBGF Torsdagsturnering VT#1 | 1 | 7 | Ali 1733,48 +4,91 (54%) [Stream](https://www.youtube.com/watch?v=KYAxOjihYUk) | Jocke 1676,62 -4,91 (46%) |
@@ -73,8 +63,6 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2020-01-09 | 2 | UBGF Torsdagsturnering VT#1 | 3 | 7 | Patrick 1741,53 +3,07 (71%) | Cilla 1442,05 -3,07 (29%) [XG](https://bitbucket.org/tengstrand/bgrating-uppsala/src/master/tournaments/2020/xg/w02-2020-01-09-Patrick-Cilla-torsdagsturnering-7p-084-vs-155.xg) (8,4 vs 15,5) |
 | 2020-01-09 | 2 | UBGF Torsdagsturnering VT#1 | 3 | 7 | Johan 1631,88 +5,46 (49%) [Stream](https://www.youtube.com/watch?v=A0gutOTwERc) | Micke 1641,95 -5,46 (51%) [XG](https://bitbucket.org/tengstrand/bgrating-uppsala/src/master/tournaments/2020/xg/w02-2020-01-09-Johan-Micke-torsdagsturnering-7p-057-vs-042.xg) (5,7 vs 4,2) |
 | 2020-01-09 | 2 | UBGF Torsdagsturnering VT#1 | 4 | 9 | Johan 1639 +7,12 (42%) | Patrick 1734,41 -7,12 (58%) [XG](https://bitbucket.org/tengstrand/bgrating-uppsala/src/master/tournaments/2020/xg/w02-2020-01-09-Johan-Patrick-torsdagsturnering-9p-105-vs-049.xg) (10,5 vs 4,9) |
-|  | | | | | | |
-
 | 2020-01-04 | 1 | UBGF Nyårsrullen - Consolation | 1 | 9 | Cilla 1444,56 +6,08 (50%) | Robert 1440,13 -6,08 (50%) |
 | 2020-01-04 | 1 | UBGF Nyårsrullen - Consolation | 1 | 9 | Stefan Ho 1489,64 +7,68 (37%) | Micke 1641,38 -7,68 (63%) |
 | 2020-01-04 | 1 | UBGF Nyårsrullen - Consolation | 1 | 9 | Stefan Hö 1497,09 +6,06 (50%) | Åsa S 1491 -6,06 (50%) |
@@ -86,8 +74,6 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2020-01-04 | 1 | UBGF Nyårsrullen - Consolation | 4 | 9 | Ali 1724,25 +3,52 (71%) | Albert 1462,38 -3,52 (29%) |
 | 2020-01-04 | 1 | UBGF Nyårsrullen - Consolation | 4 | 9 | Mahmoud 1557,29 +7,9 (35%) | Patrick 1731,9 -7,9 (65%) |
 | 2020-01-04 | 1 | UBGF Nyårsrullen - Consolation | 5 | 9 | Ali 1728,57 +4,32 (65%) | Mahmoud 1552,97 -4,32 (35%) |
-|  | | | | | | |
-
 | 2020-01-04 | 1 | UBGF Nyårsrullen - Main | 1 | 13 | Patrick 1746,49 +3,29 (78%) | Robert 1446,21 -3,29 (22%) |
 | 2020-01-04 | 1 | UBGF Nyårsrullen - Main | 1 | 13 | Mahmoud 1544,61 +5,81 (61%) | Cilla 1438,48 -5,81 (39%) |
 | 2020-01-04 | 1 | UBGF Nyårsrullen - Main | 1 | 13 | Jocke 1681,71 +4,5 (70%) | Stefan Ho 1481,96 -4,5 (30%) |
