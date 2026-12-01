@@ -74,6 +74,38 @@
   text-align: left;
 }
 
+/* Collapsible sections (<details>), such as each player's matches on Poängjakten. */
+.markdown summary {
+  cursor: pointer;
+  color: var(--mui-palette-primary-main);
+  font-weight: 600;
+}
+
+/*
+ * A table section (<tbody>) whose first row has a <details> toggle is a collapsible group,
+ * such as a player and their matches on Poängjakten: the rows below the first show only
+ * while the toggle is open. Pages cannot run scripts, so this is done with :has().
+ */
+.markdown tbody:has(> tr:first-child details) > tr:not(:first-child) {
+  display: none;
+  font-size: 0.9em;
+}
+
+.markdown tbody:has(> tr:first-child details[open]) > tr:not(:first-child) {
+  display: table-row;
+}
+
+.markdown tbody:has(> tr:first-child details) > tr:not(:first-child) > :not(:first-child) {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+  white-space: nowrap;
+}
+
+/* Shaded rows (class "shaded"), used on Poängjakten to set every other date apart. */
+.markdown tr.shaded > td:not(:empty) {
+  background: var(--mui-palette-action-hover);
+}
+
 .markdown blockquote {
   margin-left: 0;
   padding-left: 1rem;

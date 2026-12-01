@@ -65,12 +65,12 @@ The conversion is mechanical and the old pages are irregular, so read each page 
 
 - **Start page.** The old start page is `startsidan.md`. It does not replace `index.md`. To use it, choose it as "Startsida" under Admin, or move the parts you want into `index.md`.
 - **Headings.** Headings are guessed from font size (see below). A heading may be missing, or a line may have become a heading that should not be one.
-- **Tables.** A table whose first row is not a header gets an empty header row. Poängjakten is the roughest page: the old page hides each player's matches in rows that open on a click, and those rows end up in the main table.
+- **Tables.** A table whose first row is not a header gets an empty header row. Poängjakten is the roughest page: the old page hides each player's matches in rows that open on a click, and the import puts those rows in the main table. `poangjakten.md` has since been rewritten by hand as HTML tables with one `<tbody>` per player, whose match rows open from a `<details>` toggle in the Matcher column (the CSS for it is in `client/src/react/styles.css`); importing it again with `--force` would undo that.
 - **Stale content.** Much of the old site is years out of date; the import copies it as it is.
 - **Links to the old site.** Every link that still starts with `http://ubgf.se/` depends on the old site staying online. Search the pages for it to see what would break if the old site is shut down.
 - **Personal data.** The old pages contain names, email addresses and phone numbers. They were public before and are public after the import; decide whether they still should be.
 
-Pages with only plain Markdown open in the formatted editor. The import writes no raw HTML, so that holds for all imported pages.
+Pages with only plain Markdown open in the formatted editor. The import writes no raw HTML, so that holds for every page as imported; the hand-edited Poängjakten contains HTML and opens in the Markdown mode.
 
 ## How the conversion works
 

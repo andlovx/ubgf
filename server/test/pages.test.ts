@@ -48,6 +48,20 @@ describe('MarkdownRenderer', () => {
     expect(html).not.toContain('onclick');
     expect(html).not.toContain('javascript:');
   });
+
+  it('keeps collapsible sections without their event handlers', () => {
+    const html = renderer.render('<details ontoggle="x"><summary onclick="y">More</summary>Text</details>');
+    expect(html).toContain('<details><summary>More</summary>Text</details>');
+    expect(html).not.toContain('ontoggle');
+    expect(html).not.toContain('onclick');
+  });
+
+  it('keeps only the known table row classes', () => {
+    const html = renderer.render('<table><tr class="shaded other"><td>a</td></tr><tr class="x"><td>b</td></tr></table>');
+    expect(html).toContain('<tr class="shaded">');
+    expect(html).not.toContain('other');
+    expect(html).not.toContain('class="x"');
+  });
 });
 
 describe('PageStore', () => {

@@ -90,7 +90,7 @@ And three page visibilities:
 
 ### Page rendering and cache
 
-`PageStore.get` renders Markdown with `marked`, sanitizes the HTML with `sanitize-html`, and caches the result in memory per slug. Each read stats the file and re-renders when the mtime changed, which is what lets pages be edited on disk without a restart. The client injects this HTML with `dangerouslySetInnerHTML`, so the sanitizing step in `MarkdownRenderer.render` is what makes that safe; widen its `SANITIZE_OPTIONS` with care.
+`PageStore.get` renders Markdown with `marked`, sanitizes the HTML with `sanitize-html`, and caches the result in memory per slug. Each read stats the file and re-renders when the mtime changed, which is what lets pages be edited on disk without a restart. The client injects this HTML with `dangerouslySetInnerHTML`, so the sanitizing step in `MarkdownRenderer.render` is what makes that safe; widen its `SANITIZE_OPTIONS` with care. Beyond the library defaults it allows images, `<details>`/`<summary>` for collapsible sections, the `shaded` class on table rows (both used on Poängjakten, styled in `react/styles.css`) and task-list checkboxes.
 
 Slugs are file names. `PageStore.isValidSlug` (lower-case letters, digits, single hyphens) is what keeps page paths inside the pages directory, so pages are flat: no nested paths.
 
