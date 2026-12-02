@@ -1,6 +1,10 @@
-# Login with Google and Facebook
+# Logging in
 
-The site has no passwords of its own. Visitors log in with their Google or Facebook account, and the site only learns who they are. This document explains how that works, how to register the site with each provider to get the credentials it needs, and how to try it out.
+Members log in with their Google or Facebook account, or with their email address and a password stored on the site. Either way it is the same account: the email address is what identifies it. This document explains how both work, how to register the site with Google and Facebook to get the credentials it needs, and how to try it out.
+
+## What is stored about a user
+
+One row per account in the `users` table: the name, the email address, the role, when the account was added and last logged in, and the address of the profile picture from Google or Facebook. For a password, only a one-way hash of it (see below). Nothing from Google or Facebook is kept beyond that: no token and no password.
 
 ## How login works
 
@@ -121,6 +125,35 @@ To work on the site without any provider, set `DEV_LOGIN=1` instead: the login p
 | Back on the site with "Inloggningen misslyckades" | The provider worked, but the site refused the login: the email address is not a user of the site, the Google address is not verified, or the visitor did not share their email address with Facebook. |
 | Logged in at the provider, back on the site, still logged out | Not a provider problem. In production this is the web server in front of the site; see the troubleshooting table in `deployment.md`. |
 
+## Login with a password
+
+A password is a complement to Google and Facebook, for members without either account or who prefer not to use them. The login page always offers it; an account without a password simply cannot use it.
+
+**Setting a password.**
+
+- A logged-in member creates or changes their own under "Mitt konto" (click your name in the header). Changing it requires the current password, so a session left open on a shared computer cannot be used to take over the account.
+- An administrator can set or remove the password of a user they manage, in the user dialog under Admin. The list marks users who have one with a key. The member should change it to one of their own afterwards.
+- On the server, `npm run password:set -- <email>` sets one from the command line (see `tools/password/README.md`). That is how a new installation without Google or Facebook gets its first login, and how a root user who has forgotten their password gets a new one.
+
+A password must be at least 10 characters, and not the email address. There are no other rules: length is what makes a password hard to guess, and a sentence of a few words is easy to remember.
+
+**How it is stored.** The site never stores the password itself, not even encrypted: encryption can be undone by whoever holds the key. It stores a one-way hash made with scrypt, a function that is deliberately slow and needs a lot of memory, with a random salt per password. A hash cannot be turned back into the password, so someone who steals the database, or a backup of it, cannot read anyone's password; they can only guess, one slow scrypt computation per guess and per user. The hash never leaves the server: the API only says whether a user has a password.
+
+**Guessing is slowed down** (`server/src/LoginThrottle.ts`):
+
+- Every password check is answered after a pause of one second, right or wrong.
+- After five wrong passwords for an account within 15 minutes, the account is locked for 30 seconds, then 60, 120 and so on, up to 15 minutes. While it is locked even the right password is refused, with a message saying how long to wait. Logging in with Google or Facebook still works.
+- An IP address is locked the same way after 20 wrong passwords, for any accounts. That stops one computer from trying a few guesses at many accounts.
+- Only one check per account can be in progress at a time, so sending many guesses at once gives no head start.
+
+So a script can try at most about one password per second for an account, and after five failures far fewer. The cost is that anyone who knows a member's email address can lock that member out of password login for up to 15 minutes at a time by guessing wrong on purpose.
+
+**The same answer for everything that fails.** A wrong password, an unknown email address and an account without a password all get "Fel e-postadress eller lösenord" after the same time, so the login cannot be used to find out which addresses have accounts.
+
+The lock state is kept in memory: a restart of the server clears it. The address used for the IP lock is the visitor's real one only when the web server in front passes it on and the site trusts it; see `deployment.md`.
+
 ## Where this is in the code
 
 `server/src/Auth.ts` sets up both providers with Passport (`passport-google-oauth20` and `passport-facebook`), builds the callback addresses from `PUBLIC_URL`, and decides in `login` whether a proven email address may log in. `server/src/Config.ts` reads the four variables; a provider is enabled when both of its values are present.
+
+Password login is `POST /auth/password` in `Auth.ts`. `server/src/Passwords.ts` checks passwords through the throttle and sets them, `server/src/PasswordHasher.ts` makes and checks the hashes, and `server/src/LoginThrottle.ts` does the slowing down. A user changes their own password with `PUT /api/me/password`; an administrator uses `PUT` and `DELETE /api/users/:id/password`.

@@ -1,13 +1,13 @@
 # UBGF
 
-The website of Uppsala Backgammon Förening, the backgammon club in Uppsala. It is a small content management system: administrators write pages in the browser, members log in with Google or Facebook to read members' pages, and everyone else sees the public ones. The interface is in Swedish.
+The website of Uppsala Backgammon Förening, the backgammon club in Uppsala. It is a small content management system: administrators write pages in the browser, members log in with Google, Facebook or a password to read members' pages, and everyone else sees the public ones. The interface is in Swedish.
 
 ## Features
 
 - **Pages** are Markdown files. Each page is public, for logged-in users, or for administrators only (a draft).
 - **Page editor** with a formatted mode (toolbar for headings, lists, links, tables and images) and a raw Markdown mode with live preview.
 - **Image uploads** from the editor.
-- **Login with Google or Facebook.** There are no passwords; only people an administrator has added can log in.
+- **Login with Google, Facebook or a password.** Passwords are stored as one-way hashes and guessing is slowed down; only people an administrator has added can log in.
 - **Three roles:** users, administrators who manage pages, settings and users, and root users who also manage administrators.
 - **Light and dark mode** that follows the device, with a switch.
 - **Works on phones, tablets and desktops.**
@@ -78,7 +78,7 @@ The server keeps users, sessions and settings in SQLite, and reads pages straigh
 ## Documentation
 
 - [Deploying the site](docs/deployment.md): a production setup with systemd, nginx and Let's Encrypt.
-- [Login with Google and Facebook](docs/login-providers.md): registering the site with each provider.
+- [Logging in](docs/login-providers.md): Google, Facebook and passwords.
 - [Importing the old site](docs/importing-the-old-site.md): copying pages from <http://ubgf.se/>.
 - [Coding standard](docs/coding-standard.md): how new code should be structured.
 - [CLAUDE.md](CLAUDE.md): the architecture in more detail, written as guidance for Claude Code but useful to anyone working on the code.
