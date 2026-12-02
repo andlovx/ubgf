@@ -33,6 +33,21 @@ describe('PageFile.parse', () => {
     });
     expect(PageFile.parse('---\nvisibility: everyone\n---\n', 'x').visibility).toBe('admins');
   });
+
+  it('reads a redirect to a web address and writes it back', () => {
+    const text = '---\ntitle: Youtube\nvisibility: public\nredirect: https://www.youtube.com/@ubgf\n---\nText\n';
+    const source = PageFile.parse(text, 'youtube');
+    expect(source.redirect).toBe('https://www.youtube.com/@ubgf');
+    expect(PageFile.serialize(source)).toBe(text);
+  });
+
+  it.each(['javascript:alert(1)', '/p/regler', '//evil.example', 'ftp://x.example', ' https://x.example', 42])(
+    'ignores the redirect %j',
+    (redirect) => {
+      const text = `---\ntitle: X\nvisibility: public\nredirect: ${JSON.stringify(redirect)}\n---\n`;
+      expect(PageFile.parse(text, 'x').redirect).toBeUndefined();
+    },
+  );
 });
 
 describe('MarkdownRenderer', () => {

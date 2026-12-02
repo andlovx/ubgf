@@ -3,6 +3,7 @@ import EditOutlined from '@mui/icons-material/EditOutlined';
 import Alert from '@mui/material/Alert';
 import Button from '@mui/material/Button';
 import Chip from '@mui/material/Chip';
+import MuiLink from '@mui/material/Link';
 import Stack from '@mui/material/Stack';
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
@@ -47,13 +48,20 @@ export function PageView({ slug }: { slug: string }) {
     };
   }, [slug, user?.id]);
 
+  // A page that redirects sends its visitors on, replacing this address in the
+  // history so the back button does not return here. Administrators stay, to edit it.
+  const redirect = state.status === 'ready' && !isAdmin ? state.page.redirect : undefined;
+  useEffect(() => {
+    if (redirect) window.location.replace(redirect);
+  }, [redirect]);
+
   // Pages with wide tables get the wide column.
   const wide = useMemo(
     () => state.status === 'ready' && MarkdownLayout.wantsWideColumn(state.page.html),
     [state],
   );
 
-  if (state.status === 'loading') return <Loading />;
+  if (state.status === 'loading' || redirect) return <Loading />;
 
   if (state.status === 'error') {
     if (state.code === 401) return <Login message="Logga in för att läsa den här sidan." />;
@@ -107,6 +115,15 @@ export function PageView({ slug }: { slug: string }) {
               Redigera
             </Button>
           </Stack>
+        )}
+        {page.redirect && (
+          <Alert severity="info" sx={{ mb: 2 }}>
+            Besökare skickas vidare till{' '}
+            <MuiLink href={page.redirect} sx={{ overflowWrap: 'anywhere' }}>
+              {page.redirect}
+            </MuiLink>
+            . Bara administratörer ser sidan.
+          </Alert>
         )}
         {parent && (
           <Button component={Link} to={`/p/${parent.slug}`} size="small" startIcon={<ArrowBack />}>

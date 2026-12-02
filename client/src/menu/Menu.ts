@@ -2,6 +2,7 @@ import type { PageSummary, Settings } from '../api/types';
 import { VISIBILITY_NAMES } from '../text/labels';
 
 export interface MenuLink {
+  /** A page's address, or for a page that redirects, the other site's address. */
   to: string;
   label: string;
 }
@@ -39,7 +40,8 @@ export class Menu {
 
   private static link(page: PageSummary): MenuLink {
     return {
-      to: `/p/${page.slug}`,
+      // React Router follows an address on another site as an ordinary link.
+      to: page.redirect ?? `/p/${page.slug}`,
       // Pages that not everyone can see say so, for those who can.
       label:
         page.visibility === 'public'
