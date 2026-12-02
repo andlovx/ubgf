@@ -11,7 +11,6 @@ import List from '@mui/material/List';
 import ListItemButton from '@mui/material/ListItemButton';
 import ListItemText from '@mui/material/ListItemText';
 import Toolbar from '@mui/material/Toolbar';
-import Typography from '@mui/material/Typography';
 import { useState } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router-dom';
 import { api } from '../api/ApiClient';
@@ -79,7 +78,11 @@ export function Header() {
 
           {/* Wide screens: everything inline. */}
           <Box sx={{ display: { xs: 'none', md: 'flex' }, flex: 1, alignItems: 'center', gap: 1 }}>
-            <Box component="nav" aria-label="Sidor" sx={{ display: 'flex', flex: 1, flexWrap: 'wrap' }}>
+            <Box
+              component="nav"
+              aria-label="Sidor"
+              sx={{ display: 'flex', flex: 1, flexWrap: 'wrap' }}
+            >
               {menu.main.map((link) => (
                 <Button key={link.to} component={NavLink} to={link.to} sx={LINK}>
                   {link.label}
@@ -99,9 +102,14 @@ export function Header() {
             )}
             {user ? (
               <>
-                <Typography variant="body2" noWrap sx={{ mx: 1, color: brand.nightMuted }}>
+                <Button
+                  component={NavLink}
+                  to="/konto"
+                  title="Mitt konto"
+                  sx={{ ...LINK, color: brand.nightMuted, fontWeight: 400 }}
+                >
                   {user.name}
-                </Typography>
+                </Button>
                 <Button variant="outlined" color="inherit" onClick={() => void logout()}>
                   Logga ut
                 </Button>
@@ -164,15 +172,26 @@ export function Header() {
           <ThemeSwitch />
           {user ? (
             <>
-              <Typography variant="body2" sx={{ color: brand.nightMuted }}>
-                {user.name}
-              </Typography>
+              <Button
+                component={NavLink}
+                to="/konto"
+                onClick={closeMenu}
+                sx={{ ...LINK, color: brand.nightMuted, justifyContent: 'flex-start', px: 0 }}
+              >
+                {user.name} – Mitt konto
+              </Button>
               <Button variant="outlined" color="inherit" onClick={() => void logout()}>
                 Logga ut
               </Button>
             </>
           ) : (
-            <Button component={NavLink} to="/login" variant="contained" sx={LOGIN} onClick={closeMenu}>
+            <Button
+              component={NavLink}
+              to="/login"
+              variant="contained"
+              sx={LOGIN}
+              onClick={closeMenu}
+            >
               Logga in
             </Button>
           )}

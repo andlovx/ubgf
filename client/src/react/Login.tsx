@@ -18,8 +18,13 @@ export function Login({ message }: { message?: string }) {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
   const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [devEmail, setDevEmail] = useState('');
+  const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(
-    searchParams.has('error') ? 'Inloggningen misslyckades. Bara användare som en administratör har lagt till kan logga in.' : null,
+    searchParams.has('error')
+      ? 'Inloggningen misslyckades. Bara användare som en administratör har lagt till kan logga in.'
+      : null,
   );
 
   if (user) {
@@ -32,14 +37,20 @@ export function Login({ message }: { message?: string }) {
 
   const oauthProviders = providers.filter((provider) => provider in PROVIDER_LABELS);
 
-  async function devLogin(event: FormEvent) {
+  /** Runs a login and, when it succeeds, loads the session and leaves the login page. */
+  async function attempt(event: FormEvent, login: () => Promise<unknown>) {
     event.preventDefault();
+    setBusy(true);
+    setError(null);
     try {
-      await api.devLogin(email);
+      await login();
       await refresh();
       if (window.location.pathname === '/login') navigate('/');
     } catch (err) {
       setError((err as Error).message);
+      setPassword('');
+    } finally {
+      setBusy(false);
     }
   }
 
@@ -57,23 +68,55 @@ export function Login({ message }: { message?: string }) {
               Fortsätt med {PROVIDER_LABELS[provider]}
             </Button>
           ))}
-          {providers.length === 0 && (
-            <Alert severity="warning">Ingen inloggningsmetod är konfigurerad på servern.</Alert>
-          )}
 
-          {providers.includes('dev') && (
+          {providers.includes('password') && (
             <>
-              {oauthProviders.length > 0 && <Divider />}
-              <Stack component="form" spacing={2} onSubmit={(event) => void devLogin(event)}>
+              {oauthProviders.length > 0 && <Divider>eller</Divider>}
+              <Stack
+                component="form"
+                spacing={2}
+                onSubmit={(event) => void attempt(event, () => api.passwordLogin(email, password))}
+              >
                 <TextField
                   type="email"
-                  label="Utvecklarinloggning (DEV_LOGIN=1)"
-                  placeholder="du@example.com"
+                  label="E-postadress"
+                  autoComplete="username"
                   value={email}
                   onChange={(event) => setEmail(event.target.value)}
                   required
                 />
-                <Button type="submit" variant="outlined" size="large">
+                <TextField
+                  type="password"
+                  label="Lösenord"
+                  autoComplete="current-password"
+                  value={password}
+                  onChange={(event) => setPassword(event.target.value)}
+                  required
+                />
+                <Button type="submit" variant="outlined" size="large" disabled={busy}>
+                  {busy ? 'Loggar in…' : 'Logga in med lösenord'}
+                </Button>
+              </Stack>
+            </>
+          )}
+
+          {providers.includes('dev') && (
+            <>
+              <Divider />
+              <Stack
+                component="form"
+                spacing={2}
+                onSubmit={(event) => void attempt(event, () => api.devLogin(devEmail))}
+              >
+                <TextField
+                  type="email"
+                  label="Utvecklarinloggning (DEV_LOGIN=1)"
+                  placeholder="du@example.com"
+                  value={devEmail}
+                  onChange={(event) => setDevEmail(event.target.value)}
+                  required
+                />
+                <Button type="submit" variant="outlined" size="large" disabled={busy}>
                   Logga in utan lösenord
                 </Button>
               </Stack>

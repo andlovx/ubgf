@@ -1,5 +1,6 @@
 import DeleteOutlined from '@mui/icons-material/DeleteOutlined';
 import EditOutlined from '@mui/icons-material/EditOutlined';
+import KeyOutlined from '@mui/icons-material/KeyOutlined';
 import PersonAddAlt1 from '@mui/icons-material/PersonAddAlt1';
 import Alert from '@mui/material/Alert';
 import Button from '@mui/material/Button';
@@ -100,7 +101,16 @@ export function Users() {
           <TableBody>
             {users.map((user) => (
               <TableRow key={user.id} hover>
-                <TableCell>{user.name}</TableCell>
+                <TableCell>
+                  {user.name}
+                  {user.hasPassword && (
+                    <KeyOutlined
+                      fontSize="inherit"
+                      titleAccess="Har ett lösenord"
+                      sx={{ ml: 0.75, verticalAlign: 'middle', color: 'text.secondary' }}
+                    />
+                  )}
+                </TableCell>
                 <TableCell>{user.email}</TableCell>
                 <TableCell>
                   <Chip
@@ -157,7 +167,11 @@ export function Users() {
         </DialogContent>
         <DialogActions>
           <Button onClick={() => setRemoving(null)}>Avbryt</Button>
-          <Button color="error" variant="contained" onClick={() => removing && void remove(removing)}>
+          <Button
+            color="error"
+            variant="contained"
+            onClick={() => removing && void remove(removing)}
+          >
             Ta bort
           </Button>
         </DialogActions>
