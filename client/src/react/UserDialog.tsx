@@ -14,6 +14,7 @@ import { api } from '../api/ApiClient';
 import type { User, UserInput } from '../api/types';
 import { Permissions } from '../auth/Permissions';
 import { ROLE_NAMES } from '../text/labels';
+import { PasswordField } from './PasswordField';
 import { useSession } from './session';
 
 /** Mirrors the server's rules (PasswordHasher.problemWith). */
@@ -112,8 +113,7 @@ export function UserDialog({ user, onClose, onSaved }: Props) {
                 ))}
               </TextField>
             )}
-            <TextField
-              type="password"
+            <PasswordField
               label={user?.hasPassword ? 'Nytt lösenord' : 'Lösenord'}
               autoComplete="new-password"
               helperText={
