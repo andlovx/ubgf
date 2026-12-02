@@ -2,8 +2,6 @@
 title: Uppsalarankingen (Slutranking 2018-12-31)
 visibility: public
 ---
-﻿
-
 ## Uppsalarankingen (Slutranking 2018-12-31)
 
 | **Ranking** | **Namn** | **Rating** |
