@@ -50,7 +50,8 @@ export class MarkdownConverter {
     });
 
     // Green and red text marks a rise and a fall, such as the arrows and the
-    // rating changes on the ranking list. It becomes a span with the class
+    // rating changes on the ranking list; grey text something that counts less,
+    // such as a player with too few matches. It becomes a span with the class
     // that the site gives the same meaning (see MarkdownRenderer).
     this.turndown.addRule('trend', {
       filter: (node) =>
@@ -121,8 +122,55 @@ export class MarkdownConverter {
     return `POINTHUNTTABLE${index}PLACEHOLDER`;
   }
 
+  /**
+   * Tidies the Markdown tables: the old pages' tables come from spreadsheets
+   * with spare columns and rows. Columns that are empty in every row, and empty
+   * rows at the end, are left out.
+   */
+  private static tidyTables(markdown: string): string {
+    const lines = markdown.split('\n');
+    const out: string[] = [];
+    for (let i = 0; i < lines.length; ) {
+      if (!lines[i]!.startsWith('|')) {
+        out.push(lines[i++]!);
+        continue;
+      }
+      const block: string[] = [];
+      while (i < lines.length && lines[i]!.startsWith('|')) block.push(lines[i++]!);
+      const cells = block.map((line) =>
+        line
+          .split(/(?<!\\)\|/)
+          .slice(1, -1)
+          .map((cell) => cell.trim()),
+      );
+      const separator = block.findIndex((line) => /^\|(\s*:?-+:?\s*\|)+$/.test(line));
+      if (separator !== 1) {
+        // Not a table: a header row, then the separator, is what makes one.
+        out.push(...block);
+        continue;
+      }
+      const blank = (row: string[]) => row.every((cell) => cell === '');
+      while (cells.length - 1 > separator && blank(cells.at(-1)!)) cells.pop();
+      const width = Math.max(...cells.map((row) => row.length));
+      const used = Array.from({ length: width }, (_, column) =>
+        cells.some((row, r) => r !== separator && (row[column] ?? '') !== ''),
+      );
+      if (!used.some(Boolean)) {
+        out.push(...block);
+        continue;
+      }
+      for (const [r, row] of cells.entries()) {
+        const kept = used.flatMap((isUsed, column) =>
+          isUsed ? [r === separator ? '---' : (row[column] ?? '')] : [],
+        );
+        out.push(`| ${kept.join(' | ')} |`.replace(/ {2,}\|/g, ' |'));
+      }
+    }
+    return out.join('\n');
+  }
+
   private markdown(html: string): string {
-    return (
+    return MarkdownConverter.tidyTables(
       this.turndown
         .turndown(html)
         .replace(/\u00a0/g, ' ')
@@ -132,7 +180,7 @@ export class MarkdownConverter {
         .replace(/^ {1,3}(?=\S)/gm, '') // stray indentation; list continuations use four spaces
         .replace(/\*{4}/g, '') // bold closed and reopened at once
         .replace(/\n{3,}/g, '\n\n')
-        .trim() + '\n'
+        .trim() + '\n',
     );
   }
 
@@ -210,10 +258,17 @@ export class MarkdownConverter {
     );
   }
 
-  /** The trend class for a `<font>` in the old site's green or red, or undefined for any other. */
-  private static trendOf(font: Node): 'up' | 'down' | undefined {
+  /**
+   * The class for a `<font>` in one of the colours LegacyHtmlCleaner keeps:
+   * green, red or grey. Undefined for any other colour.
+   */
+  private static trendOf(font: Node): 'up' | 'down' | 'muted' | undefined {
     const color = (font as Element).getAttribute('color')?.toLowerCase();
-    return color === '#008000' ? 'up' : color === '#a00000' ? 'down' : undefined;
+    return { '#008000': 'up', '#a00000': 'down', '#808080': 'muted' }[color ?? ''] as
+      | 'up'
+      | 'down'
+      | 'muted'
+      | undefined;
   }
 
   private static span(cell: Node): number {
