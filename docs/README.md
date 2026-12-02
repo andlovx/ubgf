@@ -8,7 +8,7 @@ Additional development documentation for UBGF. `CLAUDE.md` in the repository roo
 - [Coding standard](coding-standard.md): how to structure and name new TypeScript code. Read before adding code.
 - [Deploying the site](deployment.md): a production setup with systemd, nginx and Let's Encrypt; configuration, updating, backups and troubleshooting. Read before installing or updating a server.
 - [Importing the old site](importing-the-old-site.md): running `npm run import:ubgf`, what to review afterwards, and how the conversion works. Read before importing or changing `tools/import/`.
-- [Logging in](login-providers.md): login with Google, Facebook or a password; what is stored about a user, how passwords are stored and guessing is slowed down, registering the site with each provider, and common errors. Read when setting up or debugging login.
+- [Logging in](login-providers.md): login with Google, Facebook or a password; applying for membership and approving applications; what is stored about a user, how passwords are stored and guessing is slowed down, registering the site with each provider, and common errors. Read when setting up or debugging login.
 
 When adding a document, list it here with one line saying what it covers:
 

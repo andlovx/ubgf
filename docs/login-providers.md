@@ -152,8 +152,34 @@ So a script can try at most about one password per second for an account, and af
 
 The lock state is kept in memory: a restart of the server clears it. The address used for the IP lock is the visitor's real one only when the web server in front passes it on and the site trusts it; see `deployment.md`.
 
+## Applying for membership
+
+Besides being added by an administrator, a visitor can apply for membership on the Bli medlem page (`/registrera`, linked from the login page). They can apply in either of two ways:
+
+- With Google or Facebook. The provider confirms the address, and the name comes from the provider.
+- With a name, an email address and a password of their own.
+
+They can also write a message to the board, such as who they are.
+
+An application is a user with the status "pending". It cannot log in: a login attempt says the application is waiting, but only to someone who has proved it is theirs (the right password, or the provider's confirmation). Administrators see waiting applications at the top of the Admin page, and a number on the Admin link in the header says how many there are. Nobody is told by email, neither the administrators nor the applicant. Approving makes the applicant an ordinary user; rejecting deletes the application, and the person may apply again.
+
+**Recognise the applicant before approving.** An application with a password proves nothing about the email address: anyone can type someone else's. An application through Google or Facebook does prove it. The page says so to administrators.
+
+**Google or Facebook only applies when asked to.** A visitor who is not a member and clicks "Fortsätt med Google" on the login page by mistake applies for nothing; only the buttons on the Bli medlem page apply. The server notes in the visitor's session that they came from there (`?signup=1` on `/auth/google`), and decides when the provider sends them back.
+
+**The form is open to anyone, so it is limited** (`server/src/Signups.ts`):
+
+- Three applications per IP address and hour, whether or not they are accepted.
+- At most 50 applications waiting at a time; beyond that, new ones are refused until administrators have dealt with some.
+- Each application is answered after the same pause as a login.
+- An application for an address that already has an account, an application, or belongs to a root user is answered exactly like a new one, and nothing changes. The form therefore cannot be used to find out who is a member. A member who applies by mistake gets a thank-you and can simply log in.
+
+Applications can be turned off under Admin ("Ta emot ansökningar om medlemskap"); the Bli medlem page then says so and the login page drops its link.
+
 ## Where this is in the code
 
 `server/src/Auth.ts` sets up both providers with Passport (`passport-google-oauth20` and `passport-facebook`), builds the callback addresses from `PUBLIC_URL`, and decides in `login` whether a proven email address may log in. `server/src/Config.ts` reads the four variables; a provider is enabled when both of its values are present.
 
 Password login is `POST /auth/password` in `Auth.ts`. `server/src/Passwords.ts` checks passwords through the throttle and sets them, `server/src/PasswordHasher.ts` makes and checks the hashes, and `server/src/LoginThrottle.ts` does the slowing down. A user changes their own password with `PUT /api/me/password`; an administrator uses `PUT` and `DELETE /api/users/:id/password`.
+
+Applications: `Signups.ts` takes them and applies the limits; `Auth.ts` decides what a returning Google or Facebook visitor leads to (`verify`); the API routes are `POST /api/signup`, and for administrators `GET /api/applications`, `POST /api/applications/:id/approve` and `DELETE /api/applications/:id`. The pages are `react/Signup.tsx` and `react/Applications.tsx`.
