@@ -68,4 +68,5 @@ The script writes to the same directories the server uses, so `PAGES_DIR` and `I
 - `SiteFetcher.ts`: fetches from the old site, with a pause between requests, and decodes each page: as UTF-8 when it is valid UTF-8, otherwise with the encoding it declares (the old pages mix Windows-1252 and UTF-8, and do not always declare the right one).
 - `LegacyHtmlCleaner.ts`: turns the old presentational HTML back into structure.
 - `MarkdownConverter.ts`: converts the cleaned HTML to Markdown.
+- `PointHuntTable.ts`: writes a Poängjakten standings table (the current season and the archived ones) as HTML, with each player's matches behind a `<details>` toggle, as `poangjakten.md` has it.
 - `RatingDiagramConverter.ts`: turns the old rating diagrams' data into a chart block.

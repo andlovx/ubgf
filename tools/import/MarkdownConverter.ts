@@ -1,4 +1,6 @@
+import * as cheerio from 'cheerio';
 import TurndownService from 'turndown';
+import { PointHuntTable } from './PointHuntTable.js';
 
 /** Elements that cannot be written inside a Markdown table cell. */
 const BLOCKS_IN_CELL = new Set([
@@ -98,6 +100,28 @@ export class MarkdownConverter {
   }
 
   convert(html: string): string {
+    // Poängjakten tables become HTML of their own (see PointHuntTable). Each is
+    // swapped for a placeholder paragraph while the rest becomes Markdown.
+    const $ = cheerio.load(html, null, false);
+    const tables: string[] = [];
+    for (const table of $('table').toArray()) {
+      if (!PointHuntTable.matches($, table)) continue;
+      tables.push(PointHuntTable.toHtml($, table));
+      $(table).replaceWith(`<p>${MarkdownConverter.placeholder(tables.length - 1)}</p>`);
+    }
+    let markdown = this.markdown(tables.length > 0 ? $.html() : html);
+    tables.forEach((table, i) => {
+      markdown = markdown.replace(MarkdownConverter.placeholder(i), table);
+    });
+    return markdown;
+  }
+
+  /** Text that survives the conversion unchanged and appears nowhere else. */
+  private static placeholder(index: number): string {
+    return `POINTHUNTTABLE${index}PLACEHOLDER`;
+  }
+
+  private markdown(html: string): string {
     return (
       this.turndown
         .turndown(html)

@@ -116,17 +116,17 @@ The conversion is mechanical and the old pages are irregular, so read each page 
 
 - **Start page.** The old start page is `startsidan.md`. It does not replace `index.md`. To use it, choose it as "Startsida" under Admin, or move the parts you want into `index.md`.
 - **Headings.** Headings are guessed from font size (see below). A heading may be missing, or a line may have become a heading that should not be one.
-- **Tables.** A table whose first row is not a header gets an empty header row. Poängjakten is the roughest page: the old page hides each player's matches in rows that open on a click, and the import puts those rows in the main table. `poangjakten.md` has since been rewritten by hand as HTML tables with one `<tbody>` per player, whose match rows open from a `<details>` toggle in the Matcher column (the CSS for it is in `client/src/react/styles.css`); importing it again with `--force` would undo that.
+- **Tables.** A table whose first row is not a header gets an empty header row. The Poängjakten standings (`poangjakten.md` and the archived seasons in `pj-statistik/` from spring 2020 on) are written as HTML instead; see "Poängjakten tables" below.
 - **Framesets with a menu.** Länkar was a frameset on the old site: its four categories on top, the chosen one in a frame below. The import repeated that menu at the top of each category page. The four pages have since been moved by hand to `lankar/` (`lankar/shopping` and so on, linking back to Länkar), with the repeated menu removed; importing them again would put them back in `ovrigt/`.
 - **Stale content.** Much of the old site is years out of date; the import copies it as it is.
 - **Links to the old site.** Every link that still starts with `http://ubgf.se/` depends on the old site staying online. Search the pages for it to see what would break if the old site is shut down, and run the link import (above) until none are left.
 - **Personal data.** The old pages contain names, email addresses and phone numbers. They were public before and are public after the import; decide whether they still should be.
 
-Pages with only plain Markdown open in the formatted editor. The import writes no raw HTML except the green and red spans described below, so that holds for most pages as imported. Pages with green or red text (the ranking pages, the PJ statistics, some tournament brackets) and the hand-edited Poängjakten contain HTML and open in the Markdown mode.
+Pages with only plain Markdown open in the formatted editor. The import writes raw HTML only for the green and red spans and the Poängjakten tables described below, so that holds for most pages as imported. Pages with those (the ranking pages, the PJ statistics, some tournament brackets, Poängjakten) open in the Markdown mode.
 
 ## How the conversion works
 
-Only content is taken over: text, headings, lists, tables, links and images. Layout, fonts and colours are dropped, except the green and red text that marks a rise or a fall. The work is split over five files in `tools/import/`:
+Only content is taken over: text, headings, lists, tables, links and images. Layout, fonts and colours are dropped, except the green and red text that marks a rise or a fall. The work is split over these files in `tools/import/`:
 
 | file | job |
 | --- | --- |
@@ -135,6 +135,8 @@ Only content is taken over: text, headings, lists, tables, links and images. Lay
 | `SiteFetcher.ts` | Fetches from the old site, pausing between requests, and decodes each page. |
 | `LegacyHtmlCleaner.ts` | Turns the old presentational HTML back into structure. |
 | `MarkdownConverter.ts` | Converts the cleaned HTML to Markdown, using the `turndown` library. |
+| `PointHuntTable.ts` | Writes a Poängjakten standings table as HTML, with each player's matches behind a toggle. |
+| `RatingDiagramConverter.ts` | Turns the old rating diagrams' data into a chart block. |
 
 The rules, and where each one lives:
 
@@ -146,6 +148,7 @@ The rules, and where each one lives:
 - **Emphasis** (`LegacyHtmlCleaner.simplifyEmphasis`). Bold inside bold, bold around nothing, and underline are removed, as they would become stray asterisks.
 - **Tables** (`MarkdownConverter`). A table is data when it has at least two rows and two columns, no nested table, list or heading, and no cell longer than 300 characters; it becomes a Markdown table. Any other table is layout and is dissolved into paragraphs. Empty spacer rows are left out: the old pages write them as `<tr><td>&nbsp;</td><tr>`, which makes a row with no cells, and a blank line in its place would end the Markdown table.
 - **Green and red text** (`LegacyHtmlCleaner.markColouredText`, `MarkdownConverter`). Green and red mark rises and falls on the ranking pages, high and low percentages in the PJ statistics, and the winner's "v" in the tournament brackets. The cleaner finds them however the page sets the colour: `<font color>`, a `style` attribute, or a class from the page's style sheet. The colours it recognises are in `GREENS` and `REDS`. The converter writes them as `<span class="up">` and `<span class="down">`, which the site shows in green and red. This is the one piece of HTML the import writes, so those pages open in the Markdown mode of the editor.
+- **Poängjakten tables** (`PointHuntTable`, called from `MarkdownConverter.convert`). The old standings pages, `jakten.htm` and the archived seasons from spring 2020 on, hide each player's matches in rows that a script shows when the "..." button is clicked. Markdown has no such thing and the site allows no scripts, so a table with those buttons is written as HTML: one `<tbody>` per player, the matches opened by a `<details>` toggle in the Matcher column (the CSS for it is in `client/src/react/styles.css`), the old site's colour classes kept, and the grey dates as `shaded` rows. The rest of the page is converted to Markdown as usual.
 - **Embedded pages** (`SiteImporter.loadDocument`). An `<iframe>` becomes a link to what it showed, because the site's Markdown renderer does not allow embedded pages.
 - **Links** (`SiteImporter.rewriteLink`). A link to a menu page becomes `/p/<slug>`. Other links on the old site become absolute, so they work from the new site. Links that only jump within a page are turned into plain text.
 - **Linked pages and files** (`SiteImporter.importLinks`). The second step, described above: it collects the link targets from the Markdown files, imports each one, and then rewrites the addresses in all files in one pass, so that only targets that were actually imported are rewritten.

@@ -4,175 +4,200 @@ visibility: public
 ---
 ## Statistik från poängjakten våren 2020 - per 2020-03-19
 
-| **Ranking** | **Namn** | **Poäng** | **T** | **M** | **V** | **1:a** | **2:a** | **%** | **V/T** | **P/T** |  | **Matcher** |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Ali | 56 | 11 | 32 | 25 | 4 | 2 | 78% | 2,3 | 5,1 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2020-03-19 | 1 | Razmik | 1 | Vinst |  | | | | | | |
-|  | 2020-03-19 | 2 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2020-03-19 | 3 | Johan | 3 |  | Final | | | | | | |
-|  | 2020-03-12 | 1 | Bye |  |  |  | | | | | | |
-|  | 2020-03-12 | 2 | Meruzhan | 1 | Vinst |  | | | | | | |
-|  | 2020-03-12 | 3 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2020-03-12 | 4 | Patrick | 6 | Vinst | Final | | | | | | |
-|  | 2020-03-05 | 1 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2020-03-05 | 2 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2020-03-05 | 3 | Alex | 1 | Vinst |  | | | | | | |
-|  | 2020-03-05 | 4 | Robert | 3 |  | Final | | | | | | |
-|  | 2020-02-27 | 1 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2020-02-27 | 2 | Johan | 1 | Vinst |  | | | | | | |
-|  | 2020-02-27 | 3 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2020-02-27 | 4 | Micke | 6 | Vinst | Final | | | | | | |
-|  | 2020-02-20 | 1 | Meruzhan | 1 | Vinst |  | | | | | | |
-|  | 2020-02-20 | 2 | Patrick | 1 | Vinst |  | | | | | | |
-|  | 2020-02-20 | 3 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2020-02-20 | 4 | Garnik S | 6 | Vinst | Final | | | | | | |
-|  | 2020-02-13 | 1 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2020-02-13 | 2 | Alex | 1 | Vinst |  | | | | | | |
-|  | 2020-02-13 | 3 | Mahmoud | 1 |  |  | | | | | | |
-|  | 2020-02-06 | 1 | Johan | 1 |  |  | | | | | | |
-|  | 2020-01-30 | 1 | Micke | 1 |  |  | | | | | | |
-|  | 2020-01-23 | 1 | Grishan | 1 | Vinst |  | | | | | | |
-|  | 2020-01-23 | 2 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2020-01-23 | 3 | Johan | 1 |  |  | | | | | | |
-|  | 2020-01-16 | 1 | Azam | 1 | Vinst |  | | | | | | |
-|  | 2020-01-16 | 2 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2020-01-16 | 3 | Alex | 1 | Vinst |  | | | | | | |
-|  | 2020-01-16 | 4 | Cilla | 6 | Vinst | Final | | | | | | |
-|  | 2020-01-09 | 1 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2020-01-09 | 2 | Micke | 1 |  |  | | | | | | |
-| 2 | Johan | 35 | 8 | 20 | 15 | 3 | 0 | 75% | 1,9 | 4,4 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2020-03-19 | 1 | Anders | 1 | Vinst |  | | | | | | |
-|  | 2020-03-19 | 2 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2020-03-19 | 3 | Ali | 6 | Vinst | Final | | | | | | |
-|  | 2020-02-27 | 1 | Charlie | 1 | Vinst |  | | | | | | |
-|  | 2020-02-27 | 2 | Ali | 1 |  |  | | | | | | |
-|  | 2020-02-13 | 1 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2020-02-13 | 2 | Razmik | 1 |  |  | | | | | | |
-|  | 2020-02-06 | 1 | Ali | 1 | Vinst |  | | | | | | |
-|  | 2020-02-06 | 2 | Jocke | 1 |  |  | | | | | | |
-|  | 2020-01-30 | 1 | Razmik | 1 | Vinst |  | | | | | | |
-|  | 2020-01-30 | 2 | Micke | 1 |  |  | | | | | | |
-|  | 2020-01-23 | 1 | Azam | 1 | Vinst |  | | | | | | |
-|  | 2020-01-23 | 2 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2020-01-23 | 3 | Ali | 1 | Vinst |  | | | | | | |
-|  | 2020-01-23 | 4 | Garnik S | 6 | Vinst | Final | | | | | | |
-|  | 2020-01-16 | 1 | Fredrik | 1 |  |  | | | | | | |
-|  | 2020-01-09 | 1 | Anders | 1 | Vinst |  | | | | | | |
-|  | 2020-01-09 | 2 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2020-01-09 | 3 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2020-01-09 | 4 | Patrick | 6 | Vinst | Final | | | | | | |
-| 3 | Robert | 22 | 11 | 17 | 7 | 1 | 0 | 41% | 0,6 | 2 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2020-03-19 | 1 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2020-03-19 | 2 | Johan | 1 |  |  | | | | | | |
-|  | 2020-03-12 | 1 | Bye |  |  |  | | | | | | |
-|  | 2020-03-12 | 2 | Cilla | 1 |  |  | | | | | | |
-|  | 2020-03-05 | 1 | Bye |  |  |  | | | | | | |
-|  | 2020-03-05 | 2 | Mahmoud | 1 | Vinst |  | | | | | | |
-|  | 2020-03-05 | 3 | Fredrik | 1 | Vinst |  | | | | | | |
-|  | 2020-03-05 | 4 | Ali | 6 | Vinst | Final | | | | | | |
-|  | 2020-02-27 | 1 | Jocke | 1 |  |  | | | | | | |
-|  | 2020-02-20 | 1 | Anders | 1 | Vinst |  | | | | | | |
-|  | 2020-02-20 | 2 | Micke | 1 |  |  | | | | | | |
-|  | 2020-02-13 | 1 | Ali | 1 |  |  | | | | | | |
-|  | 2020-02-06 | 1 | Fredrik | 1 | Vinst |  | | | | | | |
-|  | 2020-02-06 | 2 | Mahmoud | 1 |  |  | | | | | | |
-|  | 2020-01-30 | 1 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2020-01-30 | 2 | Patrick | 1 |  |  | | | | | | |
-|  | 2020-01-23 | 1 | Micke | 1 |  |  | | | | | | |
-|  | 2020-01-16 | 1 | Bye |  |  |  | | | | | | |
-|  | 2020-01-16 | 2 | Ali | 1 |  |  | | | | | | |
-|  | 2020-01-09 | 1 | Bye |  |  |  | | | | | | |
-|  | 2020-01-09 | 2 | Patrick | 1 |  |  | | | | | | |
-| 4 | Patrick | 19 | 6 | 15 | 9 | 0 | 2 | 60% | 1,5 | 3,2 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2020-03-12 | 1 | Alex | 1 | Vinst |  | | | | | | |
-|  | 2020-03-12 | 2 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2020-03-12 | 3 | Charlie | 1 | Vinst |  | | | | | | |
-|  | 2020-03-12 | 4 | Ali | 3 |  | Final | | | | | | |
-|  | 2020-03-05 | 1 | Micke | 1 |  |  | | | | | | |
-|  | 2020-02-20 | 1 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2020-02-20 | 2 | Ali | 1 |  |  | | | | | | |
-|  | 2020-01-30 | 1 | Azam | 1 | Vinst |  | | | | | | |
-|  | 2020-01-30 | 2 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2020-01-30 | 3 | Micke | 1 |  |  | | | | | | |
-|  | 2020-01-16 | 1 | Simon | 1 |  |  | | | | | | |
-|  | 2020-01-09 | 1 | Åsa G | 1 | Vinst |  | | | | | | |
-|  | 2020-01-09 | 2 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2020-01-09 | 3 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2020-01-09 | 4 | Johan | 3 |  | Final | | | | | | |
-| 5 | Cilla | 17 | 10 | 15 | 5 | 0 | 1 | 33% | 0,5 | 1,7 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2020-03-12 | 1 | Bye |  |  |  | | | | | | |
-|  | 2020-03-12 | 2 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2020-03-12 | 3 | Ali | 1 |  |  | | | | | | |
-|  | 2020-03-05 | 1 | Ali | 1 |  |  | | | | | | |
-|  | 2020-02-27 | 1 | Ali | 1 |  |  | | | | | | |
-|  | 2020-02-20 | 1 | Patrick | 1 |  |  | | | | | | |
-|  | 2020-02-13 | 1 | Johan | 1 |  |  | | | | | | |
-|  | 2020-02-06 | 1 | Mahmoud | 1 |  |  | | | | | | |
-|  | 2020-01-30 | 1 | Bye |  |  |  | | | | | | |
-|  | 2020-01-30 | 2 | Mahmoud | 1 |  |  | | | | | | |
-|  | 2020-01-23 | 1 | Bye |  |  |  | | | | | | |
-|  | 2020-01-23 | 2 | Garnik S | 1 |  |  | | | | | | |
-|  | 2020-01-16 | 1 | Grishan | 1 | Vinst |  | | | | | | |
-|  | 2020-01-16 | 2 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2020-01-16 | 3 | Simon | 1 | Vinst |  | | | | | | |
-|  | 2020-01-16 | 4 | Ali | 3 |  | Final | | | | | | |
-|  | 2020-01-09 | 1 | Bye |  |  |  | | | | | | |
-|  | 2020-01-09 | 2 | Garnik S | 1 | Vinst |  | | | | | | |
-|  | 2020-01-09 | 3 | Patrick | 1 |  |  | | | | | | |
-| 6 | Albert | 11 | 8 | 11 | 3 | 0 | 0 | 27% | 0,4 | 1,4 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2020-03-12 | 1 | Razmik | 1 |  |  | | | | | | |
-|  | 2020-02-20 | 1 | Bye |  |  |  | | | | | | |
-|  | 2020-02-20 | 2 | Alex | 1 |  |  | | | | | | |
-|  | 2020-02-13 | 1 | Grishan | 1 | Vinst |  | | | | | | |
-|  | 2020-02-13 | 2 | Jocke | 1 |  |  | | | | | | |
-|  | 2020-02-06 | 1 | Azam | 1 |  |  | | | | | | |
-|  | 2020-01-30 | 1 | Robert | 1 |  |  | | | | | | |
-|  | 2020-01-23 | 1 | Mahmoud | 1 | Vinst |  | | | | | | |
-|  | 2020-01-23 | 2 | Ali | 1 |  |  | | | | | | |
-|  | 2020-01-16 | 1 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2020-01-16 | 2 | Cilla | 1 |  |  | | | | | | |
-|  | 2020-01-09 | 1 | Bye |  |  |  | | | | | | |
-|  | 2020-01-09 | 2 | Johan | 1 |  |  | | | | | | |
-| 7 | Fredrik | 10 | 5 | 10 | 5 | 0 | 0 | 50% | 1 | 2 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2020-03-05 | 1 | Bye |  |  |  | | | | | | |
-|  | 2020-03-05 | 2 | Meruzhan | 1 | Vinst |  | | | | | | |
-|  | 2020-03-05 | 3 | Robert | 1 |  |  | | | | | | |
-|  | 2020-02-27 | 1 | Bye |  |  |  | | | | | | |
-|  | 2020-02-27 | 2 | Razmik | 1 | Vinst |  | | | | | | |
-|  | 2020-02-27 | 3 | Micke | 1 |  |  | | | | | | |
-|  | 2020-02-06 | 1 | Robert | 1 |  |  | | | | | | |
-|  | 2020-01-23 | 1 | Alex | 1 | Vinst |  | | | | | | |
-|  | 2020-01-23 | 2 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2020-01-23 | 3 | Garnik S | 1 |  |  | | | | | | |
-|  | 2020-01-16 | 1 | Johan | 1 | Vinst |  | | | | | | |
-|  | 2020-01-16 | 2 | Alex | 1 |  |  | | | | | | |
-| 8 | Charlie | 4 | 2 | 4 | 2 | 0 | 0 | 50% | 1 | 2 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2020-03-12 | 1 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2020-03-12 | 2 | Razmik | 1 | Vinst |  | | | | | | |
-|  | 2020-03-12 | 3 | Patrick | 1 |  |  | | | | | | |
-|  | 2020-02-27 | 1 | Johan | 1 |  |  | | | | | | |
-| 9 | Anders | 3 | 3 | 3 | 0 | 0 | 0 | 0% | 0 | 1 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2020-03-19 | 1 | Johan | 1 |  |  | | | | | | |
-|  | 2020-02-20 | 1 | Robert | 1 |  |  | | | | | | |
-|  | 2020-01-09 | 1 | Johan | 1 |  |  | | | | | | |
-|  | Simon | 3 | 1 | 3 | 2 | 0 | 0 | 67% | 2 | 3 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2020-01-16 | 1 | Patrick | 1 | Vinst |  | | | | | | |
-|  | 2020-01-16 | 2 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2020-01-16 | 3 | Cilla | 1 |  |  | | | | | | |
-| 11 | Stefan Hö | 1 | 1 | 1 | 0 | 0 | 0 | 0% | 0 | 1 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2020-02-13 | 1 | Bye |  |  |  | | | | | | |
-|  | 2020-02-13 | 2 | Mahmoud | 1 |  |  | | | | | | |
+<table>
+<thead>
+<tr><th>Ranking</th><th>Namn</th><th>Poäng</th><th>T</th><th>M</th><th>V</th><th>1:a</th><th>2:a</th><th>%</th><th>V/T</th><th>P/T</th><th>Matcher</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td class="green"><a href="/p/spelarprofiler/ali">Ali</a></td><td>56</td><td>11</td><td>32</td><td>25</td><td>4</td><td>2</td><td class="percent70">78%</td><td>2,3</td><td>5,1</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2020-03-19</td><td>1</td><td>Razmik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-03-19</td><td>2</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-03-19</td><td>3</td><td>Johan</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2020-03-12</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2020-03-12</td><td>2</td><td>Meruzhan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-03-12</td><td>3</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-03-12</td><td>4</td><td>Patrick</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2020-03-05</td><td>1</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-03-05</td><td>2</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-03-05</td><td>3</td><td>Alex</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-03-05</td><td>4</td><td>Robert</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2020-02-27</td><td>1</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-02-27</td><td>2</td><td>Johan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-02-27</td><td>3</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-02-27</td><td>4</td><td>Micke</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2020-02-20</td><td>1</td><td>Meruzhan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-02-20</td><td>2</td><td>Patrick</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-02-20</td><td>3</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-02-20</td><td>4</td><td>Garnik S</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2020-02-13</td><td>1</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-02-13</td><td>2</td><td>Alex</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-02-13</td><td>3</td><td>Mahmoud</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-02-06</td><td>1</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-01-30</td><td>1</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-23</td><td>1</td><td>Grishan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-23</td><td>2</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-23</td><td>3</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-01-16</td><td>1</td><td>Azam</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-01-16</td><td>2</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-01-16</td><td>3</td><td>Alex</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-01-16</td><td>4</td><td>Cilla</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2020-01-09</td><td>1</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-09</td><td>2</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>2</td><td class="green"><a href="/p/spelarprofiler/johan">Johan</a></td><td>35</td><td>8</td><td>20</td><td>15</td><td>3</td><td>0</td><td class="percent70">75%</td><td>1,9</td><td>4,4</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2020-03-19</td><td>1</td><td>Anders</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-03-19</td><td>2</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-03-19</td><td>3</td><td>Ali</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2020-02-27</td><td>1</td><td>Charlie</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-02-27</td><td>2</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-02-13</td><td>1</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-02-13</td><td>2</td><td>Razmik</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-02-06</td><td>1</td><td>Ali</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-02-06</td><td>2</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-30</td><td>1</td><td>Razmik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-30</td><td>2</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-01-23</td><td>1</td><td>Azam</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-01-23</td><td>2</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-01-23</td><td>3</td><td>Ali</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-01-23</td><td>4</td><td>Garnik S</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2020-01-16</td><td>1</td><td>Fredrik</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-01-09</td><td>1</td><td>Anders</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-01-09</td><td>2</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-01-09</td><td>3</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-01-09</td><td>4</td><td>Patrick</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+</tbody>
+<tbody>
+<tr><td>3</td><td class="green"><a href="/p/spelarprofiler/robertk">Robert</a></td><td>22</td><td>11</td><td>17</td><td>7</td><td>1</td><td>0</td><td class="percent40">41%</td><td>0,6</td><td>2</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2020-03-19</td><td>1</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-03-19</td><td>2</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-03-12</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2020-03-12</td><td>2</td><td>Cilla</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-03-05</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-03-05</td><td>2</td><td>Mahmoud</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-03-05</td><td>3</td><td>Fredrik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-03-05</td><td>4</td><td>Ali</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2020-02-27</td><td>1</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-02-20</td><td>1</td><td>Anders</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-02-20</td><td>2</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-02-13</td><td>1</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-02-06</td><td>1</td><td>Fredrik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-02-06</td><td>2</td><td>Mahmoud</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-01-30</td><td>1</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-01-30</td><td>2</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-23</td><td>1</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-01-16</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2020-01-16</td><td>2</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-09</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-09</td><td>2</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>4</td><td class="green"><a href="/p/spelarprofiler/patrick">Patrick</a></td><td>19</td><td>6</td><td>15</td><td>9</td><td>0</td><td>2</td><td class="percent60">60%</td><td>1,5</td><td>3,2</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2020-03-12</td><td>1</td><td>Alex</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-03-12</td><td>2</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-03-12</td><td>3</td><td>Charlie</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-03-12</td><td>4</td><td>Ali</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2020-03-05</td><td>1</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-02-20</td><td>1</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-02-20</td><td>2</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-01-30</td><td>1</td><td>Azam</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-01-30</td><td>2</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-01-30</td><td>3</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-16</td><td>1</td><td>Simon</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-01-09</td><td>1</td><td>Åsa G</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-01-09</td><td>2</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-01-09</td><td>3</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-01-09</td><td>4</td><td>Johan</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+</tbody>
+<tbody>
+<tr><td>5</td><td class="yellow"><a href="/p/spelarprofiler/cilla">Cilla</a></td><td>17</td><td>10</td><td>15</td><td>5</td><td>0</td><td>1</td><td class="percent30">33%</td><td>0,5</td><td>1,7</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2020-03-12</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-03-12</td><td>2</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-03-12</td><td>3</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-03-05</td><td>1</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-02-27</td><td>1</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-02-20</td><td>1</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-02-13</td><td>1</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-02-06</td><td>1</td><td>Mahmoud</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-30</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-30</td><td>2</td><td>Mahmoud</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-01-23</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2020-01-23</td><td>2</td><td>Garnik S</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-16</td><td>1</td><td>Grishan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-16</td><td>2</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-16</td><td>3</td><td>Simon</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-16</td><td>4</td><td>Ali</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2020-01-09</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2020-01-09</td><td>2</td><td>Garnik S</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-01-09</td><td>3</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>6</td><td class="yellow"><a href="/p/spelarprofiler/albertb">Albert</a></td><td>11</td><td>8</td><td>11</td><td>3</td><td>0</td><td>0</td><td class="percent20">27%</td><td>0,4</td><td>1,4</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2020-03-12</td><td>1</td><td>Razmik</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-02-20</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2020-02-20</td><td>2</td><td>Alex</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-02-13</td><td>1</td><td>Grishan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-02-13</td><td>2</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-02-06</td><td>1</td><td>Azam</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-30</td><td>1</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-01-23</td><td>1</td><td>Mahmoud</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-01-23</td><td>2</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-16</td><td>1</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-16</td><td>2</td><td>Cilla</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-01-09</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2020-01-09</td><td>2</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>7</td><td class="yellow"><a href="/p/spelarprofiler/fredrika">Fredrik</a></td><td>10</td><td>5</td><td>10</td><td>5</td><td>0</td><td>0</td><td class="percent50">50%</td><td>1</td><td>2</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2020-03-05</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-03-05</td><td>2</td><td>Meruzhan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-03-05</td><td>3</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-02-27</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2020-02-27</td><td>2</td><td>Razmik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-02-27</td><td>3</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-02-06</td><td>1</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-01-23</td><td>1</td><td>Alex</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-01-23</td><td>2</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2020-01-23</td><td>3</td><td>Garnik S</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-16</td><td>1</td><td>Johan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-16</td><td>2</td><td>Alex</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>8</td><td class="yellow"><a href="/p/spelarprofiler/charlie">Charlie</a></td><td>4</td><td>2</td><td>4</td><td>2</td><td>0</td><td>0</td><td class="percent50">50%</td><td>1</td><td>2</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2020-03-12</td><td>1</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-03-12</td><td>2</td><td>Razmik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-03-12</td><td>3</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-02-27</td><td>1</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>9</td><td class="yellow">Anders</td><td>3</td><td>3</td><td>3</td><td>0</td><td>0</td><td>0</td><td class="percent0">0%</td><td>0</td><td>1</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2020-03-19</td><td>1</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2020-02-20</td><td>1</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-09</td><td>1</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td></td><td class="yellow"><a href="/p/spelarprofiler/simono">Simon</a></td><td>3</td><td>1</td><td>3</td><td>2</td><td>0</td><td>0</td><td class="percent60">67%</td><td>2</td><td>3</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2020-01-16</td><td>1</td><td>Patrick</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-16</td><td>2</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-01-16</td><td>3</td><td>Cilla</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>11</td><td class="yellow"><a href="/p/spelarprofiler/stefanhor">Stefan Hö</a></td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td class="percent0">0%</td><td>0</td><td>1</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2020-02-13</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2020-02-13</td><td>2</td><td>Mahmoud</td><td>1</td><td></td><td></td></tr>
+</tbody>
+</table>
 
 **Förklaring:**  
 T = Antal spelade torsdagsturneringar, av totalt 11.  

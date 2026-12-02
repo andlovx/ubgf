@@ -4,348 +4,385 @@ visibility: public
 ---
 ## Statistik från poängjakten hösten 2023 - per 2023-12-07
 
-| **Ranking** | **Namn** | **Poäng** | **T** | **M** | **V** | **1:a** | **2:a** | **%** | **V/T** | **P/T** |  | **Matcher** |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Patrick | 50 | 11 | 30 | 23 | 4 | 0 | 77% | 2,1 | 4,5 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2023-12-07 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-12-07 | 2 | Ali | 1 |  |  | | | | | | |
-|  | 2023-11-23 | 1 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2023-11-23 | 2 | Albert | 1 |  |  | | | | | | |
-|  | 2023-11-16 | 1 | Anders | 1 | Vinst |  | | | | | | |
-|  | 2023-11-16 | 2 | Fredrik | 1 | Vinst |  | | | | | | |
-|  | 2023-11-16 | 3 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2023-11-16 | 4 | Albert | 6 | Vinst | Final | | | | | | |
-|  | 2023-11-02 | 1 | Sia | 1 | Vinst |  | | | | | | |
-|  | 2023-11-02 | 2 | Razmik | 1 | Vinst |  | | | | | | |
-|  | 2023-11-02 | 3 | Mehmet | 1 | Vinst |  | | | | | | |
-|  | 2023-11-02 | 4 | Dennis | 6 | Vinst | Final | | | | | | |
-|  | 2023-10-26 | 1 | Albert | 1 |  |  | | | | | | |
-|  | 2023-10-19 | 1 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2023-10-19 | 2 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2023-10-19 | 3 | Anders | 1 | Vinst |  | | | | | | |
-|  | 2023-10-19 | 4 | Sia | 6 | Vinst | Final | | | | | | |
-|  | 2023-10-05 | 1 | Mehmet | 1 | Vinst |  | | | | | | |
-|  | 2023-10-05 | 2 | Dan | 1 | Vinst |  | | | | | | |
-|  | 2023-10-05 | 3 | Razmik | 1 |  |  | | | | | | |
-|  | 2023-09-28 | 1 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2023-09-28 | 2 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2023-09-28 | 3 | Simon | 1 | Vinst |  | | | | | | |
-|  | 2023-09-28 | 4 | Dan | 6 | Vinst | Final | | | | | | |
-|  | 2023-09-21 | 1 | Dan | 1 | Vinst |  | | | | | | |
-|  | 2023-09-21 | 2 | Fredrik | 1 | Vinst |  | | | | | | |
-|  | 2023-09-21 | 3 | Johan | 1 |  |  | | | | | | |
-|  | 2023-09-07 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-09-07 | 2 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2023-09-07 | 3 | Dennis | 1 |  |  | | | | | | |
-|  | 2023-08-31 | 1 | Dan B | 1 | Vinst |  | | | | | | |
-|  | 2023-08-31 | 2 | Johan | 1 |  |  | | | | | | |
-| 2 | Johan | 41 | 11 | 26 | 18 | 3 | 0 | 69% | 1,6 | 3,7 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2023-12-07 | 1 | Mehmet | 1 | Vinst |  | | | | | | |
-|  | 2023-12-07 | 2 | Razmik | 1 | Vinst |  | | | | | | |
-|  | 2023-12-07 | 3 | Ali | 1 | Vinst |  | | | | | | |
-|  | 2023-12-07 | 4 | Robert | 6 | Vinst | Final | | | | | | |
-|  | 2023-11-23 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-11-23 | 2 | Mehmet | 1 |  |  | | | | | | |
-|  | 2023-11-02 | 1 | Ali | 1 |  |  | | | | | | |
-|  | 2023-10-26 | 1 | Anders | 1 | Vinst |  | | | | | | |
-|  | 2023-10-26 | 2 | Robert | 1 |  |  | | | | | | |
-|  | 2023-10-19 | 1 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2023-10-19 | 2 | Sia | 1 |  |  | | | | | | |
-|  | 2023-10-05 | 1 | Dan | 1 |  |  | | | | | | |
-|  | 2023-09-28 | 1 | Robert | 1 |  |  | | | | | | |
-|  | 2023-09-21 | 1 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2023-09-21 | 2 | Razmik | 1 | Vinst |  | | | | | | |
-|  | 2023-09-21 | 3 | Patrick | 1 | Vinst |  | | | | | | |
-|  | 2023-09-21 | 4 | Micke | 6 | Vinst | Final | | | | | | |
-|  | 2023-09-14 | 1 | Sia | 1 | Vinst |  | | | | | | |
-|  | 2023-09-14 | 2 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2023-09-14 | 3 | Dan | 1 |  |  | | | | | | |
-|  | 2023-09-07 | 1 | Anders | 1 | Vinst |  | | | | | | |
-|  | 2023-09-07 | 2 | Ani | 1 | Vinst |  | | | | | | |
-|  | 2023-09-07 | 3 | Jocke | 1 |  |  | | | | | | |
-|  | 2023-08-31 | 1 | Sia | 1 | Vinst |  | | | | | | |
-|  | 2023-08-31 | 2 | Patrick | 1 | Vinst |  | | | | | | |
-|  | 2023-08-31 | 3 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2023-08-31 | 4 | Dennis | 6 | Vinst | Final | | | | | | |
-| 3 | Robert | 40 | 13 | 28 | 17 | 2 | 1 | 61% | 1,3 | 3,1 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2023-12-07 | 1 | Fredrik | 1 | Vinst |  | | | | | | |
-|  | 2023-12-07 | 2 | Anders | 1 | Vinst |  | | | | | | |
-|  | 2023-12-07 | 3 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2023-12-07 | 4 | Johan | 3 |  | Final | | | | | | |
-|  | 2023-11-30 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-11-30 | 2 | Ali | 1 | Vinst |  | | | | | | |
-|  | 2023-11-30 | 3 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2023-11-30 | 4 | Albert | 6 | Vinst | Final | | | | | | |
-|  | 2023-11-23 | 1 | Albert | 1 |  |  | | | | | | |
-|  | 2023-11-16 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-11-16 | 2 | Dan | 1 | Vinst |  | | | | | | |
-|  | 2023-11-16 | 3 | Albert | 1 |  |  | | | | | | |
-|  | 2023-11-09 | 1 | Fredrik | 1 |  |  | | | | | | |
-|  | 2023-11-02 | 1 | Anders | 1 | Vinst |  | | | | | | |
-|  | 2023-11-02 | 2 | Ali | 1 | Vinst |  | | | | | | |
-|  | 2023-11-02 | 3 | Dennis | 1 |  |  | | | | | | |
-|  | 2023-10-26 | 1 | Fredrik | 1 | Vinst |  | | | | | | |
-|  | 2023-10-26 | 2 | Johan | 1 | Vinst |  | | | | | | |
-|  | 2023-10-26 | 3 | Linnea | 1 | Vinst |  | | | | | | |
-|  | 2023-10-26 | 4 | Karaman | 6 | Vinst | Final | | | | | | |
-|  | 2023-10-19 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-10-19 | 2 | Patrick | 1 |  |  | | | | | | |
-|  | 2023-09-28 | 1 | Johan | 1 | Vinst |  | | | | | | |
-|  | 2023-09-28 | 2 | Sia | 1 |  |  | | | | | | |
-|  | 2023-09-21 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-09-21 | 2 | Micke | 1 |  |  | | | | | | |
-|  | 2023-09-14 | 1 | Zou | 1 | Vinst |  | | | | | | |
-|  | 2023-09-14 | 2 | Dan | 1 |  |  | | | | | | |
-|  | 2023-09-07 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-09-07 | 2 | Patrick | 1 |  |  | | | | | | |
-|  | 2023-08-31 | 1 | Mattias | 1 | Vinst |  | | | | | | |
-|  | 2023-08-31 | 2 | Fredrik | 1 | Vinst |  | | | | | | |
-|  | 2023-08-31 | 3 | Johan | 1 |  |  | | | | | | |
-| 4 | Sia | 33 | 13 | 26 | 14 | 1 | 1 | 54% | 1,1 | 2,5 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2023-12-07 | 1 | Dennis | 1 | Vinst |  | | | | | | |
-|  | 2023-12-07 | 2 | Micke | 1 |  |  | | | | | | |
-|  | 2023-11-23 | 1 | Fredrik | 1 | Vinst |  | | | | | | |
-|  | 2023-11-23 | 2 | Micke | 1 |  |  | | | | | | |
-|  | 2023-11-16 | 1 | Linnea | 1 |  |  | | | | | | |
-|  | 2023-11-02 | 1 | Patrick | 1 |  |  | | | | | | |
-|  | 2023-10-26 | 1 | Razmik | 1 | Vinst |  | | | | | | |
-|  | 2023-10-26 | 2 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2023-10-26 | 3 | Karaman | 1 |  |  | | | | | | |
-|  | 2023-10-19 | 1 | Fredrik | 1 | Vinst |  | | | | | | |
-|  | 2023-10-19 | 2 | Johan | 1 | Vinst |  | | | | | | |
-|  | 2023-10-19 | 3 | Dan | 1 | Vinst |  | | | | | | |
-|  | 2023-10-19 | 4 | Patrick | 3 |  | Final | | | | | | |
-|  | 2023-10-12 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-10-12 | 2 | Fredrik | 1 |  |  | | | | | | |
-|  | 2023-10-05 | 1 | Karaman | 1 | Vinst |  | | | | | | |
-|  | 2023-10-05 | 2 | Simon | 1 | Vinst |  | | | | | | |
-|  | 2023-10-05 | 3 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2023-10-05 | 4 | Razmik | 6 | Vinst | Final | | | | | | |
-|  | 2023-09-28 | 1 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2023-09-28 | 2 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2023-09-28 | 3 | Dan | 1 |  |  | | | | | | |
-|  | 2023-09-21 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-09-21 | 2 | Simon | 1 | Vinst |  | | | | | | |
-|  | 2023-09-21 | 3 | Micke | 1 |  |  | | | | | | |
-|  | 2023-09-14 | 1 | Johan | 1 |  |  | | | | | | |
-|  | 2023-09-07 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-09-07 | 2 | Dennis | 1 |  |  | | | | | | |
-|  | 2023-08-31 | 1 | Johan | 1 |  |  | | | | | | |
-| 5 | Dan | 31 | 14 | 27 | 13 | 0 | 2 | 48% | 0,9 | 2,2 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2023-12-07 | 1 | Micke | 1 |  |  | | | | | | |
-|  | 2023-11-30 | 1 | Ali | 1 |  |  | | | | | | |
-|  | 2023-11-16 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-11-16 | 2 | Robert | 1 |  |  | | | | | | |
-|  | 2023-11-09 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-11-09 | 2 | Razmik | 1 |  |  | | | | | | |
-|  | 2023-11-02 | 1 | Razmik | 1 |  |  | | | | | | |
-|  | 2023-10-26 | 1 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2023-10-26 | 2 | Linnea | 1 |  |  | | | | | | |
-|  | 2023-10-19 | 1 | Razmik | 1 | Vinst |  | | | | | | |
-|  | 2023-10-19 | 2 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2023-10-19 | 3 | Sia | 1 |  |  | | | | | | |
-|  | 2023-10-12 | 1 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2023-10-12 | 2 | Mehmet | 1 | Vinst |  | | | | | | |
-|  | 2023-10-12 | 3 | Fredrik | 1 |  |  | | | | | | |
-|  | 2023-10-05 | 1 | Johan | 1 | Vinst |  | | | | | | |
-|  | 2023-10-05 | 2 | Patrick | 1 |  |  | | | | | | |
-|  | 2023-09-28 | 1 | Linnea | 1 | Vinst |  | | | | | | |
-|  | 2023-09-28 | 2 | Razmik | 1 | Vinst |  | | | | | | |
-|  | 2023-09-28 | 3 | Sia | 1 | Vinst |  | | | | | | |
-|  | 2023-09-28 | 4 | Patrick | 3 |  | Final | | | | | | |
-|  | 2023-09-21 | 1 | Patrick | 1 |  |  | | | | | | |
-|  | 2023-09-14 | 1 | Fredrik | 1 | Vinst |  | | | | | | |
-|  | 2023-09-14 | 2 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2023-09-14 | 3 | Johan | 1 | Vinst |  | | | | | | |
-|  | 2023-09-14 | 4 | Mehmet | 3 |  | Final | | | | | | |
-|  | 2023-09-07 | 1 | Linnea | 1 | Vinst |  | | | | | | |
-|  | 2023-09-07 | 2 | Jocke | 1 |  |  | | | | | | |
-|  | 2023-08-31 | 1 | Razmik | 1 |  |  | | | | | | |
-| 6 | Dennis | 28 | 5 | 14 | 11 | 2 | 2 | 79% | 2,2 | 5,6 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2023-12-07 | 1 | Sia | 1 |  |  | | | | | | |
-|  | 2023-11-23 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-11-23 | 2 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2023-11-23 | 3 | Mehmet | 1 | Vinst |  | | | | | | |
-|  | 2023-11-23 | 4 | Albert | 6 | Vinst | Final | | | | | | |
-|  | 2023-11-02 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-11-02 | 2 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2023-11-02 | 3 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2023-11-02 | 4 | Patrick | 3 |  | Final | | | | | | |
-|  | 2023-09-07 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-09-07 | 2 | Sia | 1 | Vinst |  | | | | | | |
-|  | 2023-09-07 | 3 | Patrick | 1 | Vinst |  | | | | | | |
-|  | 2023-09-07 | 4 | Jocke | 6 | Vinst | Final | | | | | | |
-|  | 2023-08-31 | 1 | Anders | 1 | Vinst |  | | | | | | |
-|  | 2023-08-31 | 2 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2023-08-31 | 3 | Mehmet | 1 | Vinst |  | | | | | | |
-|  | 2023-08-31 | 4 | Johan | 3 |  | Final | | | | | | |
-| 7 | Fredrik | 27 | 14 | 23 | 9 | 0 | 2 | 39% | 0,6 | 1,9 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2023-12-07 | 1 | Robert | 1 |  |  | | | | | | |
-|  | 2023-11-30 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-11-30 | 2 | Jocke | 1 |  |  | | | | | | |
-|  | 2023-11-23 | 1 | Sia | 1 |  |  | | | | | | |
-|  | 2023-11-16 | 1 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2023-11-16 | 2 | Patrick | 1 |  |  | | | | | | |
-|  | 2023-11-09 | 1 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2023-11-09 | 2 | Karaman | 1 | Vinst |  | | | | | | |
-|  | 2023-11-09 | 3 | Anders | 1 | Vinst |  | | | | | | |
-|  | 2023-11-09 | 4 | Micke | 3 |  | Final | | | | | | |
-|  | 2023-11-02 | 1 | Karaman | 1 |  |  | | | | | | |
-|  | 2023-10-26 | 1 | Robert | 1 |  |  | | | | | | |
-|  | 2023-10-19 | 1 | Sia | 1 |  |  | | | | | | |
-|  | 2023-10-12 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-10-12 | 2 | Sia | 1 | Vinst |  | | | | | | |
-|  | 2023-10-12 | 3 | Dan | 1 | Vinst |  | | | | | | |
-|  | 2023-10-12 | 4 | Jocke | 3 |  | Final | | | | | | |
-|  | 2023-10-05 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-10-05 | 2 | Jocke | 1 |  |  | | | | | | |
-|  | 2023-09-28 | 1 | Anders | 1 | Vinst |  | | | | | | |
-|  | 2023-09-28 | 2 | Simon | 1 |  |  | | | | | | |
-|  | 2023-09-21 | 1 | Anders | 1 | Vinst |  | | | | | | |
-|  | 2023-09-21 | 2 | Patrick | 1 |  |  | | | | | | |
-|  | 2023-09-14 | 1 | Dan | 1 |  |  | | | | | | |
-|  | 2023-08-31 | 1 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2023-08-31 | 2 | Robert | 1 |  |  | | | | | | |
-| 8 | Albert | 25 | 9 | 19 | 10 | 0 | 3 | 53% | 1,1 | 2,8 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2023-12-07 | 1 | Ali | 1 |  |  | | | | | | |
-|  | 2023-11-30 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-11-30 | 2 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2023-11-30 | 3 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2023-11-30 | 4 | Robert | 3 |  | Final | | | | | | |
-|  | 2023-11-23 | 1 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2023-11-23 | 2 | Patrick | 1 | Vinst |  | | | | | | |
-|  | 2023-11-23 | 3 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2023-11-23 | 4 | Dennis | 3 |  | Final | | | | | | |
-|  | 2023-11-16 | 1 | Karaman | 1 | Vinst |  | | | | | | |
-|  | 2023-11-16 | 2 | Razmik | 1 | Vinst |  | | | | | | |
-|  | 2023-11-16 | 3 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2023-11-16 | 4 | Patrick | 3 |  | Final | | | | | | |
-|  | 2023-11-09 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-11-09 | 2 | Anders | 1 |  |  | | | | | | |
-|  | 2023-10-26 | 1 | Patrick | 1 | Vinst |  | | | | | | |
-|  | 2023-10-26 | 2 | Sia | 1 |  |  | | | | | | |
-|  | 2023-10-19 | 1 | Karaman | 1 | Vinst |  | | | | | | |
-|  | 2023-10-19 | 2 | Dan | 1 |  |  | | | | | | |
-|  | 2023-10-12 | 1 | Dan | 1 |  |  | | | | | | |
-|  | 2023-10-05 | 1 | Simon | 1 |  |  | | | | | | |
-| 9 | Mehmet | 23 | 9 | 18 | 10 | 1 | 0 | 56% | 1,1 | 2,6 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2023-12-07 | 1 | Johan | 1 |  |  | | | | | | |
-|  | 2023-11-23 | 1 | Razmik | 1 | Vinst |  | | | | | | |
-|  | 2023-11-23 | 2 | Johan | 1 | Vinst |  | | | | | | |
-|  | 2023-11-23 | 3 | Dennis | 1 |  |  | | | | | | |
-|  | 2023-11-16 | 1 | Cilla | 1 |  |  | | | | | | |
-|  | 2023-11-02 | 1 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2023-11-02 | 2 | Karaman | 1 | Vinst |  | | | | | | |
-|  | 2023-11-02 | 3 | Patrick | 1 |  |  | | | | | | |
-|  | 2023-10-26 | 1 | Jocke | 1 |  |  | | | | | | |
-|  | 2023-10-12 | 1 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2023-10-12 | 2 | Dan | 1 |  |  | | | | | | |
-|  | 2023-10-05 | 1 | Patrick | 1 |  |  | | | | | | |
-|  | 2023-09-14 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-09-14 | 2 | Charlie | 1 | Vinst |  | | | | | | |
-|  | 2023-09-14 | 3 | Simon | 1 | Vinst |  | | | | | | |
-|  | 2023-09-14 | 4 | Dan | 6 | Vinst | Final | | | | | | |
-|  | 2023-08-31 | 1 | Zou | 1 | Vinst |  | | | | | | |
-|  | 2023-08-31 | 2 | Razmik | 1 | Vinst |  | | | | | | |
-|  | 2023-08-31 | 3 | Dennis | 1 |  |  | | | | | | |
-| 10 | Cilla | 18 | 14 | 18 | 4 | 0 | 0 | 22% | 0,3 | 1,3 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2023-12-07 | 1 | Razmik | 1 |  |  | | | | | | |
-|  | 2023-11-30 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-11-30 | 2 | Albert | 1 |  |  | | | | | | |
-|  | 2023-11-23 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-11-23 | 2 | Dennis | 1 |  |  | | | | | | |
-|  | 2023-11-16 | 1 | Mehmet | 1 | Vinst |  | | | | | | |
-|  | 2023-11-16 | 2 | Linnea | 1 | Vinst |  | | | | | | |
-|  | 2023-11-16 | 3 | Patrick | 1 |  |  | | | | | | |
-|  | 2023-11-09 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-11-09 | 2 | Micke | 1 |  |  | | | | | | |
-|  | 2023-11-02 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-11-02 | 2 | Dennis | 1 |  |  | | | | | | |
-|  | 2023-10-26 | 1 | Dan | 1 |  |  | | | | | | |
-|  | 2023-10-19 | 1 | Johan | 1 |  |  | | | | | | |
-|  | 2023-10-12 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-10-12 | 2 | Karaman | 1 | Vinst |  | | | | | | |
-|  | 2023-10-12 | 3 | Jocke | 1 |  |  | | | | | | |
-|  | 2023-10-05 | 1 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2023-10-05 | 2 | Razmik | 1 |  |  | | | | | | |
-|  | 2023-09-28 | 1 | Sia | 1 |  |  | | | | | | |
-|  | 2023-09-21 | 1 | Johan | 1 |  |  | | | | | | |
-|  | 2023-09-14 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-09-14 | 2 | Simon | 1 |  |  | | | | | | |
-|  | 2023-08-31 | 1 | Fredrik | 1 |  |  | | | | | | |
-| 11 | Anders | 16 | 13 | 16 | 3 | 0 | 0 | 19% | 0,2 | 1,2 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2023-12-07 | 1 | Karaman | 1 | Vinst |  | | | | | | |
-|  | 2023-12-07 | 2 | Robert | 1 |  |  | | | | | | |
-|  | 2023-11-23 | 1 | Micke | 1 |  |  | | | | | | |
-|  | 2023-11-16 | 1 | Patrick | 1 |  |  | | | | | | |
-|  | 2023-11-09 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-11-09 | 2 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2023-11-09 | 3 | Fredrik | 1 |  |  | | | | | | |
-|  | 2023-11-02 | 1 | Robert | 1 |  |  | | | | | | |
-|  | 2023-10-26 | 1 | Johan | 1 |  |  | | | | | | |
-|  | 2023-10-19 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-10-19 | 2 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2023-10-19 | 3 | Patrick | 1 |  |  | | | | | | |
-|  | 2023-10-12 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-10-12 | 2 | Jocke | 1 |  |  | | | | | | |
-|  | 2023-09-28 | 1 | Fredrik | 1 |  |  | | | | | | |
-|  | 2023-09-21 | 1 | Fredrik | 1 |  |  | | | | | | |
-|  | 2023-09-14 | 1 | Micke | 1 |  |  | | | | | | |
-|  | 2023-09-07 | 1 | Johan | 1 |  |  | | | | | | |
-|  | 2023-08-31 | 1 | Dennis | 1 |  |  | | | | | | |
-| 12 | Simon | 9 | 5 | 9 | 4 | 0 | 0 | 44% | 0,8 | 1,8 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2023-10-05 | 1 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2023-10-05 | 2 | Sia | 1 |  |  | | | | | | |
-|  | 2023-09-28 | 1 | Ani | 1 | Vinst |  | | | | | | |
-|  | 2023-09-28 | 2 | Fredrik | 1 | Vinst |  | | | | | | |
-|  | 2023-09-28 | 3 | Patrick | 1 |  |  | | | | | | |
-|  | 2023-09-21 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-09-21 | 2 | Sia | 1 |  |  | | | | | | |
-|  | 2023-09-14 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-09-14 | 2 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2023-09-14 | 3 | Mehmet | 1 |  |  | | | | | | |
-|  | 2023-08-31 | 1 | Jocke | 1 |  |  | | | | | | |
-| 13 | Ali | 7 | 3 | 7 | 4 | 0 | 0 | 57% | 1,3 | 2,3 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2023-12-07 | 1 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2023-12-07 | 2 | Patrick | 1 | Vinst |  | | | | | | |
-|  | 2023-12-07 | 3 | Johan | 1 |  |  | | | | | | |
-|  | 2023-11-30 | 1 | Dan | 1 | Vinst |  | | | | | | |
-|  | 2023-11-30 | 2 | Robert | 1 |  |  | | | | | | |
-|  | 2023-11-02 | 1 | Johan | 1 | Vinst |  | | | | | | |
-|  | 2023-11-02 | 2 | Robert | 1 |  |  | | | | | | |
-| 14 | Linnea | 6 | 4 | 6 | 2 | 0 | 0 | 33% | 0,5 | 1,5 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2023-11-16 | 1 | Sia | 1 | Vinst |  | | | | | | |
-|  | 2023-11-16 | 2 | Cilla | 1 |  |  | | | | | | |
-|  | 2023-10-26 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-10-26 | 2 | Dan | 1 | Vinst |  | | | | | | |
-|  | 2023-10-26 | 3 | Robert | 1 |  |  | | | | | | |
-|  | 2023-09-28 | 1 | Dan | 1 |  |  | | | | | | |
-|  | 2023-09-07 | 1 | Dan | 1 |  |  | | | | | | |
-| 15 | Zou | 2 | 2 | 2 | 0 | 0 | 0 | 0% | 0 | 1 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2023-09-14 | 1 | Robert | 1 |  |  | | | | | | |
-|  | 2023-08-31 | 1 | Mehmet | 1 |  |  | | | | | | |
-| 16 | Charlie | 1 | 1 | 1 | 0 | 0 | 0 | 0% | 0 | 1 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2023-09-14 | 1 | Bye |  |  |  | | | | | | |
-|  | 2023-09-14 | 2 | Mehmet | 1 |  |  | | | | | | |
-|  | Mattias | 1 | 1 | 1 | 0 | 0 | 0 | 0% | 0 | 1 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2023-08-31 | 1 | Robert | 1 |  |  | | | | | | |
+<table>
+<thead>
+<tr><th>Ranking</th><th>Namn</th><th>Poäng</th><th>T</th><th>M</th><th>V</th><th>1:a</th><th>2:a</th><th>%</th><th>V/T</th><th>P/T</th><th>Matcher</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td class="green"><a href="/p/spelarprofiler/patrick">Patrick</a></td><td>50</td><td>11</td><td>30</td><td>23</td><td>4</td><td>0</td><td class="percent70">77%</td><td>2,1</td><td>4,5</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>2</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-23</td><td>1</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-23</td><td>2</td><td>Albert</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-16</td><td>1</td><td>Anders</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-16</td><td>2</td><td>Fredrik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-16</td><td>3</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-16</td><td>4</td><td>Albert</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2023-11-02</td><td>1</td><td>Sia</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-02</td><td>2</td><td>Razmik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-02</td><td>3</td><td>Mehmet</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-02</td><td>4</td><td>Dennis</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2023-10-26</td><td>1</td><td>Albert</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-10-19</td><td>1</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-10-19</td><td>2</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-10-19</td><td>3</td><td>Anders</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-10-19</td><td>4</td><td>Sia</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2023-10-05</td><td>1</td><td>Mehmet</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-05</td><td>2</td><td>Dan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-05</td><td>3</td><td>Razmik</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-28</td><td>1</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-28</td><td>2</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-28</td><td>3</td><td>Simon</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-28</td><td>4</td><td>Dan</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2023-09-21</td><td>1</td><td>Dan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-21</td><td>2</td><td>Fredrik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-21</td><td>3</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-07</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-07</td><td>2</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-07</td><td>3</td><td>Dennis</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-08-31</td><td>1</td><td>Dan B</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-08-31</td><td>2</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>2</td><td class="green"><a href="/p/spelarprofiler/johan">Johan</a></td><td>41</td><td>11</td><td>26</td><td>18</td><td>3</td><td>0</td><td class="percent60">69%</td><td>1,6</td><td>3,7</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>1</td><td>Mehmet</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>2</td><td>Razmik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>3</td><td>Ali</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>4</td><td>Robert</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2023-11-23</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-23</td><td>2</td><td>Mehmet</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-02</td><td>1</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-10-26</td><td>1</td><td>Anders</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-10-26</td><td>2</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-19</td><td>1</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-19</td><td>2</td><td>Sia</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-10-05</td><td>1</td><td>Dan</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-28</td><td>1</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-21</td><td>1</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-21</td><td>2</td><td>Razmik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-21</td><td>3</td><td>Patrick</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-21</td><td>4</td><td>Micke</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2023-09-14</td><td>1</td><td>Sia</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-14</td><td>2</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-14</td><td>3</td><td>Dan</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-07</td><td>1</td><td>Anders</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-07</td><td>2</td><td>Ani</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-07</td><td>3</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-08-31</td><td>1</td><td>Sia</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-08-31</td><td>2</td><td>Patrick</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-08-31</td><td>3</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-08-31</td><td>4</td><td>Dennis</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+</tbody>
+<tbody>
+<tr><td>3</td><td class="green"><a href="/p/spelarprofiler/robertk">Robert</a></td><td>40</td><td>13</td><td>28</td><td>17</td><td>2</td><td>1</td><td class="percent60">61%</td><td>1,3</td><td>3,1</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>1</td><td>Fredrik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>2</td><td>Anders</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>3</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>4</td><td>Johan</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2023-11-30</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-30</td><td>2</td><td>Ali</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-30</td><td>3</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-30</td><td>4</td><td>Albert</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2023-11-23</td><td>1</td><td>Albert</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-16</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-16</td><td>2</td><td>Dan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-16</td><td>3</td><td>Albert</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-09</td><td>1</td><td>Fredrik</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-02</td><td>1</td><td>Anders</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-02</td><td>2</td><td>Ali</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-02</td><td>3</td><td>Dennis</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-26</td><td>1</td><td>Fredrik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-26</td><td>2</td><td>Johan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-26</td><td>3</td><td>Linnea</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-26</td><td>4</td><td>Karaman</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2023-10-19</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-10-19</td><td>2</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-28</td><td>1</td><td>Johan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-28</td><td>2</td><td>Sia</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-21</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-21</td><td>2</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-14</td><td>1</td><td>Zou</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-14</td><td>2</td><td>Dan</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-07</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-07</td><td>2</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-08-31</td><td>1</td><td>Mattias</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-08-31</td><td>2</td><td>Fredrik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-08-31</td><td>3</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>4</td><td class="green">Sia</td><td>33</td><td>13</td><td>26</td><td>14</td><td>1</td><td>1</td><td class="percent50">54%</td><td>1,1</td><td>2,5</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>1</td><td>Dennis</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>2</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-23</td><td>1</td><td>Fredrik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-23</td><td>2</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-16</td><td>1</td><td>Linnea</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-02</td><td>1</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-26</td><td>1</td><td>Razmik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-26</td><td>2</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-26</td><td>3</td><td>Karaman</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-10-19</td><td>1</td><td>Fredrik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-10-19</td><td>2</td><td>Johan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-10-19</td><td>3</td><td>Dan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-10-19</td><td>4</td><td>Patrick</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2023-10-12</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-12</td><td>2</td><td>Fredrik</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-10-05</td><td>1</td><td>Karaman</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-10-05</td><td>2</td><td>Simon</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-10-05</td><td>3</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-10-05</td><td>4</td><td>Razmik</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2023-09-28</td><td>1</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-28</td><td>2</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-28</td><td>3</td><td>Dan</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-21</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-21</td><td>2</td><td>Simon</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-21</td><td>3</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-14</td><td>1</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-07</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-07</td><td>2</td><td>Dennis</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-08-31</td><td>1</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>5</td><td class="yellow">Dan</td><td>31</td><td>14</td><td>27</td><td>13</td><td>0</td><td>2</td><td class="percent40">48%</td><td>0,9</td><td>2,2</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>1</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-30</td><td>1</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-16</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-16</td><td>2</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-09</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-09</td><td>2</td><td>Razmik</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-02</td><td>1</td><td>Razmik</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-10-26</td><td>1</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-10-26</td><td>2</td><td>Linnea</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-19</td><td>1</td><td>Razmik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-19</td><td>2</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-19</td><td>3</td><td>Sia</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-10-12</td><td>1</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-10-12</td><td>2</td><td>Mehmet</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-10-12</td><td>3</td><td>Fredrik</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-05</td><td>1</td><td>Johan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-05</td><td>2</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-28</td><td>1</td><td>Linnea</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-28</td><td>2</td><td>Razmik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-28</td><td>3</td><td>Sia</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-28</td><td>4</td><td>Patrick</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2023-09-21</td><td>1</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-14</td><td>1</td><td>Fredrik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-14</td><td>2</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-14</td><td>3</td><td>Johan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-14</td><td>4</td><td>Mehmet</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2023-09-07</td><td>1</td><td>Linnea</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-07</td><td>2</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-08-31</td><td>1</td><td>Razmik</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>6</td><td class="yellow">Dennis</td><td>28</td><td>5</td><td>14</td><td>11</td><td>2</td><td>2</td><td class="percent70">79%</td><td>2,2</td><td>5,6</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>1</td><td>Sia</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-23</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-23</td><td>2</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-23</td><td>3</td><td>Mehmet</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-23</td><td>4</td><td>Albert</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2023-11-02</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-02</td><td>2</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-02</td><td>3</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-02</td><td>4</td><td>Patrick</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2023-09-07</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-07</td><td>2</td><td>Sia</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-07</td><td>3</td><td>Patrick</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-07</td><td>4</td><td>Jocke</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2023-08-31</td><td>1</td><td>Anders</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-08-31</td><td>2</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-08-31</td><td>3</td><td>Mehmet</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-08-31</td><td>4</td><td>Johan</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+</tbody>
+<tbody>
+<tr><td>7</td><td class="yellow"><a href="/p/spelarprofiler/fredrika">Fredrik</a></td><td>27</td><td>14</td><td>23</td><td>9</td><td>0</td><td>2</td><td class="percent30">39%</td><td>0,6</td><td>1,9</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>1</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-30</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-30</td><td>2</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-23</td><td>1</td><td>Sia</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-16</td><td>1</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-16</td><td>2</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-09</td><td>1</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-09</td><td>2</td><td>Karaman</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-09</td><td>3</td><td>Anders</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-09</td><td>4</td><td>Micke</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2023-11-02</td><td>1</td><td>Karaman</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-26</td><td>1</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-10-19</td><td>1</td><td>Sia</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-12</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-12</td><td>2</td><td>Sia</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-12</td><td>3</td><td>Dan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-12</td><td>4</td><td>Jocke</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2023-10-05</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-10-05</td><td>2</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-28</td><td>1</td><td>Anders</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-28</td><td>2</td><td>Simon</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-21</td><td>1</td><td>Anders</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-21</td><td>2</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-14</td><td>1</td><td>Dan</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-08-31</td><td>1</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-08-31</td><td>2</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>8</td><td class="yellow"><a href="/p/spelarprofiler/albertb">Albert</a></td><td>25</td><td>9</td><td>19</td><td>10</td><td>0</td><td>3</td><td class="percent50">53%</td><td>1,1</td><td>2,8</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>1</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-30</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-30</td><td>2</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-30</td><td>3</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-30</td><td>4</td><td>Robert</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2023-11-23</td><td>1</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-23</td><td>2</td><td>Patrick</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-23</td><td>3</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-23</td><td>4</td><td>Dennis</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2023-11-16</td><td>1</td><td>Karaman</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-16</td><td>2</td><td>Razmik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-16</td><td>3</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-16</td><td>4</td><td>Patrick</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2023-11-09</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-09</td><td>2</td><td>Anders</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-10-26</td><td>1</td><td>Patrick</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-10-26</td><td>2</td><td>Sia</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-19</td><td>1</td><td>Karaman</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-19</td><td>2</td><td>Dan</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-10-12</td><td>1</td><td>Dan</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-05</td><td>1</td><td>Simon</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>9</td><td class="yellow">Mehmet</td><td>23</td><td>9</td><td>18</td><td>10</td><td>1</td><td>0</td><td class="percent50">56%</td><td>1,1</td><td>2,6</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>1</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-23</td><td>1</td><td>Razmik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-23</td><td>2</td><td>Johan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-23</td><td>3</td><td>Dennis</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-16</td><td>1</td><td>Cilla</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-02</td><td>1</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-02</td><td>2</td><td>Karaman</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-02</td><td>3</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-26</td><td>1</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-10-12</td><td>1</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-10-12</td><td>2</td><td>Dan</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-05</td><td>1</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-14</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-14</td><td>2</td><td>Charlie</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-14</td><td>3</td><td>Simon</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-14</td><td>4</td><td>Dan</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2023-08-31</td><td>1</td><td>Zou</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-08-31</td><td>2</td><td>Razmik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-08-31</td><td>3</td><td>Dennis</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>10</td><td class="yellow"><a href="/p/spelarprofiler/cilla">Cilla</a></td><td>18</td><td>14</td><td>18</td><td>4</td><td>0</td><td>0</td><td class="percent20">22%</td><td>0,3</td><td>1,3</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>1</td><td>Razmik</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-30</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-30</td><td>2</td><td>Albert</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-23</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-23</td><td>2</td><td>Dennis</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-16</td><td>1</td><td>Mehmet</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-16</td><td>2</td><td>Linnea</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-16</td><td>3</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-09</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-09</td><td>2</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-02</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-02</td><td>2</td><td>Dennis</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-26</td><td>1</td><td>Dan</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-10-19</td><td>1</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-12</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-12</td><td>2</td><td>Karaman</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-12</td><td>3</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-10-05</td><td>1</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-10-05</td><td>2</td><td>Razmik</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-28</td><td>1</td><td>Sia</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-21</td><td>1</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-14</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-14</td><td>2</td><td>Simon</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-08-31</td><td>1</td><td>Fredrik</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>11</td><td class="yellow">Anders</td><td>16</td><td>13</td><td>16</td><td>3</td><td>0</td><td>0</td><td class="percent10">19%</td><td>0,2</td><td>1,2</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>1</td><td>Karaman</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>2</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-23</td><td>1</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-16</td><td>1</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-09</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-09</td><td>2</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-09</td><td>3</td><td>Fredrik</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-02</td><td>1</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-10-26</td><td>1</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-19</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-19</td><td>2</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-19</td><td>3</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-10-12</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-10-12</td><td>2</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-28</td><td>1</td><td>Fredrik</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-21</td><td>1</td><td>Fredrik</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-14</td><td>1</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-07</td><td>1</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-08-31</td><td>1</td><td>Dennis</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>12</td><td class="yellow"><a href="/p/spelarprofiler/simono">Simon</a></td><td>9</td><td>5</td><td>9</td><td>4</td><td>0</td><td>0</td><td class="percent40">44%</td><td>0,8</td><td>1,8</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2023-10-05</td><td>1</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-10-05</td><td>2</td><td>Sia</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-28</td><td>1</td><td>Ani</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-28</td><td>2</td><td>Fredrik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-28</td><td>3</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-21</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-21</td><td>2</td><td>Sia</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-14</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-14</td><td>2</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-09-14</td><td>3</td><td>Mehmet</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-08-31</td><td>1</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>13</td><td><a href="/p/spelarprofiler/ali">Ali</a></td><td>7</td><td>3</td><td>7</td><td>4</td><td>0</td><td>0</td><td class="percent50">57%</td><td>1,3</td><td>2,3</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>1</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>2</td><td>Patrick</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-12-07</td><td>3</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-11-30</td><td>1</td><td>Dan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-11-30</td><td>2</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-02</td><td>1</td><td>Johan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-02</td><td>2</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>14</td><td>Linnea</td><td>6</td><td>4</td><td>6</td><td>2</td><td>0</td><td>0</td><td class="percent30">33%</td><td>0,5</td><td>1,5</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2023-11-16</td><td>1</td><td>Sia</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-11-16</td><td>2</td><td>Cilla</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-10-26</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2023-10-26</td><td>2</td><td>Dan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2023-10-26</td><td>3</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-28</td><td>1</td><td>Dan</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-09-07</td><td>1</td><td>Dan</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>15</td><td>Zou</td><td>2</td><td>2</td><td>2</td><td>0</td><td>0</td><td>0</td><td class="percent0">0%</td><td>0</td><td>1</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2023-09-14</td><td>1</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2023-08-31</td><td>1</td><td>Mehmet</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>16</td><td><a href="/p/spelarprofiler/charlie">Charlie</a></td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td class="percent0">0%</td><td>0</td><td>1</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2023-09-14</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2023-09-14</td><td>2</td><td>Mehmet</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td></td><td><a href="/p/spelarprofiler/mattias">Mattias</a></td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td class="percent0">0%</td><td>0</td><td>1</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2023-08-31</td><td>1</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+</tbody>
+</table>
 
 **Förklaring:**  
 T = Antal spelade torsdagsturneringar, av totalt 15.  
