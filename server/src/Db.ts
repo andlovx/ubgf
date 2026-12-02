@@ -17,6 +17,16 @@ export interface User {
   lastLoginAt: string | null;
   /** Whether the user can log in with a password. */
   hasPassword: boolean;
+  /** `pending`: an application for membership that an administrator has not yet approved. */
+  status: UserStatus;
+}
+
+export type UserStatus = 'active' | 'pending';
+
+/** An application for membership, as administrators see it. */
+export interface Application extends User {
+  /** What the applicant wrote to the board, if anything. */
+  note: string | null;
 }
 
 /** A root (supervisor) account, defined by an entry of `SUPER_USERS` in `.env`. */
@@ -36,6 +46,8 @@ export interface UserInput {
  * site configuration and are readable by everyone, so nothing secret belongs here.
  */
 export const SETTING_DEFAULTS = {
+  /** '1' when visitors may apply for membership on the Bli medlem page, '0' when not. */
+  signup_enabled: '1',
   site_title: 'UBGF',
   site_tagline: 'Uppsala Backgammon Förening',
   home_page: 'index',
@@ -97,13 +109,20 @@ const MIGRATIONS = [
   `
   ALTER TABLE users ADD COLUMN password_hash TEXT;
   `,
+  // Applications for membership are users with the status 'pending', who
+  // cannot log in until an administrator approves them.
+  `
+  ALTER TABLE users ADD COLUMN status TEXT NOT NULL DEFAULT 'active'
+    CHECK (status IN ('active', 'pending'));
+  ALTER TABLE users ADD COLUMN signup_note TEXT;
+  `,
 ];
 
 /** Never the password hash itself: only whether there is one. */
 const USER_COLUMNS = `
   id, email, name, avatar_url AS avatarUrl, role,
   created_at AS createdAt, last_login_at AS lastLoginAt,
-  password_hash IS NOT NULL AS hasPassword
+  password_hash IS NOT NULL AS hasPassword, status
 `;
 
 const EMAIL_PATTERN = /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/;
@@ -204,11 +223,73 @@ export class Db {
     );
   }
 
+  /** The members: everyone but those whose application is waiting. */
   listUsers(): User[] {
     const users = this.sqlite
-      .prepare(`SELECT ${USER_COLUMNS} FROM users ORDER BY name COLLATE NOCASE, id`)
+      .prepare(
+        `SELECT ${USER_COLUMNS} FROM users WHERE status = 'active'
+         ORDER BY name COLLATE NOCASE, id`,
+      )
       .all() as User[];
     return users.map((user) => this.effective(user));
+  }
+
+  // --- applications for membership -----------------------------------------
+
+  /** Applications waiting for approval, oldest first. */
+  listApplications(): Application[] {
+    const rows = this.sqlite
+      .prepare(
+        `SELECT ${USER_COLUMNS}, signup_note AS note FROM users WHERE status = 'pending'
+         ORDER BY created_at, id`,
+      )
+      .all() as Application[];
+    return rows.map((row) => this.effective(row));
+  }
+
+  countApplications(): number {
+    return (
+      this.sqlite.prepare(`SELECT count(*) AS n FROM users WHERE status = 'pending'`).get() as {
+        n: number;
+      }
+    ).n;
+  }
+
+  /**
+   * Stores an application. `passwordHash` is null for one made through Google
+   * or Facebook. The caller checks first that the email is free.
+   */
+  createApplication(
+    input: { email: string; name: string; note: string | null },
+    passwordHash: string | null,
+  ): void {
+    this.sqlite
+      .prepare(
+        `INSERT INTO users (email, name, role, status, signup_note, password_hash)
+         VALUES (@email, @name, 'user', 'pending', @note, @passwordHash)`,
+      )
+      .run({ ...input, email: input.email.toLowerCase(), passwordHash });
+  }
+
+  /** Makes an application a member. Returns the member, or undefined if there was no such application. */
+  approveApplication(id: number): User | undefined {
+    return this.effective(
+      this.sqlite
+        .prepare(
+          `UPDATE users SET status = 'active', signup_note = NULL
+           WHERE id = ? AND status = 'pending' RETURNING ${USER_COLUMNS}`,
+        )
+        .get(id) as User | undefined,
+    );
+  }
+
+  /** Whether the address has an application waiting. */
+  isPending(email: string): boolean {
+    return (
+      this.sqlite
+        .prepare(`SELECT 1 FROM users WHERE email = ? AND status = 'pending'`)
+        .get(email.toLowerCase()) !== undefined
+    );
   }
 
   /** The caller checks first that the email is free. */
@@ -283,8 +364,9 @@ export class Db {
 
   /**
    * Called when somebody has proved they own `email`. Returns their account,
-   * or undefined when no administrator has added them: only known users may
-   * log in. A super user needs no row in advance; one is created here.
+   * or undefined when no administrator has added them or their application
+   * is still waiting: only approved members may log in. A super user needs no
+   * row in advance; one is created here.
    */
   recordLogin(email: string, avatarUrl: string | null): User | undefined {
     const address = email.toLowerCase();
@@ -303,7 +385,7 @@ export class Db {
           `UPDATE users SET
              avatar_url = COALESCE(?, avatar_url),
              last_login_at = CURRENT_TIMESTAMP
-           WHERE email = ? RETURNING ${USER_COLUMNS}`,
+           WHERE email = ? AND status = 'active' RETURNING ${USER_COLUMNS}`,
         )
         .get(avatarUrl, address) as User | undefined,
     );

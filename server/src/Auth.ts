@@ -1,4 +1,4 @@
-import express, { type Express, type RequestHandler } from 'express';
+import express, { type Express, type Request, type RequestHandler } from 'express';
 import session from 'express-session';
 import passport from 'passport';
 import { Strategy as FacebookStrategy } from 'passport-facebook';
@@ -6,6 +6,7 @@ import { Strategy as GoogleStrategy } from 'passport-google-oauth20';
 import type { Config } from './Config.js';
 import type { Db, User as AppUser } from './Db.js';
 import type { Passwords } from './Passwords.js';
+import type { Signups } from './Signups.js';
 import { Roles } from './Roles.js';
 import { SqliteSessionStore } from './SqliteSessionStore.js';
 
@@ -17,8 +18,28 @@ declare global {
   }
 }
 
+declare module 'express-session' {
+  interface SessionData {
+    /** Set while a visitor applies for membership through Google or Facebook. */
+    signup?: { note?: string };
+  }
+}
+
+/** What happened when Google or Facebook sent a visitor back without a member to log in. */
+type Outcome = 'pending' | 'created' | 'closed' | 'limited' | 'failed';
+
+/** Where the visitor is sent for each outcome; the client shows the matching message. */
+const OUTCOME_REDIRECTS: Record<Outcome, string> = {
+  pending: '/login?vantar=1',
+  created: '/registrera?skickad=1',
+  closed: '/registrera?stangd=1',
+  limited: '/registrera?for-manga=1',
+  failed: '/login?error=1',
+};
+
+type Done = (err: unknown, user?: AppUser | false, info?: { outcome: Outcome }) => void;
+
 const SESSION_TTL_MS = 30 * 24 * 60 * 60 * 1000;
-const CALLBACK_OPTIONS = { failureRedirect: '/login?error=1', successRedirect: '/' };
 
 /** Sessions, Passport strategies and the `/auth/*` routes. */
 export class Auth {
@@ -52,6 +73,7 @@ export class Auth {
     private readonly config: Config,
     private readonly db: Db,
     private readonly passwords: Passwords,
+    private readonly signups: Signups,
   ) {}
 
   /** Installs sessions, passport and the `/auth/*` routes on `app`. */
@@ -91,6 +113,62 @@ export class Auth {
    * Returns false, which Passport treats as a failed login, when there is no
    * email or no administrator has added the address.
    */
+  /**
+   * Notes whether the visitor is applying for membership (`?signup=1`, with an
+   * optional `note`) before they are sent to Google or Facebook, so the answer
+   * can be told apart from an ordinary login when they come back.
+   */
+  private static readonly rememberSignup: RequestHandler = (req, _res, next) => {
+    if (req.query.signup === '1') {
+      const note = typeof req.query.note === 'string' ? req.query.note.slice(0, 1000) : undefined;
+      req.session.signup = { note };
+    } else {
+      delete req.session.signup;
+    }
+    next();
+  };
+
+  /**
+   * Decides what a confirmed address from Google or Facebook leads to: a login
+   * for a member; an application, when the visitor came from the Bli medlem
+   * page; otherwise a failed login. A visitor who clicked "log in" by mistake
+   * without being a member therefore applies for nothing.
+   */
+  private verify(
+    req: Request,
+    email: string | null,
+    name: string,
+    avatarUrl: string | null,
+    done: Done,
+  ): void {
+    const user = this.login(email, avatarUrl);
+    if (user) return done(null, user);
+    const signup = req.session.signup;
+    delete req.session.signup;
+    if (!email) return done(null, false, { outcome: 'failed' });
+    if (signup) {
+      const outcome = this.signups.fromProvider(email, name, signup.note, req.ip ?? 'unknown');
+      return done(null, false, { outcome });
+    }
+    if (this.db.isPending(email)) return done(null, false, { outcome: 'pending' });
+    done(null, false, { outcome: 'failed' });
+  }
+
+  /** The route Google or Facebook sends the visitor back to. */
+  private callback(provider: 'google' | 'facebook'): RequestHandler {
+    return (req, res, next) => {
+      const finish = (err: unknown, user?: AppUser | false, info?: { outcome?: Outcome }) => {
+        if (err) return next(err);
+        if (user)
+          return req.login(user, (loginError) =>
+            loginError ? next(loginError) : res.redirect('/'),
+          );
+        res.redirect(OUTCOME_REDIRECTS[info?.outcome ?? 'failed'] ?? OUTCOME_REDIRECTS.failed);
+      };
+      this.passport.authenticate(provider, finish)(req, res, next);
+    };
+  }
+
   private login(email: string | null, avatarUrl: string | null): AppUser | false {
     if (!email) return false;
     return this.db.recordLogin(email, avatarUrl) ?? false;
@@ -106,16 +184,17 @@ export class Auth {
           callbackURL: `${this.config.publicUrl}/auth/google/callback`,
           scope: ['profile', 'email'],
           state: true,
+          passReqToCallback: true,
         },
-        (_accessToken, _refreshToken, profile, done) => {
+        (req, _accessToken, _refreshToken, profile, done) => {
           // Unverified addresses are dropped: the email is what identifies the account.
           const email = profile.emails?.find((entry) => entry.verified)?.value ?? null;
-          done(null, this.login(email, profile.photos?.[0]?.value ?? null));
+          this.verify(req, email, profile.displayName, profile.photos?.[0]?.value ?? null, done);
         },
       ),
     );
-    app.get('/auth/google', this.passport.authenticate('google'));
-    app.get('/auth/google/callback', this.passport.authenticate('google', CALLBACK_OPTIONS));
+    app.get('/auth/google', Auth.rememberSignup, this.passport.authenticate('google'));
+    app.get('/auth/google/callback', this.callback('google'));
   }
 
   private installFacebook(app: Express, credentials: NonNullable<Config['facebook']>): void {
@@ -128,15 +207,20 @@ export class Auth {
           callbackURL: `${this.config.publicUrl}/auth/facebook/callback`,
           profileFields: ['id', 'displayName', 'emails', 'photos'],
           state: true,
+          passReqToCallback: true,
         },
-        (_accessToken, _refreshToken, profile, done) => {
+        (req, _accessToken, _refreshToken, profile, done) => {
           const email = profile.emails?.[0]?.value ?? null;
-          done(null, this.login(email, profile.photos?.[0]?.value ?? null));
+          this.verify(req, email, profile.displayName, profile.photos?.[0]?.value ?? null, done);
         },
       ),
     );
-    app.get('/auth/facebook', this.passport.authenticate('facebook', { scope: ['email'] }));
-    app.get('/auth/facebook/callback', this.passport.authenticate('facebook', CALLBACK_OPTIONS));
+    app.get(
+      '/auth/facebook',
+      Auth.rememberSignup,
+      this.passport.authenticate('facebook', { scope: ['email'] }),
+    );
+    app.get('/auth/facebook/callback', this.callback('facebook'));
   }
 
   /**
@@ -175,7 +259,10 @@ export class Auth {
       }
       const user = this.login(email, null);
       if (!user) {
-        res.status(403).json({ error: 'Det finns ingen användare med den e-postadressen' });
+        const error = this.db.isPending(email)
+          ? 'Ansökan om medlemskap väntar på att godkännas av en administratör.'
+          : 'Det finns ingen användare med den e-postadressen';
+        res.status(403).json({ error });
         return;
       }
       req.login(user, (err) => (err ? next(err) : res.json({ user })));

@@ -1,11 +1,12 @@
 import express, { Router, type Request, type RequestHandler, type Response } from 'express';
 import { Auth } from './Auth.js';
 import { ImageStore } from './ImageStore.js';
-import { Db, type Settings, type User, type UserInput } from './Db.js';
+import { Db, type Application, type Settings, type User, type UserInput } from './Db.js';
 import { PageAccess } from './PageAccess.js';
 import type { PageSource } from './PageFile.js';
 import { PageStore, type Page } from './PageStore.js';
 import type { PasswordResult, Passwords } from './Passwords.js';
+import type { Signups } from './Signups.js';
 import { Roles } from './Roles.js';
 
 const MAX_MARKDOWN_LENGTH = 1_000_000;
@@ -19,6 +20,7 @@ export class Api {
     private readonly pages: PageStore,
     private readonly images: ImageStore,
     private readonly passwords: Passwords,
+    private readonly signups: Signups,
     private readonly providers: string[],
   ) {
     const { router } = this;
@@ -27,6 +29,7 @@ export class Api {
 
     router.get('/me', this.getMe);
     router.put('/me/password', Auth.requireUser, this.putMyPassword);
+    router.post('/signup', this.postSignup);
 
     router.get('/settings', this.getSettings);
     router.put('/settings', admin, this.putSettings);
@@ -50,6 +53,10 @@ export class Api {
     router.patch('/users/:id', admin, this.patchUser);
     router.delete('/users/:id', admin, this.deleteUser);
     router.put('/users/:id/password', admin, this.putUserPassword);
+
+    router.get('/applications', admin, this.listApplications);
+    router.post('/applications/:id/approve', admin, this.approveApplication);
+    router.delete('/applications/:id', admin, this.rejectApplication);
     router.delete('/users/:id/password', admin, this.deleteUserPassword);
 
     router.use((_req, res) => {
@@ -86,6 +93,9 @@ export class Api {
     res.json({
       user: req.user ? Api.publicUser(req.user) : null,
       providers: this.providers,
+      signupOpen: this.signups.isOpen(),
+      // Administrators are not told by email, so the header shows how many applications wait.
+      ...(Roles.isAdmin(req.user) ? { applications: this.db.countApplications() } : {}),
     });
   };
 
@@ -256,6 +266,44 @@ export class Api {
       return;
     }
     this.db.deleteUser(target.id);
+    res.status(204).end();
+  };
+
+  // --- applications for membership ---------------------------------------
+
+  private readonly postSignup: RequestHandler = async (req, res) => {
+    const result = await this.signups.apply(req.body ?? {}, req.ip ?? 'unknown');
+    if (!result.ok) res.status(result.status).json({ error: result.error });
+    else res.status(202).end();
+  };
+
+  private static publicApplication(application: Application) {
+    const { note, createdAt } = application;
+    return { ...Api.publicUser(application), note, createdAt };
+  }
+
+  private readonly listApplications: RequestHandler = (_req, res) => {
+    res.json(this.db.listApplications().map(Api.publicApplication));
+  };
+
+  /** The waiting application an administrator acts on, or undefined after answering why not. */
+  private application(req: Request, res: Response): Application | undefined {
+    const id = Number(req.params.id);
+    const application = this.db.listApplications().find((entry) => entry.id === id);
+    if (!application) res.status(404).json({ error: 'Ansökan hittades inte' });
+    return application;
+  }
+
+  private readonly approveApplication: RequestHandler = (req, res) => {
+    const application = this.application(req, res);
+    if (!application) return;
+    res.json(Api.publicUser(this.db.approveApplication(application.id)!));
+  };
+
+  private readonly rejectApplication: RequestHandler = (req, res) => {
+    const application = this.application(req, res);
+    if (!application) return;
+    this.db.deleteUser(application.id);
     res.status(204).end();
   };
 

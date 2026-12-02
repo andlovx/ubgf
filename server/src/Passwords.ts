@@ -5,7 +5,7 @@ import { PasswordHasher } from './PasswordHasher.js';
 /** The outcome of a password check: the user, or the HTTP status and message to answer with. */
 export type PasswordResult =
   | { ok: true; user: User }
-  | { ok: false; status: 400 | 401 | 429; error: string; retryAfter?: number };
+  | { ok: false; status: 400 | 401 | 403 | 429; error: string; retryAfter?: number };
 
 /** The same answer for a wrong password and an unknown address, so neither can be told apart. */
 const WRONG = 'Fel e-postadress eller lösenord.';
@@ -34,7 +34,15 @@ export class Passwords {
     const result = await this.check(address, password, ip);
     if (!result) return { ok: false, status: 401, error: WRONG };
     if (!result.ok) return result;
-    // Only now is the user known to be who they say: record the login.
+    // Only now is the visitor known to be who they say: telling them their
+    // application is waiting reveals nothing to anyone else.
+    if (this.db.isPending(address)) {
+      return {
+        ok: false,
+        status: 403,
+        error: 'Din ansökan om medlemskap väntar på att godkännas av en administratör.',
+      };
+    }
     const user = this.db.recordLogin(address, null);
     return user ? { ok: true, user } : { ok: false, status: 401, error: WRONG };
   }

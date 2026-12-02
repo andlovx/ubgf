@@ -348,6 +348,98 @@ describe('API permissions', () => {
     });
   });
 
+  describe('applications for membership', () => {
+    const PASSWORD = 'ett långt lösenord';
+    const apply = (fields: Record<string, unknown>) =>
+      request(app)
+        .post('/api/signup')
+        .send({ name: 'Nils Ny', email: 'nils@example.com', password: PASSWORD, ...fields });
+    const login = (email: string, password: string) =>
+      request.agent(app).post('/auth/password').send({ email, password });
+
+    it('takes an application that cannot log in until it is approved', async () => {
+      await apply({ note: 'Jag spelar på torsdagarna.' }).expect(202);
+      const waiting = await login('nils@example.com', PASSWORD).expect(403);
+      expect(waiting.body.error).toMatch(/väntar/);
+      // A wrong password does not reveal that the application exists.
+      const wrong = await login('nils@example.com', 'fel lösenord här').expect(401);
+      expect(wrong.body.error).toBe((await login('ingen@example.com', PASSWORD)).body.error);
+      await request.agent(app).post('/auth/dev').send({ email: 'nils@example.com' }).expect(403);
+
+      const admin = await agentFor(ADMIN);
+      expect((await admin.get('/api/me')).body.applications).toBe(1);
+      const list = (await admin.get('/api/applications').expect(200)).body;
+      expect(list).toMatchObject([
+        { email: 'nils@example.com', note: 'Jag spelar på torsdagarna.', hasPassword: true },
+      ]);
+      const members = (await admin.get('/api/users')).body.map(
+        (user: { email: string }) => user.email,
+      );
+      expect(members).not.toContain('nils@example.com');
+
+      const approved = await admin.post(`/api/applications/${list[0].id}/approve`).expect(200);
+      expect(approved.body).toMatchObject({ email: 'nils@example.com', role: 'user' });
+      await login('nils@example.com', PASSWORD).expect(204);
+      expect((await admin.get('/api/me')).body.applications).toBe(0);
+      await admin.post(`/api/applications/${list[0].id}/approve`).expect(404);
+    });
+
+    it('lets administrators reject an application', async () => {
+      await apply({}).expect(202);
+      const admin = await agentFor(ADMIN);
+      const [application] = (await admin.get('/api/applications')).body;
+      await admin.delete(`/api/applications/${application.id}`).expect(204);
+      expect(db.getUserByEmail('nils@example.com')).toBeUndefined();
+      // The address is free again.
+      await apply({}).expect(202);
+      expect(db.isPending('nils@example.com')).toBe(true);
+    });
+
+    it('answers the same for an address that is taken, and changes nothing', async () => {
+      const before = db.getUserByEmail(USER)!;
+      for (const email of [USER, ROOT.toUpperCase()]) await apply({ email }).expect(202);
+      await apply({}).expect(202);
+      expect(db.getUserByEmail(USER)).toEqual(before);
+      expect(db.passwordHash(USER)).toBeUndefined();
+      expect(db.getUserByEmail(ROOT)).toBeUndefined();
+      expect(db.listApplications().map((entry) => entry.name)).toEqual(['Nils Ny']);
+    });
+
+    it('checks what is sent, and keeps applications away from ordinary users', async () => {
+      await apply({ password: 'kort' }).expect(400);
+      await apply({ email: 'inte en adress' }).expect(400);
+      await apply({ name: '' }).expect(400);
+      await apply({ note: 'x'.repeat(1001) }).expect(400);
+      expect(db.countApplications()).toBe(0);
+      const user = await agentFor(USER);
+      await user.get('/api/applications').expect(403);
+      expect((await user.get('/api/me')).body.applications).toBeUndefined();
+    });
+
+    it('limits applications from one address', async () => {
+      for (let i = 0; i < 3; i++) await apply({ email: `ny${i}@example.com` }).expect(202);
+      await apply({ email: 'ny3@example.com' }).expect(429);
+      expect(db.countApplications()).toBe(3);
+    });
+
+    it('can be closed under Admin', async () => {
+      const admin = await agentFor(ADMIN);
+      await admin.put('/api/settings').send({ signup_enabled: '0' }).expect(200);
+      expect((await request(app).get('/api/me')).body.signupOpen).toBe(false);
+      const closed = await apply({}).expect(403);
+      expect(closed.body.error).toMatch(/inte .*just nu/);
+    });
+
+    it('does not let an administrator add a user whose application is waiting', async () => {
+      await apply({}).expect(202);
+      const admin = await agentFor(ADMIN);
+      await admin
+        .post('/api/users')
+        .send({ email: 'nils@example.com', name: 'Nils', role: 'user' })
+        .expect(409);
+    });
+  });
+
   it('ends the session on logout', async () => {
     const user = await agentFor(USER);
     await user.post('/auth/logout').expect(204);
