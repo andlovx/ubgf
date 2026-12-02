@@ -137,7 +137,7 @@ Only content is taken over: text, headings, lists, tables, links and images. Lay
 
 The rules, and where each one lives:
 
-- **Text encoding** (`SiteFetcher.decode`). The old pages mix Windows-1252 and UTF-8 and the old server sends no charset, so each page is decoded with the encoding its own `<meta>` tag declares.
+- **Text encoding** (`SiteFetcher.decode`). The old pages mix Windows-1252 and UTF-8 and the old server sends no charset. A page that is valid UTF-8 is read as UTF-8, whatever it declares: some declare nothing, and some declare ISO-8859-1 although they are UTF-8, which once gave text like "OmgÃ¥ng". Any other page is decoded with the encoding its own `<meta>` tag declares, or Windows-1252.
 - **Framesets** (`SiteImporter.loadDocument`). A page that is a frameset is replaced by the documents of its frames, separated by a horizontal rule.
 - **Part of a page** (`SiteImporter.loadDocument`). A menu link with a fragment, `main.htm#kontakt`, imports the page from that anchor to its end.
 - **Headings** (`LegacyHtmlCleaner.promoteHeadings`). The old pages rarely use heading tags. A paragraph of at most 100 characters, mostly set in `<font size>` 6, 5 or 4, becomes a heading of level 1, 2 or 3. Paragraphs containing links are left alone, since those are navigation.
