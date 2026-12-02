@@ -1,56 +1,39 @@
 ---
-title: 2026 2026 10 29 1830 torsdagsturnering
+title: "UBGF torsdagsturnering HT #10, 2026-10-29"
 visibility: public
 ---
-2026-10-29 UBGF torsdagsturnering HT #10 12 spelare
+## UBGF torsdagsturnering HT \#10, 2026-10-29
 
-Omgång 1 till 7
+12 spelare
 
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Ruzmik Shanazari (3211)
-
-Anders Lövgren (2671)  
-Robert Ricciuti (1537)
-
-Jonael Jerström Brewer (3347)  
-Jon Brewer (3346)
-
-Bijan Rafiee (2781)  
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)
-
-Zhouhaier Jha (2752)  
-[Johan Norberg](/p/spelarprofiler/johan) (2486)
-
-Dan Sandberg (1021)  
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)
-
-Omgång 2 till 7
-
-Cilla Clark (1942)  
-Bye (11100)
-
-Anders Lövgren (2671)  
-Bye (11100)
-
-Jonael Jerström Brewer (3347)  
-Bijan Rafiee (2781)
-
-Dan Sandberg (1021)  
-Zhouhaier Jha (2752)
-
-Semifinal till 7
-
-Cilla Clark (1942)  
-Anders Lövgren (2671)
-
-Dan Sandberg (1021)  
-Jonael Jerström Brewer (3347)
-
-Final till 7
-
-Dan Sandberg (1021)  
-Cilla Clark (1942)
-
-Segrare
-
-Dan Sandberg (1021)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Ruzmik Shanazari (3211)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Robert Ricciuti (1537)</p>
+<p class="bracket-match">Jonael Jerström Brewer (3347)<br>Jon Brewer (3346)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Bye (11100)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Bye (11100)</p>
+<p class="bracket-match">Jonael Jerström Brewer (3347)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Zhouhaier Jha (2752)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Jonael Jerström Brewer (3347)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Cilla Clark (1942)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Dan Sandberg (1021)</p>
+</div>
+</div>

@@ -1,62 +1,41 @@
 ---
-title: 2026 2026 05 21 1830 torsdagsturnering
+title: "UBGF torsdagsturnering VT #20, 2026-05-21"
 visibility: public
 ---
-2026-05-21 UBGF torsdagsturnering VT #20 12 spelare
+## UBGF torsdagsturnering VT \#20, 2026-05-21
 
-Omgång 1 till 7
+12 spelare
 
-Andreas Gidlöf (755)  
-Bye (11100)
-
-Jacob Appelblom (3056)  
-Bye (11100)
-
-Mehmet Özkan (2132)  
-Bye (11100)
-
-Zhouhaier Jha (2752)  
-Bye (11100)
-
-Ruzmik Shanazari (3211)  
-Bijan Rafiee (2781)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Dan Sandberg (1021)
-
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-Anders Lövgren (2671)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Sara Nygren (3035)
-
-Omgång 2 till 7
-
-Andreas Gidlöf (755)  
-Jacob Appelblom (3056)
-
-Mehmet Özkan (2132)  
-Zhouhaier Jha (2752)
-
-Robert Karlsson (2596)  
-Ruzmik Shanazari (3211)
-
-Fredrik Ångman (2553)  
-Cilla Clark (1942)
-
-Semifinal till 7
-
-Mehmet Özkan (2132)  
-Andreas Gidlöf (755)
-
-Robert Karlsson (2596)  
-Fredrik Ångman (2553)
-
-Final till 7
-
-Robert Karlsson (2596)  
-Mehmet Özkan (2132)
-
-Segrare
-
-Robert Karlsson (2596)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Bye (11100)</p>
+<p class="bracket-match">Jacob Appelblom (3056)<br>Bye (11100)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Bye (11100)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Bye (11100)</p>
+<p class="bracket-match">Ruzmik Shanazari (3211)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Sara Nygren (3035)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Jacob Appelblom (3056)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Ruzmik Shanazari (3211)</p>
+<p class="bracket-match">Fredrik Ångman (2553)<br>Cilla Clark (1942)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Andreas Gidlöf (755)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Fredrik Ångman (2553)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Mehmet Özkan (2132)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Robert Karlsson (2596)</p>
+</div>
+</div>

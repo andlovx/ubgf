@@ -1,62 +1,41 @@
 ---
-title: 2021 2021 10 21 1900 torsdagsturnering
+title: UBGF Torsdagsturnering HT#07, 2021-10-21
 visibility: public
 ---
-2021-10-21 UBGF Torsdagsturnering HT#07 13 spelare
+## UBGF Torsdagsturnering HT\#07, 2021-10-21
 
-Omgång 1 till 5
+13 spelare
 
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-Ulf Larsson (80)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-[Mattias Rosendahl](/p/spelarprofiler/mattias) (1951)
-
-[Jonas Bergkvist](/p/spelarprofiler/jonas) (2530)  
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-Siavash Hooshmand (2432)  
-Bye (11100)
-
-Ani Vardanyan (2695)  
-Bye (11100)
-
-Omgång 2 till 5
-
-Mikael Nilsson (1790)  
-Joakim Tengstrand (2421)
-
-Patrick Kimari (2487)  
-Jonas Bergkvist (2530)
-
-Robert Karlsson (2596)  
-Cilla Clark (1942)
-
-Siavash Hooshmand (2432)  
-Ani Vardanyan (2695)
-
-Semifinal till 5
-
-Mikael Nilsson (1790)  
-Patrick Kimari (2487)
-
-Robert Karlsson (2596)  
-Siavash Hooshmand (2432)
-
-Final till 7
-
-Mikael Nilsson (1790)  
-Robert Karlsson (2596)
-
-Segrare
-
-Mikael Nilsson (1790)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br>Ulf Larsson (80)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br><a href="/p/spelarprofiler/mattias">Mattias Rosendahl</a> (1951)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/jonas">Jonas Bergkvist</a> (2530)<br><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Bye (11100)</p>
+<p class="bracket-match">Ani Vardanyan (2695)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 5</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Joakim Tengstrand (2421)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Jonas Bergkvist (2530)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Ani Vardanyan (2695)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 5</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Patrick Kimari (2487)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Siavash Hooshmand (2432)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Robert Karlsson (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Mikael Nilsson (1790)</p>
+</div>
+</div>

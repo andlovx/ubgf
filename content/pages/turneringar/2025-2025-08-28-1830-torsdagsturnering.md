@@ -1,62 +1,41 @@
 ---
-title: 2025 2025 08 28 1830 torsdagsturnering
+title: "UBGF torsdagsturnering HT #1, 2025-08-28"
 visibility: public
 ---
-2025-08-28 UBGF torsdagsturnering HT #1 15 spelare
+## UBGF torsdagsturnering HT \#1, 2025-08-28
 
-Omgång 1 till 7
+15 spelare
 
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)
-
-Bijan Rafiee (2781)  
-Anders Lövgren (2671)
-
-Mehmet Özkan (2132)  
-[Johan Norberg](/p/spelarprofiler/johan) (2486)
-
-Andreas Gidlöf (755)  
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Dan Sandberg (1021)
-
-Daniel Robertsson (2688)  
-Dennis Nilsson (1409)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)
-
-Zhouhaier Jha (2752)  
-Bye (11100)
-
-Omgång 2 till 7
-
-Bijan Rafiee (2781)  
-Albert Baghdasarian (2554)
-
-Andreas Gidlöf (755)  
-Mehmet Özkan (2132)
-
-Cilla Clark (1942)  
-Daniel Robertsson (2688)
-
-Zhouhaier Jha (2752)  
-Robert Karlsson (2596)
-
-Semifinal till 7
-
-Andreas Gidlöf (755)  
-Bijan Rafiee (2781)
-
-Cilla Clark (1942)  
-Zhouhaier Jha (2752)
-
-Final till 7
-
-Cilla Clark (1942)  
-Andreas Gidlöf (755)
-
-Segrare
-
-Cilla Clark (1942)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match">Daniel Robertsson (2688)<br>Dennis Nilsson (1409)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Albert Baghdasarian (2554)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Daniel Robertsson (2688)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Robert Karlsson (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Zhouhaier Jha (2752)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Andreas Gidlöf (755)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Cilla Clark (1942)</p>
+</div>
+</div>

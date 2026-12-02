@@ -1,59 +1,40 @@
 ---
-title: 2026 2026 11 12 1830 torsdagsturnering
+title: "UBGF torsdagsturnering HT #12, 2026-11-12"
 visibility: public
 ---
-2026-11-12 UBGF torsdagsturnering HT #12 14 spelare
+## UBGF torsdagsturnering HT \#12, 2026-11-12
 
-Omgång 1 till 7
+14 spelare
 
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Ruzmik Shanazari (3211)
-
-Martin Wester (3020)  
-Mehmet Özkan (2132)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Zhouhaier Jha (2752)
-
-Robert Ricciuti (1537)  
-Anders Lövgren (2671)
-
-Bijan Rafiee (2781)  
-Jonael Jerström Brewer (3347)
-
-Andreas Gidlöf (755)  
-Anders Edenskär (3363)
-
-Dan Sandberg (1021)  
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)
-
-Omgång 2 till 7
-
-Cilla Clark (1942)  
-Bye (11100)
-
-Martin Wester (3020)  
-Robert Karlsson (2596)
-
-Robert Ricciuti (1537)  
-Bijan Rafiee (2781)
-
-Andreas Gidlöf (755)  
-Dan Sandberg (1021)
-
-Semifinal till 7
-
-Cilla Clark (1942)  
-Martin Wester (3020)
-
-Andreas Gidlöf (755)  
-Robert Ricciuti (1537)
-
-Final till 7
-
-Cilla Clark (1942)  
-Andreas Gidlöf (755)
-
-Segrare
-
-Cilla Clark (1942)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Ruzmik Shanazari (3211)</p>
+<p class="bracket-match">Martin Wester (3020)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Jonael Jerström Brewer (3347)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Anders Edenskär (3363)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Bye (11100)</p>
+<p class="bracket-match">Martin Wester (3020)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Dan Sandberg (1021)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Martin Wester (3020)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Robert Ricciuti (1537)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Andreas Gidlöf (755)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Cilla Clark (1942)</p>
+</div>
+</div>

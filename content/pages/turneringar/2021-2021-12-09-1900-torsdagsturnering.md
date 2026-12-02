@@ -1,62 +1,41 @@
 ---
-title: 2021 2021 12 09 1900 torsdagsturnering
+title: UBGF Torsdagsturnering HT#14, 2021-12-09
 visibility: public
 ---
-2021-12-09 UBGF Torsdagsturnering HT#14 10 spelare
+## UBGF Torsdagsturnering HT\#14, 2021-12-09
 
-Omgång 1 till 5
+10 spelare
 
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)
-
-Åsa Söderberg (2535)  
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)
-
-Ulf Larsson (80)  
-Bye (11100)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-Bye (11100)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-Ani Vardanyan (2695)  
-Bye (11100)
-
-[Stefan Hogeborn](/p/spelarprofiler/stefanhog) (2536)  
-Bye (11100)
-
-Omgång 2 till 5
-
-Ali Marankoz (1972)  
-Razmik Mehrabi (2666)
-
-Ulf Larsson (80)  
-Cilla Clark (1942)
-
-Joakim Tengstrand (2421)  
-Robert Karlsson (2596)
-
-Ani Vardanyan (2695)  
-Stefan Hogeborn (2536)
-
-Semifinal till 5
-
-Ali Marankoz (1972)  
-Ulf Larsson (80)
-
-Robert Karlsson (2596)  
-Stefan Hogeborn (2536)
-
-Final till 7
-
-Ulf Larsson (80)  
-Stefan Hogeborn (2536)
-
-Segrare
-
-Ulf Larsson (80)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)</p>
+<p class="bracket-match">Åsa Söderberg (2535)<br><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)</p>
+<p class="bracket-match">Ulf Larsson (80)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+<p class="bracket-match">Ani Vardanyan (2695)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/stefanhog">Stefan Hogeborn</a> (2536)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 5</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Razmik Mehrabi (2666)</p>
+<p class="bracket-match">Ulf Larsson (80)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Ani Vardanyan (2695)<br>Stefan Hogeborn (2536)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 5</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Ulf Larsson (80)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Stefan Hogeborn (2536)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Ulf Larsson (80)<br>Stefan Hogeborn (2536)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Ulf Larsson (80)</p>
+</div>
+</div>

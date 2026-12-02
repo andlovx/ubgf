@@ -1,62 +1,41 @@
 ---
-title: 2020 2020 01 30 1900 torsdagsturnering
+title: UBGF Torsdagsturnering VT#4, 2020-01-30
 visibility: public
 ---
-2020-01-30 UBGF Torsdagsturnering VT#4 13 spelare
+## UBGF Torsdagsturnering VT\#4, 2020-01-30
 
-Omgång 1 till 7
+13 spelare
 
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)  
-[Johan Norberg](/p/spelarprofiler/johan) (2486)
-
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-[Azam Kabire](/p/spelarprofiler/azamk) (2320)
-
-[Mahmoud Gramin](/p/spelarprofiler/mahmoud) (1516)  
-[Grigore Wiklund](/p/spelarprofiler/grishan) (2652)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-Bye (11100)
-
-[Garnik Shahbandari](/p/spelarprofiler/garniks) (2659)  
-Bye (11100)
-
-Omgång 2 till 7
-
-Johan Norberg (2486)  
-Mikael Nilsson (1790)
-
-Robert Karlsson (2596)  
-Patrick Kimari (2487)
-
-Mahmoud Gramin (1516)  
-Cilla Clark (1942)
-
-Joakim Tengstrand (2421)  
-Garnik Shahbandari (2659)
-
-Semifinal till 7
-
-Mikael Nilsson (1790)  
-Patrick Kimari (2487)
-
-Mahmoud Gramin (1516)  
-Joakim Tengstrand (2421)
-
-Final till 9
-
-Mikael Nilsson (1790)  
-Joakim Tengstrand (2421)
-
-Segrare
-
-Joakim Tengstrand (2421)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)<br><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br><a href="/p/spelarprofiler/azamk">Azam Kabire</a> (2320)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/mahmoud">Mahmoud Gramin</a> (1516)<br><a href="/p/spelarprofiler/grishan">Grigore Wiklund</a> (2652)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/garniks">Garnik Shahbandari</a> (2659)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Mikael Nilsson (1790)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Patrick Kimari (2487)</p>
+<p class="bracket-match">Mahmoud Gramin (1516)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Garnik Shahbandari (2659)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Patrick Kimari (2487)</p>
+<p class="bracket-match">Mahmoud Gramin (1516)<br>Joakim Tengstrand (2421)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 9</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Joakim Tengstrand (2421)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Joakim Tengstrand (2421)</p>
+</div>
+</div>

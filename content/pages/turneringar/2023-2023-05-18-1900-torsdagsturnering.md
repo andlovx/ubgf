@@ -1,22 +1,23 @@
 ---
-title: 2023 2023 05 18 1900 torsdagsturnering
+title: UBGF Torsdagsturnering VT#19, 2023-05-18
 visibility: public
 ---
-2023-05-18 UBGF Torsdagsturnering VT#19 3 spelare
+## UBGF Torsdagsturnering VT\#19, 2023-05-18
 
-Semifinal till 7
+3 spelare
 
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-Anders Lövgren (2671)  
-Bye (11100)
-
-Final till 7
-
-Robert Karlsson (2596)  
-Anders Lövgren (2671)
-
-Segrare
-
-Anders Lövgren (2671)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Anders Lövgren (2671)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Anders Lövgren (2671)</p>
+</div>
+</div>

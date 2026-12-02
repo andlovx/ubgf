@@ -1,59 +1,40 @@
 ---
-title: 2026 2026 08 27 1830 torsdagsturnering
+title: "UBGF torsdagsturnering HT #1, 2026-08-27"
 visibility: public
 ---
-2026-08-27 UBGF torsdagsturnering HT #1 14 spelare
+## UBGF torsdagsturnering HT \#1, 2026-08-27
 
-Omgång 1 till 7
+14 spelare
 
-Linnea Edlund (2737)  
-[Simon Olsson](/p/spelarprofiler/simono) (2104)
-
-Jon Brewer (3346)  
-Dan Sandberg (1021)
-
-Andreas Gidlöf (755)  
-Mehmet Özkan (2132)
-
-Sara Nygren (3035)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-Zhouhaier Jha (2752)
-
-Ruzmik Shanazari (3211)  
-Bijan Rafiee (2781)
-
-Jonael Jerström Brewer (3347)  
-[Charlie Victor](/p/spelarprofiler/charlie) (2485)
-
-Omgång 2 till 7
-
-Linnea Edlund (2737)  
-Jon Brewer (3346)
-
-Sara Nygren (3035)  
-Andreas Gidlöf (755)
-
-Patrick Kimari (2487)  
-Ruzmik Shanazari (3211)
-
-Jonael Jerström Brewer (3347)  
-Bye (11100)
-
-Semifinal till 7
-
-Linnea Edlund (2737)  
-Sara Nygren (3035)
-
-Jonael Jerström Brewer (3347)  
-Patrick Kimari (2487)
-
-Final till 7
-
-Jonael Jerström Brewer (3347)  
-Linnea Edlund (2737)
-
-Segrare
-
-Jonael Jerström Brewer (3347)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Linnea Edlund (2737)<br><a href="/p/spelarprofiler/simono">Simon Olsson</a> (2104)</p>
+<p class="bracket-match">Jon Brewer (3346)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Sara Nygren (3035)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match">Ruzmik Shanazari (3211)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match">Jonael Jerström Brewer (3347)<br><a href="/p/spelarprofiler/charlie">Charlie Victor</a> (2485)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Linnea Edlund (2737)<br>Jon Brewer (3346)</p>
+<p class="bracket-match">Sara Nygren (3035)<br>Andreas Gidlöf (755)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Ruzmik Shanazari (3211)</p>
+<p class="bracket-match">Jonael Jerström Brewer (3347)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Linnea Edlund (2737)<br>Sara Nygren (3035)</p>
+<p class="bracket-match">Jonael Jerström Brewer (3347)<br>Patrick Kimari (2487)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Jonael Jerström Brewer (3347)<br>Linnea Edlund (2737)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Jonael Jerström Brewer (3347)</p>
+</div>
+</div>

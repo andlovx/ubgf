@@ -1,48 +1,42 @@
 ---
-title: Poängjaktslutspelet hösten 2015
+title: UBGF Poängjaktslutspelet, 2015-12-10
 visibility: public
 ---
 ### Poängjaktslutspelet hösten 2015
 
 Vinnaren av höstens totala Poängjakt, [Ali Marankoz](/p/spelarprofiler/ali):
 
-![](/media/pj-slutspel-pjslutspelhost15-pj-vinnare.jpg)
+![](http://ubgf.se/PJ-Slutspel/PJSlutspelHost15/PJ-vinnare.jpg)
 
 Vinnaren av poängjaktslutspelet hösten 2015, [Mattias](/p/spelarprofiler/mattias) Rosendahl:
 
-![](/media/pj-slutspel-pjslutspelhost15-pjslutspelsvinnare2.jpg)
+![](http://ubgf.se/PJ-Slutspel/PJSlutspelHost15/PJSlutspelsvinnare2.jpg)
 
 Hur slutspelet spelades:
 
-2015-12-10 UBGF Poängjaktslutspelet 7 spelare
+## UBGF Poängjaktslutspelet, 2015-12-10
 
-Omgång 1 till 9
+7 spelare
 
-Ali Marankoz  
-Bye
-
-Azam Kabire  
-Mattias Rosendal
-
-Mikael Nilsson  
-Cilla Clark
-
-Mahmoud Gramin  
-Ali Karaman
-
-Semifinal till 9
-
-Ali Marankoz  
-Mattias Rosendal
-
-Mikael Nilsson  
-Mahmoud Gramin
-
-Final till 9
-
-Mattias Rosendal  
-Mahmoud Gramin
-
-Segrare
-
-Mattias Rosendal
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 9</p>
+<p class="bracket-match">Ali Marankoz<br>Bye</p>
+<p class="bracket-match">Azam Kabire<br>Mattias Rosendal</p>
+<p class="bracket-match">Mikael Nilsson<br>Cilla Clark</p>
+<p class="bracket-match">Mahmoud Gramin<br>Ali Karaman</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 9</p>
+<p class="bracket-match">Ali Marankoz<br>Mattias Rosendal</p>
+<p class="bracket-match">Mikael Nilsson<br>Mahmoud Gramin</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 9</p>
+<p class="bracket-match">Mattias Rosendal<br>Mahmoud Gramin</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Mattias Rosendal</p>
+</div>
+</div>

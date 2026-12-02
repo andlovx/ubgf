@@ -1,112 +1,60 @@
 ---
-title: 2024 2024 12 06 1830 torsdagsturnering
+title: UBGF Torsdagsturnering HT#15, 2024-12-06
 visibility: public
 ---
-2024-12-06 UBGF Torsdagsturnering HT#15 17 spelare
+## UBGF Torsdagsturnering HT\#15, 2024-12-06
 
-Omgång 1 till 7
+17 spelare
 
-Martin Wester (3020)  
-Dennis Nilsson (1409)
-
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)  
-Bye (11100)
-
-Sara Nygren (3035)  
-Bye (11100)
-
-Zhouhaier Jha (2752)  
-Bye (11100)
-
-Siavash Hooshmand (2432)  
-Bye (11100)
-
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-Bye (11100)
-
-Bijan Rafiee (2781)  
-Bye (11100)
-
-Dan Sandberg (1021)  
-Bye (11100)
-
-Olsian Dule (2772)  
-Bye (11100)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-Mehmet Özkan (2132)  
-Bye (11100)
-
-Anders Lövgren (2671)  
-Bye (11100)
-
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-Bye (11100)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-Daniel Robertsson (2688)  
-Bye (11100)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-Bye (11100)
-
-Omgång 2 till 7
-
-Dennis Nilsson (1409)  
-Razmik Mehrabi (2666)
-
-Sara Nygren (3035)  
-Zhouhaier Jha (2752)
-
-Siavash Hooshmand (2432)  
-Ali Marankoz (1972)
-
-Bijan Rafiee (2781)  
-Dan Sandberg (1021)
-
-Olsian Dule (2772)  
-Cilla Clark (1942)
-
-Mehmet Özkan (2132)  
-Anders Lövgren (2671)
-
-Fredrik Ångman (2553)  
-Robert Karlsson (2596)
-
-Daniel Robertsson (2688)  
-Patrick Kimari (2487)
-
-Omgång 3 till 7
-
-Dennis Nilsson (1409)  
-Sara Nygren (3035)
-
-Ali Marankoz (1972)  
-Bijan Rafiee (2781)
-
-Olsian Dule (2772)  
-Mehmet Özkan (2132)
-
-Fredrik Ångman (2553)  
-Daniel Robertsson (2688)
-
-Semifinal till 7
-
-Dennis Nilsson (1409)  
-Bijan Rafiee (2781)
-
-Mehmet Özkan (2132)  
-Daniel Robertsson (2688)
-
-Final till 7
-
-Dennis Nilsson (1409)  
-Mehmet Özkan (2132)
-
-Segrare
-
-Mehmet Özkan (2132)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Martin Wester (3020)<br>Dennis Nilsson (1409)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)<br>Bye (11100)</p>
+<p class="bracket-match">Sara Nygren (3035)<br>Bye (11100)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Bye (11100)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br>Bye (11100)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Bye (11100)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Bye (11100)</p>
+<p class="bracket-match">Olsian Dule (2772)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Bye (11100)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+<p class="bracket-match">Daniel Robertsson (2688)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Dennis Nilsson (1409)<br>Razmik Mehrabi (2666)</p>
+<p class="bracket-match">Sara Nygren (3035)<br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Ali Marankoz (1972)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match">Olsian Dule (2772)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Fredrik Ångman (2553)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Daniel Robertsson (2688)<br>Patrick Kimari (2487)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 3 till 7</p>
+<p class="bracket-match">Dennis Nilsson (1409)<br>Sara Nygren (3035)</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match">Olsian Dule (2772)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Fredrik Ångman (2553)<br>Daniel Robertsson (2688)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Dennis Nilsson (1409)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Daniel Robertsson (2688)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Dennis Nilsson (1409)<br>Mehmet Özkan (2132)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Mehmet Özkan (2132)</p>
+</div>
+</div>

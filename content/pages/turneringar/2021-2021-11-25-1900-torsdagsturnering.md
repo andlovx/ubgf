@@ -1,36 +1,30 @@
 ---
-title: 2021 2021 11 25 1900 torsdagsturnering
+title: UBGF Torsdagsturnering HT#12, 2021-11-25
 visibility: public
 ---
-2021-11-25 UBGF Torsdagsturnering HT#12 7 spelare
+## UBGF Torsdagsturnering HT\#12, 2021-11-25
 
-Omgång 1 till 5
+7 spelare
 
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)  
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Siavash Hooshmand (2432)
-
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-Bye (11100)
-
-Semifinal till 5
-
-Razmik Mehrabi (2666)  
-Joakim Tengstrand (2421)
-
-Robert Karlsson (2596)  
-Fredrik Ångman (2553)
-
-Final till 7
-
-Joakim Tengstrand (2421)  
-Fredrik Ångman (2553)
-
-Segrare
-
-Joakim Tengstrand (2421)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)<br><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 5</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Joakim Tengstrand (2421)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Fredrik Ångman (2553)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Fredrik Ångman (2553)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Joakim Tengstrand (2421)</p>
+</div>
+</div>

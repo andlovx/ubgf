@@ -1,62 +1,41 @@
 ---
-title: 2026 2026 10 22 1830 torsdagsturnering
+title: "UBGF torsdagsturnering HT #9, 2026-10-22"
 visibility: public
 ---
-2026-10-22 UBGF torsdagsturnering HT #9 16 spelare
+## UBGF torsdagsturnering HT \#9, 2026-10-22
 
-Omgång 1 till 7
+16 spelare
 
-Zhouhaier Jha (2752)  
-Anders Lövgren (2671)
-
-Andreas Gidlöf (755)  
-[Charlie Victor](/p/spelarprofiler/charlie) (2485)
-
-Dan Sandberg (1021)  
-Ruzmik Shanazari (3211)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-Jonael Jerström Brewer (3347)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-Robert Ricciuti (1537)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-Sara Nygren (3035)  
-Mehmet Özkan (2132)
-
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-Bijan Rafiee (2781)
-
-Omgång 2 till 7
-
-Andreas Gidlöf (755)  
-Zhouhaier Jha (2752)
-
-Dan Sandberg (1021)  
-Patrick Kimari (2487)
-
-Robert Ricciuti (1537)  
-Albert Baghdasarian (2554)
-
-Fredrik Ångman (2553)  
-Sara Nygren (3035)
-
-Semifinal till 7
-
-Dan Sandberg (1021)  
-Andreas Gidlöf (755)
-
-Robert Ricciuti (1537)  
-Fredrik Ångman (2553)
-
-Final till 7
-
-Robert Ricciuti (1537)  
-Dan Sandberg (1021)
-
-Segrare
-
-Robert Ricciuti (1537)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br><a href="/p/spelarprofiler/charlie">Charlie Victor</a> (2485)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Ruzmik Shanazari (3211)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br>Jonael Jerström Brewer (3347)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match">Sara Nygren (3035)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br>Bijan Rafiee (2781)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Patrick Kimari (2487)</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br>Albert Baghdasarian (2554)</p>
+<p class="bracket-match">Fredrik Ångman (2553)<br>Sara Nygren (3035)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Andreas Gidlöf (755)</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br>Fredrik Ångman (2553)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br>Dan Sandberg (1021)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Robert Ricciuti (1537)</p>
+</div>
+</div>

@@ -1,62 +1,41 @@
 ---
-title: 2024 2024 04 18 1830 torsdagsturnering
+title: UBGF Torsdagsturnering VT#14, 2024-04-18
 visibility: public
 ---
-2024-04-18 UBGF Torsdagsturnering VT#14 15 spelare
+## UBGF Torsdagsturnering VT\#14, 2024-04-18
 
-Omgång 1 till 7
+15 spelare
 
-Lisa Larsson (2759)  
-Siavash Hooshmand (2432)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-Dan Sandberg (1021)
-
-Bijan Rafiee (2781)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-Mahmoud Khwaiter (2779)  
-[Johan Norberg](/p/spelarprofiler/johan) (2486)
-
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-Anders Lövgren (2671)  
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)
-
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-[Ali Teymur Karaman](/p/spelarprofiler/karaman) (2429)
-
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-Bye (11100)
-
-Omgång 2 till 7
-
-Siavash Hooshmand (2432)  
-Dan Sandberg (1021)
-
-Bijan Rafiee (2781)  
-Johan Norberg (2486)
-
-Razmik Mehrabi (2666)  
-Joakim Tengstrand (2421)
-
-Ali Marankoz (1972)  
-Mikael Nilsson (1790)
-
-Semifinal till 7
-
-Dan Sandberg (1021)  
-Johan Norberg (2486)
-
-Joakim Tengstrand (2421)  
-Ali Marankoz (1972)
-
-Final till 7
-
-Dan Sandberg (1021)  
-Ali Marankoz (1972)
-
-Segrare
-
-Dan Sandberg (1021)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Lisa Larsson (2759)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+<p class="bracket-match">Mahmoud Khwaiter (2779)<br><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br><a href="/p/spelarprofiler/karaman">Ali Teymur Karaman</a> (2429)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Johan Norberg (2486)</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Joakim Tengstrand (2421)</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Mikael Nilsson (1790)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Johan Norberg (2486)</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Ali Marankoz (1972)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Ali Marankoz (1972)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Dan Sandberg (1021)</p>
+</div>
+</div>

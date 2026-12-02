@@ -1,62 +1,41 @@
 ---
-title: 2021 2021 12 16 1900 poangjaktsslutspel
+title: UBGF Poängjaktsslutspel HT 2021, 2021-12-16
 visibility: public
 ---
-2021-12-16 UBGF Poängjaktsslutspel HT 2021 12 spelare
+## UBGF Poängjaktsslutspel HT 2021, 2021-12-16
 
-Omgång 1 till 5
+12 spelare
 
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-Bye (11100)
-
-Ani Vardanyan (2695)  
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-Ulf Larsson (80)  
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-[Stefan Hogeborn](/p/spelarprofiler/stefanhog) (2536)  
-Åsa Söderberg (2535)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-Bye (11100)
-
-[Johan Norberg](/p/spelarprofiler/johan) (2486)  
-[Jonas Bergkvist](/p/spelarprofiler/jonas) (2530)
-
-Omgång 2 till 5
-
-Ali Marankoz (1972)  
-Ani Vardanyan (2695)
-
-Cilla Clark (1942)  
-Mikael Nilsson (1790)
-
-Robert Karlsson (2596)  
-Stefan Hogeborn (2536)
-
-Joakim Tengstrand (2421)  
-Johan Norberg (2486)
-
-Semifinal till 5
-
-Ali Marankoz (1972)  
-Cilla Clark (1942)
-
-Stefan Hogeborn (2536)  
-Joakim Tengstrand (2421)
-
-Final till 7
-
-Ali Marankoz (1972)  
-Joakim Tengstrand (2421)
-
-Segrare
-
-Ali Marankoz (1972)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br>Bye (11100)</p>
+<p class="bracket-match">Ani Vardanyan (2695)<br><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match">Ulf Larsson (80)<br><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/stefanhog">Stefan Hogeborn</a> (2536)<br>Åsa Söderberg (2535)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br><a href="/p/spelarprofiler/jonas">Jonas Bergkvist</a> (2530)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 5</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Ani Vardanyan (2695)</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Mikael Nilsson (1790)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Stefan Hogeborn (2536)</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Johan Norberg (2486)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 5</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Stefan Hogeborn (2536)<br>Joakim Tengstrand (2421)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Joakim Tengstrand (2421)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Ali Marankoz (1972)</p>
+</div>
+</div>

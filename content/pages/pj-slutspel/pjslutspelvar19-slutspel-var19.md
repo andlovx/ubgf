@@ -1,66 +1,45 @@
 ---
-title: Pjslutspelvar19 slutspel var19
+title: UBGF PJ-slutspelet Våren 2019, 2019-06-06
 visibility: public
 ---
-2019-06-06 UBGF PJ-slutspelet Våren 2019 11 spelare
+## UBGF PJ-slutspelet Våren 2019, 2019-06-06
 
-Omgång 1 till 7
+11 spelare
 
-Ali Marankoz  
-Bye
-
-Robert. A Karlsson  
-Joakim Tengstrand
-
-Patrick Kimari  
-Bye
-
-Cilla Clark  
-Simon Olsson
-
-Mikael Nilsson  
-Bye
-
-Alex Yazdani  
-Bye
-
-Johan Norberg  
-Bye
-
-Charlie Victor  
-Mahmoud Gramin
-
-Omgång 2 till 7
-
-Ali Marankoz  
-Joakim Tengstrand
-
-Patrick Kimari  
-Cilla Clark
-
-Mikael Nilsson  
-Alex Yazdani
-
-Johan Norberg  
-Mahmoud Gramin
-
-Semifinal till 9
-
-Ali Marankoz  
-Cilla Clark
-
-Mikael Nilsson  
-Mahmoud Gramin
-
-Final till 9
-
-Ali Marankoz  
-Mikael Nilsson
-
-Segrare
-
-Ali Marankoz
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Ali Marankoz<br>Bye</p>
+<p class="bracket-match">Robert. A Karlsson<br>Joakim Tengstrand</p>
+<p class="bracket-match">Patrick Kimari<br>Bye</p>
+<p class="bracket-match">Cilla Clark<br>Simon Olsson</p>
+<p class="bracket-match">Mikael Nilsson<br>Bye</p>
+<p class="bracket-match">Alex Yazdani<br>Bye</p>
+<p class="bracket-match">Johan Norberg<br>Bye</p>
+<p class="bracket-match">Charlie Victor<br>Mahmoud Gramin</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Ali Marankoz<br>Joakim Tengstrand</p>
+<p class="bracket-match">Patrick Kimari<br>Cilla Clark</p>
+<p class="bracket-match">Mikael Nilsson<br>Alex Yazdani</p>
+<p class="bracket-match">Johan Norberg<br>Mahmoud Gramin</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 9</p>
+<p class="bracket-match">Ali Marankoz<br>Cilla Clark</p>
+<p class="bracket-match">Mikael Nilsson<br>Mahmoud Gramin</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 9</p>
+<p class="bracket-match">Ali Marankoz<br>Mikael Nilsson</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Ali Marankoz</p>
+</div>
+</div>
 
 **Vinnaren** av vårens poängjaktsslutspel, [Ali Marankoz](/p/spelarprofiler/ali). Stort grattis! Ali har den gångna säsongen varit i en klass för sig och vann även poängjakten i förkrossande stil.
 
-![](/media/pj-slutspel-pjslutspelvar19-vinnare.jpg)
+![](http://ubgf.se/PJ-Slutspel/PJSlutspelVar19/vinnare.jpg)

@@ -1,62 +1,41 @@
 ---
-title: 2023 2023 10 05 1900 torsdagsturnering
+title: UBGF Torsdagsturnering HT#6, 2023-10-05
 visibility: public
 ---
-2023-10-05 UBGF Torsdagsturnering HT#6 14 spelare
+## UBGF Torsdagsturnering HT\#6, 2023-10-05
 
-Omgång 1 till 5
+14 spelare
 
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)  
-Lisa Larsson (2759)
-
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-Dan Sandberg (1021)  
-[Johan Norberg](/p/spelarprofiler/johan) (2486)
-
-Mehmet Özkan (2132)  
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)
-
-Siavash Hooshmand (2432)  
-[Ali Teymur Karaman](/p/spelarprofiler/karaman) (2429)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-[Simon Olsson](/p/spelarprofiler/simono) (2104)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-Bye (11100)
-
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-Bye (11100)
-
-Omgång 2 till 5
-
-Razmik Mehrabi (2666)  
-Cilla Clark (1942)
-
-Dan Sandberg (1021)  
-Patrick Kimari (2487)
-
-Siavash Hooshmand (2432)  
-Simon Olsson (2104)
-
-Joakim Tengstrand (2421)  
-Fredrik Ångman (2553)
-
-Semifinal till 7
-
-Razmik Mehrabi (2666)  
-Patrick Kimari (2487)
-
-Siavash Hooshmand (2432)  
-Joakim Tengstrand (2421)
-
-Final till 7
-
-Razmik Mehrabi (2666)  
-Siavash Hooshmand (2432)
-
-Segrare
-
-Siavash Hooshmand (2432)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)<br>Lisa Larsson (2759)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br><a href="/p/spelarprofiler/karaman">Ali Teymur Karaman</a> (2429)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br><a href="/p/spelarprofiler/simono">Simon Olsson</a> (2104)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 5</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Patrick Kimari (2487)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Simon Olsson (2104)</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Fredrik Ångman (2553)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Patrick Kimari (2487)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Joakim Tengstrand (2421)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Siavash Hooshmand (2432)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Siavash Hooshmand (2432)</p>
+</div>
+</div>

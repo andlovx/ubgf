@@ -20,9 +20,17 @@ const MAX_DECORATION_SIZE = 40;
 const MEANINGFUL_COLOURS: Record<string, string> = Object.fromEntries([
   ...['#008000', 'green', '#4cff00', 'rgb(76,255,0)'].map((colour) => [colour, '#008000']),
   ...['#a00000', 'red', '#ff0000'].map((colour) => [colour, '#a00000']),
-  ...['gray', 'grey', '#808080', '#969696', '#a5a5a5', '#666666', 'rgb(102,102,102)', '#666699', '#4f6228'].map(
-    (colour) => [colour, '#808080'],
-  ),
+  ...[
+    'gray',
+    'grey',
+    '#808080',
+    '#969696',
+    '#a5a5a5',
+    '#666666',
+    'rgb(102,102,102)',
+    '#666699',
+    '#4f6228',
+  ].map((colour) => [colour, '#808080']),
 ]);
 /** White text on the old pages' white background is hidden on purpose, such as the zeros in the PJ statistics. */
 const WHITES = new Set(['white', '#ffffff', '#fff']);

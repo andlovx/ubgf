@@ -179,6 +179,46 @@
   color: var(--mui-palette-error-main);
 }
 
+/*
+ * Tournament brackets (classes "bracket", "bracket-round", "bracket-heading",
+ * "bracket-match", "bracket-champion"), written by the import tool for the
+ * result pages: one column per round, side by side, each match two players
+ * with a line under it, as on the old site. Rounds wrap onto a new row when
+ * the screen is too narrow.
+ */
+.markdown .bracket {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1rem 1.75rem;
+  margin: 1rem 0;
+  font-size: 0.9em;
+}
+
+.markdown .bracket-round {
+  min-width: 9rem;
+}
+
+.markdown p.bracket-heading {
+  margin: 0 0 0.75rem;
+  font-weight: 600;
+  color: var(--mui-palette-text-secondary);
+}
+
+.markdown p.bracket-match,
+.markdown p.bracket-champion {
+  margin: 0 0 0.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--mui-palette-divider);
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.markdown p.bracket-champion {
+  border-bottom: none;
+  font-weight: 600;
+}
+
 /* Grey text (class "muted") for what counts less: in the PJ statistics, players with too few matches. */
 .markdown span.muted {
   color: var(--mui-palette-text-secondary);

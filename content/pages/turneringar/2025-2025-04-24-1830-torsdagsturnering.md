@@ -1,62 +1,41 @@
 ---
-title: 2025 2025 04 24 1830 torsdagsturnering
+title: "UBGF torsdagsturnering VT #15, 2025-04-24"
 visibility: public
 ---
-2025-04-24 UBGF torsdagsturnering VT #15 11 spelare
+## UBGF torsdagsturnering VT \#15, 2025-04-24
 
-Omgång 1 till 7
+11 spelare
 
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-Bye (11100)
-
-Robert Ricciuti (1537)  
-Bye (11100)
-
-Sara Nygren (3035)  
-Bye (11100)
-
-Dan Sandberg (1021)  
-Bye (11100)
-
-Bijan Rafiee (2781)  
-Bye (11100)
-
-Daniel Robertsson (2688)  
-Jacob Appelblom (3056)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Zhouhaier Jha (2752)
-
-Mehmet Özkan (2132)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-Omgång 2 till 7
-
-Robert Ricciuti (1537)  
-Fredrik Ångman (2553)
-
-Sara Nygren (3035)  
-Dan Sandberg (1021)
-
-Bijan Rafiee (2781)  
-Daniel Robertsson (2688)
-
-Mehmet Özkan (2132)  
-Cilla Clark (1942)
-
-Semifinal till 7
-
-Robert Ricciuti (1537)  
-Sara Nygren (3035)
-
-Mehmet Özkan (2132)  
-Bijan Rafiee (2781)
-
-Final till 7
-
-Mehmet Özkan (2132)  
-Robert Ricciuti (1537)
-
-Segrare
-
-Mehmet Özkan (2132)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br>Bye (11100)</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br>Bye (11100)</p>
+<p class="bracket-match">Sara Nygren (3035)<br>Bye (11100)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Bye (11100)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Bye (11100)</p>
+<p class="bracket-match">Daniel Robertsson (2688)<br>Jacob Appelblom (3056)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br>Fredrik Ångman (2553)</p>
+<p class="bracket-match">Sara Nygren (3035)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Daniel Robertsson (2688)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Cilla Clark (1942)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br>Sara Nygren (3035)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Bijan Rafiee (2781)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Robert Ricciuti (1537)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Mehmet Özkan (2132)</p>
+</div>
+</div>

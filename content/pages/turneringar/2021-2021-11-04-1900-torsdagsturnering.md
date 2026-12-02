@@ -1,36 +1,30 @@
 ---
-title: 2021 2021 11 04 1900 torsdagsturnering
+title: UBGF Torsdagsturnering HT#09, 2021-11-04
 visibility: public
 ---
-2021-11-04 UBGF Torsdagsturnering HT#09 8 spelare
+## UBGF Torsdagsturnering HT\#09, 2021-11-04
 
-Omgång 1 till 5
+8 spelare
 
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Ulf Larsson (80)
-
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)
-
-Mika Olavi (2677)  
-Siavash Hooshmand (2432)
-
-Semifinal till 5
-
-Robert Karlsson (2596)  
-Mikael Nilsson (1790)
-
-Albert Baghdasarian (2554)  
-Siavash Hooshmand (2432)
-
-Final till 7
-
-Robert Karlsson (2596)  
-Siavash Hooshmand (2432)
-
-Segrare
-
-Robert Karlsson (2596)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Ulf Larsson (80)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)</p>
+<p class="bracket-match">Mika Olavi (2677)<br>Siavash Hooshmand (2432)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 5</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Mikael Nilsson (1790)</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Siavash Hooshmand (2432)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Siavash Hooshmand (2432)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Robert Karlsson (2596)</p>
+</div>
+</div>

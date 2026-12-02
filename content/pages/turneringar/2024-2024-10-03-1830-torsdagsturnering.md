@@ -1,62 +1,41 @@
 ---
-title: 2024 2024 10 03 1830 torsdagsturnering
+title: UBGF Torsdagsturnering HT#6, 2024-10-03
 visibility: public
 ---
-2024-10-03 UBGF Torsdagsturnering HT#6 12 spelare
+## UBGF Torsdagsturnering HT\#6, 2024-10-03
 
-Omgång 1 till 7
+12 spelare
 
-Olsian Dule (2772)  
-Bye (11100)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)  
-Bye (11100)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-Bijan Rafiee (2781)  
-Dan Sandberg (1021)
-
-Mehmet Özkan (2132)  
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)
-
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-Anders Lövgren (2671)
-
-Siavash Hooshmand (2432)  
-Zhouhaier Jha (2752)
-
-Omgång 2 till 7
-
-Olsian Dule (2772)  
-Cilla Clark (1942)
-
-Razmik Mehrabi (2666)  
-Robert Karlsson (2596)
-
-Bijan Rafiee (2781)  
-Mehmet Özkan (2132)
-
-Ali Marankoz (1972)  
-Siavash Hooshmand (2432)
-
-Semifinal till 7
-
-Cilla Clark (1942)  
-Razmik Mehrabi (2666)
-
-Mehmet Özkan (2132)  
-Ali Marankoz (1972)
-
-Final till 7
-
-Razmik Mehrabi (2666)  
-Ali Marankoz (1972)
-
-Segrare
-
-Razmik Mehrabi (2666)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Olsian Dule (2772)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Zhouhaier Jha (2752)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Olsian Dule (2772)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Siavash Hooshmand (2432)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Razmik Mehrabi (2666)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Ali Marankoz (1972)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Ali Marankoz (1972)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Razmik Mehrabi (2666)</p>
+</div>
+</div>

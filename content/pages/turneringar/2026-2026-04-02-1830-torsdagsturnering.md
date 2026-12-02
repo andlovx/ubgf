@@ -1,62 +1,41 @@
 ---
-title: 2026 2026 04 02 1830 torsdagsturnering
+title: "UBGF torsdagsturnering VT #13, 2026-04-02"
 visibility: public
 ---
-2026-04-02 UBGF torsdagsturnering VT #13 9 spelare
+## UBGF torsdagsturnering VT \#13, 2026-04-02
 
-Omgång 1 till 7
+9 spelare
 
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-Zhouhaier Jha (2752)  
-Bye (11100)
-
-[Mattias Rosendahl](/p/spelarprofiler/mattias) (1951)  
-Bye (11100)
-
-Bijan Rafiee (2781)  
-Bye (11100)
-
-Mika Olavi (2677)  
-Bye (11100)
-
-Mehmet Özkan (2132)  
-Bye (11100)
-
-Anders Lövgren (2671)  
-Bye (11100)
-
-Andreas Gidlöf (755)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-Omgång 2 till 7
-
-Zhouhaier Jha (2752)  
-Robert Karlsson (2596)
-
-Mattias Rosendahl (1951)  
-Bijan Rafiee (2781)
-
-Mika Olavi (2677)  
-Mehmet Özkan (2132)
-
-Andreas Gidlöf (755)  
-Anders Lövgren (2671)
-
-Semifinal till 7
-
-Mattias Rosendahl (1951)  
-Zhouhaier Jha (2752)
-
-Andreas Gidlöf (755)  
-Mika Olavi (2677)
-
-Final till 7
-
-Mattias Rosendahl (1951)  
-Andreas Gidlöf (755)
-
-Segrare
-
-Mattias Rosendahl (1951)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/mattias">Mattias Rosendahl</a> (1951)<br>Bye (11100)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Bye (11100)</p>
+<p class="bracket-match">Mika Olavi (2677)<br>Bye (11100)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Bye (11100)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Bye (11100)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Mattias Rosendahl (1951)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match">Mika Olavi (2677)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Anders Lövgren (2671)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Mattias Rosendahl (1951)<br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Mika Olavi (2677)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Mattias Rosendahl (1951)<br>Andreas Gidlöf (755)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Mattias Rosendahl (1951)</p>
+</div>
+</div>

@@ -1,55 +1,41 @@
 ---
-title: 2020 2020 01 04 1400 nyarsrullen 2020 consolation
+title: UBGF Nyårsrullen - Consolation, 2020-01-04
 visibility: public
 ---
-2020-01-04 UBGF Nyårsrullen - Consolation 6 spelare
+## UBGF Nyårsrullen - Consolation, 2020-01-04
 
-Omgång 1 till 9
+6 spelare
 
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-[Stefan Hogeborn](/p/spelarprofiler/stefanhog) (2536)  
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)
-
-[Stefan Hörbing](/p/spelarprofiler/stefanhor) (2506)  
-Åsa Söderberg (2535)
-
-Omgång 2 till 9
-
-Mattias Rosendahl (1951)  
-Cilla Clark (1942)
-
-Ali Marankoz (1972)  
-Stefan Hogeborn (2536)
-
-Charlie Victor (2485)  
-Stefan Hörbing (2506)
-
-Patrick Kimari (2487)  
-Bye (11100)
-
-Omgång 3 till 9
-
-Mattias Rosendahl (1951)  
-Ali Marankoz (1972)
-
-Charlie Victor (2485)  
-Patrick Kimari (2487)
-
-Semifinal till 9
-
-Albert Baghdasarian (2554)  
-Ali Marankoz (1972)
-
-Patrick Kimari (2487)  
-Mahmoud Gramin (1516)
-
-Final till 9
-
-Ali Marankoz (1972)  
-Mahmoud Gramin (1516)
-
-Segrare
-
-Ali Marankoz (1972)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 9</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/stefanhog">Stefan Hogeborn</a> (2536)<br><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/stefanhor">Stefan Hörbing</a> (2506)<br>Åsa Söderberg (2535)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 9</p>
+<p class="bracket-match">Mattias Rosendahl (1951)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Stefan Hogeborn (2536)</p>
+<p class="bracket-match">Charlie Victor (2485)<br>Stefan Hörbing (2506)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 3 till 9</p>
+<p class="bracket-match">Mattias Rosendahl (1951)<br>Ali Marankoz (1972)</p>
+<p class="bracket-match">Charlie Victor (2485)<br>Patrick Kimari (2487)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 9</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Ali Marankoz (1972)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Mahmoud Gramin (1516)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 9</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Mahmoud Gramin (1516)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Ali Marankoz (1972)</p>
+</div>
+</div>

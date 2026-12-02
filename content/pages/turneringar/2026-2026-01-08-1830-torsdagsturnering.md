@@ -1,62 +1,41 @@
 ---
-title: 2026 2026 01 08 1830 torsdagsturnering
+title: "UBGF torsdagsturnering VT #1, 2026-01-08"
 visibility: public
 ---
-2026-01-08 UBGF torsdagsturnering VT #1 15 spelare
+## UBGF torsdagsturnering VT \#1, 2026-01-08
 
-Omgång 1 till 7
+15 spelare
 
-Linnea Edlund (2737)  
-Jacob Appelblom (3056)
-
-Anders Lövgren (2671)  
-Martin Wester (3020)
-
-Zhina Bergström (1974)  
-Andreas Gidlöf (755)
-
-Dan Sandberg (1021)  
-Lars Kjestrup (780)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-Sara Nygren (3035)
-
-Robert Ricciuti (1537)  
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-Omgång 2 till 7
-
-Linnea Edlund (2737)  
-Anders Lövgren (2671)
-
-Zhina Bergström (1974)  
-Dan Sandberg (1021)
-
-Albert Baghdasarian (2554)  
-Patrick Kimari (2487)
-
-Robert Ricciuti (1537)  
-Robert Karlsson (2596)
-
-Semifinal till 7
-
-Linnea Edlund (2737)  
-Zhina Bergström (1974)
-
-Albert Baghdasarian (2554)  
-Robert Ricciuti (1537)
-
-Final till 7
-
-Albert Baghdasarian (2554)  
-Linnea Edlund (2737)
-
-Segrare
-
-Albert Baghdasarian (2554)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Linnea Edlund (2737)<br>Jacob Appelblom (3056)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Martin Wester (3020)</p>
+<p class="bracket-match">Zhina Bergström (1974)<br>Andreas Gidlöf (755)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Lars Kjestrup (780)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br>Sara Nygren (3035)</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Linnea Edlund (2737)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Zhina Bergström (1974)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Patrick Kimari (2487)</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br>Robert Karlsson (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Linnea Edlund (2737)<br>Zhina Bergström (1974)</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Robert Ricciuti (1537)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Linnea Edlund (2737)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Albert Baghdasarian (2554)</p>
+</div>
+</div>

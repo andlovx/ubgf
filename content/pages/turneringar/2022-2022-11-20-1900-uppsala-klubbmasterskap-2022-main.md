@@ -1,62 +1,41 @@
 ---
-title: 2022 2022 11 20 1900 uppsala klubbmasterskap 2022 main
+title: UBGF Uppsala klubbmästerskap 2022 - main, 2022-11-20
 visibility: public
 ---
-2022-11-20 UBGF Uppsala klubbmästerskap 2022 - main 9 spelare
+## UBGF Uppsala klubbmästerskap 2022 - main, 2022-11-20
 
-Omgång 1 till 13
+9 spelare
 
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-Dan Sandberg (1021)
-
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-Bye (11100)
-
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-Bye (11100)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-Anders Lövgren (2671)  
-Bye (11100)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-Bye (11100)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-Bye (11100)
-
-Omgång 2 till 13
-
-Ali Marankoz (1972)  
-Fredrik Ångman (2553)
-
-Mikael Nilsson (1790)  
-Cilla Clark (1942)
-
-Anders Lövgren (2671)  
-Patrick Kimari (2487)
-
-Robert Karlsson (2596)  
-Joakim Tengstrand (2421)
-
-Semifinal till 15
-
-Ali Marankoz (1972)  
-Mikael Nilsson (1790)
-
-Patrick Kimari (2487)  
-Robert Karlsson (2596)
-
-Final till 17
-
-Ali Marankoz (1972)  
-Robert Karlsson (2596)
-
-Segrare
-
-Ali Marankoz (1972)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 13</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 13</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Fredrik Ångman (2553)</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Patrick Kimari (2487)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Joakim Tengstrand (2421)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 15</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Mikael Nilsson (1790)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Robert Karlsson (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 17</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Robert Karlsson (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Ali Marankoz (1972)</p>
+</div>
+</div>

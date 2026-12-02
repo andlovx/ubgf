@@ -25,6 +25,8 @@ export class MarkdownRenderer {
       td: ['align', 'class'],
       tr: ['class'],
       span: ['class'],
+      div: ['class'],
+      p: ['class'],
     },
     // Only the classes that styles.css gives a meaning to; any other class is removed.
     allowedClasses: {
@@ -33,6 +35,9 @@ export class MarkdownRenderer {
       // Green or red text for a rise or a fall, such as the changes on the ranking list,
       // and grey text for what counts less, such as a player with too few matches.
       span: ['up', 'down', 'muted'],
+      // Tournament brackets: one column per round, each with its matches.
+      div: ['bracket', 'bracket-round'],
+      p: ['bracket-heading', 'bracket-match', 'bracket-champion'],
     },
   };
 

@@ -1,55 +1,34 @@
 ---
-title: 2025 2025 02 06 1830 torsdagsturnering
+title: UBGF Torsdagsturnering VT#4, 2025-02-06
 visibility: public
 ---
-2025-02-06 UBGF Torsdagsturnering VT#4 14 spelare
+## UBGF Torsdagsturnering VT\#4, 2025-02-06
 
-Semifinal till 9
+14 spelare
 
-[Johan Norberg](/p/spelarprofiler/johan) (2486)  
-Lisa Larsson (2759)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)
-
-Sara Nygren (3035)  
-Robert Ricciuti (1537)
-
-Zhouhaier Jha (2752)  
-Anders Lövgren (2671)
-
-Dan Sandberg (1021)  
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bijan Rafiee (2781)
-
-Mehmet Özkan (2132)  
-Andreas Gidlöf (755)
-
-Final till 9
-
-Mehmet Özkan (2132)  
-Lisa Larsson (2759)
-
-Johan Norberg (2486)  
-Albert Baghdasarian (2554)
-
-Patrick Kimari (2487)  
-Sara Nygren (3035)
-
-Robert Ricciuti (1537)  
-Anders Lövgren (2671)
-
-Zhouhaier Jha (2752)  
-Dan Sandberg (1021)
-
-Robert Karlsson (2596)  
-Ali Marankoz (1972)
-
-Bijan Rafiee (2781)  
-Andreas Gidlöf (755)
-
-Segrare
-
-\- (0)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 9</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br>Lisa Larsson (2759)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)</p>
+<p class="bracket-match">Sara Nygren (3035)<br>Robert Ricciuti (1537)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Andreas Gidlöf (755)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 9</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Lisa Larsson (2759)</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Albert Baghdasarian (2554)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Sara Nygren (3035)</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Ali Marankoz (1972)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Andreas Gidlöf (755)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">- (0)</p>
+</div>
+</div>

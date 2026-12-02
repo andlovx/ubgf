@@ -1,36 +1,30 @@
 ---
-title: 2022 2022 04 28 1900 torsdagsturnering
+title: UBGF Torsdagsturnering VT#17, 2022-04-28
 visibility: public
 ---
-2022-04-28 UBGF Torsdagsturnering VT#17 8 spelare
+## UBGF Torsdagsturnering VT\#17, 2022-04-28
 
-Omgång 1 till 5
+8 spelare
 
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)
-
-Siavash Hooshmand (2432)  
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-Ani Vardanyan (2695)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)
-
-Semifinal till 5
-
-Patrick Kimari (2487)  
-Siavash Hooshmand (2432)
-
-Joakim Tengstrand (2421)  
-Robert Karlsson (2596)
-
-Final till 7
-
-Siavash Hooshmand (2432)  
-Joakim Tengstrand (2421)
-
-Segrare
-
-Joakim Tengstrand (2421)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br>Ani Vardanyan (2695)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 5</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Robert Karlsson (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Joakim Tengstrand (2421)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Joakim Tengstrand (2421)</p>
+</div>
+</div>

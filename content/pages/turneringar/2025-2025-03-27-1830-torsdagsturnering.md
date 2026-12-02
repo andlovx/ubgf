@@ -1,112 +1,60 @@
 ---
-title: 2025 2025 03 27 1830 torsdagsturnering
+title: UBGF Torsdagsturnering VT#11, 2025-03-27
 visibility: public
 ---
-2025-03-27 UBGF Torsdagsturnering VT#11 18 spelare
+## UBGF Torsdagsturnering VT\#11, 2025-03-27
 
-Omgång 1 till 7
+18 spelare
 
-Bijan Rafiee (2781)  
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)
-
-Hans Moberg (677)  
-Andreas Gidlöf (755)
-
-Linnea Edlund (2737)  
-Bye (11100)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-Mehmet Özkan (2132)  
-Bye (11100)
-
-[Mattias Rosendahl](/p/spelarprofiler/mattias) (1951)  
-Bye (11100)
-
-Lars Kjestrup (780)  
-Bye (11100)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-Warner Solomon (GB) (3054)  
-Bye (11100)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-Bye (11100)
-
-Anders Lövgren (2671)  
-Bye (11100)
-
-Daniel Robertsson (2688)  
-Bye (11100)
-
-Zhouhaier Jha (2752)  
-Bye (11100)
-
-Sara Nygren (3035)  
-Bye (11100)
-
-Dan Sandberg (1021)  
-Bye (11100)
-
-Robert Ricciuti (1537)  
-Bye (11100)
-
-Omgång 2 till 7
-
-Hans Moberg (677)  
-Bijan Rafiee (2781)
-
-Robert Karlsson (2596)  
-Linnea Edlund (2737)
-
-Mehmet Özkan (2132)  
-Mattias Rosendahl (1951)
-
-Cilla Clark (1942)  
-Lars Kjestrup (780)
-
-Warner Solomon (GB) (3054)  
-Albert Baghdasarian (2554)
-
-Daniel Robertsson (2688)  
-Anders Lövgren (2671)
-
-Sara Nygren (3035)  
-Zhouhaier Jha (2752)
-
-Dan Sandberg (1021)  
-Robert Ricciuti (1537)
-
-Omgång 3 till 7
-
-Robert Karlsson (2596)  
-Hans Moberg (677)
-
-Mehmet Özkan (2132)  
-Cilla Clark (1942)
-
-Warner Solomon (GB) (3054)  
-Daniel Robertsson (2688)
-
-Dan Sandberg (1021)  
-Sara Nygren (3035)
-
-Semifinal till 7
-
-Mehmet Özkan (2132)  
-Robert Karlsson (2596)
-
-Warner Solomon (GB) (3054)  
-Dan Sandberg (1021)
-
-Final till 7
-
-Mehmet Özkan (2132)  
-Warner Solomon (GB) (3054)
-
-Segrare
-
-Mehmet Özkan (2132)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)</p>
+<p class="bracket-match">Hans Moberg (677)<br>Andreas Gidlöf (755)</p>
+<p class="bracket-match">Linnea Edlund (2737)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/mattias">Mattias Rosendahl</a> (1951)<br>Bye (11100)</p>
+<p class="bracket-match">Lars Kjestrup (780)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match">Warner Solomon (GB) (3054)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br>Bye (11100)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Bye (11100)</p>
+<p class="bracket-match">Daniel Robertsson (2688)<br>Bye (11100)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Bye (11100)</p>
+<p class="bracket-match">Sara Nygren (3035)<br>Bye (11100)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Bye (11100)</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Hans Moberg (677)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Linnea Edlund (2737)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Mattias Rosendahl (1951)</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Lars Kjestrup (780)</p>
+<p class="bracket-match">Warner Solomon (GB) (3054)<br>Albert Baghdasarian (2554)</p>
+<p class="bracket-match">Daniel Robertsson (2688)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Sara Nygren (3035)<br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Robert Ricciuti (1537)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 3 till 7</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Hans Moberg (677)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Warner Solomon (GB) (3054)<br>Daniel Robertsson (2688)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Sara Nygren (3035)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Warner Solomon (GB) (3054)<br>Dan Sandberg (1021)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Warner Solomon (GB) (3054)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Mehmet Özkan (2132)</p>
+</div>
+</div>

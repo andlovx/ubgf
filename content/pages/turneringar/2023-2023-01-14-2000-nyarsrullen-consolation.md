@@ -1,98 +1,60 @@
 ---
-title: 2023 2023 01 14 2000 nyarsrullen consolation
+title: Nyårsrullen 2023 - consolation, 2023-01-14
 visibility: public
 ---
-2023-01-14 Nyårsrullen 2023 - consolation 12 spelare
+## Nyårsrullen 2023 - consolation, 2023-01-14
 
-Omgång 1 till 9
+12 spelare
 
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-Bijan Rafiee (2781)  
-Anders Lövgren (2671)
-
-[Johan Norberg](/p/spelarprofiler/johan) (2486)  
-Linnea Edlund (2737)
-
-Mahmoud Khwaiter (2779)  
-Siavash Hooshmand (2432)
-
-Mika Olavi (2677)  
-Mats Westin (2077)
-
-Henri Virta (2046)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-Omgång 2 till 9
-
-Tommy Berggren (1917)  
-Fredrik Ångman (2553)
-
-Lena Sahlen (104)  
-Anders Lövgren (2671)
-
-Olsian Dule (2772)  
-Linnea Edlund (2737)
-
-Ani Vardanyan (2695)  
-Siavash Hooshmand (2432)
-
-Bye (11100)  
-Mika Olavi (2677)
-
-Stefan Hörbing (2506)  
-Henri Virta (2046)
-
-Omgång 3 till 9
-
-Fredrik Ångman (2553)  
-Lena Sahlen (104)
-
-Olsian Dule (2772)  
-Ani Vardanyan (2695)
-
-Mika Olavi (2677)  
-Stefan Hörbing (2506)
-
-Patrick Kimari (2487)  
-Thomas Rönn (853)
-
-Omgång 4 till 7
-
-Åsa Söderberg (2535)  
-Lena Sahlen (104)
-
-Stefan Hörbing (2506)  
-Olsian Dule (2772)
-
-Albert Baghdasarian (2554)  
-Mika Olavi (2677)
-
-Roland Sahlén (252)  
-Thomas Rönn (853)
-
-Omgång 5 till 7
-
-Åsa Söderberg (2535)  
-Stefan Hörbing (2506)
-
-Mika Olavi (2677)  
-Roland Sahlén (252)
-
-Semifinal till 7
-
-Zhina Bergström (1974)  
-Åsa Söderberg (2535)
-
-Tobias Schön (2203)  
-Roland Sahlén (252)
-
-Final till 7
-
-Zhina Bergström (1974)  
-Roland Sahlén (252)
-
-Segrare
-
-Roland Sahlén (252)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 9</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br>Linnea Edlund (2737)</p>
+<p class="bracket-match">Mahmoud Khwaiter (2779)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match">Mika Olavi (2677)<br>Mats Westin (2077)</p>
+<p class="bracket-match">Henri Virta (2046)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 9</p>
+<p class="bracket-match">Tommy Berggren (1917)<br>Fredrik Ångman (2553)</p>
+<p class="bracket-match">Lena Sahlen (104)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Olsian Dule (2772)<br>Linnea Edlund (2737)</p>
+<p class="bracket-match">Ani Vardanyan (2695)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match">Bye (11100)<br>Mika Olavi (2677)</p>
+<p class="bracket-match">Stefan Hörbing (2506)<br>Henri Virta (2046)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 3 till 9</p>
+<p class="bracket-match">Fredrik Ångman (2553)<br>Lena Sahlen (104)</p>
+<p class="bracket-match">Olsian Dule (2772)<br>Ani Vardanyan (2695)</p>
+<p class="bracket-match">Mika Olavi (2677)<br>Stefan Hörbing (2506)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Thomas Rönn (853)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 4 till 7</p>
+<p class="bracket-match">Åsa Söderberg (2535)<br>Lena Sahlen (104)</p>
+<p class="bracket-match">Stefan Hörbing (2506)<br>Olsian Dule (2772)</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Mika Olavi (2677)</p>
+<p class="bracket-match">Roland Sahlén (252)<br>Thomas Rönn (853)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 5 till 7</p>
+<p class="bracket-match">Åsa Söderberg (2535)<br>Stefan Hörbing (2506)</p>
+<p class="bracket-match">Mika Olavi (2677)<br>Roland Sahlén (252)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Zhina Bergström (1974)<br>Åsa Söderberg (2535)</p>
+<p class="bracket-match">Tobias Schön (2203)<br>Roland Sahlén (252)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Zhina Bergström (1974)<br>Roland Sahlén (252)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Roland Sahlén (252)</p>
+</div>
+</div>

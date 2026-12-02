@@ -1,62 +1,41 @@
 ---
-title: 2025 2025 06 05 1830 poangjaktslutspel
+title: UBGF Poängjaktsslutspel, 2025-06-05
 visibility: public
 ---
-2025-06-05 UBGF Poängjaktsslutspel 12 spelare
+## UBGF Poängjaktsslutspel, 2025-06-05
 
-Omgång 1 till 7
+12 spelare
 
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-Bye (11100)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Anders Lövgren (2671)
-
-Mehmet Özkan (2132)  
-Bye (11100)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-Andreas Gidlöf (755)
-
-Bijan Rafiee (2781)  
-Bye (11100)
-
-Dennis Nilsson (1409)  
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)
-
-Daniel Robertsson (2688)  
-Bye (11100)
-
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-Siavash Hooshmand (2432)
-
-Omgång 2 till 7
-
-Patrick Kimari (2487)  
-Robert Karlsson (2596)
-
-Albert Baghdasarian (2554)  
-Mehmet Özkan (2132)
-
-Dennis Nilsson (1409)  
-Bijan Rafiee (2781)
-
-Ali Marankoz (1972)  
-Daniel Robertsson (2688)
-
-Semifinal till 7
-
-Patrick Kimari (2487)  
-Albert Baghdasarian (2554)
-
-Ali Marankoz (1972)  
-Dennis Nilsson (1409)
-
-Final till 7
-
-Patrick Kimari (2487)  
-Ali Marankoz (1972)
-
-Segrare
-
-Patrick Kimari (2487)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br>Andreas Gidlöf (755)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Bye (11100)</p>
+<p class="bracket-match">Dennis Nilsson (1409)<br><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)</p>
+<p class="bracket-match">Daniel Robertsson (2688)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br>Siavash Hooshmand (2432)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Dennis Nilsson (1409)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Daniel Robertsson (2688)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Albert Baghdasarian (2554)</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Dennis Nilsson (1409)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Ali Marankoz (1972)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Patrick Kimari (2487)</p>
+</div>
+</div>

@@ -1,6 +1,7 @@
 import * as cheerio from 'cheerio';
 import TurndownService from 'turndown';
 import { PointHuntTable } from './PointHuntTable.js';
+import { TournamentBracket } from './TournamentBracket.js';
 
 /** Elements that cannot be written inside a Markdown table cell. */
 const BLOCKS_IN_CELL = new Set([
@@ -101,10 +102,17 @@ export class MarkdownConverter {
   }
 
   convert(html: string): string {
-    // Poängjakten tables become HTML of their own (see PointHuntTable). Each is
-    // swapped for a placeholder paragraph while the rest becomes Markdown.
+    // Poängjakten tables and tournament brackets become HTML of their own (see
+    // PointHuntTable and TournamentBracket). Each is swapped for a placeholder
+    // paragraph while the rest becomes Markdown.
     const $ = cheerio.load(html, null, false);
     const tables: string[] = [];
+    for (const bracket of TournamentBracket.find($)) {
+      tables.push(TournamentBracket.toMarkdown(bracket));
+      const [first, ...rest] = bracket.elements;
+      $(rest).remove();
+      $(first).replaceWith(`<p>${MarkdownConverter.placeholder(tables.length - 1)}</p>`);
+    }
     for (const table of $('table').toArray()) {
       if (!PointHuntTable.matches($, table)) continue;
       tables.push(PointHuntTable.toHtml($, table));
@@ -130,7 +138,7 @@ export class MarkdownConverter {
   private static tidyTables(markdown: string): string {
     const lines = markdown.split('\n');
     const out: string[] = [];
-    for (let i = 0; i < lines.length; ) {
+    for (let i = 0; i < lines.length;) {
       if (!lines[i]!.startsWith('|')) {
         out.push(lines[i++]!);
         continue;
@@ -265,10 +273,7 @@ export class MarkdownConverter {
   private static trendOf(font: Node): 'up' | 'down' | 'muted' | undefined {
     const color = (font as Element).getAttribute('color')?.toLowerCase();
     return { '#008000': 'up', '#a00000': 'down', '#808080': 'muted' }[color ?? ''] as
-      | 'up'
-      | 'down'
-      | 'muted'
-      | undefined;
+      'up' | 'down' | 'muted' | undefined;
   }
 
   private static span(cell: Node): number {

@@ -1,62 +1,41 @@
 ---
-title: 2025 2025 05 29 1830 torsdagsturnering
+title: "UBGF torsdagsturnering VT #19, 2025-05-29"
 visibility: public
 ---
-2025-05-29 UBGF torsdagsturnering VT #19 13 spelare
+## UBGF torsdagsturnering VT \#19, 2025-05-29
 
-Omgång 1 till 7
+13 spelare
 
-Mehmet Özkan (2132)  
-Zhouhaier Jha (2752)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Linnea Edlund (2737)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)
-
-[Mattias Rosendahl](/p/spelarprofiler/mattias) (1951)  
-Anders Lövgren (2671)
-
-[Johan Norberg](/p/spelarprofiler/johan) (2486)  
-Bye (11100)
-
-Bijan Rafiee (2781)  
-Bye (11100)
-
-Sara Nygren (3035)  
-Bye (11100)
-
-[Einar Tryggvason](/p/spelarprofiler/einar) (1023)  
-Daniel Robertsson (2688)
-
-Omgång 2 till 7
-
-Mehmet Özkan (2132)  
-Robert Karlsson (2596)
-
-Mattias Rosendahl (1951)  
-Cilla Clark (1942)
-
-Johan Norberg (2486)  
-Bijan Rafiee (2781)
-
-Einar Tryggvason (1023)  
-Sara Nygren (3035)
-
-Semifinal till 7
-
-Mattias Rosendahl (1951)  
-Mehmet Özkan (2132)
-
-Einar Tryggvason (1023)  
-Johan Norberg (2486)
-
-Final till 7
-
-Einar Tryggvason (1023)  
-Mattias Rosendahl (1951)
-
-Segrare
-
-Einar Tryggvason (1023)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Linnea Edlund (2737)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/mattias">Mattias Rosendahl</a> (1951)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br>Bye (11100)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Bye (11100)</p>
+<p class="bracket-match">Sara Nygren (3035)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/einar">Einar Tryggvason</a> (1023)<br>Daniel Robertsson (2688)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Mattias Rosendahl (1951)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match">Einar Tryggvason (1023)<br>Sara Nygren (3035)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Mattias Rosendahl (1951)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Einar Tryggvason (1023)<br>Johan Norberg (2486)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Einar Tryggvason (1023)<br>Mattias Rosendahl (1951)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Einar Tryggvason (1023)</p>
+</div>
+</div>

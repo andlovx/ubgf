@@ -1,53 +1,38 @@
 ---
-title: 2026 2026 10 01 1830 torsdagsturnering
+title: "UBGF torsdagsturnering HT #6, 2026-10-01"
 visibility: public
 ---
-2026-10-01 UBGF torsdagsturnering HT #6 9 spelare
+## UBGF torsdagsturnering HT \#6, 2026-10-01
 
-Omgång 1 till 7
+9 spelare
 
-Mehmet Özkan (2132)  
-Bijan Rafiee (2781)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-Dan Sandberg (1021)  
-Jonael Jerström Brewer (3347)
-
-Zhouhaier Jha (2752)  
-Bye (11100)
-
-[Charlie Victor](/p/spelarprofiler/charlie) (2485)  
-Ruzmik Shanazari (3211)
-
-Omgång 2 till 7
-
-Mehmet Özkan (2132)  
-Bye (11100)
-
-Robert Karlsson (2596)  
-Bye (11100)
-
-Dan Sandberg (1021)  
-Bye (11100)
-
-Zhouhaier Jha (2752)  
-Charlie Victor (2485)
-
-Semifinal till 7
-
-Robert Karlsson (2596)  
-Mehmet Özkan (2132)
-
-Zhouhaier Jha (2752)  
-Dan Sandberg (1021)
-
-Final till 7
-
-Robert Karlsson (2596)  
-Zhouhaier Jha (2752)
-
-Segrare
-
-Robert Karlsson (2596)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Jonael Jerström Brewer (3347)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/charlie">Charlie Victor</a> (2485)<br>Ruzmik Shanazari (3211)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Bye (11100)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Bye (11100)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Bye (11100)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Charlie Victor (2485)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Dan Sandberg (1021)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Zhouhaier Jha (2752)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Robert Karlsson (2596)</p>
+</div>
+</div>

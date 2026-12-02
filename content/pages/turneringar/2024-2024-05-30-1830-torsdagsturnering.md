@@ -1,62 +1,41 @@
 ---
-title: 2024 2024 05 30 1830 torsdagsturnering
+title: UBGF Torsdagsturnering VT#20, 2024-05-30
 visibility: public
 ---
-2024-05-30 UBGF Torsdagsturnering VT#20 16 spelare
+## UBGF Torsdagsturnering VT\#20, 2024-05-30
 
-Omgång 1 till 7
+16 spelare
 
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-[Simon Olsson](/p/spelarprofiler/simono) (2104)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-[Johan Norberg](/p/spelarprofiler/johan) (2486)
-
-Dan Sandberg (1021)  
-Bijan Rafiee (2781)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Anders Lövgren (2671)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-[Mahmoud Gramin](/p/spelarprofiler/mahmoud) (1516)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Zhouhaier Jha (2752)
-
-Ramtin Rafiee (2791)  
-Mehmet Özkan (2132)
-
-Siavash Hooshmand (2432)  
-[Mattias Rosendahl](/p/spelarprofiler/mattias) (1951)
-
-Omgång 2 till 7
-
-Ali Marankoz (1972)  
-Johan Norberg (2486)
-
-Dan Sandberg (1021)  
-Anders Lövgren (2671)
-
-Mahmoud Gramin (1516)  
-Robert Karlsson (2596)
-
-Mehmet Özkan (2132)  
-Mattias Rosendahl (1951)
-
-Semifinal till 7
-
-Johan Norberg (2486)  
-Dan Sandberg (1021)
-
-Robert Karlsson (2596)  
-Mehmet Özkan (2132)
-
-Final till 7
-
-Johan Norberg (2486)  
-Mehmet Özkan (2132)
-
-Segrare
-
-Johan Norberg (2486)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br><a href="/p/spelarprofiler/simono">Simon Olsson</a> (2104)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br><a href="/p/spelarprofiler/mahmoud">Mahmoud Gramin</a> (1516)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match">Ramtin Rafiee (2791)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br><a href="/p/spelarprofiler/mattias">Mattias Rosendahl</a> (1951)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Johan Norberg (2486)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Mahmoud Gramin (1516)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Mattias Rosendahl (1951)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Mehmet Özkan (2132)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Mehmet Özkan (2132)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Johan Norberg (2486)</p>
+</div>
+</div>

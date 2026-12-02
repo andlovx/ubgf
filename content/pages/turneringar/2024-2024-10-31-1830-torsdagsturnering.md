@@ -1,112 +1,60 @@
 ---
-title: 2024 2024 10 31 1830 torsdagsturnering
+title: UBGF Torsdagsturnering HT#10, 2024-10-31
 visibility: public
 ---
-2024-10-31 UBGF Torsdagsturnering HT#10 19 spelare
+## UBGF Torsdagsturnering HT\#10, 2024-10-31
 
-Omgång 1 till 7
+19 spelare
 
-Anders Lövgren (2671)  
-Siavash Hooshmand (2432)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-[Johan Norberg](/p/spelarprofiler/johan) (2486)
-
-Dan Sandberg (1021)  
-Zhouhaier Jha (2752)
-
-Mahmoud Khwaiter (2779)  
-Bye (11100)
-
-Mehmet Özkan (2132)  
-Bye (11100)
-
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)  
-Bye (11100)
-
-Ani Vardanyan (2695)  
-Bye (11100)
-
-Andreas Gidlöf (755)  
-Bye (11100)
-
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-Bye (11100)
-
-Martin Wester (3020)  
-Bye (11100)
-
-Bijan Rafiee (2781)  
-Bye (11100)
-
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-Bye (11100)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-Bye (11100)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-Daniel Robertsson (2688)  
-Bye (11100)
-
-Olsian Dule (2772)  
-Bye (11100)
-
-Omgång 2 till 7
-
-Siavash Hooshmand (2432)  
-Cilla Clark (1942)
-
-Dan Sandberg (1021)  
-Mahmoud Khwaiter (2779)
-
-Mehmet Özkan (2132)  
-Razmik Mehrabi (2666)
-
-Ani Vardanyan (2695)  
-Andreas Gidlöf (755)
-
-Ali Marankoz (1972)  
-Martin Wester (3020)
-
-Bijan Rafiee (2781)  
-Fredrik Ångman (2553)
-
-Patrick Kimari (2487)  
-Robert Karlsson (2596)
-
-Daniel Robertsson (2688)  
-Olsian Dule (2772)
-
-Omgång 3 till 7
-
-Cilla Clark (1942)  
-Mahmoud Khwaiter (2779)
-
-Mehmet Özkan (2132)  
-Ani Vardanyan (2695)
-
-Ali Marankoz (1972)  
-Bijan Rafiee (2781)
-
-Patrick Kimari (2487)  
-Daniel Robertsson (2688)
-
-Semifinal till 7
-
-Mahmoud Khwaiter (2779)  
-Mehmet Özkan (2132)
-
-Ali Marankoz (1972)  
-Patrick Kimari (2487)
-
-Final till 7
-
-Mahmoud Khwaiter (2779)  
-Patrick Kimari (2487)
-
-Segrare
-
-Mahmoud Khwaiter (2779)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match">Mahmoud Khwaiter (2779)<br>Bye (11100)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)<br>Bye (11100)</p>
+<p class="bracket-match">Ani Vardanyan (2695)<br>Bye (11100)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br>Bye (11100)</p>
+<p class="bracket-match">Martin Wester (3020)<br>Bye (11100)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+<p class="bracket-match">Daniel Robertsson (2688)<br>Bye (11100)</p>
+<p class="bracket-match">Olsian Dule (2772)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Mahmoud Khwaiter (2779)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Razmik Mehrabi (2666)</p>
+<p class="bracket-match">Ani Vardanyan (2695)<br>Andreas Gidlöf (755)</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Martin Wester (3020)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Fredrik Ångman (2553)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Daniel Robertsson (2688)<br>Olsian Dule (2772)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 3 till 7</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Mahmoud Khwaiter (2779)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Ani Vardanyan (2695)</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Daniel Robertsson (2688)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Mahmoud Khwaiter (2779)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Patrick Kimari (2487)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Mahmoud Khwaiter (2779)<br>Patrick Kimari (2487)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Mahmoud Khwaiter (2779)</p>
+</div>
+</div>

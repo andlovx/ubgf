@@ -1,62 +1,41 @@
 ---
-title: 2023 2023 11 23 1900 torsdagsturnering
+title: UBGF Torsdagsturnering HT#13, 2023-11-23
 visibility: public
 ---
-2023-11-23 UBGF Torsdagsturnering HT#13 13 spelare
+## UBGF Torsdagsturnering HT\#13, 2023-11-23
 
-Omgång 1 till 5
+13 spelare
 
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)
-
-Siavash Hooshmand (2432)  
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)
-
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-Anders Lövgren (2671)
-
-Mehmet Özkan (2132)  
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)
-
-[Johan Norberg](/p/spelarprofiler/johan) (2486)  
-Bye (11100)
-
-Dennis Nilsson (1409)  
-Bye (11100)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-Omgång 2 till 5
-
-Albert Baghdasarian (2554)  
-Patrick Kimari (2487)
-
-Siavash Hooshmand (2432)  
-Mikael Nilsson (1790)
-
-Mehmet Özkan (2132)  
-Johan Norberg (2486)
-
-Dennis Nilsson (1409)  
-Cilla Clark (1942)
-
-Semifinal till 7
-
-Albert Baghdasarian (2554)  
-Mikael Nilsson (1790)
-
-Mehmet Özkan (2132)  
-Dennis Nilsson (1409)
-
-Final till 7
-
-Albert Baghdasarian (2554)  
-Dennis Nilsson (1409)
-
-Segrare
-
-Dennis Nilsson (1409)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br>Bye (11100)</p>
+<p class="bracket-match">Dennis Nilsson (1409)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 5</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Patrick Kimari (2487)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Mikael Nilsson (1790)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Johan Norberg (2486)</p>
+<p class="bracket-match">Dennis Nilsson (1409)<br>Cilla Clark (1942)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Mikael Nilsson (1790)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Dennis Nilsson (1409)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Dennis Nilsson (1409)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Dennis Nilsson (1409)</p>
+</div>
+</div>

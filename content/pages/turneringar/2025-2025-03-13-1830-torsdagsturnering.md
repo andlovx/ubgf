@@ -1,62 +1,41 @@
 ---
-title: 2025 2025 03 13 1830 torsdagsturnering
+title: UBGF Torsdagsturnering VT#9, 2025-03-13
 visibility: public
 ---
-2025-03-13 UBGF Torsdagsturnering VT#9 15 spelare
+## UBGF Torsdagsturnering VT\#9, 2025-03-13
 
-Omgång 1 till 7
+15 spelare
 
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-Dennis Nilsson (1409)  
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-Sara Nygren (3035)
-
-Bijan Rafiee (2781)  
-Roland Sundqvist (11500)
-
-Anders Lövgren (2671)  
-Zhouhaier Jha (2752)
-
-Dan Sandberg (1021)  
-[Mattias Rosendahl](/p/spelarprofiler/mattias) (1951)
-
-Daniel Robertsson (2688)  
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)
-
-Jacob (11500)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-Omgång 2 till 7
-
-Dennis Nilsson (1409)  
-Cilla Clark (1942)
-
-Patrick Kimari (2487)  
-Bijan Rafiee (2781)
-
-Dan Sandberg (1021)  
-Anders Lövgren (2671)
-
-Daniel Robertsson (2688)  
-Jacob (11500)
-
-Semifinal till 7
-
-Dennis Nilsson (1409)  
-Patrick Kimari (2487)
-
-Dan Sandberg (1021)  
-Daniel Robertsson (2688)
-
-Final till 7
-
-Dennis Nilsson (1409)  
-Dan Sandberg (1021)
-
-Segrare
-
-Dennis Nilsson (1409)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match">Dennis Nilsson (1409)<br><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br>Sara Nygren (3035)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Roland Sundqvist (11500)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br><a href="/p/spelarprofiler/mattias">Mattias Rosendahl</a> (1951)</p>
+<p class="bracket-match">Daniel Robertsson (2688)<br><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)</p>
+<p class="bracket-match">Jacob (11500)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Dennis Nilsson (1409)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Daniel Robertsson (2688)<br>Jacob (11500)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Dennis Nilsson (1409)<br>Patrick Kimari (2487)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Daniel Robertsson (2688)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Dennis Nilsson (1409)<br>Dan Sandberg (1021)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Dennis Nilsson (1409)</p>
+</div>
+</div>

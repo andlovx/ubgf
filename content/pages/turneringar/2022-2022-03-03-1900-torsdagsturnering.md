@@ -1,36 +1,30 @@
 ---
-title: 2022 2022 03 03 1900 torsdagsturnering
+title: UBGF Torsdagsturnering VT#09, 2022-03-03
 visibility: public
 ---
-2022-03-03 UBGF Torsdagsturnering VT#09 8 spelare
+## UBGF Torsdagsturnering VT\#09, 2022-03-03
 
-Omgång 1 till 5
+8 spelare
 
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Niko ghos Yeghiazaryan (11500)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)
-
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)
-
-[Johan Norberg](/p/spelarprofiler/johan) (2486)  
-Siavash Hooshmand (2432)
-
-Semifinal till 5
-
-Niko ghos Yeghiazaryan (11500)  
-Joakim Tengstrand (2421)
-
-Ali Marankoz (1972)  
-Johan Norberg (2486)
-
-Final till 7
-
-Joakim Tengstrand (2421)  
-Johan Norberg (2486)
-
-Segrare
-
-Johan Norberg (2486)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Niko ghos Yeghiazaryan (11500)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br>Siavash Hooshmand (2432)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 5</p>
+<p class="bracket-match">Niko ghos Yeghiazaryan (11500)<br>Joakim Tengstrand (2421)</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Johan Norberg (2486)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Johan Norberg (2486)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Johan Norberg (2486)</p>
+</div>
+</div>

@@ -1,62 +1,41 @@
 ---
-title: 2026 2026 01 29 1830 torsdagsturnering
+title: "UBGF torsdagsturnering VT #4, 2026-01-29"
 visibility: public
 ---
-2026-01-29 UBGF torsdagsturnering VT #4 11 spelare
+## UBGF torsdagsturnering VT \#4, 2026-01-29
 
-Omgång 1 till 7
+11 spelare
 
-Robert Ricciuti (1537)  
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)
-
-Jacob Appelblom (3056)  
-Ruzmik Shanazari (3211)
-
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-Sara Nygren (3035)  
-Bye (11100)
-
-Anders Lövgren (2671)  
-Bye (11100)
-
-Dennis Nilsson (1409)  
-Bye (11100)
-
-Dan Sandberg (1021)  
-Bye (11100)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-Omgång 2 till 7
-
-Robert Ricciuti (1537)  
-Jacob Appelblom (3056)
-
-Sara Nygren (3035)  
-Fredrik Ångman (2553)
-
-Dennis Nilsson (1409)  
-Anders Lövgren (2671)
-
-Dan Sandberg (1021)  
-Cilla Clark (1942)
-
-Semifinal till 7
-
-Sara Nygren (3035)  
-Robert Ricciuti (1537)
-
-Dan Sandberg (1021)  
-Dennis Nilsson (1409)
-
-Final till 7
-
-Dan Sandberg (1021)  
-Sara Nygren (3035)
-
-Segrare
-
-Dan Sandberg (1021)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)</p>
+<p class="bracket-match">Jacob Appelblom (3056)<br>Ruzmik Shanazari (3211)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+<p class="bracket-match">Sara Nygren (3035)<br>Bye (11100)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Bye (11100)</p>
+<p class="bracket-match">Dennis Nilsson (1409)<br>Bye (11100)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br>Jacob Appelblom (3056)</p>
+<p class="bracket-match">Sara Nygren (3035)<br>Fredrik Ångman (2553)</p>
+<p class="bracket-match">Dennis Nilsson (1409)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Cilla Clark (1942)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Sara Nygren (3035)<br>Robert Ricciuti (1537)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Dennis Nilsson (1409)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Sara Nygren (3035)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Dan Sandberg (1021)</p>
+</div>
+</div>

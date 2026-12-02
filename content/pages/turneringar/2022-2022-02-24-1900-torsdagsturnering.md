@@ -1,36 +1,30 @@
 ---
-title: 2022 2022 02 24 1900 torsdagsturnering
+title: UBGF Torsdagsturnering VT#08, 2022-02-24
 visibility: public
 ---
-2022-02-24 UBGF Torsdagsturnering VT#08 7 spelare
+## UBGF Torsdagsturnering VT\#08, 2022-02-24
 
-Omgång 1 till 5
+7 spelare
 
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-[Johan Norberg](/p/spelarprofiler/johan) (2486)
-
-Siavash Hooshmand (2432)  
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-Mehmet Özkan (2132)  
-Bye (11100)
-
-Semifinal till 5
-
-Johan Norberg (2486)  
-Joakim Tengstrand (2421)
-
-Cilla Clark (1942)  
-Mehmet Özkan (2132)
-
-Final till 7
-
-Johan Norberg (2486)  
-Cilla Clark (1942)
-
-Segrare
-
-Johan Norberg (2486)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 5</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Joakim Tengstrand (2421)</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Mehmet Özkan (2132)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Cilla Clark (1942)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Johan Norberg (2486)</p>
+</div>
+</div>

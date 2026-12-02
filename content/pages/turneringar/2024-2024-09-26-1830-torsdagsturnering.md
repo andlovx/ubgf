@@ -1,62 +1,41 @@
 ---
-title: 2024 2024 09 26 1830 torsdagsturnering
+title: UBGF Torsdagsturnering HT#5, 2024-09-26
 visibility: public
 ---
-2024-09-26 UBGF Torsdagsturnering HT#5 13 spelare
+## UBGF Torsdagsturnering HT\#5, 2024-09-26
 
-Omgång 1 till 7
+13 spelare
 
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-Bye (11100)
-
-Siavash Hooshmand (2432)  
-Bye (11100)
-
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)  
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-Bye (11100)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-Dan Sandberg (1021)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Mahmoud Khwaiter (2779)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-[Einar Tryggvason](/p/spelarprofiler/einar) (1023)  
-Bijan Rafiee (2781)
-
-Omgång 2 till 7
-
-Fredrik Ångman (2553)  
-Siavash Hooshmand (2432)
-
-Ali Marankoz (1972)  
-Joakim Tengstrand (2421)
-
-Patrick Kimari (2487)  
-Cilla Clark (1942)
-
-Albert Baghdasarian (2554)  
-Einar Tryggvason (1023)
-
-Semifinal till 7
-
-Fredrik Ångman (2553)  
-Joakim Tengstrand (2421)
-
-Cilla Clark (1942)  
-Einar Tryggvason (1023)
-
-Final till 7
-
-Cilla Clark (1942)  
-Joakim Tengstrand (2421)
-
-Segrare
-
-Cilla Clark (1942)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br>Bye (11100)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)<br><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Mahmoud Khwaiter (2779)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/einar">Einar Tryggvason</a> (1023)<br>Bijan Rafiee (2781)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Fredrik Ångman (2553)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Joakim Tengstrand (2421)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Einar Tryggvason (1023)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Fredrik Ångman (2553)<br>Joakim Tengstrand (2421)</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Einar Tryggvason (1023)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Joakim Tengstrand (2421)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Cilla Clark (1942)</p>
+</div>
+</div>

@@ -1,62 +1,41 @@
 ---
-title: 2020 2020 02 27 1900 torsdagsturnering
+title: UBGF Torsdagsturnering VT#8, 2020-02-27
 visibility: public
 ---
-2020-02-27 UBGF Torsdagsturnering VT#8 12 spelare
+## UBGF Torsdagsturnering VT\#8, 2020-02-27
 
-Omgång 1 till 7
+12 spelare
 
-[Charlie Victor](/p/spelarprofiler/charlie) (2485)  
-[Johan Norberg](/p/spelarprofiler/johan) (2486)
-
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)
-
-[Mahmoud Gramin](/p/spelarprofiler/mahmoud) (1516)  
-[Alex Yazdani](/p/spelarprofiler/alexy) (2604)
-
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-Bye (11100)
-
-[Azam Kabire](/p/spelarprofiler/azamk) (2320)  
-Bye (11100)
-
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)  
-Bye (11100)
-
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-Bye (11100)
-
-Omgång 2 till 7
-
-Johan Norberg (2486)  
-Ali Marankoz (1972)
-
-Joakim Tengstrand (2421)  
-Alex Yazdani (2604)
-
-Mikael Nilsson (1790)  
-Azam Kabire (2320)
-
-Razmik Mehrabi (2666)  
-Fredrik Ångman (2553)
-
-Semifinal till 7
-
-Ali Marankoz (1972)  
-Joakim Tengstrand (2421)
-
-Mikael Nilsson (1790)  
-Fredrik Ångman (2553)
-
-Final till 9
-
-Ali Marankoz (1972)  
-Mikael Nilsson (1790)
-
-Segrare
-
-Ali Marankoz (1972)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/charlie">Charlie Victor</a> (2485)<br><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/mahmoud">Mahmoud Gramin</a> (1516)<br><a href="/p/spelarprofiler/alexy">Alex Yazdani</a> (2604)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/azamk">Azam Kabire</a> (2320)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Ali Marankoz (1972)</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Alex Yazdani (2604)</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Azam Kabire (2320)</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Fredrik Ångman (2553)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Joakim Tengstrand (2421)</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Fredrik Ångman (2553)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 9</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Mikael Nilsson (1790)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Ali Marankoz (1972)</p>
+</div>
+</div>

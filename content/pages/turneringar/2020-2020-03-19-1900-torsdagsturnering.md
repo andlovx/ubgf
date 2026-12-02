@@ -1,36 +1,30 @@
 ---
-title: 2020 2020 03 19 1900 torsdagsturnering
+title: UBGF Torsdagsturnering VT#11, 2020-03-19
 visibility: public
 ---
-2020-03-19 UBGF Torsdagsturnering VT#11 8 spelare
+## UBGF Torsdagsturnering VT\#11, 2020-03-19
 
-Omgång 1 till 7
+8 spelare
 
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)  
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-[Alex Yazdani](/p/spelarprofiler/alexy) (2604)
-
-[Johan Norberg](/p/spelarprofiler/johan) (2486)  
-Anders Lövgren (2671)
-
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-Semifinal till 7
-
-Ali Marankoz (1972)  
-Joakim Tengstrand (2421)
-
-Johan Norberg (2486)  
-Robert Karlsson (2596)
-
-Final till 9
-
-Ali Marankoz (1972)  
-Johan Norberg (2486)
-
-Segrare
-
-Johan Norberg (2486)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)<br><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br><a href="/p/spelarprofiler/alexy">Alex Yazdani</a> (2604)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Joakim Tengstrand (2421)</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Robert Karlsson (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 9</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Johan Norberg (2486)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Johan Norberg (2486)</p>
+</div>
+</div>

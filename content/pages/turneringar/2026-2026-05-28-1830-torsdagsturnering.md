@@ -1,62 +1,41 @@
 ---
-title: 2026 2026 05 28 1830 torsdagsturnering
+title: "UBGF torsdagsturnering VT #21, 2026-05-28"
 visibility: public
 ---
-2026-05-28 UBGF torsdagsturnering VT #21 12 spelare
+## UBGF torsdagsturnering VT \#21, 2026-05-28
 
-Omgång 1 till 7
+12 spelare
 
-[Johan Norberg](/p/spelarprofiler/johan) (2486)  
-Bye (11100)
-
-Dan Sandberg (1021)  
-Bye (11100)
-
-Anders Lövgren (2671)  
-Bye (11100)
-
-Andreas Gidlöf (755)  
-Bye (11100)
-
-Mehmet Özkan (2132)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-Ruzmik Shanazari (3211)  
-Zhouhaier Jha (2752)
-
-Hans Moberg (677)  
-Bijan Rafiee (2781)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-Omgång 2 till 7
-
-Dan Sandberg (1021)  
-Johan Norberg (2486)
-
-Andreas Gidlöf (755)  
-Anders Lövgren (2671)
-
-Mehmet Özkan (2132)  
-Ruzmik Shanazari (3211)
-
-Patrick Kimari (2487)  
-Hans Moberg (677)
-
-Semifinal till 7
-
-Dan Sandberg (1021)  
-Andreas Gidlöf (755)
-
-Patrick Kimari (2487)  
-Mehmet Özkan (2132)
-
-Final till 7
-
-Dan Sandberg (1021)  
-Patrick Kimari (2487)
-
-Segrare
-
-Dan Sandberg (1021)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br>Bye (11100)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Bye (11100)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Bye (11100)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Bye (11100)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+<p class="bracket-match">Ruzmik Shanazari (3211)<br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match">Hans Moberg (677)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Johan Norberg (2486)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Ruzmik Shanazari (3211)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Hans Moberg (677)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Andreas Gidlöf (755)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Mehmet Özkan (2132)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Patrick Kimari (2487)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Dan Sandberg (1021)</p>
+</div>
+</div>

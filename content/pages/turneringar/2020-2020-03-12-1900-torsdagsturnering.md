@@ -1,62 +1,41 @@
 ---
-title: 2020 2020 03 12 1900 torsdagsturnering
+title: UBGF Torsdagsturnering VT#10, 2020-03-12
 visibility: public
 ---
-2020-03-12 UBGF Torsdagsturnering VT#10 11 spelare
+## UBGF Torsdagsturnering VT\#10, 2020-03-12
 
-Omgång 1 till 7
+11 spelare
 
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-[Charlie Victor](/p/spelarprofiler/charlie) (2485)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)
-
-[Alex Yazdani](/p/spelarprofiler/alexy) (2604)  
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-Bye (11100)
-
-Meruzhan (11500)  
-Bye (11100)
-
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-Bye (11100)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-Omgång 2 till 7
-
-Charlie Victor (2485)  
-Razmik Mehrabi (2666)
-
-Patrick Kimari (2487)  
-Joakim Tengstrand (2421)
-
-Meruzhan (11500)  
-Ali Marankoz (1972)
-
-Cilla Clark (1942)  
-Robert Karlsson (2596)
-
-Semifinal till 7
-
-Charlie Victor (2485)  
-Patrick Kimari (2487)
-
-Ali Marankoz (1972)  
-Cilla Clark (1942)
-
-Final till 9
-
-Patrick Kimari (2487)  
-Ali Marankoz (1972)
-
-Segrare
-
-Ali Marankoz (1972)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br><a href="/p/spelarprofiler/charlie">Charlie Victor</a> (2485)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/alexy">Alex Yazdani</a> (2604)<br><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br>Bye (11100)</p>
+<p class="bracket-match">Meruzhan (11500)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Charlie Victor (2485)<br>Razmik Mehrabi (2666)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Joakim Tengstrand (2421)</p>
+<p class="bracket-match">Meruzhan (11500)<br>Ali Marankoz (1972)</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Robert Karlsson (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Charlie Victor (2485)<br>Patrick Kimari (2487)</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Cilla Clark (1942)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 9</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Ali Marankoz (1972)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Ali Marankoz (1972)</p>
+</div>
+</div>

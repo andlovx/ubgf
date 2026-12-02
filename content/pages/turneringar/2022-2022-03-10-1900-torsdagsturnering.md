@@ -1,62 +1,41 @@
 ---
-title: 2022 2022 03 10 1900 torsdagsturnering
+title: UBGF Torsdagsturnering VT#10, 2022-03-10
 visibility: public
 ---
-2022-03-10 UBGF Torsdagsturnering VT#10 13 spelare
+## UBGF Torsdagsturnering VT\#10, 2022-03-10
 
-Omgång 1 till 5
+13 spelare
 
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)
-
-Ani Vardanyan (2695)  
-Lena Sahlen (104)
-
-Siavash Hooshmand (2432)  
-Roland Sahlén (252)
-
-[Johan Norberg](/p/spelarprofiler/johan) (2486)  
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)
-
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-Bye (11100)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-Omgång 2 till 5
-
-Mikael Nilsson (1790)  
-Ani Vardanyan (2695)
-
-Roland Sahlén (252)  
-Johan Norberg (2486)
-
-Joakim Tengstrand (2421)  
-Cilla Clark (1942)
-
-Albert Baghdasarian (2554)  
-Robert Karlsson (2596)
-
-Semifinal till 5
-
-Ani Vardanyan (2695)  
-Roland Sahlén (252)
-
-Joakim Tengstrand (2421)  
-Robert Karlsson (2596)
-
-Final till 7
-
-Ani Vardanyan (2695)  
-Joakim Tengstrand (2421)
-
-Segrare
-
-Ani Vardanyan (2695)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)</p>
+<p class="bracket-match">Ani Vardanyan (2695)<br>Lena Sahlen (104)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Roland Sahlén (252)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 5</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Ani Vardanyan (2695)</p>
+<p class="bracket-match">Roland Sahlén (252)<br>Johan Norberg (2486)</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Robert Karlsson (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 5</p>
+<p class="bracket-match">Ani Vardanyan (2695)<br>Roland Sahlén (252)</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Robert Karlsson (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Ani Vardanyan (2695)<br>Joakim Tengstrand (2421)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Ani Vardanyan (2695)</p>
+</div>
+</div>

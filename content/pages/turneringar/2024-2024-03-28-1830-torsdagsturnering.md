@@ -1,112 +1,60 @@
 ---
-title: 2024 2024 03 28 1830 torsdagsturnering
+title: UBGF Torsdagsturnering VT#11, 2024-03-28
 visibility: public
 ---
-2024-03-28 UBGF Torsdagsturnering VT#11 17 spelare
+## UBGF Torsdagsturnering VT\#11, 2024-03-28
 
-Omgång 1 till 7
+17 spelare
 
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-Bye (11100)
-
-Dennis Nilsson (1409)  
-Bye (11100)
-
-Mehmet Özkan (2132)  
-Bye (11100)
-
-Anders Lövgren (2671)  
-Bye (11100)
-
-Linnea Edlund (2737)  
-Bye (11100)
-
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-Bye (11100)
-
-Mahmoud Khwaiter (2779)  
-Bye (11100)
-
-Siavash Hooshmand (2432)  
-Bye (11100)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-Bye (11100)
-
-Bijan Rafiee (2781)  
-Bye (11100)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-[Simon Olsson](/p/spelarprofiler/simono) (2104)  
-Bye (11100)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-Dan Sandberg (1021)  
-Bye (11100)
-
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)  
-Bye (11100)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-[Johan Norberg](/p/spelarprofiler/johan) (2486)
-
-Omgång 2 till 7
-
-Ali Marankoz (1972)  
-Dennis Nilsson (1409)
-
-Mehmet Özkan (2132)  
-Anders Lövgren (2671)
-
-Linnea Edlund (2737)  
-Mikael Nilsson (1790)
-
-Mahmoud Khwaiter (2779)  
-Siavash Hooshmand (2432)
-
-Patrick Kimari (2487)  
-Bijan Rafiee (2781)
-
-Cilla Clark (1942)  
-Simon Olsson (2104)
-
-Robert Karlsson (2596)  
-Dan Sandberg (1021)
-
-Razmik Mehrabi (2666)  
-Johan Norberg (2486)
-
-Omgång 3 till 7
-
-Dennis Nilsson (1409)  
-Anders Lövgren (2671)
-
-Mikael Nilsson (1790)  
-Siavash Hooshmand (2432)
-
-Patrick Kimari (2487)  
-Cilla Clark (1942)
-
-Robert Karlsson (2596)  
-Johan Norberg (2486)
-
-Semifinal till 7
-
-Anders Lövgren (2671)  
-Mikael Nilsson (1790)
-
-Patrick Kimari (2487)  
-Robert Karlsson (2596)
-
-Final till 7
-
-Anders Lövgren (2671)  
-Robert Karlsson (2596)
-
-Segrare
-
-Robert Karlsson (2596)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br>Bye (11100)</p>
+<p class="bracket-match">Dennis Nilsson (1409)<br>Bye (11100)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Bye (11100)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Bye (11100)</p>
+<p class="bracket-match">Linnea Edlund (2737)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br>Bye (11100)</p>
+<p class="bracket-match">Mahmoud Khwaiter (2779)<br>Bye (11100)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br>Bye (11100)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/simono">Simon Olsson</a> (2104)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Dennis Nilsson (1409)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Linnea Edlund (2737)<br>Mikael Nilsson (1790)</p>
+<p class="bracket-match">Mahmoud Khwaiter (2779)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Simon Olsson (2104)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Johan Norberg (2486)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 3 till 7</p>
+<p class="bracket-match">Dennis Nilsson (1409)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Johan Norberg (2486)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Mikael Nilsson (1790)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Robert Karlsson (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Robert Karlsson (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Robert Karlsson (2596)</p>
+</div>
+</div>

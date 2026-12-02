@@ -1,22 +1,23 @@
 ---
-title: 2022 2022 11 20 2000 uppsala klubbmasterskap 2022 consolation
+title: UBGF Uppsala klubbmästerskap 2022 - consolation, 2022-11-20
 visibility: public
 ---
-2022-11-20 UBGF Uppsala klubbmästerskap 2022 - consolation 4 spelare
+## UBGF Uppsala klubbmästerskap 2022 - consolation, 2022-11-20
 
-Semifinal till 5
+4 spelare
 
-Dan Sandberg (1021)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-Anders Lövgren (2671)  
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)
-
-Final till 5
-
-Dan Sandberg (1021)  
-Anders Lövgren (2671)
-
-Segrare
-
-Dan Sandberg (1021)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 5</p>
+<p class="bracket-match">Dan Sandberg (1021)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 5</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Anders Lövgren (2671)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Dan Sandberg (1021)</p>
+</div>
+</div>
