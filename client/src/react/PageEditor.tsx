@@ -62,6 +62,7 @@ export function PageEditor({ slug }: { slug?: string }) {
   const [title, setTitle] = useState('');
   const [visibility, setVisibility] = useState<Visibility>('admins');
   const [markdown, setMarkdown] = useState('');
+  const [redirect, setRedirect] = useState('');
   const [preview, setPreview] = useState<string | null>(null);
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [pickingImage, setPickingImage] = useState(false);
@@ -104,6 +105,7 @@ export function PageEditor({ slug }: { slug?: string }) {
         setTitle(page.title);
         setVisibility(page.visibility);
         setMarkdown(page.markdown);
+        setRedirect(page.redirect ?? '');
         setLoading(false);
       },
       (err: unknown) => {
@@ -135,7 +137,7 @@ export function PageEditor({ slug }: { slug?: string }) {
   function save(event: FormEvent) {
     event.preventDefault();
     void run(async () => {
-      await api.savePage(targetSlug, { title, visibility, markdown });
+      await api.savePage(targetSlug, { title, visibility, markdown, redirect: redirect.trim() });
       await refresh();
       navigate(pagePath);
     });
@@ -270,6 +272,15 @@ export function PageEditor({ slug }: { slug?: string }) {
                 </MenuItem>
               ))}
             </TextField>
+            <TextField
+              label="Vidarekoppla till (valfritt)"
+              placeholder="https://www.youtube.com/@ubgf"
+              helperText="En adress på en annan webbplats. Länkarna till sidan leder då direkt dit, och besökare som öppnar sidan skickas vidare. Lämna tomt för en vanlig sida."
+              type="url"
+              value={redirect}
+              onChange={(event) => setRedirect(event.target.value)}
+              slotProps={{ htmlInput: { pattern: 'https?://.+' } }}
+            />
             <Stack direction="row" sx={{ alignItems: 'center', justifyContent: 'space-between' }}>
               <Typography variant="subtitle2" color="text.secondary">
                 Text

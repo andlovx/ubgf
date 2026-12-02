@@ -60,6 +60,8 @@ export interface PageSummary {
   title: string;
   visibility: Visibility;
   updatedAt: string;
+  /** An address on another site: links to the page lead straight there. */
+  redirect?: string;
 }
 
 export interface RenderedPage extends PageSummary {
@@ -82,4 +84,6 @@ export interface PageInput {
   title: string;
   visibility: Visibility;
   markdown: string;
+  /** Empty for a page shown as usual. */
+  redirect: string;
 }

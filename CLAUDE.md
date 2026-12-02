@@ -45,7 +45,8 @@ Configuration is environment variables, loaded from `.env` in the repository roo
 
 - **SQLite** (`data/ubgf.sqlite`, git-ignored) holds settings, users and sessions. Schema changes go in the `MIGRATIONS` array in `server/src/Db.ts`: append a new entry, never edit an existing one (`PRAGMA user_version` tracks how many have run).
 - **Uploaded images are files** too: `content/images/` (`IMAGES_DIR`), written by `ImageStore` and served publicly under `/media/`. Its `files/` folder holds documents (PDF, Word, Excel) copied from the old site by the import tool; the server only serves them, and the image dialog does not list them.
-- **Pages are files**, not database rows: `content/pages/<slug>.md` with YAML front matter (`title`, `visibility`). They are committed to git and may be edited outside the app.
+- **Pages are files**, not database rows: `content/pages/<slug>.md` with YAML front matter (`title`, `visibility`, and optionally `redirect`). They are committed to git and may be edited outside the app.
+- **A page can redirect** to another site (`redirect`, set as "Vidarekoppla till" in the editor; Youtube and Facebook use it). The menus then link straight to that address, and `react/PageView.tsx` sends visitors who open the page on with `location.replace`; administrators see the page with a notice instead, so they can still edit it. `PageFile.isRedirect` accepts only complete `http://` and `https://` addresses, so a `javascript:` address can never be followed; an invalid one in a file is ignored.
 - Settings are a fixed set of keys defined by `SETTING_DEFAULTS` in `Db.ts`. They are all readable without login, so secrets do not belong there. Adding a setting means adding it there and to the `Settings` type in `client/src/api/types.ts`.
 
 ### Server (`server/src`)

@@ -3,7 +3,7 @@ import { Auth } from './Auth.js';
 import { ImageStore } from './ImageStore.js';
 import { Db, type Application, type Settings, type User, type UserInput } from './Db.js';
 import { PageAccess } from './PageAccess.js';
-import type { PageSource } from './PageFile.js';
+import { PageFile, type PageSource } from './PageFile.js';
 import { PageStore, type Page } from './PageStore.js';
 import type { PasswordResult, Passwords } from './Passwords.js';
 import type { Signups } from './Signups.js';
@@ -72,13 +72,13 @@ export class Api {
   }
 
   private static pageSummary(page: Page) {
-    const { slug, title, visibility, updatedAt } = page;
-    return { slug, title, visibility, updatedAt };
+    const { slug, title, visibility, updatedAt, redirect } = page;
+    return { slug, title, visibility, updatedAt, ...(redirect ? { redirect } : {}) };
   }
 
   /** Returns an error message, or the validated page source. */
   private static parsePageBody(body: unknown): PageSource | string {
-    const { title, visibility, markdown } = (body ?? {}) as Record<string, unknown>;
+    const { title, visibility, markdown, redirect } = (body ?? {}) as Record<string, unknown>;
     if (typeof title !== 'string' || !title.trim() || title.length > 200) {
       return 'Titeln får inte vara tom och får vara högst 200 tecken';
     }
@@ -87,7 +87,15 @@ export class Api {
     if (typeof markdown !== 'string' || markdown.length > MAX_MARKDOWN_LENGTH) {
       return 'Texten får vara högst 1 000 000 tecken';
     }
-    return { title: title.trim(), visibility, markdown };
+    // An empty or missing address means the page is shown as usual.
+    const address = typeof redirect === 'string' ? redirect.trim() : '';
+    if (redirect !== undefined && redirect !== null && typeof redirect !== 'string') {
+      return 'Vidarekopplingen måste vara en adress';
+    }
+    if (address && !PageFile.isRedirect(address)) {
+      return 'Vidarekopplingen måste vara en fullständig adress som börjar med http:// eller https://';
+    }
+    return { title: title.trim(), visibility, markdown, ...(address ? { redirect: address } : {}) };
   }
 
   private readonly getMe: RequestHandler = (req, res) => {

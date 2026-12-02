@@ -106,6 +106,19 @@ describe('API permissions', () => {
     await admin.put('/api/pages/archive/..').send(nested).expect(400);
     await admin.delete('/api/pages/archive/spring-2026').expect(204);
 
+    // A page that sends its visitors to another site.
+    const away = { title: 'Away', visibility: 'public', markdown: '', redirect: 'https://example.org/x' };
+    await admin.put('/api/pages/away').send(away).expect(200);
+    const listed = (await request(app).get('/api/pages')).body.find(
+      (page: { slug: string }) => page.slug === 'away',
+    );
+    expect(listed.redirect).toBe('https://example.org/x');
+    expect((await admin.get('/api/page-sources/away')).body.redirect).toBe('https://example.org/x');
+    await admin.put('/api/pages/away').send({ ...away, redirect: 'javascript:alert(1)' }).expect(400);
+    await admin.put('/api/pages/away').send({ ...away, redirect: '' }).expect(200);
+    expect((await admin.get('/api/pages/away')).body.redirect).toBeUndefined();
+    await admin.delete('/api/pages/away').expect(204);
+
     await admin.put('/api/pages/Bad_Slug').send(saved.body).expect(400);
     await admin.put('/api/pages/news').send({ title: '', markdown: '' }).expect(400);
 
