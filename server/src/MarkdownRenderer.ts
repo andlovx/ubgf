@@ -24,11 +24,14 @@ export class MarkdownRenderer {
       th: ['align'],
       td: ['align', 'class'],
       tr: ['class'],
+      span: ['class'],
     },
     // Only the classes that styles.css gives a meaning to; any other class is removed.
     allowedClasses: {
       tr: ['shaded'],
       td: MarkdownRenderer.CELL_CLASSES,
+      // Green or red text for a rise or a fall, such as the changes on the ranking list.
+      span: ['up', 'down'],
     },
   };
 

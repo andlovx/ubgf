@@ -166,6 +166,19 @@
   color: inherit;
 }
 
+/*
+ * A rise and a fall (classes "up" and "down"), such as the arrows and rating
+ * changes on the ranking list: green and red text, as on the old site. The
+ * theme's success and error colours are lighter in dark mode.
+ */
+.markdown span.up {
+  color: var(--mui-palette-success-main);
+}
+
+.markdown span.down {
+  color: var(--mui-palette-error-main);
+}
+
 [data-theme='dark'] .markdown tr > td[class] {
   background: oklch(from var(--cell) 0.46 calc(c * 1.2) h);
   color: inherit;

@@ -77,6 +77,15 @@ describe('MarkdownRenderer', () => {
     expect(html).toContain('<td class="percent60">b</td>');
     expect(html).toContain('<td>c</td>');
   });
+
+  it('keeps only the trend classes on spans', () => {
+    const html = renderer.render(
+      '1 <span class="up">➚</span> <span class="down x">-3,1</span> <span class="red" style="color:red">a</span>',
+    );
+    expect(html).toContain('<span class="up">➚</span>');
+    expect(html).toContain('<span class="down">-3,1</span>');
+    expect(html).toContain('<span>a</span>');
+  });
 });
 
 describe('PageStore', () => {

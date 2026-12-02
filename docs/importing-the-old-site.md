@@ -121,11 +121,11 @@ The conversion is mechanical and the old pages are irregular, so read each page 
 - **Links to the old site.** Every link that still starts with `http://ubgf.se/` depends on the old site staying online. Search the pages for it to see what would break if the old site is shut down, and run the link import (above) until none are left.
 - **Personal data.** The old pages contain names, email addresses and phone numbers. They were public before and are public after the import; decide whether they still should be.
 
-Pages with only plain Markdown open in the formatted editor. The import writes no raw HTML, so that holds for every page as imported; the hand-edited Poängjakten contains HTML and opens in the Markdown mode.
+Pages with only plain Markdown open in the formatted editor. The import writes no raw HTML except the green and red spans described below, so that holds for nearly every page as imported; the ranking list and the hand-edited Poängjakten contain HTML and open in the Markdown mode.
 
 ## How the conversion works
 
-Only content is taken over: text, headings, lists, tables, links and images. Layout, fonts and colours are dropped. The work is split over five files in `tools/import/`:
+Only content is taken over: text, headings, lists, tables, links and images. Layout, fonts and colours are dropped, except the green and red text that marks a rise or a fall. The work is split over five files in `tools/import/`:
 
 | file | job |
 | --- | --- |
@@ -144,6 +144,7 @@ The rules, and where each one lives:
 - **Decorative images** (`LegacyHtmlCleaner.dropDecorativeImages`). Images declared 40 pixels or smaller in both directions are bullets and icons and are removed.
 - **Emphasis** (`LegacyHtmlCleaner.simplifyEmphasis`). Bold inside bold, bold around nothing, and underline are removed, as they would become stray asterisks.
 - **Tables** (`MarkdownConverter`). A table is data when it has at least two rows and two columns, no nested table, list or heading, and no cell longer than 300 characters; it becomes a Markdown table. Any other table is layout and is dissolved into paragraphs. Empty spacer rows are left out: the old pages write them as `<tr><td>&nbsp;</td><tr>`, which makes a row with no cells, and a blank line in its place would end the Markdown table.
+- **Rises and falls** (`MarkdownConverter`). Text in the old site's green (`<font color="#008000">`) or red (`#A00000`), such as the arrows and rating changes on the ranking list, becomes `<span class="up">` or `<span class="down">`, which the site shows in green and red. This is the one piece of HTML the import writes, so the ranking list opens in the Markdown mode of the editor.
 - **Embedded pages** (`SiteImporter.loadDocument`). An `<iframe>` becomes a link to what it showed, because the site's Markdown renderer does not allow embedded pages.
 - **Links** (`SiteImporter.rewriteLink`). A link to a menu page becomes `/p/<slug>`. Other links on the old site become absolute, so they work from the new site. Links that only jump within a page are turned into plain text.
 - **Linked pages and files** (`SiteImporter.importLinks`). The second step, described above: it collects the link targets from the Markdown files, imports each one, and then rewrites the addresses in all files in one pass, so that only targets that were actually imported are rewritten.

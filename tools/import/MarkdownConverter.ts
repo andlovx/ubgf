@@ -47,6 +47,21 @@ export class MarkdownConverter {
       replacement: () => '',
     });
 
+    // Green and red text marks a rise and a fall, such as the arrows and the
+    // rating changes on the ranking list. It becomes a span with the class
+    // that the site gives the same meaning (see MarkdownRenderer).
+    this.turndown.addRule('trend', {
+      filter: (node) =>
+        node.nodeName === 'FONT' &&
+        MarkdownConverter.trendOf(node) !== undefined &&
+        !!node.textContent?.trim(),
+      replacement: (content, node) => {
+        // Turndown escapes a leading sign, which is not needed inside the span.
+        const text = content.trim().replace(/^\\([-+])/, '$1');
+        return `<span class="${MarkdownConverter.trendOf(node)}">${text}</span>`;
+      },
+    });
+
     this.turndown.addRule('tableCell', {
       filter: ['td', 'th'],
       replacement: (content, node) => {
@@ -168,6 +183,12 @@ export class MarkdownConverter {
         return bold >= (cell.textContent ?? '').trim().length;
       })
     );
+  }
+
+  /** The trend class for a `<font>` in the old site's green or red, or undefined for any other. */
+  private static trendOf(font: Node): 'up' | 'down' | undefined {
+    const color = (font as Element).getAttribute('color')?.toLowerCase();
+    return color === '#008000' ? 'up' : color === '#a00000' ? 'down' : undefined;
   }
 
   private static span(cell: Node): number {
