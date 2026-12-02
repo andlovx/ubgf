@@ -7,7 +7,8 @@ The website of Uppsala Backgammon Förening, the backgammon club in Uppsala. It 
 - **Pages** are Markdown files. Each page is public, for logged-in users, or for administrators only (a draft).
 - **Page editor** with a formatted mode (toolbar for headings, lists, links, tables and images) and a raw Markdown mode with live preview.
 - **Image uploads** from the editor.
-- **Login with Google, Facebook or a password.** Passwords are stored as one-way hashes and guessing is slowed down; only people an administrator has added can log in.
+- **Login with Google, Facebook or a password.** Passwords are stored as one-way hashes and guessing is slowed down; only members, added or approved by an administrator, can log in.
+- **Applying for membership** on a Bli medlem page, through Google, Facebook or a password; administrators approve applications under Admin.
 - **Three roles:** users, administrators who manage pages, settings and users, and root users who also manage administrators.
 - **Light and dark mode** that follows the device, with a switch.
 - **Works on phones, tablets and desktops.**
