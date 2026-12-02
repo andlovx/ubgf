@@ -8,6 +8,7 @@ import { ImageStore } from './ImageStore.js';
 import { LoginThrottle } from './LoginThrottle.js';
 import type { PageStore } from './PageStore.js';
 import { Passwords } from './Passwords.js';
+import { Signups } from './Signups.js';
 
 /** The Express app. All dependencies are injected so tests can supply their own. */
 export class App {
@@ -25,9 +26,10 @@ export class App {
     app.disable('x-powered-by');
 
     const passwords = new Passwords(db, throttle);
-    const auth = new Auth(config, db, passwords);
+    const signups = new Signups(db, throttle);
+    const auth = new Auth(config, db, passwords, signups);
     auth.install(app);
-    app.use('/api', new Api(db, pages, images, passwords, auth.providers).router);
+    app.use('/api', new Api(db, pages, images, passwords, signups, auth.providers).router);
 
     // Uploaded images. They are public: anyone with the address can fetch one,
     // whatever the visibility of the page that shows it.
