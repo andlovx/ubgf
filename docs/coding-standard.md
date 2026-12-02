@@ -30,3 +30,7 @@ In `client/src`, everything that imports React lives in `react/`. Other code liv
 ## Use MUI for the interface
 
 Build the client's interface from MUI components, styled through the theme (`client/src/react/theme.ts`) or the `sx` prop. Do not add hand-written CSS for interface elements; `styles.css` is only for rendered Markdown.
+
+## Formatting
+
+Code is formatted with Prettier, with the settings in `.prettierrc.json` at the repository root: single quotes and lines of at most 100 characters. Run `npx prettier --write <file>` on the files you change; it picks up those settings. Some older files are not yet fully formatted, so format the files you touch rather than the whole repository, to keep changes small.
