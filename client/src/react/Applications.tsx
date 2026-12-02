@@ -17,6 +17,7 @@ import Typography from '@mui/material/Typography';
 import { useEffect, useState } from 'react';
 import { api } from '../api/ApiClient';
 import type { Application } from '../api/types';
+import { Loading } from './Loading';
 import { useSession } from './session';
 
 function appliedOn(application: Application): string {
@@ -25,13 +26,13 @@ function appliedOn(application: Application): string {
 }
 
 /**
- * Applications for membership waiting for approval, on the Admin page. Shows
- * nothing when there are none. `onDecided` is called after an approval, so
- * the member list can be reloaded.
+ * Applications for membership waiting for approval: the Ansökningar tab of
+ * the Admin page. Approved members appear on the Användare tab, which loads
+ * its list each time it is opened.
  */
-export function Applications({ onDecided }: { onDecided: () => void }) {
+export function Applications() {
   const { refresh } = useSession();
-  const [applications, setApplications] = useState<Application[]>([]);
+  const [applications, setApplications] = useState<Application[] | null>(null);
   const [rejecting, setRejecting] = useState<Application | null>(null);
   const [error, setError] = useState<string | null>(null);
 
@@ -44,22 +45,29 @@ export function Applications({ onDecided }: { onDecided: () => void }) {
     try {
       if (approve) await api.approveApplication(application.id);
       else await api.rejectApplication(application.id);
-      setApplications((current) => current.filter((other) => other.id !== application.id));
+      setApplications((current) => current?.filter((other) => other.id !== application.id) ?? null);
       setError(null);
-      // The header's count of waiting applications.
+      // The counts of waiting applications in the header and on the tab.
       await refresh();
-      if (approve) onDecided();
     } catch (err) {
       setError((err as Error).message);
     }
   }
 
-  if (applications.length === 0 && !error) return null;
+  if (applications === null && !error) return <Loading />;
+
+  if (applications?.length === 0) {
+    return (
+      <Paper component="section" variant="outlined" sx={{ p: 3 }}>
+        <Typography color="text.secondary">Inga ansökningar väntar på godkännande.</Typography>
+      </Paper>
+    );
+  }
 
   return (
-    <Paper component="section" variant="outlined" sx={{ p: 3, gridColumn: '1 / -1', minWidth: 0 }}>
+    <Paper component="section" variant="outlined" sx={{ p: 3, minWidth: 0 }}>
       <Typography variant="h2" sx={{ mb: 1 }}>
-        Ansökningar om medlemskap ({applications.length})
+        Ansökningar om medlemskap
       </Typography>
       <Typography color="text.secondary" sx={{ mb: 2 }}>
         Godkänn bara personer du känner igen. Den som ansöker med lösenord har inte bevisat att
@@ -83,7 +91,7 @@ export function Applications({ onDecided }: { onDecided: () => void }) {
             </TableRow>
           </TableHead>
           <TableBody>
-            {applications.map((application) => (
+            {(applications ?? []).map((application) => (
               <TableRow key={application.id}>
                 <TableCell>{application.name}</TableCell>
                 <TableCell>{application.email}</TableCell>

@@ -81,7 +81,7 @@ export function App() {
             }
           />
           <Route
-            path="/admin"
+            path="/admin/*"
             element={
               <AdminOnly>
                 <Admin />

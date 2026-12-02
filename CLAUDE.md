@@ -116,7 +116,7 @@ New non-React code goes in its own folder beside these, never in `react/`.
 
 Navigation comes in two groups. The `main_menu` setting lists the slugs of the most important pages, in order; `react/Header.tsx` shows those in the header. All other visible pages are secondary: `react/Footer.tsx` lists them on wide screens, and on narrow screens the header's menu drawer lists both groups with a separator between them (the footer is hidden there). Pages in sub directories are in neither group: they are reached through links on other pages, and `react/PageView.tsx` gives each a link back to the top-level page its directory is named after, when there is one. The setting is edited as "Huvudmeny" under Admin.
 
-Routes: `/` shows the page named by the `home_page` setting, `/p/*` shows a page, `/edit/*` and `/new` are the editor, `/admin` has settings and user management. The `*` is the slug, with its slash for a page in a sub directory. `/konto` ("Mitt konto") is the user's own account page, where they set their password. `/registrera` ("Bli medlem") is where visitors apply for membership.
+Routes: `/` shows the page named by the `home_page` setting, `/p/*` shows a page, `/edit/*` and `/new` are the editor, `/admin` has three tabs with their own addresses: `/admin/anvandare` (users), `/admin/ansokningar` (applications for membership) and `/admin/installningar` (settings); `/admin` itself opens the applications when some are waiting, and the users otherwise. The `*` is the slug, with its slash for a page in a sub directory. `/konto` ("Mitt konto") is the user's own account page, where they set their password. `/registrera` ("Bli medlem") is where visitors apply for membership.
 
 ### UI components and theme
 

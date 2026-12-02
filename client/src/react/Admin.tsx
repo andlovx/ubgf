@@ -1,15 +1,19 @@
 import Alert from '@mui/material/Alert';
-import Autocomplete from '@mui/material/Autocomplete';
+import Badge from '@mui/material/Badge';
 import Box from '@mui/material/Box';
+import Autocomplete from '@mui/material/Autocomplete';
 import Button from '@mui/material/Button';
 import FormControlLabel from '@mui/material/FormControlLabel';
 import MenuItem from '@mui/material/MenuItem';
 import Paper from '@mui/material/Paper';
 import Stack from '@mui/material/Stack';
 import Switch from '@mui/material/Switch';
+import Tab from '@mui/material/Tab';
+import Tabs from '@mui/material/Tabs';
 import TextField from '@mui/material/TextField';
 import Typography from '@mui/material/Typography';
 import { useState, type FormEvent } from 'react';
+import { Link, Navigate, useParams } from 'react-router-dom';
 import { api } from '../api/ApiClient';
 import type { Settings } from '../api/types';
 import { Menu } from '../menu/Menu';
@@ -38,7 +42,7 @@ function SettingsForm() {
   }
 
   return (
-    <Paper variant="outlined" sx={{ p: 3 }}>
+    <Paper variant="outlined" sx={{ p: 3, maxWidth: 640 }}>
       <Stack component="form" spacing={2} onSubmit={(event) => void save(event)}>
         <Typography variant="h2">Inställningar</Typography>
         <TextField
@@ -99,26 +103,63 @@ function SettingsForm() {
   );
 }
 
+/** The tabs, each with its own address under /admin. */
+const TABS = [
+  { slug: 'anvandare', label: 'Användare' },
+  { slug: 'ansokningar', label: 'Ansökningar' },
+  { slug: 'installningar', label: 'Inställningar' },
+] as const;
+
+/**
+ * The Admin page: users, applications for membership and settings, each on a
+ * tab of its own. `/admin` opens the applications when some are waiting, so
+ * the count in the header leads straight to them, and the users otherwise.
+ */
 export function Admin() {
-  // Changed after an application is approved, so the member list loads again.
-  const [usersVersion, setUsersVersion] = useState(0);
+  const { applications } = useSession();
+  const { '*': slug = '' } = useParams();
+  const tab = TABS.find((entry) => entry.slug === slug);
+  if (!tab) {
+    return <Navigate to={`/admin/${applications > 0 ? 'ansokningar' : 'anvandare'}`} replace />;
+  }
+
   return (
     <Page wide>
-      <Typography variant="h1" sx={{ mb: 3 }}>
+      <Typography variant="h1" sx={{ mb: 2 }}>
         Administration
       </Typography>
-      <Box
-        sx={{
-          display: 'grid',
-          gap: 3,
-          alignItems: 'start',
-          gridTemplateColumns: { lg: 'minmax(0, 1fr) minmax(0, 1.8fr)' },
-        }}
+      <Tabs
+        value={tab.slug}
+        variant="scrollable"
+        allowScrollButtonsMobile
+        aria-label="Delar av administrationen"
+        sx={{ mb: 3, borderBottom: 1, borderColor: 'divider' }}
       >
-        <Applications onDecided={() => setUsersVersion((version) => version + 1)} />
-        <SettingsForm />
-        <Users key={usersVersion} />
-      </Box>
+        {TABS.map((entry) => (
+          <Tab
+            key={entry.slug}
+            value={entry.slug}
+            component={Link}
+            to={`/admin/${entry.slug}`}
+            label={
+              entry.slug === 'ansokningar' && applications > 0 ? (
+                <Badge
+                  badgeContent={applications}
+                  color="error"
+                  sx={{ '& .MuiBadge-badge': { right: -12 } }}
+                >
+                  {entry.label}
+                </Badge>
+              ) : (
+                entry.label
+              )
+            }
+          />
+        ))}
+      </Tabs>
+      {tab.slug === 'anvandare' && <Users />}
+      {tab.slug === 'ansokningar' && <Applications />}
+      {tab.slug === 'installningar' && <SettingsForm />}
     </Page>
   );
 }
