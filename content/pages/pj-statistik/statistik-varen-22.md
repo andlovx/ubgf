@@ -4,254 +4,283 @@ visibility: public
 ---
 ## Statistik från poängjakten våren 2022 - per 2022-05-26
 
-| **Ranking** | **Namn** | **Poäng** | **T** | **M** | **V** | **1:a** | **2:a** | **%** | **V/T** | **P/T** |  | **Matcher** |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Patrick | 40 | 9 | 20 | 15 | 4 | 0 | 75% | 1,7 | 4,4 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2022-05-19 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-05-19 | 2 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2022-05-19 | 3 | Ali | 1 | Vinst |  | | | | | | |
-|  | 2022-05-19 | 4 | Jocke | 6 | Vinst | Final | | | | | | |
-|  | 2022-05-12 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-05-12 | 2 | Sia | 1 | Vinst |  | | | | | | |
-|  | 2022-05-12 | 3 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2022-05-12 | 4 | Micke | 6 | Vinst | Final | | | | | | |
-|  | 2022-05-05 | 1 | Cilla | 1 |  |  | | | | | | |
-|  | 2022-04-28 | 1 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2022-04-28 | 2 | Sia | 1 |  |  | | | | | | |
-|  | 2022-04-21 | 1 | Jocke | 1 |  |  | | | | | | |
-|  | 2022-03-31 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-03-31 | 2 | Sia | 1 | Vinst |  | | | | | | |
-|  | 2022-03-31 | 3 | Fredrik | 1 | Vinst |  | | | | | | |
-|  | 2022-03-31 | 4 | Jocke | 6 | Vinst | Final | | | | | | |
-|  | 2022-03-17 | 1 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2022-03-17 | 2 | Ani | 1 | Vinst |  | | | | | | |
-|  | 2022-03-17 | 3 | Ali | 1 |  |  | | | | | | |
-|  | 2022-03-10 | 1 | Micke | 1 |  |  | | | | | | |
-|  | 2022-02-17 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-02-17 | 2 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2022-02-17 | 3 | Ani | 1 | Vinst |  | | | | | | |
-|  | 2022-02-17 | 4 | Fredrik | 6 | Vinst | Final | | | | | | |
-| 2 | Johan | 32 | 8 | 18 | 12 | 2 | 2 | 67% | 1,5 | 4 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2022-05-12 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-05-12 | 2 | Robert | 1 |  |  | | | | | | |
-|  | 2022-05-05 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-05-05 | 2 | Fredrik | 1 | Vinst |  | | | | | | |
-|  | 2022-05-05 | 3 | Razmik | 1 |  |  | | | | | | |
-|  | 2022-04-21 | 1 | Razmik | 1 | Vinst |  | | | | | | |
-|  | 2022-04-21 | 2 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2022-04-21 | 3 | Jocke | 3 |  | Final | | | | | | |
-|  | 2022-03-24 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-03-24 | 2 | Ani | 1 | Vinst |  | | | | | | |
-|  | 2022-03-24 | 3 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2022-03-24 | 4 | Robert | 3 |  | Final | | | | | | |
-|  | 2022-03-10 | 1 | Ali | 1 | Vinst |  | | | | | | |
-|  | 2022-03-10 | 2 | Roland | 1 |  |  | | | | | | |
-|  | 2022-03-03 | 1 | Sia | 1 | Vinst |  | | | | | | |
-|  | 2022-03-03 | 2 | Ali | 1 | Vinst |  | | | | | | |
-|  | 2022-03-03 | 3 | Jocke | 6 | Vinst | Final | | | | | | |
-|  | 2022-02-24 | 1 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2022-02-24 | 2 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2022-02-24 | 3 | Cilla | 6 | Vinst | Final | | | | | | |
-|  | 2022-02-10 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-02-10 | 2 | Albert | 1 |  |  | | | | | | |
-| 3 | Robert | 29 | 16 | 24 | 9 | 1 | 0 | 38% | 0,6 | 1,8 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2022-05-26 | 1 | Sia | 1 |  |  | | | | | | |
-|  | 2022-05-19 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-05-19 | 2 | Mika | 1 |  |  | | | | | | |
-|  | 2022-05-12 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-05-12 | 2 | Johan | 1 | Vinst |  | | | | | | |
-|  | 2022-05-12 | 3 | Patrick | 1 |  |  | | | | | | |
-|  | 2022-05-05 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-05-05 | 2 | Micke | 1 |  |  | | | | | | |
-|  | 2022-04-28 | 1 | Razmik | 1 | Vinst |  | | | | | | |
-|  | 2022-04-28 | 2 | Jocke | 1 |  |  | | | | | | |
-|  | 2022-04-21 | 1 | Micke | 1 |  |  | | | | | | |
-|  | 2022-04-14 | 1 | Dennis | 1 |  |  | | | | | | |
-|  | 2022-04-07 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-04-07 | 2 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2022-04-07 | 3 | Jocke | 1 |  |  | | | | | | |
-|  | 2022-03-31 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-03-31 | 2 | Jocke | 1 |  |  | | | | | | |
-|  | 2022-03-24 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-03-24 | 2 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2022-03-24 | 3 | Ali | 1 | Vinst |  | | | | | | |
-|  | 2022-03-24 | 4 | Johan | 6 | Vinst | Final | | | | | | |
-|  | 2022-03-17 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-03-17 | 2 | Jocke | 1 |  |  | | | | | | |
-|  | 2022-03-10 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-03-10 | 2 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2022-03-10 | 3 | Jocke | 1 |  |  | | | | | | |
-|  | 2022-03-03 | 1 | Jocke | 1 |  |  | | | | | | |
-|  | 2022-02-24 | 1 | Cilla | 1 |  |  | | | | | | |
-|  | 2022-02-17 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-02-17 | 2 | Fredrik | 1 |  |  | | | | | | |
-|  | 2022-02-10 | 1 | Simon | 1 | Vinst |  | | | | | | |
-|  | 2022-02-10 | 2 | Mika | 1 | Vinst |  | | | | | | |
-|  | 2022-02-10 | 3 | Roland | 1 |  |  | | | | | | |
-|  | Cilla | 29 | 16 | 25 | 9 | 0 | 2 | 36% | 0,6 | 1,8 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2022-05-26 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-05-26 | 2 | Albert | 1 |  |  | | | | | | |
-|  | 2022-05-19 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-05-19 | 2 | Patrick | 1 |  |  | | | | | | |
-|  | 2022-05-12 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-05-12 | 2 | Ani | 1 | Vinst |  | | | | | | |
-|  | 2022-05-12 | 3 | Micke | 1 |  |  | | | | | | |
-|  | 2022-05-05 | 1 | Patrick | 1 | Vinst |  | | | | | | |
-|  | 2022-05-05 | 2 | Mehmet | 1 |  |  | | | | | | |
-|  | 2022-04-28 | 1 | Patrick | 1 |  |  | | | | | | |
-|  | 2022-04-21 | 1 | Sia | 1 | Vinst |  | | | | | | |
-|  | 2022-04-21 | 2 | Johan | 1 |  |  | | | | | | |
-|  | 2022-04-14 | 1 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2022-04-14 | 2 | Dennis | 1 |  |  | | | | | | |
-|  | 2022-04-07 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-04-07 | 2 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2022-04-07 | 3 | Ali | 1 | Vinst |  | | | | | | |
-|  | 2022-04-07 | 4 | Jocke | 3 |  | Final | | | | | | |
-|  | 2022-03-31 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-03-31 | 2 | Micke | 1 |  |  | | | | | | |
-|  | 2022-03-24 | 1 | Simon | 1 | Vinst |  | | | | | | |
-|  | 2022-03-24 | 2 | Ali | 1 |  |  | | | | | | |
-|  | 2022-03-17 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-03-17 | 2 | Micke | 1 |  |  | | | | | | |
-|  | 2022-03-10 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-03-10 | 2 | Jocke | 1 |  |  | | | | | | |
-|  | 2022-03-03 | 1 | Niko | 1 |  |  | | | | | | |
-|  | 2022-02-24 | 1 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2022-02-24 | 2 | Mehmet | 1 | Vinst |  | | | | | | |
-|  | 2022-02-24 | 3 | Johan | 3 |  | Final | | | | | | |
-|  | 2022-02-17 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-02-17 | 2 | Ani | 1 |  |  | | | | | | |
-|  | 2022-02-10 | 1 | Mehmet | 1 |  |  | | | | | | |
-| 5 | Albert | 26 | 14 | 19 | 6 | 1 | 1 | 32% | 0,4 | 1,9 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2022-05-26 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-05-26 | 2 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2022-05-26 | 3 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2022-05-26 | 4 | Sia | 6 | Vinst | Final | | | | | | |
-|  | 2022-05-19 | 1 | Razmik | 1 |  |  | | | | | | |
-|  | 2022-05-12 | 1 | Jocke | 1 |  |  | | | | | | |
-|  | 2022-04-28 | 1 | Sia | 1 |  |  | | | | | | |
-|  | 2022-04-14 | 1 | Cilla | 1 |  |  | | | | | | |
-|  | 2022-04-07 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-04-07 | 2 | Robert | 1 |  |  | | | | | | |
-|  | 2022-03-31 | 1 | Ali | 1 |  |  | | | | | | |
-|  | 2022-03-24 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-03-24 | 2 | Robert | 1 |  |  | | | | | | |
-|  | 2022-03-17 | 1 | Patrick | 1 |  |  | | | | | | |
-|  | 2022-03-10 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-03-10 | 2 | Robert | 1 |  |  | | | | | | |
-|  | 2022-03-03 | 1 | Ali | 1 |  |  | | | | | | |
-|  | 2022-02-24 | 1 | Johan | 1 |  |  | | | | | | |
-|  | 2022-02-17 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-02-17 | 2 | Ali | 1 | Vinst |  | | | | | | |
-|  | 2022-02-17 | 3 | Fredrik | 1 |  |  | | | | | | |
-|  | 2022-02-10 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-02-10 | 2 | Johan | 1 | Vinst |  | | | | | | |
-|  | 2022-02-10 | 3 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2022-02-10 | 4 | Roland | 3 |  | Final | | | | | | |
-| 6 | Ali | 25 | 10 | 20 | 11 | 1 | 0 | 55% | 1,1 | 2,5 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2022-05-19 | 1 | Sia | 1 | Vinst |  | | | | | | |
-|  | 2022-05-19 | 2 | Razmik | 1 | Vinst |  | | | | | | |
-|  | 2022-05-19 | 3 | Patrick | 1 |  |  | | | | | | |
-|  | 2022-04-14 | 1 | Sia | 1 |  |  | | | | | | |
-|  | 2022-04-07 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-04-07 | 2 | Razmik | 1 | Vinst |  | | | | | | |
-|  | 2022-04-07 | 3 | Cilla | 1 |  |  | | | | | | |
-|  | 2022-03-31 | 1 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2022-03-31 | 2 | Fredrik | 1 |  |  | | | | | | |
-|  | 2022-03-24 | 1 | Sia | 1 | Vinst |  | | | | | | |
-|  | 2022-03-24 | 2 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2022-03-24 | 3 | Robert | 1 |  |  | | | | | | |
-|  | 2022-03-17 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-03-17 | 2 | Sia | 1 | Vinst |  | | | | | | |
-|  | 2022-03-17 | 3 | Patrick | 1 | Vinst |  | | | | | | |
-|  | 2022-03-17 | 4 | Micke | 6 | Vinst | Final | | | | | | |
-|  | 2022-03-10 | 1 | Johan | 1 |  |  | | | | | | |
-|  | 2022-03-03 | 1 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2022-03-03 | 2 | Johan | 1 |  |  | | | | | | |
-|  | 2022-02-17 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-02-17 | 2 | Albert | 1 |  |  | | | | | | |
-|  | 2022-02-10 | 1 | Lena S | 1 | Vinst |  | | | | | | |
-|  | 2022-02-10 | 2 | Roland | 1 |  |  | | | | | | |
-| 7 | Sia | 23 | 13 | 19 | 6 | 0 | 2 | 32% | 0,5 | 1,8 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2022-05-26 | 1 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2022-05-26 | 2 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2022-05-26 | 3 | Raymond | 1 | Vinst |  | | | | | | |
-|  | 2022-05-26 | 4 | Albert | 3 |  | Final | | | | | | |
-|  | 2022-05-19 | 1 | Ali | 1 |  |  | | | | | | |
-|  | 2022-05-12 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-05-12 | 2 | Patrick | 1 |  |  | | | | | | |
-|  | 2022-04-28 | 1 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2022-04-28 | 2 | Patrick | 1 | Vinst |  | | | | | | |
-|  | 2022-04-28 | 3 | Jocke | 3 |  | Final | | | | | | |
-|  | 2022-04-21 | 1 | Cilla | 1 |  |  | | | | | | |
-|  | 2022-04-14 | 1 | Ali | 1 | Vinst |  | | | | | | |
-|  | 2022-04-14 | 2 | Martin | 1 |  |  | | | | | | |
-|  | 2022-04-07 | 1 | Mehmet | 1 |  |  | | | | | | |
-|  | 2022-03-31 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-03-31 | 2 | Patrick | 1 |  |  | | | | | | |
-|  | 2022-03-24 | 1 | Ali | 1 |  |  | | | | | | |
-|  | 2022-03-17 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-03-17 | 2 | Ali | 1 |  |  | | | | | | |
-|  | 2022-03-10 | 1 | Roland | 1 |  |  | | | | | | |
-|  | 2022-03-03 | 1 | Johan | 1 |  |  | | | | | | |
-|  | 2022-02-24 | 1 | Jocke | 1 |  |  | | | | | | |
-| 8 | Fredrik | 12 | 6 | 10 | 4 | 0 | 1 | 40% | 0,7 | 2 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2022-05-12 | 1 | Micke | 1 |  |  | | | | | | |
-|  | 2022-05-05 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-05-05 | 2 | Johan | 1 |  |  | | | | | | |
-|  | 2022-03-31 | 1 | Razmik | 1 | Vinst |  | | | | | | |
-|  | 2022-03-31 | 2 | Ali | 1 | Vinst |  | | | | | | |
-|  | 2022-03-31 | 3 | Patrick | 1 |  |  | | | | | | |
-|  | 2022-03-10 | 1 | Jocke | 1 |  |  | | | | | | |
-|  | 2022-02-17 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-02-17 | 2 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2022-02-17 | 3 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2022-02-17 | 4 | Patrick | 3 |  | Final | | | | | | |
-|  | 2022-02-10 | 1 | Jocke | 1 |  |  | | | | | | |
-| 9 | Mehmet | 9 | 6 | 9 | 3 | 0 | 0 | 33% | 0,5 | 1,5 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2022-05-19 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-05-19 | 2 | Jocke | 1 |  |  | | | | | | |
-|  | 2022-05-05 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-05-05 | 2 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2022-05-05 | 3 | Micke | 1 |  |  | | | | | | |
-|  | 2022-04-14 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-04-14 | 2 | Razmik | 1 |  |  | | | | | | |
-|  | 2022-04-07 | 1 | Sia | 1 | Vinst |  | | | | | | |
-|  | 2022-04-07 | 2 | Jocke | 1 |  |  | | | | | | |
-|  | 2022-02-24 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-02-24 | 2 | Cilla | 1 |  |  | | | | | | |
-|  | 2022-02-10 | 1 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2022-02-10 | 2 | Jocke | 1 |  |  | | | | | | |
-| 10 | Mika | 4 | 2 | 4 | 2 | 0 | 0 | 50% | 1 | 2 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2022-05-19 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-05-19 | 2 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2022-05-19 | 3 | Jocke | 1 |  |  | | | | | | |
-|  | 2022-02-10 | 1 | Jonas | 1 | Vinst |  | | | | | | |
-|  | 2022-02-10 | 2 | Robert | 1 |  |  | | | | | | |
-| 11 | Simon | 3 | 3 | 3 | 0 | 0 | 0 | 0% | 0 | 1 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2022-05-26 | 1 | Bye |  |  |  | | | | | | |
-|  | 2022-05-26 | 2 | Micke | 1 |  |  | | | | | | |
-|  | 2022-03-24 | 1 | Cilla | 1 |  |  | | | | | | |
-|  | 2022-02-10 | 1 | Robert | 1 |  |  | | | | | | |
-|  | Dennis | 3 | 1 | 3 | 2 | 0 | 0 | 67% | 2 | 3 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2022-04-14 | 1 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2022-04-14 | 2 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2022-04-14 | 3 | Martin | 1 |  |  | | | | | | |
-| 13 | Jonas | 1 | 1 | 1 | 0 | 0 | 0 | 0% | 0 | 1 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2022-02-10 | 1 | Mika | 1 |  |  | | | | | | |
+<table>
+<thead>
+<tr><th>Ranking</th><th>Namn</th><th>Poäng</th><th>T</th><th>M</th><th>V</th><th>1:a</th><th>2:a</th><th>%</th><th>V/T</th><th>P/T</th><th>Matcher</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td class="green"><a href="/p/spelarprofiler/patrick">Patrick</a></td><td>40</td><td>9</td><td>20</td><td>15</td><td>4</td><td>0</td><td class="percent70">75%</td><td>1,7</td><td>4,4</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2022-05-19</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-19</td><td>2</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-19</td><td>3</td><td>Ali</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-19</td><td>4</td><td>Jocke</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2022-05-12</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-05-12</td><td>2</td><td>Sia</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-05-12</td><td>3</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-05-12</td><td>4</td><td>Micke</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2022-05-05</td><td>1</td><td>Cilla</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-04-28</td><td>1</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-04-28</td><td>2</td><td>Sia</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-04-21</td><td>1</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-31</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-31</td><td>2</td><td>Sia</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-03-31</td><td>3</td><td>Fredrik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-03-31</td><td>4</td><td>Jocke</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2022-03-17</td><td>1</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-17</td><td>2</td><td>Ani</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-17</td><td>3</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-10</td><td>1</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-17</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-17</td><td>2</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-17</td><td>3</td><td>Ani</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-17</td><td>4</td><td>Fredrik</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+</tbody>
+<tbody>
+<tr><td>2</td><td class="green"><a href="/p/spelarprofiler/johan">Johan</a></td><td>32</td><td>8</td><td>18</td><td>12</td><td>2</td><td>2</td><td class="percent60">67%</td><td>1,5</td><td>4</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2022-05-12</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-12</td><td>2</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-05-05</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-05-05</td><td>2</td><td>Fredrik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-05-05</td><td>3</td><td>Razmik</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-04-21</td><td>1</td><td>Razmik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-04-21</td><td>2</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-04-21</td><td>3</td><td>Jocke</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2022-03-24</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-24</td><td>2</td><td>Ani</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-03-24</td><td>3</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-03-24</td><td>4</td><td>Robert</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2022-03-10</td><td>1</td><td>Ali</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-10</td><td>2</td><td>Roland</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-03</td><td>1</td><td>Sia</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-03-03</td><td>2</td><td>Ali</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-03-03</td><td>3</td><td>Jocke</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2022-02-24</td><td>1</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-24</td><td>2</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-24</td><td>3</td><td>Cilla</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2022-02-10</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-02-10</td><td>2</td><td>Albert</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>3</td><td class="green"><a href="/p/spelarprofiler/robertk">Robert</a></td><td>29</td><td>16</td><td>24</td><td>9</td><td>1</td><td>0</td><td class="percent30">38%</td><td>0,6</td><td>1,8</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2022-05-26</td><td>1</td><td>Sia</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-05-19</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-05-19</td><td>2</td><td>Mika</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-12</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-12</td><td>2</td><td>Johan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-12</td><td>3</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-05-05</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-05-05</td><td>2</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-04-28</td><td>1</td><td>Razmik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-04-28</td><td>2</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-04-21</td><td>1</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-04-14</td><td>1</td><td>Dennis</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-04-07</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-04-07</td><td>2</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-04-07</td><td>3</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-31</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-31</td><td>2</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-24</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-24</td><td>2</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-03-24</td><td>3</td><td>Ali</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-03-24</td><td>4</td><td>Johan</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2022-03-17</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-17</td><td>2</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-10</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-10</td><td>2</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-03-10</td><td>3</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-03</td><td>1</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-02-24</td><td>1</td><td>Cilla</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-17</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-17</td><td>2</td><td>Fredrik</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-02-10</td><td>1</td><td>Simon</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-02-10</td><td>2</td><td>Mika</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-02-10</td><td>3</td><td>Roland</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td></td><td class="green"><a href="/p/spelarprofiler/cilla">Cilla</a></td><td>29</td><td>16</td><td>25</td><td>9</td><td>0</td><td>2</td><td class="percent30">36%</td><td>0,6</td><td>1,8</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2022-05-26</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-26</td><td>2</td><td>Albert</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-05-19</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-05-19</td><td>2</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-12</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-12</td><td>2</td><td>Ani</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-12</td><td>3</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-05-05</td><td>1</td><td>Patrick</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-05-05</td><td>2</td><td>Mehmet</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-04-28</td><td>1</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-04-21</td><td>1</td><td>Sia</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-04-21</td><td>2</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-04-14</td><td>1</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-04-14</td><td>2</td><td>Dennis</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-04-07</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-04-07</td><td>2</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-04-07</td><td>3</td><td>Ali</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-04-07</td><td>4</td><td>Jocke</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2022-03-31</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-31</td><td>2</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-24</td><td>1</td><td>Simon</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-03-24</td><td>2</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-17</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-17</td><td>2</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-10</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-10</td><td>2</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-03</td><td>1</td><td>Niko</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-02-24</td><td>1</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-02-24</td><td>2</td><td>Mehmet</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-02-24</td><td>3</td><td>Johan</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2022-02-17</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-17</td><td>2</td><td>Ani</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-02-10</td><td>1</td><td>Mehmet</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>5</td><td class="yellow"><a href="/p/spelarprofiler/albertb">Albert</a></td><td>26</td><td>14</td><td>19</td><td>6</td><td>1</td><td>1</td><td class="percent30">32%</td><td>0,4</td><td>1,9</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2022-05-26</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-26</td><td>2</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-26</td><td>3</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-26</td><td>4</td><td>Sia</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2022-05-19</td><td>1</td><td>Razmik</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-12</td><td>1</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-04-28</td><td>1</td><td>Sia</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-04-14</td><td>1</td><td>Cilla</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-04-07</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-04-07</td><td>2</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-31</td><td>1</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-24</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-24</td><td>2</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-17</td><td>1</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-10</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-10</td><td>2</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-03</td><td>1</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-02-24</td><td>1</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-17</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-17</td><td>2</td><td>Ali</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-17</td><td>3</td><td>Fredrik</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-02-10</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-02-10</td><td>2</td><td>Johan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-02-10</td><td>3</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-02-10</td><td>4</td><td>Roland</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+</tbody>
+<tbody>
+<tr><td>6</td><td class="yellow"><a href="/p/spelarprofiler/ali">Ali</a></td><td>25</td><td>10</td><td>20</td><td>11</td><td>1</td><td>0</td><td class="percent50">55%</td><td>1,1</td><td>2,5</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2022-05-19</td><td>1</td><td>Sia</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-19</td><td>2</td><td>Razmik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-19</td><td>3</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-04-14</td><td>1</td><td>Sia</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-04-07</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-04-07</td><td>2</td><td>Razmik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-04-07</td><td>3</td><td>Cilla</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-31</td><td>1</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-03-31</td><td>2</td><td>Fredrik</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-24</td><td>1</td><td>Sia</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-24</td><td>2</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-24</td><td>3</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-17</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-17</td><td>2</td><td>Sia</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-03-17</td><td>3</td><td>Patrick</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-03-17</td><td>4</td><td>Micke</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2022-03-10</td><td>1</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-03</td><td>1</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-03-03</td><td>2</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-17</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-17</td><td>2</td><td>Albert</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-02-10</td><td>1</td><td>Lena S</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-02-10</td><td>2</td><td>Roland</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>7</td><td class="yellow">Sia</td><td>23</td><td>13</td><td>19</td><td>6</td><td>0</td><td>2</td><td class="percent30">32%</td><td>0,5</td><td>1,8</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2022-05-26</td><td>1</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-26</td><td>2</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-26</td><td>3</td><td>Raymond</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-26</td><td>4</td><td>Albert</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2022-05-19</td><td>1</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-12</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-12</td><td>2</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-04-28</td><td>1</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-04-28</td><td>2</td><td>Patrick</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-04-28</td><td>3</td><td>Jocke</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2022-04-21</td><td>1</td><td>Cilla</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-04-14</td><td>1</td><td>Ali</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-04-14</td><td>2</td><td>Martin</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-04-07</td><td>1</td><td>Mehmet</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-31</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-31</td><td>2</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-24</td><td>1</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-17</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-17</td><td>2</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-10</td><td>1</td><td>Roland</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-03</td><td>1</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-24</td><td>1</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>8</td><td class="yellow"><a href="/p/spelarprofiler/fredrika">Fredrik</a></td><td>12</td><td>6</td><td>10</td><td>4</td><td>0</td><td>1</td><td class="percent40">40%</td><td>0,7</td><td>2</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2022-05-12</td><td>1</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-05-05</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-05-05</td><td>2</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-31</td><td>1</td><td>Razmik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-31</td><td>2</td><td>Ali</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-03-31</td><td>3</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-10</td><td>1</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-17</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-17</td><td>2</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-17</td><td>3</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-17</td><td>4</td><td>Patrick</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2022-02-10</td><td>1</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>9</td><td class="yellow">Mehmet</td><td>9</td><td>6</td><td>9</td><td>3</td><td>0</td><td>0</td><td class="percent30">33%</td><td>0,5</td><td>1,5</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2022-05-19</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-19</td><td>2</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-05-05</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2022-05-05</td><td>2</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-05-05</td><td>3</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-04-14</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-04-14</td><td>2</td><td>Razmik</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-04-07</td><td>1</td><td>Sia</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-04-07</td><td>2</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-24</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-24</td><td>2</td><td>Cilla</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-02-10</td><td>1</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-02-10</td><td>2</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>10</td><td class="yellow">Mika</td><td>4</td><td>2</td><td>4</td><td>2</td><td>0</td><td>0</td><td class="percent50">50%</td><td>1</td><td>2</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2022-05-19</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-19</td><td>2</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-19</td><td>3</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-02-10</td><td>1</td><td>Jonas</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2022-02-10</td><td>2</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>11</td><td class="yellow"><a href="/p/spelarprofiler/simono">Simon</a></td><td>3</td><td>3</td><td>3</td><td>0</td><td>0</td><td>0</td><td class="percent0">0%</td><td>0</td><td>1</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2022-05-26</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-05-26</td><td>2</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2022-03-24</td><td>1</td><td>Cilla</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-02-10</td><td>1</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td></td><td class="yellow">Dennis</td><td>3</td><td>1</td><td>3</td><td>2</td><td>0</td><td>0</td><td class="percent60">67%</td><td>2</td><td>3</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2022-04-14</td><td>1</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-04-14</td><td>2</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2022-04-14</td><td>3</td><td>Martin</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>13</td><td><a href="/p/spelarprofiler/jonas">Jonas</a></td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td class="percent0">0%</td><td>0</td><td>1</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2022-02-10</td><td>1</td><td>Mika</td><td>1</td><td></td><td></td></tr>
+</tbody>
+</table>
 
 **Förklaring:**  
 T = Antal spelade torsdagsturneringar, av totalt 16.  

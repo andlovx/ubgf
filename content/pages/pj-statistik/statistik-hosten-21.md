@@ -4,234 +4,267 @@ visibility: public
 ---
 ## Statistik från poängjakten hösten 2021 - per 2021-12-09
 
-| **Ranking** | **Namn** | **Poäng** | **T** | **M** | **V** | **1:a** | **2:a** | **%** | **V/T** | **P/T** |  | **Matcher** |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Ali | 45 | 14 | 31 | 19 | 2 | 2 | 61% | 1,4 | 3,2 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2021-12-09 | 1 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2021-12-09 | 2 | Razmik | 1 | Vinst |  | | | | | | |
-|  | 2021-12-09 | 3 | Uffe | 1 |  |  | | | | | | |
-|  | 2021-12-02 | 1 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2021-12-02 | 2 | Mika | 1 |  |  | | | | | | |
-|  | 2021-11-25 | 1 | Razmik | 1 |  |  | | | | | | |
-|  | 2021-11-18 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-11-18 | 2 | Uffe | 1 | Vinst |  | | | | | | |
-|  | 2021-11-18 | 3 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2021-11-18 | 4 | Robert | 6 | Vinst | Final | | | | | | |
-|  | 2021-11-11 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-11-11 | 2 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2021-11-11 | 3 | Uffe | 1 | Vinst |  | | | | | | |
-|  | 2021-11-11 | 4 | Jocke | 3 |  | Final | | | | | | |
-|  | 2021-11-04 | 1 | Albert | 1 |  |  | | | | | | |
-|  | 2021-10-28 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-10-28 | 2 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2021-10-28 | 3 | Sia | 1 |  |  | | | | | | |
-|  | 2021-10-21 | 1 | Jonas | 1 |  |  | | | | | | |
-|  | 2021-10-14 | 1 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2021-10-14 | 2 | Åsa S | 1 |  |  | | | | | | |
-|  | 2021-10-07 | 1 | Uffe | 1 |  |  | | | | | | |
-|  | 2021-09-30 | 1 | Björn F | 1 | Vinst |  | | | | | | |
-|  | 2021-09-30 | 2 | Fredrik | 1 | Vinst |  | | | | | | |
-|  | 2021-09-30 | 3 | Johan | 1 | Vinst |  | | | | | | |
-|  | 2021-09-30 | 4 | Jocke | 6 | Vinst | Final | | | | | | |
-|  | 2021-09-23 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-09-23 | 2 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2021-09-23 | 3 | Jonas | 1 |  |  | | | | | | |
-|  | 2021-09-16 | 1 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2021-09-16 | 2 | Patrick | 1 | Vinst |  | | | | | | |
-|  | 2021-09-16 | 3 | Cilla | 1 |  |  | | | | | | |
-|  | 2021-09-09 | 1 | Ani | 1 | Vinst |  | | | | | | |
-|  | 2021-09-09 | 2 | Omar | 1 | Vinst |  | | | | | | |
-|  | 2021-09-09 | 3 | Jonas | 3 |  | Final | | | | | | |
-| 2 | Robert | 38 | 14 | 29 | 16 | 1 | 2 | 55% | 1,1 | 2,7 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2021-12-09 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-12-09 | 2 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2021-12-09 | 3 | Stefan Ho | 1 |  |  | | | | | | |
-|  | 2021-12-02 | 1 | Sia | 1 |  |  | | | | | | |
-|  | 2021-11-25 | 1 | Sia | 1 | Vinst |  | | | | | | |
-|  | 2021-11-25 | 2 | Fredrik | 1 |  |  | | | | | | |
-|  | 2021-11-18 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-11-18 | 2 | Ani | 1 | Vinst |  | | | | | | |
-|  | 2021-11-18 | 3 | Mika | 1 | Vinst |  | | | | | | |
-|  | 2021-11-18 | 4 | Ali | 3 |  | Final | | | | | | |
-|  | 2021-11-11 | 1 | Karaman | 1 | Vinst |  | | | | | | |
-|  | 2021-11-11 | 2 | Razmik | 1 |  |  | | | | | | |
-|  | 2021-11-04 | 1 | Uffe | 1 | Vinst |  | | | | | | |
-|  | 2021-11-04 | 2 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2021-11-04 | 3 | Sia | 6 | Vinst | Final | | | | | | |
-|  | 2021-10-28 | 1 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2021-10-28 | 2 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2021-10-28 | 3 | Johan | 1 |  |  | | | | | | |
-|  | 2021-10-21 | 1 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2021-10-21 | 2 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2021-10-21 | 3 | Sia | 1 | Vinst |  | | | | | | |
-|  | 2021-10-21 | 4 | Micke | 3 |  | Final | | | | | | |
-|  | 2021-10-14 | 1 | Anders | 1 | Vinst |  | | | | | | |
-|  | 2021-10-14 | 2 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2021-10-14 | 3 | Åsa S | 1 |  |  | | | | | | |
-|  | 2021-10-07 | 1 | Jocke | 1 |  |  | | | | | | |
-|  | 2021-09-30 | 1 | Fredrik | 1 |  |  | | | | | | |
-|  | 2021-09-23 | 1 | Jocke | 1 |  |  | | | | | | |
-|  | 2021-09-16 | 1 | Ali | 1 |  |  | | | | | | |
-|  | 2021-09-09 | 1 | Björn F | 1 | Vinst |  | | | | | | |
-|  | 2021-09-09 | 2 | Jonas | 1 |  |  | | | | | | |
-| 3 | Cilla | 32 | 13 | 20 | 9 | 2 | 1 | 45% | 0,7 | 2,5 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2021-12-09 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-12-09 | 2 | Uffe | 1 |  |  | | | | | | |
-|  | 2021-12-02 | 1 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2021-12-02 | 2 | Sia | 1 | Vinst |  | | | | | | |
-|  | 2021-12-02 | 3 | Mehmet | 1 | Vinst |  | | | | | | |
-|  | 2021-12-02 | 4 | Charlie | 6 | Vinst | Final | | | | | | |
-|  | 2021-11-25 | 1 | Jocke | 1 |  |  | | | | | | |
-|  | 2021-11-18 | 1 | Mika | 1 |  |  | | | | | | |
-|  | 2021-11-11 | 1 | Razmik | 1 |  |  | | | | | | |
-|  | 2021-11-04 | 1 | Micke | 1 |  |  | | | | | | |
-|  | 2021-10-28 | 1 | Robert | 1 |  |  | | | | | | |
-|  | 2021-10-21 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-10-21 | 2 | Robert | 1 |  |  | | | | | | |
-|  | 2021-10-14 | 1 | Ali | 1 |  |  | | | | | | |
-|  | 2021-10-07 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-10-07 | 2 | Björn F | 1 | Vinst |  | | | | | | |
-|  | 2021-10-07 | 3 | Benjamin | 1 | Vinst |  | | | | | | |
-|  | 2021-10-07 | 4 | Fredrik | 6 | Vinst | Final | | | | | | |
-|  | 2021-09-30 | 1 | Sia | 1 |  |  | | | | | | |
-|  | 2021-09-16 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-09-16 | 2 | Sia | 1 | Vinst |  | | | | | | |
-|  | 2021-09-16 | 3 | Ali | 1 | Vinst |  | | | | | | |
-|  | 2021-09-16 | 4 | Johan | 3 |  | Final | | | | | | |
-|  | 2021-09-09 | 1 | Omar | 1 |  |  | | | | | | |
-| 4 | Sia | 26 | 10 | 19 | 10 | 1 | 1 | 53% | 1 | 2,6 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2021-12-02 | 1 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2021-12-02 | 2 | Cilla | 1 |  |  | | | | | | |
-|  | 2021-11-25 | 1 | Robert | 1 |  |  | | | | | | |
-|  | 2021-11-18 | 1 | Ani | 1 |  |  | | | | | | |
-|  | 2021-11-11 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-11-11 | 2 | Jocke | 1 |  |  | | | | | | |
-|  | 2021-11-04 | 1 | Mika | 1 | Vinst |  | | | | | | |
-|  | 2021-11-04 | 2 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2021-11-04 | 3 | Robert | 3 |  | Final | | | | | | |
-|  | 2021-10-28 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-10-28 | 2 | Åsa S | 1 | Vinst |  | | | | | | |
-|  | 2021-10-28 | 3 | Ali | 1 | Vinst |  | | | | | | |
-|  | 2021-10-28 | 4 | Johan | 6 | Vinst | Final | | | | | | |
-|  | 2021-10-21 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-10-21 | 2 | Ani | 1 | Vinst |  | | | | | | |
-|  | 2021-10-21 | 3 | Robert | 1 |  |  | | | | | | |
-|  | 2021-09-30 | 1 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2021-09-30 | 2 | Ani | 1 | Vinst |  | | | | | | |
-|  | 2021-09-30 | 3 | Jocke | 1 |  |  | | | | | | |
-|  | 2021-09-23 | 1 | Ani | 1 | Vinst |  | | | | | | |
-|  | 2021-09-23 | 2 | Jocke | 1 |  |  | | | | | | |
-|  | 2021-09-16 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-09-16 | 2 | Cilla | 1 |  |  | | | | | | |
-| 5 | Jonas | 22 | 6 | 12 | 8 | 2 | 0 | 67% | 1,3 | 3,7 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2021-10-21 | 1 | Ali | 1 | Vinst |  | | | | | | |
-|  | 2021-10-21 | 2 | Patrick | 1 |  |  | | | | | | |
-|  | 2021-10-07 | 1 | Anders | 1 | Vinst |  | | | | | | |
-|  | 2021-10-07 | 2 | Fredrik | 1 |  |  | | | | | | |
-|  | 2021-09-30 | 1 | Simon | 1 |  |  | | | | | | |
-|  | 2021-09-23 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-09-23 | 2 | Björn F | 1 | Vinst |  | | | | | | |
-|  | 2021-09-23 | 3 | Ali | 1 | Vinst |  | | | | | | |
-|  | 2021-09-23 | 4 | Micke | 6 | Vinst | Final | | | | | | |
-|  | 2021-09-16 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-09-16 | 2 | Johan | 1 |  |  | | | | | | |
-|  | 2021-09-09 | 1 | Patrick | 1 | Vinst |  | | | | | | |
-|  | 2021-09-09 | 2 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2021-09-09 | 3 | Ali | 6 | Vinst | Final | | | | | | |
-| 6 | Johan | 21 | 7 | 14 | 8 | 1 | 1 | 57% | 1,1 | 3 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2021-12-02 | 1 | Razmik | 1 | Vinst |  | | | | | | |
-|  | 2021-12-02 | 2 | Mehmet | 1 |  |  | | | | | | |
-|  | 2021-11-18 | 1 | Albert | 1 |  |  | | | | | | |
-|  | 2021-10-28 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-10-28 | 2 | Uffe | 1 | Vinst |  | | | | | | |
-|  | 2021-10-28 | 3 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2021-10-28 | 4 | Sia | 3 |  | Final | | | | | | |
-|  | 2021-10-14 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-10-14 | 2 | Ani | 1 |  |  | | | | | | |
-|  | 2021-09-30 | 1 | Stefan Ho | 1 | Vinst |  | | | | | | |
-|  | 2021-09-30 | 2 | Åsa S | 1 | Vinst |  | | | | | | |
-|  | 2021-09-30 | 3 | Ali | 1 |  |  | | | | | | |
-|  | 2021-09-23 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-09-23 | 2 | Micke | 1 |  |  | | | | | | |
-|  | 2021-09-16 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-09-16 | 2 | Jonas | 1 | Vinst |  | | | | | | |
-|  | 2021-09-16 | 3 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2021-09-16 | 4 | Cilla | 6 | Vinst | Final | | | | | | |
-| 7 | Fredrik | 14 | 5 | 10 | 5 | 0 | 2 | 50% | 1 | 2,8 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2021-11-25 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-11-25 | 2 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2021-11-25 | 3 | Jocke | 3 |  | Final | | | | | | |
-|  | 2021-10-21 | 1 | Micke | 1 |  |  | | | | | | |
-|  | 2021-10-07 | 1 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2021-10-07 | 2 | Jonas | 1 | Vinst |  | | | | | | |
-|  | 2021-10-07 | 3 | Jocke | 1 | Vinst |  | | | | | | |
-|  | 2021-10-07 | 4 | Cilla | 3 |  | Final | | | | | | |
-|  | 2021-09-30 | 1 | Robert | 1 | Vinst |  | | | | | | |
-|  | 2021-09-30 | 2 | Ali | 1 |  |  | | | | | | |
-|  | 2021-09-16 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-09-16 | 2 | Jocke | 1 |  |  | | | | | | |
-| 8 | Albert | 8 | 5 | 8 | 3 | 0 | 0 | 38% | 0,6 | 1,6 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2021-12-02 | 1 | Mehmet | 1 |  |  | | | | | | |
-|  | 2021-11-18 | 1 | Johan | 1 | Vinst |  | | | | | | |
-|  | 2021-11-18 | 2 | Patrick | 1 | Vinst |  | | | | | | |
-|  | 2021-11-18 | 3 | Ali | 1 |  |  | | | | | | |
-|  | 2021-11-04 | 1 | Ali | 1 | Vinst |  | | | | | | |
-|  | 2021-11-04 | 2 | Sia | 1 |  |  | | | | | | |
-|  | 2021-10-21 | 1 | Robert | 1 |  |  | | | | | | |
-|  | 2021-09-23 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-09-23 | 2 | Ali | 1 |  |  | | | | | | |
-| 9 | Patrick | 7 | 4 | 7 | 3 | 0 | 0 | 43% | 0,8 | 1,8 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2021-11-18 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-11-18 | 2 | Albert | 1 |  |  | | | | | | |
-|  | 2021-10-21 | 1 | Mattias | 1 | Vinst |  | | | | | | |
-|  | 2021-10-21 | 2 | Jonas | 1 | Vinst |  | | | | | | |
-|  | 2021-10-21 | 3 | Micke | 1 |  |  | | | | | | |
-|  | 2021-09-16 | 1 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2021-09-16 | 2 | Ali | 1 |  |  | | | | | | |
-|  | 2021-09-09 | 1 | Jonas | 1 |  |  | | | | | | |
-| 10 | Mika | 6 | 3 | 6 | 3 | 0 | 0 | 50% | 1 | 2 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2021-12-02 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-12-02 | 2 | Ali | 1 | Vinst |  | | | | | | |
-|  | 2021-12-02 | 3 | Charlie | 1 |  |  | | | | | | |
-|  | 2021-11-18 | 1 | Cilla | 1 | Vinst |  | | | | | | |
-|  | 2021-11-18 | 2 | Micke | 1 | Vinst |  | | | | | | |
-|  | 2021-11-18 | 3 | Robert | 1 |  |  | | | | | | |
-|  | 2021-11-04 | 1 | Sia | 1 |  |  | | | | | | |
-| 11 | Charlie | 5 | 1 | 3 | 2 | 0 | 1 | 67% | 2 | 5 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2021-12-02 | 1 | Bye |  |  |  | | | | | | |
-|  | 2021-12-02 | 2 | Uffe | 1 | Vinst |  | | | | | | |
-|  | 2021-12-02 | 3 | Mika | 1 | Vinst |  | | | | | | |
-|  | 2021-12-02 | 4 | Cilla | 3 |  | Final | | | | | | |
-| 12 | Mehmet | 4 | 2 | 4 | 2 | 0 | 0 | 50% | 1 | 2 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2021-12-02 | 1 | Albert | 1 | Vinst |  | | | | | | |
-|  | 2021-12-02 | 2 | Johan | 1 | Vinst |  | | | | | | |
-|  | 2021-12-02 | 3 | Cilla | 1 |  |  | | | | | | |
-|  | 2021-11-18 | 1 | Micke | 1 |  |  | | | | | | |
-| 13 | Anders | 3 | 3 | 3 | 0 | 0 | 0 | 0% | 0 | 1 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2021-10-14 | 1 | Robert | 1 |  |  | | | | | | |
-|  | 2021-10-07 | 1 | Jonas | 1 |  |  | | | | | | |
-|  | 2021-09-30 | 1 | Ani | 1 |  |  | | | | | | |
-|  | Simon | 3 | 2 | 3 | 1 | 0 | 0 | 33% | 0,5 | 1,5 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2021-10-14 | 1 | Åsa S | 1 |  |  | | | | | | |
-|  | 2021-09-30 | 1 | Jonas | 1 | Vinst |  | | | | | | |
-|  | 2021-09-30 | 2 | Jocke | 1 |  |  | | | | | | |
-| 15 | Mattias | 1 | 1 | 1 | 0 | 0 | 0 | 0% | 0 | 1 |  | ... |
-|  | Datum | Rond | Motståndare | Poäng | Vinst? | Final? | | | | | | |
-|  | 2021-10-21 | 1 | Patrick | 1 |  |  | | | | | | |
+<table>
+<thead>
+<tr><th>Ranking</th><th>Namn</th><th>Poäng</th><th>T</th><th>M</th><th>V</th><th>1:a</th><th>2:a</th><th>%</th><th>V/T</th><th>P/T</th><th>Matcher</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td class="green"><a href="/p/spelarprofiler/ali">Ali</a></td><td>45</td><td>14</td><td>31</td><td>19</td><td>2</td><td>2</td><td class="percent60">61%</td><td>1,4</td><td>3,2</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2021-12-09</td><td>1</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-12-09</td><td>2</td><td>Razmik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-12-09</td><td>3</td><td>Uffe</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-12-02</td><td>1</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-12-02</td><td>2</td><td>Mika</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-11-25</td><td>1</td><td>Razmik</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-11-18</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2021-11-18</td><td>2</td><td>Uffe</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-11-18</td><td>3</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-11-18</td><td>4</td><td>Robert</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2021-11-11</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-11-11</td><td>2</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-11-11</td><td>3</td><td>Uffe</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-11-11</td><td>4</td><td>Jocke</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2021-11-04</td><td>1</td><td>Albert</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-28</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-28</td><td>2</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-28</td><td>3</td><td>Sia</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-10-21</td><td>1</td><td>Jonas</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-14</td><td>1</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-14</td><td>2</td><td>Åsa S</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-10-07</td><td>1</td><td>Uffe</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-30</td><td>1</td><td>Björn F</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-30</td><td>2</td><td>Fredrik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-30</td><td>3</td><td>Johan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-30</td><td>4</td><td>Jocke</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2021-09-23</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2021-09-23</td><td>2</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-09-23</td><td>3</td><td>Jonas</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-16</td><td>1</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-16</td><td>2</td><td>Patrick</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-16</td><td>3</td><td>Cilla</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-09-09</td><td>1</td><td>Ani</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-09-09</td><td>2</td><td>Omar</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-09-09</td><td>3</td><td>Jonas</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+</tbody>
+<tbody>
+<tr><td>2</td><td class="green"><a href="/p/spelarprofiler/robertk">Robert</a></td><td>38</td><td>14</td><td>29</td><td>16</td><td>1</td><td>2</td><td class="percent50">55%</td><td>1,1</td><td>2,7</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2021-12-09</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-12-09</td><td>2</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-12-09</td><td>3</td><td>Stefan Ho</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-12-02</td><td>1</td><td>Sia</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-11-25</td><td>1</td><td>Sia</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-11-25</td><td>2</td><td>Fredrik</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-11-18</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2021-11-18</td><td>2</td><td>Ani</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-11-18</td><td>3</td><td>Mika</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-11-18</td><td>4</td><td>Ali</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2021-11-11</td><td>1</td><td>Karaman</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-11-11</td><td>2</td><td>Razmik</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-11-04</td><td>1</td><td>Uffe</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-11-04</td><td>2</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-11-04</td><td>3</td><td>Sia</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2021-10-28</td><td>1</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-28</td><td>2</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-28</td><td>3</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-10-21</td><td>1</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-10-21</td><td>2</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-10-21</td><td>3</td><td>Sia</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-10-21</td><td>4</td><td>Micke</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2021-10-14</td><td>1</td><td>Anders</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-14</td><td>2</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-14</td><td>3</td><td>Åsa S</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-10-07</td><td>1</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-30</td><td>1</td><td>Fredrik</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-09-23</td><td>1</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-16</td><td>1</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-09-09</td><td>1</td><td>Björn F</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-09-09</td><td>2</td><td>Jonas</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>3</td><td class="green"><a href="/p/spelarprofiler/cilla">Cilla</a></td><td>32</td><td>13</td><td>20</td><td>9</td><td>2</td><td>1</td><td class="percent40">45%</td><td>0,7</td><td>2,5</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2021-12-09</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-12-09</td><td>2</td><td>Uffe</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-12-02</td><td>1</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-12-02</td><td>2</td><td>Sia</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-12-02</td><td>3</td><td>Mehmet</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-12-02</td><td>4</td><td>Charlie</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2021-11-25</td><td>1</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-11-18</td><td>1</td><td>Mika</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-11-11</td><td>1</td><td>Razmik</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-11-04</td><td>1</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-28</td><td>1</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-10-21</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2021-10-21</td><td>2</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-14</td><td>1</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-10-07</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2021-10-07</td><td>2</td><td>Björn F</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-10-07</td><td>3</td><td>Benjamin</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-10-07</td><td>4</td><td>Fredrik</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2021-09-30</td><td>1</td><td>Sia</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-09-16</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2021-09-16</td><td>2</td><td>Sia</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-09-16</td><td>3</td><td>Ali</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-09-16</td><td>4</td><td>Johan</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2021-09-09</td><td>1</td><td>Omar</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>4</td><td class="green">Sia</td><td>26</td><td>10</td><td>19</td><td>10</td><td>1</td><td>1</td><td class="percent50">53%</td><td>1</td><td>2,6</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2021-12-02</td><td>1</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-12-02</td><td>2</td><td>Cilla</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-11-25</td><td>1</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-11-18</td><td>1</td><td>Ani</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-11-11</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2021-11-11</td><td>2</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-11-04</td><td>1</td><td>Mika</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-11-04</td><td>2</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-11-04</td><td>3</td><td>Robert</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2021-10-28</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2021-10-28</td><td>2</td><td>Åsa S</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-10-28</td><td>3</td><td>Ali</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-10-28</td><td>4</td><td>Johan</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2021-10-21</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-21</td><td>2</td><td>Ani</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-21</td><td>3</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-09-30</td><td>1</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-09-30</td><td>2</td><td>Ani</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-09-30</td><td>3</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-23</td><td>1</td><td>Ani</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-23</td><td>2</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-09-16</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2021-09-16</td><td>2</td><td>Cilla</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>5</td><td class="yellow"><a href="/p/spelarprofiler/jonas">Jonas</a></td><td>22</td><td>6</td><td>12</td><td>8</td><td>2</td><td>0</td><td class="percent60">67%</td><td>1,3</td><td>3,7</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2021-10-21</td><td>1</td><td>Ali</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-21</td><td>2</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-10-07</td><td>1</td><td>Anders</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-10-07</td><td>2</td><td>Fredrik</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-30</td><td>1</td><td>Simon</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-09-23</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2021-09-23</td><td>2</td><td>Björn F</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-09-23</td><td>3</td><td>Ali</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-09-23</td><td>4</td><td>Micke</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+<tr class="shaded"><td></td><td>2021-09-16</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-16</td><td>2</td><td>Johan</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-09-09</td><td>1</td><td>Patrick</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-09-09</td><td>2</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-09-09</td><td>3</td><td>Ali</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+</tbody>
+<tbody>
+<tr><td>6</td><td class="yellow"><a href="/p/spelarprofiler/johan">Johan</a></td><td>21</td><td>7</td><td>14</td><td>8</td><td>1</td><td>1</td><td class="percent50">57%</td><td>1,1</td><td>3</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2021-12-02</td><td>1</td><td>Razmik</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-12-02</td><td>2</td><td>Mehmet</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-11-18</td><td>1</td><td>Albert</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-28</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-28</td><td>2</td><td>Uffe</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-28</td><td>3</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-28</td><td>4</td><td>Sia</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2021-10-14</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2021-10-14</td><td>2</td><td>Ani</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-30</td><td>1</td><td>Stefan Ho</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-30</td><td>2</td><td>Åsa S</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-30</td><td>3</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-09-23</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2021-09-23</td><td>2</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-16</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-16</td><td>2</td><td>Jonas</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-16</td><td>3</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-16</td><td>4</td><td>Cilla</td><td>6</td><td class="percent60">Vinst</td><td class="percent60">Final</td></tr>
+</tbody>
+<tbody>
+<tr><td>7</td><td class="yellow"><a href="/p/spelarprofiler/fredrika">Fredrik</a></td><td>14</td><td>5</td><td>10</td><td>5</td><td>0</td><td>2</td><td class="percent50">50%</td><td>1</td><td>2,8</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2021-11-25</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-11-25</td><td>2</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-11-25</td><td>3</td><td>Jocke</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2021-10-21</td><td>1</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-07</td><td>1</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-07</td><td>2</td><td>Jonas</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-07</td><td>3</td><td>Jocke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-10-07</td><td>4</td><td>Cilla</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+<tr><td></td><td>2021-09-30</td><td>1</td><td>Robert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-09-30</td><td>2</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-16</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-16</td><td>2</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>8</td><td class="yellow"><a href="/p/spelarprofiler/albertb">Albert</a></td><td>8</td><td>5</td><td>8</td><td>3</td><td>0</td><td>0</td><td class="percent30">38%</td><td>0,6</td><td>1,6</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2021-12-02</td><td>1</td><td>Mehmet</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-11-18</td><td>1</td><td>Johan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-11-18</td><td>2</td><td>Patrick</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-11-18</td><td>3</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-11-04</td><td>1</td><td>Ali</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-11-04</td><td>2</td><td>Sia</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-10-21</td><td>1</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-23</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-23</td><td>2</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>9</td><td class="yellow"><a href="/p/spelarprofiler/patrick">Patrick</a></td><td>7</td><td>4</td><td>7</td><td>3</td><td>0</td><td>0</td><td class="percent40">43%</td><td>0,8</td><td>1,8</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2021-11-18</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-11-18</td><td>2</td><td>Albert</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-10-21</td><td>1</td><td>Mattias</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-10-21</td><td>2</td><td>Jonas</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-10-21</td><td>3</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-16</td><td>1</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-16</td><td>2</td><td>Ali</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-09-09</td><td>1</td><td>Jonas</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>10</td><td class="yellow">Mika</td><td>6</td><td>3</td><td>6</td><td>3</td><td>0</td><td>0</td><td class="percent50">50%</td><td>1</td><td>2</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2021-12-02</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-12-02</td><td>2</td><td>Ali</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-12-02</td><td>3</td><td>Charlie</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-11-18</td><td>1</td><td>Cilla</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-11-18</td><td>2</td><td>Micke</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-11-18</td><td>3</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-11-04</td><td>1</td><td>Sia</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>11</td><td class="yellow"><a href="/p/spelarprofiler/charlie">Charlie</a></td><td>5</td><td>1</td><td>3</td><td>2</td><td>0</td><td>1</td><td class="percent60">67%</td><td>2</td><td>5</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2021-12-02</td><td>1</td><td>Bye</td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-12-02</td><td>2</td><td>Uffe</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-12-02</td><td>3</td><td>Mika</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-12-02</td><td>4</td><td>Cilla</td><td>3</td><td></td><td class="percent60">Final</td></tr>
+</tbody>
+<tbody>
+<tr><td>12</td><td class="yellow">Mehmet</td><td>4</td><td>2</td><td>4</td><td>2</td><td>0</td><td>0</td><td class="percent50">50%</td><td>1</td><td>2</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2021-12-02</td><td>1</td><td>Albert</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-12-02</td><td>2</td><td>Johan</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-12-02</td><td>3</td><td>Cilla</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-11-18</td><td>1</td><td>Micke</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>13</td><td>Anders</td><td>3</td><td>3</td><td>3</td><td>0</td><td>0</td><td>0</td><td class="percent0">0%</td><td>0</td><td>1</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2021-10-14</td><td>1</td><td>Robert</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-10-07</td><td>1</td><td>Jonas</td><td>1</td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2021-09-30</td><td>1</td><td>Ani</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td></td><td><a href="/p/spelarprofiler/simono">Simon</a></td><td>3</td><td>2</td><td>3</td><td>1</td><td>0</td><td>0</td><td class="percent30">33%</td><td>0,5</td><td>1,5</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2021-10-14</td><td>1</td><td>Åsa S</td><td>1</td><td></td><td></td></tr>
+<tr><td></td><td>2021-09-30</td><td>1</td><td>Jonas</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
+<tr><td></td><td>2021-09-30</td><td>2</td><td>Jocke</td><td>1</td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>15</td><td><a href="/p/spelarprofiler/mattias">Mattias</a></td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td class="percent0">0%</td><td>0</td><td>1</td><td><details><summary>...</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
+<tr class="shaded"><td></td><td>2021-10-21</td><td>1</td><td>Patrick</td><td>1</td><td></td><td></td></tr>
+</tbody>
+</table>
 
 **Förklaring:**  
 T = Antal spelade torsdagsturneringar, av totalt 14.  
