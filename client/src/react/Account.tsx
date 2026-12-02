@@ -6,7 +6,7 @@ import Stack from '@mui/material/Stack';
 import Typography from '@mui/material/Typography';
 import { useState, type FormEvent } from 'react';
 import { api } from '../api/ApiClient';
-import { ROLE_NAMES } from '../text/labels';
+import { AccountDetails } from './AccountDetails';
 import { Login } from './Login';
 import { Page } from './Page';
 import { PasswordField } from './PasswordField';
@@ -61,31 +61,7 @@ export function Account() {
         Mitt konto
       </Typography>
       <Stack spacing={3}>
-        <Paper variant="outlined" sx={{ p: 3 }}>
-          <Box
-            component="dl"
-            sx={{ m: 0, display: 'grid', gridTemplateColumns: 'auto 1fr', gap: 1.5 }}
-          >
-            <Typography component="dt" color="text.secondary">
-              Namn
-            </Typography>
-            <Typography component="dd" sx={{ m: 0 }}>
-              {user.name}
-            </Typography>
-            <Typography component="dt" color="text.secondary">
-              E-post
-            </Typography>
-            <Typography component="dd" sx={{ m: 0, overflowWrap: 'anywhere' }}>
-              {user.email}
-            </Typography>
-            <Typography component="dt" color="text.secondary">
-              Roll
-            </Typography>
-            <Typography component="dd" sx={{ m: 0 }}>
-              {ROLE_NAMES[user.role]}
-            </Typography>
-          </Box>
-        </Paper>
+        <AccountDetails />
 
         <Paper variant="outlined" sx={{ p: 3 }}>
           <Stack component="form" spacing={2} onSubmit={(event) => void save(event)}>

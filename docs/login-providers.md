@@ -137,6 +137,8 @@ A password is a complement to Google and Facebook, for members without either ac
 
 A password must be at least 10 characters, and not the email address. There are no other rules: length is what makes a password hard to guess, and a sentence of a few words is easy to remember.
 
+**Changing the email address.** Members change their own name and address under "Mitt konto". Every way of logging in matches on the address, so a new address needs the current password, and a member without a password must create one first. Otherwise a member could change to an address their Google or Facebook account does not have and be locked out; with a password they can always log in with the new address. An address that is taken, or belongs to a root user, is refused. Root users' name and address come from `SUPER_USERS` and cannot be changed in the site.
+
 **How it is stored.** The site never stores the password itself, not even encrypted: encryption can be undone by whoever holds the key. It stores a one-way hash made with scrypt, a function that is deliberately slow and needs a lot of memory, with a random salt per password. A hash cannot be turned back into the password, so someone who steals the database, or a backup of it, cannot read anyone's password; they can only guess, one slow scrypt computation per guess and per user. The hash never leaves the server: the API only says whether a user has a password.
 
 **Guessing is slowed down** (`server/src/LoginThrottle.ts`):
