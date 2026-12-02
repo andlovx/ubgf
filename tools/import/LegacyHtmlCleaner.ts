@@ -10,12 +10,22 @@ const MAX_HEADING_LENGTH = 100;
 /** Images declared at most this many pixels wide and high are bullets and icons, not content. */
 const MAX_DECORATION_SIZE = 40;
 /**
- * The text colours on the old pages that mean green or red: rises and falls
- * on the ranking pages, high and low percentages in the PJ statistics, and the
- * winner's mark in the tournament brackets.
+ * The text colours on the old pages that mean something, and the one colour
+ * the converter writes for each (see `MarkdownConverter`); all other colours
+ * are dropped. Green and red: rises and falls on the ranking pages, high and
+ * low percentages in the PJ statistics, the winner's mark in the brackets.
+ * Grey ("muted"): in the PJ statistics, players with fewer than ten matches,
+ * and the olive middle band of the win percentages.
  */
-const GREENS = new Set(['#008000', 'green', '#4cff00', 'rgb(76,255,0)']);
-const REDS = new Set(['#a00000', 'red', '#ff0000']);
+const MEANINGFUL_COLOURS: Record<string, string> = Object.fromEntries([
+  ...['#008000', 'green', '#4cff00', 'rgb(76,255,0)'].map((colour) => [colour, '#008000']),
+  ...['#a00000', 'red', '#ff0000'].map((colour) => [colour, '#a00000']),
+  ...['gray', 'grey', '#808080', '#969696', '#a5a5a5', '#666666', 'rgb(102,102,102)', '#666699', '#4f6228'].map(
+    (colour) => [colour, '#808080'],
+  ),
+]);
+/** White text on the old pages' white background is hidden on purpose, such as the zeros in the PJ statistics. */
+const WHITES = new Set(['white', '#ffffff', '#fff']);
 
 /**
  * Prepares a page of the old site for conversion to Markdown. The old pages
@@ -55,37 +65,60 @@ export class LegacyHtmlCleaner {
   }
 
   /**
-   * Green and red text, whether set with `<font color>`, a `style` attribute
-   * or a class, becomes `<font>` in exactly the two colours the converter
-   * keeps (see `MarkdownConverter`); all other colours are dropped there.
-   * Only elements holding text alone are marked, never ones with blocks inside.
+   * Text in a colour that means something (`MEANINGFUL_COLOURS`), whether set
+   * with `<font color>`, a `style` attribute or a class, becomes `<font>` in
+   * the one colour the converter keeps for it. White text, which the old pages
+   * use to hide values, is emptied. Only elements holding text alone are
+   * marked, never ones with blocks inside, nor ones where an element inside
+   * sets a colour of its own.
    */
   private markColouredText(classColours: Map<string, string>): void {
     const { $ } = this;
-    for (const element of $('body *').toArray()) {
+    const colourOf = (element: Parameters<CheerioAPI>[0]): string | undefined => {
       const node = $(element);
       const style = /(?:^|[;\s])color\s*:\s*([^;]+)/i.exec(node.attr('style') ?? '')?.[1];
       const fromClass = (node.attr('class') ?? '')
         .split(/\s+/)
         .map((name) => classColours.get(name))
         .find((colour) => colour !== undefined);
-      const colour = LegacyHtmlCleaner.textColour(node.attr('color') ?? style ?? fromClass);
+      return (node.attr('color') ?? style ?? fromClass)?.toLowerCase().replace(/\s+/g, '');
+    };
+    for (const element of $('body *').toArray()) {
+      const node = $(element);
+      const colour = colourOf(element);
       if (!colour || !node.text().trim()) continue;
       if (node.find('p, div, table, ul, ol, li, h1, h2, h3, h4, h5, h6, blockquote').length > 0) {
         continue;
       }
-      if (element.tagName === 'font') node.attr('color', colour);
-      else node.wrapInner(`<font color="${colour}"></font>`);
-    }
-  }
+      const inner = node
+        .find('*')
+        .toArray()
+        .map((child) => colourOf(child))
+        .filter((own) => own !== undefined && own !== colour);
+      if (inner.length > 0) continue;
 
-  /** `#008000` for the greens and `#a00000` for the reds the old pages use, undefined for any other colour. */
-  private static textColour(value: string | undefined): string | undefined {
-    const colour = value?.toLowerCase().replace(/\s+/g, '');
-    if (!colour) return undefined;
-    if (GREENS.has(colour)) return '#008000';
-    if (REDS.has(colour)) return '#a00000';
-    return undefined;
+      if (WHITES.has(colour)) {
+        // Hidden, unless it stands on a coloured background of its own (the
+        // page's own background, on <body>, is the white it disappears into).
+        const background = node
+          .parents(':not(body, html)')
+          .addBack()
+          .toArray()
+          .some(
+            (el) =>
+              $(el).is('[bgcolor]') ||
+              /(?:^|[;\s])background(?:-color)?\s*:\s*(?!(?:white|#fff(?:fff)?|transparent|none|auto)\b)/i.test(
+                $(el).attr('style') ?? '',
+              ),
+          );
+        if (!background) node.empty();
+        continue;
+      }
+      const kept = MEANINGFUL_COLOURS[colour];
+      if (!kept) continue;
+      if (element.tagName === 'font') node.attr('color', kept);
+      else node.wrapInner(`<font color="${kept}"></font>`);
+    }
   }
 
   private dropDecorativeImages(): void {

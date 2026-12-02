@@ -4,8 +4,7 @@ visibility: public
 ---
 | | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten våren 2017 - Slutställning | | | | | | | | |  |
-|  |  |  |  |  |  |  |  |  |  |
+| Statistik från poängjakten våren 2017 - Slutställning | | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | P/T | Vinst% | Turn.v | Finaler |
 | Mehmet K | 9 | 1 | 4 | 4 | 4,0 | 9,0 | <span class="up">100%</span> | 1 | 1 |
 | Patrick | 61 | 17 | 36 | 22 | 1,3 | 3,6 | <span class="up">61%</span> | 3 | 8 |
@@ -16,15 +15,13 @@ visibility: public
 | Magnus | 27 | 12 | 20 | 9 | 0,8 | 2,3 | <span class="down">45%</span> | 1 | 2 |
 | Mahmoud | 33 | 16 | 26 | 11 | 0,7 | 2,1 | <span class="down">42%</span> | 1 | 2 |
 | Johan N | 29 | 14 | 22 | 9 | 0,6 | 2,1 | <span class="down">41%</span> | 1 | 2 |
-| Einar | 3 | 2 | 3 | 1 | 0,5 | 1,5 | <span class="down">33%</span> | 0 | 0 |
-| Ismail | 3 | 3 | 3 | 0 | 0,0 | 1,0 | <span class="down">0%</span> | 0 | 0 |
-| Mattias | 2 | 2 | 2 | 0 | 0,0 | 1,0 | <span class="down">0%</span> | 0 | 0 |
-| Andreas | 1 | 1 | 1 | 0 | 0,0 | 1,0 | <span class="down">0%</span> | 0 | 0 |
-| Azam | 1 | 1 | 1 | 0 | 0,0 | 1,0 | <span class="down">0%</span> | 0 | 0 |
-| Cilla | 1 | 1 | 1 | 0 | 0,0 | 1,0 | <span class="down">0%</span> | 0 | 0 |
-| Joakim R | 1 | 1 | 1 | 0 | 0,0 | 1,0 | <span class="down">0%</span> | 0 | 0 |
-| Lars J | 1 | 1 | 1 | 0 | 0,0 | 1,0 | <span class="down">0%</span> | 0 | 0 |
-| Sara S | 1 | 1 | 1 | 0 | 0,0 | 1,0 | <span class="down">0%</span> | 0 | 0 |
-|  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  | 17 | 34 |
-|  |  |  |  |  |  |  |  |  |  |
+| Einar | 3 | 2 | 3 | 1 | 0,5 | 1,5 | <span class="down">33%</span> | | |
+| Ismail | 3 | 3 | 3 | 0 | 0,0 | 1,0 | <span class="down">0%</span> | | |
+| Mattias | 2 | 2 | 2 | 0 | 0,0 | 1,0 | <span class="down">0%</span> | | |
+| Andreas | 1 | 1 | 1 | 0 | 0,0 | 1,0 | <span class="down">0%</span> | | |
+| Azam | 1 | 1 | 1 | 0 | 0,0 | 1,0 | <span class="down">0%</span> | | |
+| Cilla | 1 | 1 | 1 | 0 | 0,0 | 1,0 | <span class="down">0%</span> | | |
+| Joakim R | 1 | 1 | 1 | 0 | 0,0 | 1,0 | <span class="down">0%</span> | | |
+| Lars J | 1 | 1 | 1 | 0 | 0,0 | 1,0 | <span class="down">0%</span> | | |
+| Sara S | 1 | 1 | 1 | 0 | 0,0 | 1,0 | <span class="down">0%</span> | | |
+| | | | | | | | | 17 | 34 |

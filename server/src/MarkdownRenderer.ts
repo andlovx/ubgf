@@ -30,8 +30,9 @@ export class MarkdownRenderer {
     allowedClasses: {
       tr: ['shaded'],
       td: MarkdownRenderer.CELL_CLASSES,
-      // Green or red text for a rise or a fall, such as the changes on the ranking list.
-      span: ['up', 'down'],
+      // Green or red text for a rise or a fall, such as the changes on the ranking list,
+      // and grey text for what counts less, such as a player with too few matches.
+      span: ['up', 'down', 'muted'],
     },
   };
 

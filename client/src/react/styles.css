@@ -179,6 +179,11 @@
   color: var(--mui-palette-error-main);
 }
 
+/* Grey text (class "muted") for what counts less: in the PJ statistics, players with too few matches. */
+.markdown span.muted {
+  color: var(--mui-palette-text-secondary);
+}
+
 [data-theme='dark'] .markdown tr > td[class] {
   background: oklch(from var(--cell) 0.46 calc(c * 1.2) h);
   color: inherit;
