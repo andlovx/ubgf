@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-UBGF is a small CMS: a TypeScript Express server (`server/`) and a React single-page client (`client/`), organised as npm workspaces. Users log in with Google or Facebook. Pages are Markdown files rendered on the server.
+UBGF is a small CMS: a TypeScript Express server (`server/`) and a React single-page client (`client/`), organised as npm workspaces. Users log in with Google, Facebook or a password stored (as a hash) in the database. Pages are Markdown files rendered on the server.
 
 The site is in Swedish. Everything a visitor can read is written in Swedish: interface text in the client, the error messages the API returns (the client displays them as they are), image descriptions and page content. Code, comments, logs, tests and documentation stay in English. `client/src/text/labels.ts` holds the Swedish display names for API keywords such as roles and visibilities.
 
@@ -37,7 +37,7 @@ Add dependencies to a workspace with `npm install <pkg> -w server` (or `-w clien
 
 Configuration is environment variables, loaded from `.env` in the repository root; `.env.example` documents all of them. For local work without OAuth credentials, set `DEV_LOGIN=1` and list yourself in `SUPER_USERS` (`Name <email>`): the login page then offers a password-less login for any existing user.
 
-`tools/` has maintenance scripts, one directory per tool, each with its own README. `tools/import/` (`npm run import:ubgf`) imports the menu pages of the old site, http://ubgf.se/, as Markdown pages and images, and with `--links` the pages and files those link to, into sub directories; `docs/importing-the-old-site.md` covers the procedure and the conversion rules. `tools/certificate/renew-certificate.sh` obtains and renews the Let's Encrypt certificate for the web server in front of the Node server; it is run daily from cron on the production host. The import tool imports code from `server/src` (for example `PageFile`), so it writes the same formats as the server.
+`tools/` has maintenance scripts, one directory per tool, each with its own README. `tools/import/` (`npm run import:ubgf`) imports the menu pages of the old site, http://ubgf.se/, as Markdown pages and images, and with `--links` the pages and files those link to, into sub directories; `docs/importing-the-old-site.md` covers the procedure and the conversion rules. `tools/password/` (`npm run password:set -- <email>`) sets a user's password from the command line, for the first login on a new installation. `tools/certificate/renew-certificate.sh` obtains and renews the Let's Encrypt certificate for the web server in front of the Node server; it is run daily from cron on the production host. The import tool imports code from `server/src` (for example `PageFile`), so it writes the same formats as the server.
 
 ## Architecture
 
@@ -55,6 +55,7 @@ One class per file, with the file named after the class (see `docs/coding-standa
 - `Config`: configuration read from environment variables (`new Config(env)`).
 - `Db`: the SQLite database: migrations, settings and users.
 - `Roles`: who may manage whom.
+- `Passwords`, `PasswordHasher`, `LoginThrottle`: password login. `PasswordHasher` makes and checks scrypt hashes (only `Passwords` reads them; the API only ever says `hasPassword`), and `LoginThrottle` slows down guessing: a one-second pause on every check, locks that double after repeated failures per account and per IP address, and one check per account at a time. Its state is in memory. `new App(..., throttle)` lets tests pass a throttle without the pause.
 - `ImageStore`: images uploaded in the page editor.
 - `Auth`: sessions (stored in SQLite through `SqliteSessionStore`), Passport strategies and the `/auth/*` routes. A provider is only registered when its credentials are configured. `Auth.requireAdmin` is the admin guard.
 - `Api`: every `/api/*` route.
@@ -73,7 +74,7 @@ There are three roles:
 - `root` is never stored. `SUPER_USERS` in `.env` is a comma-separated list of `Name <email>` entries; an account whose email is listed there is root, with the name from `.env`. `Db` applies this whenever it returns a user, so removing an entry demotes that account on its next request.
 - `Roles` (`server/src/Roles.ts`) holds the rules for who may manage whom, and `client/src/auth/Permissions.ts` mirrors it to decide which controls to show. Nobody can edit or remove a root user in the admin area, and `root` cannot be assigned there.
 - Accounts are identified by their lower-case email address, which is unique. **Only known users can log in**: a root user, or someone an administrator has added in the admin area. A login from any other address is refused, and removing a user ends their access at once.
-- Google, Facebook and the development login only prove who owns an email address; the same person gets the same account whichever they use. Unverified Google emails are discarded.
+- Google, Facebook, a password and the development login only prove who owns an email address; the same person gets the same account whichever they use. Unverified Google emails are discarded. Every way of logging in fails with the same answer for an unknown address and a wrong password, so the login does not reveal which addresses have accounts.
 
 And three page visibilities:
 
@@ -113,7 +114,7 @@ New non-React code goes in its own folder beside these, never in `react/`.
 
 Navigation comes in two groups. The `main_menu` setting lists the slugs of the most important pages, in order; `react/Header.tsx` shows those in the header. All other visible pages are secondary: `react/Footer.tsx` lists them on wide screens, and on narrow screens the header's menu drawer lists both groups with a separator between them (the footer is hidden there). Pages in sub directories are in neither group: they are reached through links on other pages, and `react/PageView.tsx` gives each a link back to the top-level page its directory is named after, when there is one. The setting is edited as "Huvudmeny" under Admin.
 
-Routes: `/` shows the page named by the `home_page` setting, `/p/*` shows a page, `/edit/*` and `/new` are the editor, `/admin` has settings and user management. The `*` is the slug, with its slash for a page in a sub directory.
+Routes: `/` shows the page named by the `home_page` setting, `/p/*` shows a page, `/edit/*` and `/new` are the editor, `/admin` has settings and user management. The `*` is the slug, with its slash for a page in a sub directory. `/konto` ("Mitt konto") is the user's own account page, where they set their password.
 
 ### UI components and theme
 

@@ -160,6 +160,7 @@ server {
 }
 ```
 
+- `X-Forwarded-For` gives the site the visitor's IP address, which the password login uses to slow down guessing from one address. Without it every visitor seems to come from nginx, and 20 wrong passwords from anyone would lock password login for everyone for a while. The site trusts the header only when `PUBLIC_URL` is an `https://` address, as in this setup.
 - `X-Forwarded-Proto` matters. The server trusts it (from one proxy) to know that the visitor used HTTPS, and will not set the session cookie otherwise. If login appears to succeed but the visitor is still logged out, check this header first.
 - Without `client_max_body_size`, uploading an image larger than 1 MB fails with an error from nginx, not from the site.
 - Keep port 3000 closed to the internet, so the Node server is only reachable through nginx.
@@ -188,7 +189,14 @@ Then enable the HTTPS block, reload nginx, and have cron renew the certificate (
 
 ### 7. First login
 
-Open the site, log in as one of the `SUPER_USERS`, and under Admin:
+Log in as one of the `SUPER_USERS`: with Google or Facebook, or with a password. Without Google and Facebook set up, give the root user a password on the server first:
+
+```sh
+cd /srv/ubgf
+sudo -u ubgf npm run password:set -- anna@example.org
+```
+
+Then, under Admin:
 
 - add the other users and administrators,
 - check the site title, the start page and the main menu.
@@ -228,6 +236,8 @@ To restore: stop the service, put the directory back, start the service.
 | The provider shows a "redirect URI mismatch" error | The callback address registered with the provider differs from `PUBLIC_URL` plus `/auth/<provider>/callback`. |
 | Login returns to the site, still logged out | nginx does not send `X-Forwarded-Proto`, or `PUBLIC_URL` is not the `https://` address visitors use. |
 | "Inloggningen misslyckades" for a person who should have access | They are not added under Admin, or their Google or Facebook account uses another email address than the one they were added with. |
+| "För många försök" for everyone at once | The site sees nginx's address for all visitors: `X-Forwarded-For` is missing, or `PUBLIC_URL` is not `https://`, so the header is not trusted. |
+| A root user has forgotten their password | Set a new one on the server with `npm run password:set -- <email>`. |
 | Uploading a large image fails | `client_max_body_size` is missing in nginx. |
 | The site shows a blank page or "Cannot GET /" | `NODE_ENV=production` is not set, or the client was not built. |
 | Edited pages are gone after an update | `PAGES_DIR` is unset, so the pages lived in the checkout and the update replaced them. |
