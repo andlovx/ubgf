@@ -1,10 +1,11 @@
-import express, { Router, type RequestHandler } from 'express';
+import express, { Router, type Request, type RequestHandler, type Response } from 'express';
 import { Auth } from './Auth.js';
 import { ImageStore } from './ImageStore.js';
 import { Db, type Settings, type User, type UserInput } from './Db.js';
 import { PageAccess } from './PageAccess.js';
 import type { PageSource } from './PageFile.js';
 import { PageStore, type Page } from './PageStore.js';
+import type { PasswordResult, Passwords } from './Passwords.js';
 import { Roles } from './Roles.js';
 
 const MAX_MARKDOWN_LENGTH = 1_000_000;
@@ -17,6 +18,7 @@ export class Api {
     private readonly db: Db,
     private readonly pages: PageStore,
     private readonly images: ImageStore,
+    private readonly passwords: Passwords,
     private readonly providers: string[],
   ) {
     const { router } = this;
@@ -24,6 +26,7 @@ export class Api {
     router.use(express.json({ limit: '2mb' }));
 
     router.get('/me', this.getMe);
+    router.put('/me/password', Auth.requireUser, this.putMyPassword);
 
     router.get('/settings', this.getSettings);
     router.put('/settings', admin, this.putSettings);
@@ -46,6 +49,8 @@ export class Api {
     router.post('/users', admin, this.createUser);
     router.patch('/users/:id', admin, this.patchUser);
     router.delete('/users/:id', admin, this.deleteUser);
+    router.put('/users/:id/password', admin, this.putUserPassword);
+    router.delete('/users/:id/password', admin, this.deleteUserPassword);
 
     router.use((_req, res) => {
       res.status(404).json({ error: 'Hittades inte' });
@@ -53,8 +58,9 @@ export class Api {
   }
 
   private static publicUser(user: User) {
-    const { id, name, email, avatarUrl, role, lastLoginAt } = user;
-    return { id, name, email, avatarUrl, role, lastLoginAt };
+    // Never the password hash: only whether there is one.
+    const { id, name, email, avatarUrl, role, lastLoginAt, hasPassword } = user;
+    return { id, name, email, avatarUrl, role, lastLoginAt, hasPassword };
   }
 
   private static pageSummary(page: Page) {
@@ -68,7 +74,8 @@ export class Api {
     if (typeof title !== 'string' || !title.trim() || title.length > 200) {
       return 'Titeln får inte vara tom och får vara högst 200 tecken';
     }
-    if (!PageAccess.isVisibility(visibility)) return 'Synligheten måste vara public, users eller admins';
+    if (!PageAccess.isVisibility(visibility))
+      return 'Synligheten måste vara public, users eller admins';
     if (typeof markdown !== 'string' || markdown.length > MAX_MARKDOWN_LENGTH) {
       return 'Texten får vara högst 1 000 000 tecken';
     }
@@ -184,7 +191,9 @@ export class Api {
     const name = typeof req.query.name === 'string' ? req.query.name : '';
     const image = Buffer.isBuffer(data) ? await this.images.save(name, data) : undefined;
     if (!image) {
-      res.status(400).json({ error: 'Filen måste vara en bild i formatet PNG, JPEG, GIF eller WebP' });
+      res
+        .status(400)
+        .json({ error: 'Filen måste vara en bild i formatet PNG, JPEG, GIF eller WebP' });
       return;
     }
     res.status(201).json(image);
@@ -250,6 +259,65 @@ export class Api {
     res.status(204).end();
   };
 
+  // --- passwords ----------------------------------------------------------
+
+  /** Answers a failed password operation, with Retry-After when the throttle says to wait. */
+  private static refuse(res: Response, result: PasswordResult & { ok: false }): void {
+    if (result.retryAfter) res.setHeader('Retry-After', String(result.retryAfter));
+    res.status(result.status).json({ error: result.error });
+  }
+
+  private readonly putMyPassword: RequestHandler = async (req, res) => {
+    const { currentPassword, newPassword } = (req.body ?? {}) as Record<string, unknown>;
+    if (typeof newPassword !== 'string') {
+      res.status(400).json({ error: 'Ange ett nytt lösenord.' });
+      return;
+    }
+    const current = typeof currentPassword === 'string' ? currentPassword : undefined;
+    const result = await this.passwords.change(
+      req.user!,
+      current,
+      newPassword,
+      req.ip ?? 'unknown',
+    );
+    if (!result.ok) Api.refuse(res, result);
+    else res.status(204).end();
+  };
+
+  /** The user an administrator wants to manage, or undefined after answering why not. */
+  private managedUser(req: Request, res: Response): User | undefined {
+    const target = this.db.getUser(Number(req.params.id));
+    if (!target) {
+      res.status(404).json({ error: 'Användaren hittades inte' });
+      return undefined;
+    }
+    if (!Roles.canManage(req.user!, target)) {
+      res.status(403).json({ error: 'Du har inte behörighet att ändra den här användaren' });
+      return undefined;
+    }
+    return target;
+  }
+
+  private readonly putUserPassword: RequestHandler = async (req, res) => {
+    const target = this.managedUser(req, res);
+    if (!target) return;
+    const password = (req.body as { password?: unknown } | undefined)?.password;
+    if (typeof password !== 'string') {
+      res.status(400).json({ error: 'Ange ett lösenord.' });
+      return;
+    }
+    const result = await this.passwords.set(target, password);
+    if (!result.ok) Api.refuse(res, result);
+    else res.json(Api.publicUser(this.db.getUser(target.id)!));
+  };
+
+  private readonly deleteUserPassword: RequestHandler = async (req, res) => {
+    const target = this.managedUser(req, res);
+    if (!target) return;
+    await this.passwords.set(target, null);
+    res.json(Api.publicUser(this.db.getUser(target.id)!));
+  };
+
   /** The root user's address counts as taken even before root has logged in. */
   private emailTaken(email: string): boolean {
     return this.db.isRoot(email) || this.db.getUserByEmail(email) !== undefined;
@@ -259,7 +327,11 @@ export class Api {
    * Returns an error message, or the validated fields. With `complete`, every
    * field is required (creating); otherwise only the given ones are checked.
    */
-  private parseUserBody(body: unknown, actor: User, complete: boolean): Partial<UserInput> | string {
+  private parseUserBody(
+    body: unknown,
+    actor: User,
+    complete: boolean,
+  ): Partial<UserInput> | string {
     const { email, name, role } = (body ?? {}) as Record<string, unknown>;
     const result: Partial<UserInput> = {};
 

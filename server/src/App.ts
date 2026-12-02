@@ -5,19 +5,29 @@ import { Auth } from './Auth.js';
 import type { Config } from './Config.js';
 import type { Db } from './Db.js';
 import { ImageStore } from './ImageStore.js';
+import { LoginThrottle } from './LoginThrottle.js';
 import type { PageStore } from './PageStore.js';
+import { Passwords } from './Passwords.js';
 
 /** The Express app. All dependencies are injected so tests can supply their own. */
 export class App {
   readonly express = express();
 
-  constructor(config: Config, db: Db, pages: PageStore, images: ImageStore) {
+  /** `throttle` slows down password guessing; tests pass one without the pause. */
+  constructor(
+    config: Config,
+    db: Db,
+    pages: PageStore,
+    images: ImageStore,
+    throttle = new LoginThrottle(),
+  ) {
     const app = this.express;
     app.disable('x-powered-by');
 
-    const auth = new Auth(config, db);
+    const passwords = new Passwords(db, throttle);
+    const auth = new Auth(config, db, passwords);
     auth.install(app);
-    app.use('/api', new Api(db, pages, images, auth.providers).router);
+    app.use('/api', new Api(db, pages, images, passwords, auth.providers).router);
 
     // Uploaded images. They are public: anyone with the address can fetch one,
     // whatever the visibility of the page that shows it.
