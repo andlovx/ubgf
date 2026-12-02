@@ -14,11 +14,19 @@ export class SiteFetcher {
   constructor(private readonly delayMs = 250) {}
 
   /**
-   * Decodes an HTML file using the charset its own `<meta>` tag declares. The
-   * old site mixes Windows-1252 and UTF-8 pages and its server sends no
-   * charset, so the page is the only place that says which one it is.
+   * Decodes an HTML file. The old site mixes Windows-1252 and UTF-8 pages and
+   * its server sends no charset. A file that is valid UTF-8 is read as UTF-8,
+   * whatever it declares: some pages declare nothing, and some declare
+   * ISO-8859-1 although they are written in UTF-8. Swedish text in Windows-1252
+   * is practically never valid UTF-8, so this does not misread those. Any other
+   * file is decoded with the charset its `<meta>` tag declares.
    */
   static decode(data: Buffer): string {
+    try {
+      return new TextDecoder('utf-8', { fatal: true }).decode(data);
+    } catch {
+      // Not UTF-8: fall through to the declared charset.
+    }
     const declared = /charset\s*=\s*["']?([\w-]+)/i.exec(data.toString('latin1', 0, 4096))?.[1];
     try {
       return new TextDecoder(declared ?? 'windows-1252').decode(data);
