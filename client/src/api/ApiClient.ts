@@ -28,6 +28,11 @@ export class ApiClient {
     return this.call('POST', '/auth/password', { email, password });
   }
 
+  /** Changes the logged-in user's own name or email address; a new address needs the current password. */
+  updateMe(changes: { name?: string; email?: string; currentPassword?: string }): Promise<User> {
+    return this.call('PATCH', '/api/me', changes);
+  }
+
   /** Sets the logged-in user's own password; the current one is needed when there is one. */
   changePassword(newPassword: string, currentPassword?: string): Promise<void> {
     return this.call('PUT', '/api/me/password', { newPassword, currentPassword });
