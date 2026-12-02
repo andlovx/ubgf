@@ -9,14 +9,13 @@ import Typography from '@mui/material/Typography';
 import { useState, type FormEvent } from 'react';
 import { Link as RouterLink, useSearchParams } from 'react-router-dom';
 import { api } from '../api/ApiClient';
+import { PasswordRules } from '../auth/PasswordRules';
 import { Page } from './Page';
 import { PasswordField } from './PasswordField';
 import { ProviderButton, type Provider } from './ProviderButton';
 import { useSession } from './session';
 
 const PROVIDERS: readonly Provider[] = ['google', 'facebook'];
-/** Mirrors the server's rule (PasswordHasher.problemWith), to answer before sending. */
-const MIN_PASSWORD_LENGTH = 10;
 const MAX_NOTE_LENGTH = 1000;
 
 /** What the page says instead of the form. */
@@ -71,14 +70,18 @@ export function Signup() {
   const shown = result ?? (signupOpen ? null : 'closed');
   const oauthProviders = PROVIDERS.filter((provider) => providers.includes(provider));
 
+  // The button is enabled only when the application can be sent; the fields say what is missing.
+  const passwordWrong = PasswordRules.showProblem(password, email);
+  const different = PasswordRules.showDifferent(password, again);
+  const ready =
+    name.trim() !== '' && email.trim() !== '' && PasswordRules.ready(password, again, email);
+
   async function send(event: FormEvent) {
     event.preventDefault();
-    if ([...password].length < MIN_PASSWORD_LENGTH) {
-      setError(`Lösenordet måste vara minst ${MIN_PASSWORD_LENGTH} tecken långt.`);
-      return;
-    }
-    if (password !== again) {
-      setError('De två lösenorden är inte lika.');
+    // A safety net: the button is only enabled when these hold.
+    const problem = PasswordRules.problem(password, email);
+    if (problem || password !== again) {
+      setError(problem ?? PasswordRules.DIFFERENT);
       return;
     }
     setBusy(true);
@@ -141,7 +144,12 @@ export function Signup() {
                 <PasswordField
                   label="Lösenord"
                   autoComplete="new-password"
-                  helperText={`Minst ${MIN_PASSWORD_LENGTH} tecken. Gärna flera ord, som en mening.`}
+                  helperText={
+                    passwordWrong
+                      ? (PasswordRules.problem(password, email) ?? PasswordRules.HINT)
+                      : PasswordRules.HINT
+                  }
+                  error={passwordWrong}
                   value={password}
                   onChange={(event) => setPassword(event.target.value)}
                   required
@@ -149,11 +157,13 @@ export function Signup() {
                 <PasswordField
                   label="Lösenord igen"
                   autoComplete="new-password"
+                  error={different}
+                  helperText={different ? PasswordRules.DIFFERENT : undefined}
                   value={again}
                   onChange={(event) => setAgain(event.target.value)}
                   required
                 />
-                <Button type="submit" variant="contained" size="large" disabled={busy}>
+                <Button type="submit" variant="contained" size="large" disabled={busy || !ready}>
                   {busy ? 'Skickar…' : 'Skicka ansökan'}
                 </Button>
               </Stack>
