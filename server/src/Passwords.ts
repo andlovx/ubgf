@@ -61,12 +61,24 @@ export class Passwords {
     const problem = PasswordHasher.problemWith(next, user.email);
     if (problem) return { ok: false, status: 400, error: problem };
     if (user.hasPassword) {
-      const result = await this.check(user.email, current ?? '', ip);
-      if (!result)
-        return { ok: false, status: 400, error: 'Det nuvarande lösenordet stämmer inte.' };
+      const result = await this.confirm(user, current, ip);
       if (!result.ok) return result;
     }
     this.db.setPasswordHash(user.id, await this.hasher.hash(next));
+    return { ok: true, user };
+  }
+
+  /**
+   * Checks a logged-in user's current password before a change that needs it,
+   * such as a new email address. Throttled like a login.
+   */
+  async confirm(user: User, current: string | undefined, ip: string): Promise<PasswordResult> {
+    if (!user.hasPassword) {
+      return { ok: false, status: 400, error: 'Kontot har inget lösenord.' };
+    }
+    const result = await this.check(user.email, current ?? '', ip);
+    if (!result) return { ok: false, status: 400, error: 'Det nuvarande lösenordet stämmer inte.' };
+    if (!result.ok) return result;
     return { ok: true, user };
   }
 
