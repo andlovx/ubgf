@@ -129,9 +129,46 @@
   white-space: nowrap;
 }
 
-/* Shaded rows (class "shaded"), used on Poängjakten to set every other date apart. */
-.markdown tr.shaded > td:not(:first-child) {
+/*
+ * Shaded rows (class "shaded"), used on Poängjakten to set every other date apart.
+ * :where keeps this weaker than the coloured cells below, which win inside a shaded row.
+ */
+.markdown tr.shaded > td:where(:not(:first-child)) {
   background: var(--mui-palette-action-hover);
+}
+
+/*
+ * Coloured cells, with the old site's class names and colours (the sanitizer in
+ * MarkdownRenderer allows exactly these): on Poängjakten the players in the
+ * play-off places, the win percentage on a red-to-green scale, and wins and finals.
+ * These are the page's own colours, not the site theme's. In dark mode each keeps
+ * its hue but is darkened to one lightness, with its saturation raised so the
+ * pastels do not turn muddy, and the light text stays readable.
+ */
+.markdown td.green { --cell: #b9ff98; }
+.markdown td.yellow { --cell: #f4f4a1; }
+.markdown td.percent80 { --cell: #00e65c; }
+.markdown td.percent70 { --cell: #79ff5c; }
+.markdown td.percent60 { --cell: #b3ff5c; }
+.markdown td.percent50 { --cell: #deff73; }
+.markdown td.percent40 { --cell: #f4f4a1; }
+.markdown td.percent30 { --cell: #ffe9a3; }
+.markdown td.percent20 { --cell: #ffdda3; }
+.markdown td.percent10 { --cell: #ffcca3; }
+.markdown td.percent0 { --cell: #ffb7a3; }
+
+.markdown tr > td[class] {
+  background: var(--cell);
+  color: #1f1f1f;
+}
+
+.markdown tr > td[class] a {
+  color: inherit;
+}
+
+[data-theme='dark'] .markdown tr > td[class] {
+  background: oklch(from var(--cell) 0.46 calc(c * 1.2) h);
+  color: inherit;
 }
 
 .markdown blockquote {

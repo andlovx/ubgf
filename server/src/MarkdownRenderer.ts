@@ -3,6 +3,17 @@ import sanitizeHtml from 'sanitize-html';
 
 /** Renders Markdown to sanitized HTML. */
 export class MarkdownRenderer {
+  /**
+   * Background colours for table cells, with the old site's class names so its
+   * tables can be copied as they are: `green` and `yellow`, and a scale from
+   * `percent0` (red) to `percent80` (green) in steps of ten.
+   */
+  private static readonly CELL_CLASSES = [
+    'green',
+    'yellow',
+    ...[0, 10, 20, 30, 40, 50, 60, 70, 80].map((p) => `percent${p}`),
+  ];
+
   private static readonly SANITIZE_OPTIONS: sanitizeHtml.IOptions = {
     allowedTags: [...sanitizeHtml.defaults.allowedTags, 'img', 'del', 'input', 'details', 'summary'],
     allowedAttributes: {
@@ -11,12 +22,13 @@ export class MarkdownRenderer {
       input: ['type', 'checked', 'disabled'],
       code: ['class'],
       th: ['align'],
-      td: ['align'],
+      td: ['align', 'class'],
       tr: ['class'],
     },
     // Only the classes that styles.css gives a meaning to; any other class is removed.
     allowedClasses: {
       tr: ['shaded'],
+      td: MarkdownRenderer.CELL_CLASSES,
     },
   };
 

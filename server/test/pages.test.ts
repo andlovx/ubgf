@@ -68,6 +68,15 @@ describe('MarkdownRenderer', () => {
     expect(html).not.toContain('other');
     expect(html).not.toContain('class="x"');
   });
+
+  it('keeps only the known table cell classes', () => {
+    const html = renderer.render(
+      '<table><tr><td class="green">a</td><td class="percent60 x">b</td><td class="percent90">c</td></tr></table>',
+    );
+    expect(html).toContain('<td class="green">a</td>');
+    expect(html).toContain('<td class="percent60">b</td>');
+    expect(html).toContain('<td>c</td>');
+  });
 });
 
 describe('PageStore', () => {
