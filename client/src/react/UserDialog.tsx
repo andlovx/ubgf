@@ -12,26 +12,11 @@ import TextField from '@mui/material/TextField';
 import { useState, type FormEvent } from 'react';
 import { api } from '../api/ApiClient';
 import type { User, UserInput } from '../api/types';
+import { PasswordRules } from '../auth/PasswordRules';
 import { Permissions } from '../auth/Permissions';
 import { ROLE_NAMES } from '../text/labels';
 import { PasswordField } from './PasswordField';
 import { useSession } from './session';
-
-/** Mirrors the server's rules (PasswordHasher.problemWith). */
-const MIN_PASSWORD_LENGTH = 10;
-const MAX_PASSWORD_LENGTH = 256;
-
-function passwordProblem(password: string, email: string): string | undefined {
-  const length = [...password.normalize('NFKC')].length;
-  if (length < MIN_PASSWORD_LENGTH)
-    return `Lösenordet måste vara minst ${MIN_PASSWORD_LENGTH} tecken långt.`;
-  if (length > MAX_PASSWORD_LENGTH)
-    return `Lösenordet får vara högst ${MAX_PASSWORD_LENGTH} tecken långt.`;
-  if (password.trim().toLowerCase() === email.trim().toLowerCase()) {
-    return 'Lösenordet får inte vara samma som e-postadressen.';
-  }
-  return undefined;
-}
 
 interface Props {
   /** The user to edit, or null to add a new one. */
@@ -57,7 +42,7 @@ export function UserDialog({ user, onClose, onSaved }: Props) {
   async function save(event: FormEvent) {
     event.preventDefault();
     // Checked before anything is saved, so a refused password leaves no half-saved user behind.
-    const problem = password ? passwordProblem(password, email) : undefined;
+    const problem = password ? PasswordRules.problem(password, email) : undefined;
     if (problem) {
       setError(problem);
       return;
@@ -119,7 +104,7 @@ export function UserDialog({ user, onClose, onSaved }: Props) {
               helperText={
                 user?.hasPassword
                   ? 'Lämna tomt för att behålla det nuvarande.'
-                  : `Valfritt, minst ${MIN_PASSWORD_LENGTH} tecken. Behövs bara för den som inte loggar in med Google eller Facebook.`
+                  : `Valfritt, minst ${PasswordRules.MIN_LENGTH} tecken. Behövs bara för den som inte loggar in med Google eller Facebook.`
               }
               value={password}
               onChange={(event) => setPassword(event.target.value)}

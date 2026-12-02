@@ -6,14 +6,12 @@ import Stack from '@mui/material/Stack';
 import Typography from '@mui/material/Typography';
 import { useState, type FormEvent } from 'react';
 import { api } from '../api/ApiClient';
+import { PasswordRules } from '../auth/PasswordRules';
 import { AccountDetails } from './AccountDetails';
 import { Login } from './Login';
 import { Page } from './Page';
 import { PasswordField } from './PasswordField';
 import { useSession } from './session';
-
-/** Mirrors the server's rule (PasswordHasher.problemWith), to answer before sending. */
-const MIN_PASSWORD_LENGTH = 10;
 
 /** The logged-in user's own account: who they are, and their password. */
 export function Account() {
@@ -26,21 +24,17 @@ export function Account() {
 
   if (!user) return <Login message="Logga in för att se ditt konto." />;
 
-  // The button is enabled only when the password can be saved; the fields say
-  // what is missing. A retyped password that still matches the start of the
-  // new one is being typed, so it is not marked as different yet.
-  const tooShort = next !== '' && [...next].length < MIN_PASSWORD_LENGTH;
-  const differs = again !== '' && !(again.length < next.length && next.startsWith(again));
-  const different = differs && again !== next;
-  const ready = next !== '' && !tooShort && again === next && (!user.hasPassword || current !== '');
+  // The button is enabled only when the password can be saved; the fields say what is missing.
+  const tooShort = PasswordRules.showProblem(next, user.email);
+  const different = PasswordRules.showDifferent(next, again);
+  const ready =
+    PasswordRules.ready(next, again, user.email) && (!user.hasPassword || current !== '');
 
   async function save(event: FormEvent) {
     event.preventDefault();
-    if ([...next].length < MIN_PASSWORD_LENGTH) {
-      setStatus({
-        ok: false,
-        text: `Lösenordet måste vara minst ${MIN_PASSWORD_LENGTH} tecken långt.`,
-      });
+    const problem = PasswordRules.problem(next, user!.email);
+    if (problem) {
+      setStatus({ ok: false, text: problem });
       return;
     }
     if (next !== again) {
@@ -96,7 +90,11 @@ export function Account() {
             <PasswordField
               label="Nytt lösenord"
               autoComplete="new-password"
-              helperText={`Minst ${MIN_PASSWORD_LENGTH} tecken. Gärna flera ord, som en mening.`}
+              helperText={
+                tooShort
+                  ? (PasswordRules.problem(next, user.email) ?? PasswordRules.HINT)
+                  : PasswordRules.HINT
+              }
               error={tooShort}
               value={next}
               onChange={(event) => setNext(event.target.value)}
@@ -106,7 +104,7 @@ export function Account() {
               label="Nytt lösenord igen"
               autoComplete="new-password"
               error={different}
-              helperText={different ? 'Lösenorden är inte lika.' : undefined}
+              helperText={different ? PasswordRules.DIFFERENT : undefined}
               value={again}
               onChange={(event) => setAgain(event.target.value)}
               required
