@@ -103,7 +103,7 @@ Pip: 132
 
 * * *
 
-**Problem 5:** **Cube Action?**
+**Problem 5:** <span class="down">**Cube Action?**</span>
 
   
   

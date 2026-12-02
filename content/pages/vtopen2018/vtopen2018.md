@@ -71,45 +71,45 @@ Ali Marankoz
 
 Omgång 1 till 7
 
-Mikael Nilssonv  
+Mikael Nilsson<span class="up">v</span>  
 Charlie Victor
 
 Simon Olsson  
-Åsa Söderbergv
+Åsa Söderberg<span class="up">v</span>
 
 Omgång 2 till 7
 
 Jan-Erik Skoglund  
-Mikael Nilssonv
+Mikael Nilsson<span class="up">v</span>
 
 Cilla Clark  
-Åsa Söderbergv
+Åsa Söderberg<span class="up">v</span>
 
-Patrick Kimariv  
+Patrick Kimari<span class="up">v</span>  
 Bye
 
-Stefan Hogebornv  
+Stefan Hogeborn<span class="up">v</span>  
 Bye
 
 Omgång 3 till 7
 
-Mikael Nilssonv  
+Mikael Nilsson<span class="up">v</span>  
 Åsa Söderberg
 
-Patrick Kimariv  
+Patrick Kimari<span class="up">v</span>  
 Stefan Hogeborn
 
 Semifinal till 7
 
 Albert Baghdasarian  
-Mikael Nilssonv
+Mikael Nilsson<span class="up">v</span>
 
 Patrick Kimari  
-Joakim Tengstrandv
+Joakim Tengstrand<span class="up">v</span>
 
 Final till 9
 
-Mikael Nilssonv  
+Mikael Nilsson<span class="up">v</span>  
 Joakim Tengstrand
 
 Segrare
