@@ -21,6 +21,25 @@ export class ApiClient {
     return this.call('POST', '/auth/logout');
   }
 
+  /** Logs in with an email address and password; the server answers after a short pause. */
+  passwordLogin(email: string, password: string): Promise<void> {
+    return this.call('POST', '/auth/password', { email, password });
+  }
+
+  /** Sets the logged-in user's own password; the current one is needed when there is one. */
+  changePassword(newPassword: string, currentPassword?: string): Promise<void> {
+    return this.call('PUT', '/api/me/password', { newPassword, currentPassword });
+  }
+
+  /** Sets the password of a user the administrator manages. */
+  setUserPassword(id: number, password: string): Promise<User> {
+    return this.call('PUT', `/api/users/${id}/password`, { password });
+  }
+
+  removeUserPassword(id: number): Promise<User> {
+    return this.call('DELETE', `/api/users/${id}/password`);
+  }
+
   devLogin(email: string): Promise<{ user: User }> {
     return this.call('POST', '/auth/dev', { email });
   }

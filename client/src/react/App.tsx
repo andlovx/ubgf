@@ -3,6 +3,7 @@ import Box from '@mui/material/Box';
 import type { ReactNode } from 'react';
 import { Route, Routes, useMatch, useParams } from 'react-router-dom';
 import { Permissions } from '../auth/Permissions';
+import { Account } from './Account';
 import { Admin } from './Admin';
 import { Footer } from './Footer';
 import { Header } from './Header';
@@ -87,6 +88,7 @@ export function App() {
             }
           />
           <Route path="/login" element={<Login />} />
+          <Route path="/konto" element={<Account />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Box>

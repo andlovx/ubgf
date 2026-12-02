@@ -11,6 +11,8 @@ export interface User {
   avatarUrl: string | null;
   role: Role;
   lastLoginAt: string | null;
+  /** Whether the user can log in with a password. */
+  hasPassword: boolean;
 }
 
 export interface UserInput {
