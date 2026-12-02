@@ -2,15 +2,18 @@ import Alert from '@mui/material/Alert';
 import Autocomplete from '@mui/material/Autocomplete';
 import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
+import FormControlLabel from '@mui/material/FormControlLabel';
 import MenuItem from '@mui/material/MenuItem';
 import Paper from '@mui/material/Paper';
 import Stack from '@mui/material/Stack';
+import Switch from '@mui/material/Switch';
 import TextField from '@mui/material/TextField';
 import Typography from '@mui/material/Typography';
 import { useState, type FormEvent } from 'react';
 import { api } from '../api/ApiClient';
 import type { Settings } from '../api/types';
 import { Menu } from '../menu/Menu';
+import { Applications } from './Applications';
 import { Page } from './Page';
 import { useSession } from './session';
 import { Users } from './Users';
@@ -74,6 +77,17 @@ function SettingsForm() {
             />
           )}
         />
+        <FormControlLabel
+          control={
+            <Switch
+              checked={values.signup_enabled === '1'}
+              onChange={(event) =>
+                setValues({ ...values, signup_enabled: event.target.checked ? '1' : '0' })
+              }
+            />
+          }
+          label="Ta emot ansökningar om medlemskap"
+        />
         {status && <Alert severity={status.ok ? 'success' : 'error'}>{status.text}</Alert>}
         <Box>
           <Button type="submit" variant="contained">
@@ -86,6 +100,8 @@ function SettingsForm() {
 }
 
 export function Admin() {
+  // Changed after an application is approved, so the member list loads again.
+  const [usersVersion, setUsersVersion] = useState(0);
   return (
     <Page wide>
       <Typography variant="h1" sx={{ mb: 3 }}>
@@ -99,8 +115,9 @@ export function Admin() {
           gridTemplateColumns: { lg: 'minmax(0, 1fr) minmax(0, 1.8fr)' },
         }}
       >
+        <Applications onDecided={() => setUsersVersion((version) => version + 1)} />
         <SettingsForm />
-        <Users />
+        <Users key={usersVersion} />
       </Box>
     </Page>
   );

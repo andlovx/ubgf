@@ -1,12 +1,13 @@
 import Alert from '@mui/material/Alert';
 import Button from '@mui/material/Button';
 import Divider from '@mui/material/Divider';
+import Link from '@mui/material/Link';
 import Paper from '@mui/material/Paper';
 import Stack from '@mui/material/Stack';
 import TextField from '@mui/material/TextField';
 import Typography from '@mui/material/Typography';
 import { useState, type FormEvent } from 'react';
-import { useNavigate, useSearchParams } from 'react-router-dom';
+import { Link as RouterLink, useNavigate, useSearchParams } from 'react-router-dom';
 import { api } from '../api/ApiClient';
 import { Page } from './Page';
 import { ProviderButton, type Provider } from './ProviderButton';
@@ -16,18 +17,20 @@ import { useSession } from './session';
 const PROVIDERS: readonly Provider[] = ['google', 'facebook'];
 
 export function Login({ message }: { message?: string }) {
-  const { user, providers, refresh } = useSession();
+  const { user, providers, signupOpen, refresh } = useSession();
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [devEmail, setDevEmail] = useState('');
   const [busy, setBusy] = useState(false);
+  // Google and Facebook send the visitor back here with the outcome in the address.
   const [error, setError] = useState<string | null>(
     searchParams.has('error')
-      ? 'Inloggningen misslyckades. Bara användare som en administratör har lagt till kan logga in.'
+      ? 'Inloggningen misslyckades. Bara medlemmar kan logga in; den som inte är medlem kan ansöka under Bli medlem.'
       : null,
   );
+  const waiting = searchParams.has('vantar');
 
   if (user) {
     return (
@@ -62,6 +65,11 @@ export function Login({ message }: { message?: string }) {
         <Stack spacing={2}>
           <Typography variant="h1">Logga in</Typography>
           {message && <Typography color="text.secondary">{message}</Typography>}
+          {waiting && !error && (
+            <Alert severity="info">
+              Din ansökan om medlemskap väntar på att godkännas av en administratör.
+            </Alert>
+          )}
           {error && <Alert severity="error">{error}</Alert>}
 
           {oauthProviders.map((provider) => (
@@ -119,6 +127,14 @@ export function Login({ message }: { message?: string }) {
                 </Button>
               </Stack>
             </>
+          )}
+          {signupOpen && (
+            <Typography variant="body2" color="text.secondary">
+              Inte medlem?{' '}
+              <Link component={RouterLink} to="/registrera">
+                Bli medlem
+              </Link>
+            </Typography>
           )}
         </Stack>
       </Paper>

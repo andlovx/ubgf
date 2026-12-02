@@ -11,6 +11,10 @@ interface Session {
   settings: Settings;
   /** Pages the current visitor may see. */
   pages: PageSummary[];
+  /** Whether visitors may apply for membership. */
+  signupOpen: boolean;
+  /** Applications waiting for approval; 0 for those who are not administrators. */
+  applications: number;
   /** Re-fetches everything; call after login, logout or any admin change. */
   refresh: () => Promise<void>;
 }
@@ -25,7 +29,14 @@ export function SessionProvider({ children }: { children: ReactNode }) {
   const refresh = useCallback(async () => {
     try {
       const [me, settings, pages] = await Promise.all([api.me(), api.settings(), api.pages()]);
-      setState({ user: me.user, providers: me.providers, settings, pages });
+      setState({
+        user: me.user,
+        providers: me.providers,
+        settings,
+        pages,
+        signupOpen: me.signupOpen,
+        applications: me.applications ?? 0,
+      });
       setError(null);
     } catch (err) {
       setError((err as Error).message);

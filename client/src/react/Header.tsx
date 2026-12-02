@@ -1,6 +1,7 @@
 import AddIcon from '@mui/icons-material/Add';
 import MenuIcon from '@mui/icons-material/Menu';
 import AppBar from '@mui/material/AppBar';
+import Badge from '@mui/material/Badge';
 import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
 import Container from '@mui/material/Container';
@@ -30,7 +31,7 @@ const LOGIN = { color: brand.night, bgcolor: brand.gold, '&:hover': { bgcolor: b
  * in the footer); narrow screens show every page in a drawer.
  */
 export function Header() {
-  const { user, settings, pages, refresh } = useSession();
+  const { user, settings, pages, applications, refresh } = useSession();
   const navigate = useNavigate();
   const [menuOpen, setMenuOpen] = useState(false);
   const closeMenu = () => setMenuOpen(false);
@@ -95,8 +96,19 @@ export function Header() {
                 <Button component={NavLink} to="/new" startIcon={<AddIcon />} sx={LINK}>
                   Ny sida
                 </Button>
-                <Button component={NavLink} to="/admin" sx={LINK}>
-                  Admin
+                <Button
+                  component={NavLink}
+                  to="/admin"
+                  sx={LINK}
+                  title={applications > 0 ? `${applications} ansökningar väntar` : undefined}
+                >
+                  <Badge
+                    badgeContent={applications}
+                    color="error"
+                    sx={{ '& .MuiBadge-badge': { right: -10 } }}
+                  >
+                    Admin
+                  </Badge>
                 </Button>
               </>
             )}
@@ -163,7 +175,9 @@ export function Header() {
                 <ListItemText primary="Ny sida" />
               </ListItemButton>
               <ListItemButton component={NavLink} to="/admin" sx={LINK}>
-                <ListItemText primary="Admin" />
+                <ListItemText
+                  primary={applications > 0 ? `Admin (${applications} ansökningar)` : 'Admin'}
+                />
               </ListItemButton>
             </>
           )}
