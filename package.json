@@ -17,7 +17,8 @@
     "test": "npm run test -w server",
     "lint": "eslint .",
     "typecheck": "npm run typecheck -w server && npm run typecheck -w client && tsc --noEmit -p tools",
-    "import:ubgf": "tsx tools/import/import-site.ts"
+    "import:ubgf": "tsx tools/import/import-site.ts",
+    "password:set": "tsx tools/password/set-password.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
