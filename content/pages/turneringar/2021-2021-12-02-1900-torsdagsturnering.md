@@ -1,62 +1,41 @@
 ---
-title: 2021 2021 12 02 1900 torsdagsturnering
+title: UBGF Torsdagsturnering HT#13, 2021-12-02
 visibility: public
 ---
-2021-12-02 UBGF Torsdagsturnering HT#13 13 spelare
+## UBGF Torsdagsturnering HT\#13, 2021-12-02
 
-Omgång 1 till 5
+13 spelare
 
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)  
-[Johan Norberg](/p/spelarprofiler/johan) (2486)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-Mehmet Özkan (2132)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Siavash Hooshmand (2432)
-
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)
-
-Mika Olavi (2677)  
-Bye (11100)
-
-[Charlie Victor](/p/spelarprofiler/charlie) (2485)  
-Bye (11100)
-
-Ulf Larsson (80)  
-Bye (11100)
-
-Omgång 2 till 5
-
-Johan Norberg (2486)  
-Mehmet Özkan (2132)
-
-Cilla Clark (1942)  
-Siavash Hooshmand (2432)
-
-Ali Marankoz (1972)  
-Mika Olavi (2677)
-
-Charlie Victor (2485)  
-Ulf Larsson (80)
-
-Semifinal till 5
-
-Mehmet Özkan (2132)  
-Cilla Clark (1942)
-
-Mika Olavi (2677)  
-Charlie Victor (2485)
-
-Final till 7
-
-Cilla Clark (1942)  
-Charlie Victor (2485)
-
-Segrare
-
-Cilla Clark (1942)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)<br><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)</p>
+<p class="bracket-match">Mika Olavi (2677)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/charlie">Charlie Victor</a> (2485)<br>Bye (11100)</p>
+<p class="bracket-match">Ulf Larsson (80)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 5</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Mika Olavi (2677)</p>
+<p class="bracket-match">Charlie Victor (2485)<br>Ulf Larsson (80)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 5</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Mika Olavi (2677)<br>Charlie Victor (2485)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Charlie Victor (2485)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Cilla Clark (1942)</p>
+</div>
+</div>

@@ -1,62 +1,41 @@
 ---
-title: 2022 2022 06 02 1900 poangjaktsslutspel
+title: UBGF Poängjaktsslutspel VT 2022, 2022-06-02
 visibility: public
 ---
-2022-06-02 UBGF Poängjaktsslutspel VT 2022 11 spelare
+## UBGF Poängjaktsslutspel VT 2022, 2022-06-02
 
-Omgång 1 till 5
+11 spelare
 
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-Bye (11100)
-
-[Simon Olsson](/p/spelarprofiler/simono) (2104)  
-Siavash Hooshmand (2432)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-Bye (11100)
-
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)
-
-[Johan Norberg](/p/spelarprofiler/johan) (2486)  
-Bye (11100)
-
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)  
-Bye (11100)
-
-Omgång 2 till 5
-
-Joakim Tengstrand (2421)  
-Siavash Hooshmand (2432)
-
-Robert Karlsson (2596)  
-Cilla Clark (1942)
-
-Patrick Kimari (2487)  
-Mikael Nilsson (1790)
-
-Johan Norberg (2486)  
-Razmik Mehrabi (2666)
-
-Semifinal till 5
-
-Joakim Tengstrand (2421)  
-Robert Karlsson (2596)
-
-Mikael Nilsson (1790)  
-Razmik Mehrabi (2666)
-
-Final till 7
-
-Joakim Tengstrand (2421)  
-Razmik Mehrabi (2666)
-
-Segrare
-
-Joakim Tengstrand (2421)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/simono">Simon Olsson</a> (2104)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 5</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Mikael Nilsson (1790)</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Razmik Mehrabi (2666)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 5</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Razmik Mehrabi (2666)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Razmik Mehrabi (2666)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Joakim Tengstrand (2421)</p>
+</div>
+</div>

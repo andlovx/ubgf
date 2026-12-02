@@ -1,62 +1,41 @@
 ---
-title: 2025 2025 04 03 1830 torsdagsturnering
+title: "UBGF torsdagsturnering VT #12, 2025-04-03"
 visibility: public
 ---
-2025-04-03 UBGF torsdagsturnering VT #12 15 spelare
+## UBGF torsdagsturnering VT \#12, 2025-04-03
 
-Omgång 1 till 7
+15 spelare
 
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-[Johan Norberg](/p/spelarprofiler/johan) (2486)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-Bijan Rafiee (2781)  
-Daniel Robertsson (2688)
-
-[Mattias Rosendahl](/p/spelarprofiler/mattias) (1951)  
-Anders Lövgren (2671)
-
-Andreas Gidlöf (755)  
-Robert Ricciuti (1537)
-
-Dan Sandberg (1021)  
-Zhouhaier Jha (2752)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-Sara Nygren (3035)
-
-Mehmet Özkan (2132)  
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)
-
-Omgång 2 till 7
-
-Johan Norberg (2486)  
-Cilla Clark (1942)
-
-Bijan Rafiee (2781)  
-Mattias Rosendahl (1951)
-
-Dan Sandberg (1021)  
-Andreas Gidlöf (755)
-
-Albert Baghdasarian (2554)  
-Mehmet Özkan (2132)
-
-Semifinal till 7
-
-Bijan Rafiee (2781)  
-Johan Norberg (2486)
-
-Dan Sandberg (1021)  
-Albert Baghdasarian (2554)
-
-Final till 7
-
-Bijan Rafiee (2781)  
-Dan Sandberg (1021)
-
-Segrare
-
-Bijan Rafiee (2781)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Daniel Robertsson (2688)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/mattias">Mattias Rosendahl</a> (1951)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Robert Ricciuti (1537)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br>Sara Nygren (3035)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Mattias Rosendahl (1951)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Andreas Gidlöf (755)</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Mehmet Özkan (2132)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Johan Norberg (2486)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Albert Baghdasarian (2554)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Dan Sandberg (1021)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Bijan Rafiee (2781)</p>
+</div>
+</div>

@@ -1,62 +1,41 @@
 ---
-title: 2025 2025 02 27 1830 torsdagsturnering
+title: UBGF Torsdagsturnering VT#7, 2025-02-27
 visibility: public
 ---
-2025-02-27 UBGF Torsdagsturnering VT#7 15 spelare
+## UBGF Torsdagsturnering VT\#7, 2025-02-27
 
-Omgång 1 till 7
+15 spelare
 
-Zhouhaier Jha (2752)  
-Jacob Appelblom (3056)
-
-[Johan Norberg](/p/spelarprofiler/johan) (2486)  
-Daniel Robertsson (2688)
-
-Robert Ricciuti (1537)  
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)
-
-[Mattias Rosendahl](/p/spelarprofiler/mattias) (1951)  
-Bijan Rafiee (2781)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-Mehmet Özkan (2132)
-
-Andreas Gidlöf (755)  
-Dan Sandberg (1021)
-
-Anders Lövgren (2671)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-Omgång 2 till 7
-
-Zhouhaier Jha (2752)  
-Johan Norberg (2486)
-
-Robert Ricciuti (1537)  
-Mattias Rosendahl (1951)
-
-Mehmet Özkan (2132)  
-Andreas Gidlöf (755)
-
-Anders Lövgren (2671)  
-Robert Karlsson (2596)
-
-Semifinal till 7
-
-Johan Norberg (2486)  
-Mattias Rosendahl (1951)
-
-Andreas Gidlöf (755)  
-Robert Karlsson (2596)
-
-Final till 7
-
-Johan Norberg (2486)  
-Andreas Gidlöf (755)
-
-Segrare
-
-Johan Norberg (2486)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Jacob Appelblom (3056)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br>Daniel Robertsson (2688)</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/mattias">Mattias Rosendahl</a> (1951)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Johan Norberg (2486)</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br>Mattias Rosendahl (1951)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Andreas Gidlöf (755)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Robert Karlsson (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Mattias Rosendahl (1951)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Robert Karlsson (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Andreas Gidlöf (755)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Johan Norberg (2486)</p>
+</div>
+</div>

@@ -1,62 +1,41 @@
 ---
-title: 2022 2022 09 29 1900 torsdagsturnering
+title: UBGF Torsdagsturnering HT#5, 2022-09-29
 visibility: public
 ---
-2022-09-29 UBGF Torsdagsturnering HT#5 13 spelare
+## UBGF Torsdagsturnering HT\#5, 2022-09-29
 
-Omgång 1 till 5
+13 spelare
 
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-Ani Vardanyan (2695)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-Dan Sandberg (1021)
-
-[Einar Tryggvason](/p/spelarprofiler/einar) (1023)  
-Anders Lövgren (2671)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-Siavash Hooshmand (2432)  
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)
-
-Åsa Georgson (11500)  
-Bye (11100)
-
-[Jonas Bergkvist](/p/spelarprofiler/jonas) (2530)  
-Bye (11100)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-Omgång 2 till 5
-
-Mikael Nilsson (1790)  
-Dan Sandberg (1021)
-
-Einar Tryggvason (1023)  
-Robert Karlsson (2596)
-
-Siavash Hooshmand (2432)  
-Åsa Georgson (11500)
-
-Jonas Bergkvist (2530)  
-Cilla Clark (1942)
-
-Semifinal till 5
-
-Dan Sandberg (1021)  
-Einar Tryggvason (1023)
-
-Siavash Hooshmand (2432)  
-Jonas Bergkvist (2530)
-
-Final till 7
-
-Dan Sandberg (1021)  
-Jonas Bergkvist (2530)
-
-Segrare
-
-Dan Sandberg (1021)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br>Ani Vardanyan (2695)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/einar">Einar Tryggvason</a> (1023)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)</p>
+<p class="bracket-match">Åsa Georgson (11500)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/jonas">Jonas Bergkvist</a> (2530)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 5</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match">Einar Tryggvason (1023)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Åsa Georgson (11500)</p>
+<p class="bracket-match">Jonas Bergkvist (2530)<br>Cilla Clark (1942)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 5</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Einar Tryggvason (1023)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Jonas Bergkvist (2530)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Jonas Bergkvist (2530)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Dan Sandberg (1021)</p>
+</div>
+</div>

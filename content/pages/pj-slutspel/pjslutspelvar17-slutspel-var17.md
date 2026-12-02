@@ -1,40 +1,34 @@
 ---
-title: Pjslutspelvar17 slutspel var17
+title: UBGF Poängjaktsslutspelet Våren 2017, 2017-05-25
 visibility: public
 ---
-2017-05-25 UBGF Poängjaktsslutspelet Våren 2017 8 spelare
+## UBGF Poängjaktsslutspelet Våren 2017, 2017-05-25
 
-Omgång 1 till 9
+8 spelare
 
-Patrick Kimari  
-Charlie Victor
-
-Joakim Tengstrand  
-Johan Norberg
-
-Ali Marankoz  
-Magnus B Andersson
-
-Mikael Nilsson  
-Mahmoud Gramin
-
-Semifinal till 9
-
-Charlie Victor  
-Johan Norberg
-
-Ali Marankoz  
-Mahmoud Gramin
-
-Final till 9
-
-Charlie Victor  
-Ali Marankoz
-
-Segrare
-
-Ali Marankoz
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 9</p>
+<p class="bracket-match">Patrick Kimari<br>Charlie Victor</p>
+<p class="bracket-match">Joakim Tengstrand<br>Johan Norberg</p>
+<p class="bracket-match">Ali Marankoz<br>Magnus B Andersson</p>
+<p class="bracket-match">Mikael Nilsson<br>Mahmoud Gramin</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 9</p>
+<p class="bracket-match">Charlie Victor<br>Johan Norberg</p>
+<p class="bracket-match">Ali Marankoz<br>Mahmoud Gramin</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 9</p>
+<p class="bracket-match">Charlie Victor<br>Ali Marankoz</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Ali Marankoz</p>
+</div>
+</div>
 
 Vinnaren:
 
-![](/media/pj-slutspel-pjslutspelvar17-vinnare.jpg)
+![](http://ubgf.se/PJ-Slutspel/PJSlutspelVar17/Vinnare.JPG)

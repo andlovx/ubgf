@@ -1,62 +1,41 @@
 ---
-title: 2022 2022 02 17 1900 torsdagsturnering
+title: UBGF Torsdagsturnering VT#07, 2022-02-17
 visibility: public
 ---
-2022-02-17 UBGF Torsdagsturnering VT#07 9 spelare
+## UBGF Torsdagsturnering VT\#07, 2022-02-17
 
-Omgång 1 till 5
+9 spelare
 
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-Bye (11100)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-Ani Vardanyan (2695)  
-Bye (11100)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-Bye (11100)
-
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-Bye (11100)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-Bye (11100)
-
-Omgång 2 till 5
-
-Joakim Tengstrand (2421)  
-Patrick Kimari (2487)
-
-Cilla Clark (1942)  
-Ani Vardanyan (2695)
-
-Albert Baghdasarian (2554)  
-Ali Marankoz (1972)
-
-Robert Karlsson (2596)  
-Fredrik Ångman (2553)
-
-Semifinal till 5
-
-Patrick Kimari (2487)  
-Ani Vardanyan (2695)
-
-Albert Baghdasarian (2554)  
-Fredrik Ångman (2553)
-
-Final till 7
-
-Patrick Kimari (2487)  
-Fredrik Ångman (2553)
-
-Segrare
-
-Patrick Kimari (2487)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match">Ani Vardanyan (2695)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 5</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Patrick Kimari (2487)</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Ani Vardanyan (2695)</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Ali Marankoz (1972)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Fredrik Ångman (2553)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 5</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Ani Vardanyan (2695)</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Fredrik Ångman (2553)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Fredrik Ångman (2553)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Patrick Kimari (2487)</p>
+</div>
+</div>

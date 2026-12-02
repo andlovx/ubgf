@@ -1,62 +1,41 @@
 ---
-title: 2026 2026 06 04 1830 torsdagsturnering
+title: "UBGF torsdagsturnering VT #22, 2026-06-04"
 visibility: public
 ---
-2026-06-04 UBGF torsdagsturnering VT #22 13 spelare
+## UBGF torsdagsturnering VT \#22, 2026-06-04
 
-Omgång 1 till 7
+13 spelare
 
-Zhouhaier Jha (2752)  
-Bye (11100)
-
-[Mattias Rosendahl](/p/spelarprofiler/mattias) (1951)  
-Bye (11100)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-Lars Kjestrup (780)  
-Dan Sandberg (1021)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Ruzmik Shanazari (3211)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-Anders Lövgren (2671)
-
-Andreas Gidlöf (755)  
-[Johan Norberg](/p/spelarprofiler/johan) (2486)
-
-Mehmet Özkan (2132)  
-Bijan Rafiee (2781)
-
-Omgång 2 till 7
-
-Zhouhaier Jha (2752)  
-Mattias Rosendahl (1951)
-
-Lars Kjestrup (780)  
-Cilla Clark (1942)
-
-Patrick Kimari (2487)  
-Robert Karlsson (2596)
-
-Andreas Gidlöf (755)  
-Mehmet Özkan (2132)
-
-Semifinal till 7
-
-Lars Kjestrup (780)  
-Zhouhaier Jha (2752)
-
-Andreas Gidlöf (755)  
-Patrick Kimari (2487)
-
-Final till 7
-
-Lars Kjestrup (780)  
-Andreas Gidlöf (755)
-
-Segrare
-
-Lars Kjestrup (780)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/mattias">Mattias Rosendahl</a> (1951)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match">Lars Kjestrup (780)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Ruzmik Shanazari (3211)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Bijan Rafiee (2781)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Mattias Rosendahl (1951)</p>
+<p class="bracket-match">Lars Kjestrup (780)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Mehmet Özkan (2132)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Lars Kjestrup (780)<br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Patrick Kimari (2487)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Lars Kjestrup (780)<br>Andreas Gidlöf (755)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Lars Kjestrup (780)</p>
+</div>
+</div>

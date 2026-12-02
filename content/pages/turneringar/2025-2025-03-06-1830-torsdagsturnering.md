@@ -1,112 +1,60 @@
 ---
-title: 2025 2025 03 06 1830 torsdagsturnering
+title: UBGF Torsdagsturnering VT#8, 2025-03-06
 visibility: public
 ---
-2025-03-06 UBGF Torsdagsturnering VT#8 17 spelare
+## UBGF Torsdagsturnering VT\#8, 2025-03-06
 
-Omgång 1 till 7
+17 spelare
 
-Dan Sandberg (1021)  
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-Bye (11100)
-
-Harald Schneilinger (12)  
-Bye (11100)
-
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-Bye (11100)
-
-Mehmet Özkan (2132)  
-Bye (11100)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-Andreas Gidlöf (755)  
-Bye (11100)
-
-Sara Nygren (3035)  
-Bye (11100)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-[Mattias Rosendahl](/p/spelarprofiler/mattias) (1951)  
-Bye (11100)
-
-Jacob Appelblom (3056)  
-Bye (11100)
-
-Bijan Rafiee (2781)  
-Bye (11100)
-
-Anders Lövgren (2671)  
-Bye (11100)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-Bye (11100)
-
-Robert Ricciuti (1537)  
-Bye (11100)
-
-Daniel Robertsson (2688)  
-Bye (11100)
-
-Omgång 2 till 7
-
-Patrick Kimari (2487)  
-Dan Sandberg (1021)
-
-Fredrik Ångman (2553)  
-Harald Schneilinger (12)
-
-Cilla Clark (1942)  
-Mehmet Özkan (2132)
-
-Andreas Gidlöf (755)  
-Sara Nygren (3035)
-
-Robert Karlsson (2596)  
-Mattias Rosendahl (1951)
-
-Bijan Rafiee (2781)  
-Jacob Appelblom (3056)
-
-Anders Lövgren (2671)  
-Albert Baghdasarian (2554)
-
-Robert Ricciuti (1537)  
-Daniel Robertsson (2688)
-
-Omgång 3 till 7
-
-Patrick Kimari (2487)  
-Fredrik Ångman (2553)
-
-Cilla Clark (1942)  
-Andreas Gidlöf (755)
-
-Bijan Rafiee (2781)  
-Robert Karlsson (2596)
-
-Anders Lövgren (2671)  
-Robert Ricciuti (1537)
-
-Semifinal till 7
-
-Patrick Kimari (2487)  
-Cilla Clark (1942)
-
-Anders Lövgren (2671)  
-Bijan Rafiee (2781)
-
-Final till 7
-
-Patrick Kimari (2487)  
-Anders Lövgren (2671)
-
-Segrare
-
-Patrick Kimari (2487)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Dan Sandberg (1021)<br><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br>Bye (11100)</p>
+<p class="bracket-match">Harald Schneilinger (12)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br>Bye (11100)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Bye (11100)</p>
+<p class="bracket-match">Sara Nygren (3035)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/mattias">Mattias Rosendahl</a> (1951)<br>Bye (11100)</p>
+<p class="bracket-match">Jacob Appelblom (3056)<br>Bye (11100)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Bye (11100)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br>Bye (11100)</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br>Bye (11100)</p>
+<p class="bracket-match">Daniel Robertsson (2688)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match">Fredrik Ångman (2553)<br>Harald Schneilinger (12)</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Sara Nygren (3035)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Mattias Rosendahl (1951)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Jacob Appelblom (3056)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Albert Baghdasarian (2554)</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br>Daniel Robertsson (2688)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 3 till 7</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Fredrik Ångman (2553)</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Andreas Gidlöf (755)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Robert Ricciuti (1537)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Bijan Rafiee (2781)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Anders Lövgren (2671)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Patrick Kimari (2487)</p>
+</div>
+</div>

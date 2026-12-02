@@ -1,112 +1,60 @@
 ---
-title: 2024 2024 02 22 1830 torsdagsturnering
+title: UBGF Torsdagsturnering VT#6, 2024-02-22
 visibility: public
 ---
-2024-02-22 UBGF Torsdagsturnering VT#6 17 spelare
+## UBGF Torsdagsturnering VT\#6, 2024-02-22
 
-Omgång 1 till 7
+17 spelare
 
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-Bye (11100)
-
-Mehmet Özkan (2132)  
-Bye (11100)
-
-[Ali Teymur Karaman](/p/spelarprofiler/karaman) (2429)  
-Bye (11100)
-
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)  
-Bye (11100)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-Zhouhaier Jha (2752)  
-Bye (11100)
-
-Lars Kjestrup (780)  
-Bye (11100)
-
-Anders Lövgren (2671)  
-Bye (11100)
-
-Pether Ekman (2773)  
-Bye (11100)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-Bye (11100)
-
-Siavash Hooshmand (2432)  
-Bye (11100)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-Bye (11100)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-Bye (11100)
-
-Dan Sandberg (1021)  
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)
-
-Ani Vardanyan (2695)  
-Bye (11100)
-
-Omgång 2 till 7
-
-Cilla Clark (1942)  
-Ali Marankoz (1972)
-
-Mehmet Özkan (2132)  
-Ali Teymur Karaman (2429)
-
-Razmik Mehrabi (2666)  
-Robert Karlsson (2596)
-
-Zhouhaier Jha (2752)  
-Lars Kjestrup (780)
-
-Anders Lövgren (2671)  
-Pether Ekman (2773)
-
-Joakim Tengstrand (2421)  
-Siavash Hooshmand (2432)
-
-Patrick Kimari (2487)  
-Albert Baghdasarian (2554)
-
-Dan Sandberg (1021)  
-Ani Vardanyan (2695)
-
-Omgång 3 till 7
-
-Ali Marankoz (1972)  
-Ali Teymur Karaman (2429)
-
-Robert Karlsson (2596)  
-Lars Kjestrup (780)
-
-Anders Lövgren (2671)  
-Siavash Hooshmand (2432)
-
-Albert Baghdasarian (2554)  
-Ani Vardanyan (2695)
-
-Semifinal till 7
-
-Ali Teymur Karaman (2429)  
-Robert Karlsson (2596)
-
-Siavash Hooshmand (2432)  
-Albert Baghdasarian (2554)
-
-Final till 7
-
-Ali Teymur Karaman (2429)  
-Albert Baghdasarian (2554)
-
-Segrare
-
-Ali Teymur Karaman (2429)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br>Bye (11100)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/karaman">Ali Teymur Karaman</a> (2429)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Bye (11100)</p>
+<p class="bracket-match">Lars Kjestrup (780)<br>Bye (11100)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Bye (11100)</p>
+<p class="bracket-match">Pether Ekman (2773)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br>Bye (11100)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br>Bye (11100)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)</p>
+<p class="bracket-match">Ani Vardanyan (2695)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Ali Marankoz (1972)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Ali Teymur Karaman (2429)</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Lars Kjestrup (780)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Pether Ekman (2773)</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Albert Baghdasarian (2554)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Ani Vardanyan (2695)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 3 till 7</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Ali Teymur Karaman (2429)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Lars Kjestrup (780)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Ani Vardanyan (2695)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Ali Teymur Karaman (2429)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Albert Baghdasarian (2554)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Ali Teymur Karaman (2429)<br>Albert Baghdasarian (2554)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Ali Teymur Karaman (2429)</p>
+</div>
+</div>

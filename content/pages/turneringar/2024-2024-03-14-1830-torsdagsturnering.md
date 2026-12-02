@@ -1,62 +1,41 @@
 ---
-title: 2024 2024 03 14 1830 torsdagsturnering
+title: UBGF Torsdagsturnering VT#9, 2024-03-14
 visibility: public
 ---
-2024-03-14 UBGF Torsdagsturnering VT#9 16 spelare
+## UBGF Torsdagsturnering VT\#9, 2024-03-14
 
-Omgång 1 till 7
+16 spelare
 
-Mehmet Özkan (2132)  
-Dan Sandberg (1021)
-
-Alex Gholila (2785)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-Siavash Hooshmand (2432)  
-Bijan Rafiee (2781)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-[Johan Norberg](/p/spelarprofiler/johan) (2486)
-
-Anders Lövgren (2671)  
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)
-
-Lisa Larsson (2759)  
-[Ali Teymur Karaman](/p/spelarprofiler/karaman) (2429)
-
-[Simon Olsson](/p/spelarprofiler/simono) (2104)  
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)
-
-Omgång 2 till 7
-
-Dan Sandberg (1021)  
-Cilla Clark (1942)
-
-Razmik Mehrabi (2666)  
-Siavash Hooshmand (2432)
-
-Johan Norberg (2486)  
-Patrick Kimari (2487)
-
-Ali Teymur Karaman (2429)  
-Simon Olsson (2104)
-
-Semifinal till 7
-
-Dan Sandberg (1021)  
-Siavash Hooshmand (2432)
-
-Patrick Kimari (2487)  
-Simon Olsson (2104)
-
-Final till 7
-
-Dan Sandberg (1021)  
-Patrick Kimari (2487)
-
-Segrare
-
-Patrick Kimari (2487)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match">Alex Gholila (2785)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)</p>
+<p class="bracket-match">Lisa Larsson (2759)<br><a href="/p/spelarprofiler/karaman">Ali Teymur Karaman</a> (2429)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/simono">Simon Olsson</a> (2104)<br><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Patrick Kimari (2487)</p>
+<p class="bracket-match">Ali Teymur Karaman (2429)<br>Simon Olsson (2104)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Simon Olsson (2104)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Patrick Kimari (2487)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Patrick Kimari (2487)</p>
+</div>
+</div>

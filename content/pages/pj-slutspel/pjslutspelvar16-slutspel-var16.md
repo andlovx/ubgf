@@ -1,66 +1,45 @@
 ---
-title: Pjslutspelvar16 slutspel var16
+title: UBGF Poängjaktslutspel Våren -16, 2016-06-02
 visibility: public
 ---
-2016-06-02 UBGF Poängjaktslutspel Våren -16 11 spelare
+## UBGF Poängjaktslutspel Våren -16, 2016-06-02
 
-Omgång 1 till 9
+11 spelare
 
-Ali Marankoz  
-Bye
-
-Azam Kabire  
-Bye
-
-Mahmoud Gramin  
-Bye
-
-Ali Karaman  
-Mehmet Kirik
-
-Joakim Tengstrand  
-Bye
-
-Magnus B Andersson  
-Okänd 1500
-
-Mikael Nilsson  
-Bye
-
-Siavash  Hooshmand  
-Simon Olsson
-
-Omgång 2 till 9
-
-Ali Marankoz  
-Azam Kabire
-
-Mahmoud Gramin  
-Mehmet Kirik
-
-Joakim Tengstrand  
-Magnus B Andersson
-
-Mikael Nilsson  
-Simon Olsson
-
-Semifinal till 9
-
-Ali Marankoz  
-Mehmet Kirik
-
-Joakim Tengstrand  
-Mikael Nilsson
-
-Final till 9
-
-Ali Marankoz  
-Joakim Tengstrand
-
-Segrare
-
-Ali Marankoz
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 9</p>
+<p class="bracket-match">Ali Marankoz<br>Bye</p>
+<p class="bracket-match">Azam Kabire<br>Bye</p>
+<p class="bracket-match">Mahmoud Gramin<br>Bye</p>
+<p class="bracket-match">Ali Karaman<br>Mehmet Kirik</p>
+<p class="bracket-match">Joakim Tengstrand<br>Bye</p>
+<p class="bracket-match">Magnus B Andersson<br>Okänd 1500</p>
+<p class="bracket-match">Mikael Nilsson<br>Bye</p>
+<p class="bracket-match">Siavash Hooshmand<br>Simon Olsson</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 9</p>
+<p class="bracket-match">Ali Marankoz<br>Azam Kabire</p>
+<p class="bracket-match">Mahmoud Gramin<br>Mehmet Kirik</p>
+<p class="bracket-match">Joakim Tengstrand<br>Magnus B Andersson</p>
+<p class="bracket-match">Mikael Nilsson<br>Simon Olsson</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 9</p>
+<p class="bracket-match">Ali Marankoz<br>Mehmet Kirik</p>
+<p class="bracket-match">Joakim Tengstrand<br>Mikael Nilsson</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 9</p>
+<p class="bracket-match">Ali Marankoz<br>Joakim Tengstrand</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Ali Marankoz</p>
+</div>
+</div>
 
 Vinnaren:
 
-![](/media/pj-slutspel-pjslutspelvar16-vinnare.jpg)
+![](http://ubgf.se/PJ-Slutspel/PJSlutspelVar16/Vinnare.JPG)

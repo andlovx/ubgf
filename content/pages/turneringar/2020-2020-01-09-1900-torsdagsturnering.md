@@ -1,62 +1,41 @@
 ---
-title: 2020 2020 01 09 1900 torsdagsturnering
+title: UBGF Torsdagsturnering VT#1, 2020-01-09
 visibility: public
 ---
-2020-01-09 UBGF Torsdagsturnering VT#1 11 spelare
+## UBGF Torsdagsturnering VT\#1, 2020-01-09
 
-Omgång 1 till 7
+11 spelare
 
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-[Garnik Shahbandari](/p/spelarprofiler/garniks) (2659)  
-Bye (11100)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-Åsa Georgson (11500)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-[Johan Norberg](/p/spelarprofiler/johan) (2486)  
-Anders Lövgren (2671)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-Bye (11100)
-
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-Bye (11100)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)
-
-Omgång 2 till 7
-
-Cilla Clark (1942)  
-Garnik Shahbandari (2659)
-
-Patrick Kimari (2487)  
-Robert Karlsson (2596)
-
-Johan Norberg (2486)  
-Albert Baghdasarian (2554)
-
-Mikael Nilsson (1790)  
-Ali Marankoz (1972)
-
-Semifinal till 7
-
-Cilla Clark (1942)  
-Patrick Kimari (2487)
-
-Johan Norberg (2486)  
-Mikael Nilsson (1790)
-
-Final till 9
-
-Johan Norberg (2486)  
-Patrick Kimari (2487)
-
-Segrare
-
-Johan Norberg (2486)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/garniks">Garnik Shahbandari</a> (2659)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br>Åsa Georgson (11500)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Garnik Shahbandari (2659)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Albert Baghdasarian (2554)</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Ali Marankoz (1972)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Patrick Kimari (2487)</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Mikael Nilsson (1790)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 9</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Patrick Kimari (2487)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Johan Norberg (2486)</p>
+</div>
+</div>

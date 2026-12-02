@@ -1,62 +1,41 @@
 ---
-title: 2026 2026 04 16 1830 torsdagsturnering
+title: "UBGF torsdagsturnering VT #15, 2026-04-16"
 visibility: public
 ---
-2026-04-16 UBGF torsdagsturnering VT #15 14 spelare
+## UBGF torsdagsturnering VT \#15, 2026-04-16
 
-Omgång 1 till 7
+14 spelare
 
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-Bye (11100)
-
-Zhouhaier Jha (2752)  
-Bye (11100)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-[Johan Norberg](/p/spelarprofiler/johan) (2486)
-
-Anders Lövgren (2671)  
-Ruzmik Shanazari (3211)
-
-Siavash Hooshmand (2432)  
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)
-
-Mattias Roos (2678)  
-Mehmet Özkan (2132)
-
-Jacob Appelblom (3056)  
-Dan Sandberg (1021)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-[Mattias Rosendahl](/p/spelarprofiler/mattias) (1951)
-
-Omgång 2 till 7
-
-Zhouhaier Jha (2752)  
-Fredrik Ångman (2553)
-
-Patrick Kimari (2487)  
-Anders Lövgren (2671)
-
-Mattias Roos (2678)  
-Siavash Hooshmand (2432)
-
-Robert Karlsson (2596)  
-Jacob Appelblom (3056)
-
-Semifinal till 7
-
-Zhouhaier Jha (2752)  
-Patrick Kimari (2487)
-
-Mattias Roos (2678)  
-Robert Karlsson (2596)
-
-Final till 7
-
-Mattias Roos (2678)  
-Zhouhaier Jha (2752)
-
-Segrare
-
-Mattias Roos (2678)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br>Bye (11100)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Ruzmik Shanazari (3211)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)</p>
+<p class="bracket-match">Mattias Roos (2678)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Jacob Appelblom (3056)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br><a href="/p/spelarprofiler/mattias">Mattias Rosendahl</a> (1951)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Fredrik Ångman (2553)</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Mattias Roos (2678)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Jacob Appelblom (3056)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Patrick Kimari (2487)</p>
+<p class="bracket-match">Mattias Roos (2678)<br>Robert Karlsson (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Mattias Roos (2678)<br>Zhouhaier Jha (2752)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Mattias Roos (2678)</p>
+</div>
+</div>

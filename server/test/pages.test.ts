@@ -93,6 +93,18 @@ describe('MarkdownRenderer', () => {
     expect(html).toContain('<td>c</td>');
   });
 
+  it('keeps the classes of a tournament bracket, and no others', () => {
+    const html = renderer.render(
+      '<div class="bracket x"><div class="bracket-round"><p class="bracket-heading">Final</p>' +
+        '<p class="bracket-match" style="color:red">A<br>B</p><p class="bracket-champion">A</p></div></div>' +
+        '<div class="other"><p class="lead">C</p></div>',
+    );
+    expect(html).toContain('<div class="bracket"><div class="bracket-round">');
+    expect(html).toContain('<p class="bracket-match">A<br />B</p>');
+    expect(html).toContain('<p class="bracket-champion">A</p>');
+    expect(html).toContain('<div><p>C</p></div>');
+  });
+
   it('keeps only the trend classes on spans', () => {
     const html = renderer.render(
       '1 <span class="up">➚</span> <span class="down x">-3,1</span> <span class="muted">38%</span> <span class="red" style="color:red">a</span>',

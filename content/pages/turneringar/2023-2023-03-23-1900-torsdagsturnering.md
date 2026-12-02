@@ -1,62 +1,41 @@
 ---
-title: 2023 2023 03 23 1900 torsdagsturnering
+title: UBGF Torsdagsturnering VT#10, 2023-03-23
 visibility: public
 ---
-2023-03-23 UBGF Torsdagsturnering VT#10 13 spelare
+## UBGF Torsdagsturnering VT\#10, 2023-03-23
 
-Omgång 1 till 5
+13 spelare
 
-Ani Vardanyan (2695)  
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)
-
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)
-
-[Johan Norberg](/p/spelarprofiler/johan) (2486)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-Anders Lövgren (2671)
-
-Vera Jerfelt (11500)  
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-Dan Sandberg (1021)  
-Bye (11100)
-
-Linnea Edlund (2737)  
-Bye (11100)
-
-Omgång 2 till 5
-
-Razmik Mehrabi (2666)  
-Albert Baghdasarian (2554)
-
-Johan Norberg (2486)  
-Mikael Nilsson (1790)
-
-Joakim Tengstrand (2421)  
-Robert Karlsson (2596)
-
-Dan Sandberg (1021)  
-Linnea Edlund (2737)
-
-Semifinal till 7
-
-Albert Baghdasarian (2554)  
-Mikael Nilsson (1790)
-
-Joakim Tengstrand (2421)  
-Linnea Edlund (2737)
-
-Final till 7
-
-Albert Baghdasarian (2554)  
-Joakim Tengstrand (2421)
-
-Segrare
-
-Joakim Tengstrand (2421)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match">Ani Vardanyan (2695)<br><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Vera Jerfelt (11500)<br><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Bye (11100)</p>
+<p class="bracket-match">Linnea Edlund (2737)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 5</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Albert Baghdasarian (2554)</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Mikael Nilsson (1790)</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Linnea Edlund (2737)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Mikael Nilsson (1790)</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Linnea Edlund (2737)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Joakim Tengstrand (2421)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Joakim Tengstrand (2421)</p>
+</div>
+</div>

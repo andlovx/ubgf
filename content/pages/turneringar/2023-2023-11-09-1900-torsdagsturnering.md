@@ -1,62 +1,41 @@
 ---
-title: 2023 2023 11 09 1900 torsdagsturnering
+title: UBGF Torsdagsturnering HT#11, 2023-11-09
 visibility: public
 ---
-2023-11-09 UBGF Torsdagsturnering HT#11 9 spelare
+## UBGF Torsdagsturnering HT\#11, 2023-11-09
 
-Omgång 1 till 5
+9 spelare
 
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)  
-Bye (11100)
-
-Dan Sandberg (1021)  
-Bye (11100)
-
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-Bye (11100)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-Anders Lövgren (2671)  
-Bye (11100)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-Bye (11100)
-
-[Ali Teymur Karaman](/p/spelarprofiler/karaman) (2429)  
-Bye (11100)
-
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-Omgång 2 till 5
-
-Razmik Mehrabi (2666)  
-Dan Sandberg (1021)
-
-Mikael Nilsson (1790)  
-Cilla Clark (1942)
-
-Anders Lövgren (2671)  
-Albert Baghdasarian (2554)
-
-Ali Teymur Karaman (2429)  
-Fredrik Ångman (2553)
-
-Semifinal till 7
-
-Razmik Mehrabi (2666)  
-Mikael Nilsson (1790)
-
-Anders Lövgren (2671)  
-Fredrik Ångman (2553)
-
-Final till 7
-
-Mikael Nilsson (1790)  
-Fredrik Ångman (2553)
-
-Segrare
-
-Mikael Nilsson (1790)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)<br>Bye (11100)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/karaman">Ali Teymur Karaman</a> (2429)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 5</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Albert Baghdasarian (2554)</p>
+<p class="bracket-match">Ali Teymur Karaman (2429)<br>Fredrik Ångman (2553)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Mikael Nilsson (1790)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Fredrik Ångman (2553)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Fredrik Ångman (2553)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Mikael Nilsson (1790)</p>
+</div>
+</div>

@@ -1,62 +1,41 @@
 ---
-title: 2026 2026 04 23 1830 torsdagsturnering
+title: "UBGF torsdagsturnering VT #16, 2026-04-23"
 visibility: public
 ---
-2026-04-23 UBGF torsdagsturnering VT #16 15 spelare
+## UBGF torsdagsturnering VT \#16, 2026-04-23
 
-Omgång 1 till 7
+15 spelare
 
-Lars Kjestrup (780)  
-Bye (11100)
-
-Mehmet Özkan (2132)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-Andreas Gidlöf (755)  
-Dan Sandberg (1021)
-
-Anders Lövgren (2671)  
-Bijan Rafiee (2781)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Petter Ferm (3246)
-
-Ruzmik Shanazari (3211)  
-Tobias Risemark (3251)
-
-Zhouhaier Jha (2752)  
-Jacob Appelblom (3056)
-
-Hans Moberg (677)  
-Johan Källarsson (3244)
-
-Omgång 2 till 7
-
-Mehmet Özkan (2132)  
-Lars Kjestrup (780)
-
-Andreas Gidlöf (755)  
-Anders Lövgren (2671)
-
-Cilla Clark (1942)  
-Ruzmik Shanazari (3211)
-
-Hans Moberg (677)  
-Zhouhaier Jha (2752)
-
-Semifinal till 7
-
-Mehmet Özkan (2132)  
-Andreas Gidlöf (755)
-
-Cilla Clark (1942)  
-Hans Moberg (677)
-
-Final till 7
-
-Cilla Clark (1942)  
-Mehmet Özkan (2132)
-
-Segrare
-
-Cilla Clark (1942)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Lars Kjestrup (780)<br>Bye (11100)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Petter Ferm (3246)</p>
+<p class="bracket-match">Ruzmik Shanazari (3211)<br>Tobias Risemark (3251)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Jacob Appelblom (3056)</p>
+<p class="bracket-match">Hans Moberg (677)<br>Johan Källarsson (3244)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Lars Kjestrup (780)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Ruzmik Shanazari (3211)</p>
+<p class="bracket-match">Hans Moberg (677)<br>Zhouhaier Jha (2752)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Andreas Gidlöf (755)</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Hans Moberg (677)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Mehmet Özkan (2132)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Cilla Clark (1942)</p>
+</div>
+</div>

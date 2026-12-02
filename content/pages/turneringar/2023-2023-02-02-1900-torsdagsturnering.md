@@ -1,62 +1,41 @@
 ---
-title: 2023 2023 02 02 1900 torsdagsturnering
+title: UBGF Torsdagsturnering VT#3, 2023-02-02
 visibility: public
 ---
-2023-02-02 UBGF Torsdagsturnering VT#3 12 spelare
+## UBGF Torsdagsturnering VT\#3, 2023-02-02
 
-Omgång 1 till 5
+12 spelare
 
-Anna K (11500)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-Anders Lövgren (2671)  
-Mehmet Özkan (2132)
-
-Gerhard (11500)  
-Bye (11100)
-
-Dennis Nilsson (1409)  
-Bye (11100)
-
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)  
-Bye (11100)
-
-Dan Sandberg (1021)  
-Bye (11100)
-
-Omgång 2 till 5
-
-Robert Karlsson (2596)  
-Ali Marankoz (1972)
-
-Cilla Clark (1942)  
-Mehmet Özkan (2132)
-
-Gerhard (11500)  
-Dennis Nilsson (1409)
-
-Razmik Mehrabi (2666)  
-Dan Sandberg (1021)
-
-Semifinal till 7
-
-Robert Karlsson (2596)  
-Mehmet Özkan (2132)
-
-Dennis Nilsson (1409)  
-Dan Sandberg (1021)
-
-Final till 7
-
-Robert Karlsson (2596)  
-Dan Sandberg (1021)
-
-Segrare
-
-Robert Karlsson (2596)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match">Anna K (11500)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Gerhard (11500)<br>Bye (11100)</p>
+<p class="bracket-match">Dennis Nilsson (1409)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)<br>Bye (11100)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 5</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Ali Marankoz (1972)</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Gerhard (11500)<br>Dennis Nilsson (1409)</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Dan Sandberg (1021)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Dennis Nilsson (1409)<br>Dan Sandberg (1021)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Dan Sandberg (1021)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Robert Karlsson (2596)</p>
+</div>
+</div>

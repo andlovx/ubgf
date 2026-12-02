@@ -1,67 +1,46 @@
 ---
-title: Pj2015 pjslutspeletv15
+title: UBGF Poängjaktslutspelet Våren 2015, 2015-05-28
 visibility: public
 ---
-2015-05-28 UBGF Poängjaktslutspelet Våren 2015 9 spelare
+## UBGF Poängjaktslutspelet Våren 2015, 2015-05-28
 
-Omgång 1 till 9
+9 spelare
 
-Ali Marankoz  
-Bye
-
-Mattias Rosendal  
-Niklas Farhat
-
-Martin Alm  
-Bye
-
-Azam Kabire  
-Bye
-
-Mahmoud Gramin  
-Bye
-
-Cilla Clark  
-Bye
-
-Mikael Nilsson  
-Bye
-
-Simon Olsson  
-Bye
-
-Omgång 2 till 9
-
-Ali Marankoz  
-Mattias Rosendal
-
-Martin Alm  
-Azam Kabire
-
-Mahmoud Gramin  
-Cilla Clark
-
-Mikael Nilsson  
-Simon Olsson
-
-Semifinal till 9
-
-Mattias Rosendal  
-Martin Alm
-
-Mahmoud Gramin  
-Mikael Nilsson
-
-Final till 9
-
-Mattias Rosendal  
-Mahmoud Gramin
-
-Segrare
-
-Mahmoud Gramin
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 9</p>
+<p class="bracket-match">Ali Marankoz<br>Bye</p>
+<p class="bracket-match">Mattias Rosendal<br>Niklas Farhat</p>
+<p class="bracket-match">Martin Alm<br>Bye</p>
+<p class="bracket-match">Azam Kabire<br>Bye</p>
+<p class="bracket-match">Mahmoud Gramin<br>Bye</p>
+<p class="bracket-match">Cilla Clark<br>Bye</p>
+<p class="bracket-match">Mikael Nilsson<br>Bye</p>
+<p class="bracket-match">Simon Olsson<br>Bye</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 9</p>
+<p class="bracket-match">Ali Marankoz<br>Mattias Rosendal</p>
+<p class="bracket-match">Martin Alm<br>Azam Kabire</p>
+<p class="bracket-match">Mahmoud Gramin<br>Cilla Clark</p>
+<p class="bracket-match">Mikael Nilsson<br>Simon Olsson</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 9</p>
+<p class="bracket-match">Mattias Rosendal<br>Martin Alm</p>
+<p class="bracket-match">Mahmoud Gramin<br>Mikael Nilsson</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 9</p>
+<p class="bracket-match">Mattias Rosendal<br>Mahmoud Gramin</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Mahmoud Gramin</p>
+</div>
+</div>
 
 Vinnaren av slutspelet, Mahmoud:  
-![](/media/pj-slutspel-pjslutspelvar15-pj-slutspelsvinnare.jpg)  
+![](http://ubgf.se/PJ-Slutspel/PJSlutspelVar15/PJ-slutspelsvinnare.jpg)  
 Vinnaren av vårens poängjakt, Ali:  
-![](/media/pj-slutspel-pjslutspelvar15-pj-vinnare.jpg)
+![](http://ubgf.se/PJ-Slutspel/PJSlutspelVar15/PJ-vinnare.jpg)

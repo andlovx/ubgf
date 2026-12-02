@@ -1,62 +1,41 @@
 ---
-title: 2022 2022 11 03 1900 torsdagsturnering
+title: UBGF Torsdagsturnering HT#10, 2022-11-03
 visibility: public
 ---
-2022-11-03 UBGF Torsdagsturnering HT#10 14 spelare
+## UBGF Torsdagsturnering HT\#10, 2022-11-03
 
-Omgång 1 till 5
+14 spelare
 
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-[Johan Norberg](/p/spelarprofiler/johan) (2486)
-
-Mika Olavi (2677)  
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-Mehmet Özkan (2132)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Dan Sandberg (1021)
-
-Anders Lövgren (2671)  
-[Jonas Bergkvist](/p/spelarprofiler/jonas) (2530)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-Bye (11100)
-
-Siavash Hooshmand (2432)  
-Bye (11100)
-
-Omgång 2 till 5
-
-Fredrik Ångman (2553)  
-Razmik Mehrabi (2666)
-
-Joakim Tengstrand (2421)  
-Robert Karlsson (2596)
-
-Jonas Bergkvist (2530)  
-Patrick Kimari (2487)
-
-Mikael Nilsson (1790)  
-Siavash Hooshmand (2432)
-
-Semifinal till 5
-
-Razmik Mehrabi (2666)  
-Joakim Tengstrand (2421)
-
-Jonas Bergkvist (2530)  
-Mikael Nilsson (1790)
-
-Final till 7
-
-Joakim Tengstrand (2421)  
-Mikael Nilsson (1790)
-
-Segrare
-
-Mikael Nilsson (1790)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)</p>
+<p class="bracket-match">Mika Olavi (2677)<br><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br><a href="/p/spelarprofiler/jonas">Jonas Bergkvist</a> (2530)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br>Bye (11100)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 5</p>
+<p class="bracket-match">Fredrik Ångman (2553)<br>Razmik Mehrabi (2666)</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Jonas Bergkvist (2530)<br>Patrick Kimari (2487)</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Siavash Hooshmand (2432)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 5</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Joakim Tengstrand (2421)</p>
+<p class="bracket-match">Jonas Bergkvist (2530)<br>Mikael Nilsson (1790)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Mikael Nilsson (1790)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Mikael Nilsson (1790)</p>
+</div>
+</div>

@@ -1,62 +1,41 @@
 ---
-title: 2022 2022 10 20 1900 torsdagsturnering
+title: UBGF Torsdagsturnering HT#8, 2022-10-20
 visibility: public
 ---
-2022-10-20 UBGF Torsdagsturnering HT#8 12 spelare
+## UBGF Torsdagsturnering HT\#8, 2022-10-20
 
-Omgång 1 till 5
+12 spelare
 
-Mehmet Özkan (2132)  
-[Jonas Bergkvist](/p/spelarprofiler/jonas) (2530)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-Dan Sandberg (1021)
-
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)  
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)
-
-[Laila Leonhardt](/p/spelarprofiler/laila) (2036)  
-Bye (11100)
-
-Siavash Hooshmand (2432)  
-Bye (11100)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-Anders Lövgren (2671)  
-Bye (11100)
-
-Omgång 2 till 5
-
-Mehmet Özkan (2132)  
-Joakim Tengstrand (2421)
-
-Mikael Nilsson (1790)  
-Razmik Mehrabi (2666)
-
-Laila Leonhardt (2036)  
-Siavash Hooshmand (2432)
-
-Cilla Clark (1942)  
-Anders Lövgren (2671)
-
-Semifinal till 5
-
-Joakim Tengstrand (2421)  
-Razmik Mehrabi (2666)
-
-Siavash Hooshmand (2432)  
-Cilla Clark (1942)
-
-Final till 7
-
-Joakim Tengstrand (2421)  
-Cilla Clark (1942)
-
-Segrare
-
-Cilla Clark (1942)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br><a href="/p/spelarprofiler/jonas">Jonas Bergkvist</a> (2530)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)<br><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/laila">Laila Leonhardt</a> (2036)<br>Bye (11100)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 5</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Joakim Tengstrand (2421)</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Razmik Mehrabi (2666)</p>
+<p class="bracket-match">Laila Leonhardt (2036)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Anders Lövgren (2671)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 5</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Razmik Mehrabi (2666)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Cilla Clark (1942)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Cilla Clark (1942)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Cilla Clark (1942)</p>
+</div>
+</div>

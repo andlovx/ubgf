@@ -1,62 +1,41 @@
 ---
-title: 2026 2026 11 05 1830 torsdagsturnering
+title: "UBGF torsdagsturnering HT #11, 2026-11-05"
 visibility: public
 ---
-2026-11-05 UBGF torsdagsturnering HT #11 15 spelare
+## UBGF torsdagsturnering HT \#11, 2026-11-05
 
-Omgång 1 till 7
+15 spelare
 
-Mehmet Özkan (2132)  
-Bye (11100)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)
-
-Ruzmik Shanazari (3211)  
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)
-
-Zhouhaier Jha (2752)  
-Robert Ricciuti (1537)
-
-Andreas Gidlöf (755)  
-Dan Sandberg (1021)
-
-Bijan Rafiee (2781)  
-Jonael Jerström Brewer (3347)
-
-Anders Lövgren (2671)  
-Martin Wester (3020)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Jon Brewer (3346)
-
-Omgång 2 till 7
-
-Cilla Clark (1942)  
-Mehmet Özkan (2132)
-
-Ruzmik Shanazari (3211)  
-Zhouhaier Jha (2752)
-
-Bijan Rafiee (2781)  
-Andreas Gidlöf (755)
-
-Robert Karlsson (2596)  
-Anders Lövgren (2671)
-
-Semifinal till 7
-
-Ruzmik Shanazari (3211)  
-Cilla Clark (1942)
-
-Bijan Rafiee (2781)  
-Robert Karlsson (2596)
-
-Final till 7
-
-Ruzmik Shanazari (3211)  
-Bijan Rafiee (2781)
-
-Segrare
-
-Ruzmik Shanazari (3211)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)</p>
+<p class="bracket-match">Ruzmik Shanazari (3211)<br><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Robert Ricciuti (1537)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Jonael Jerström Brewer (3347)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Martin Wester (3020)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Jon Brewer (3346)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Ruzmik Shanazari (3211)<br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Andreas Gidlöf (755)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Anders Lövgren (2671)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Ruzmik Shanazari (3211)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Robert Karlsson (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Ruzmik Shanazari (3211)<br>Bijan Rafiee (2781)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Ruzmik Shanazari (3211)</p>
+</div>
+</div>

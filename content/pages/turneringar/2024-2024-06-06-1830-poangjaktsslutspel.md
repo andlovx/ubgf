@@ -1,62 +1,41 @@
 ---
-title: 2024 2024 06 06 1830 poangjaktsslutspel
+title: Poängjaktsslutspel VT 2024, 2024-06-06
 visibility: public
 ---
-2024-06-06 Poängjaktsslutspel VT 2024 12 spelare
+## Poängjaktsslutspel VT 2024, 2024-06-06
 
-Omgång 1 till 7
+12 spelare
 
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)
-
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-Bye (11100)
-
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-Mehmet Özkan (2132)
-
-[Johan Norberg](/p/spelarprofiler/johan) (2486)  
-Bye (11100)
-
-Anders Lövgren (2671)  
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)
-
-Siavash Hooshmand (2432)  
-Bye (11100)
-
-Zhouhaier Jha (2752)  
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)
-
-Omgång 2 till 7
-
-Razmik Mehrabi (2666)  
-Robert Karlsson (2596)
-
-Ali Marankoz (1972)  
-Mehmet Özkan (2132)
-
-Johan Norberg (2486)  
-Patrick Kimari (2487)
-
-Albert Baghdasarian (2554)  
-Siavash Hooshmand (2432)
-
-Semifinal till 7
-
-Razmik Mehrabi (2666)  
-Ali Marankoz (1972)
-
-Albert Baghdasarian (2554)  
-Johan Norberg (2486)
-
-Final till 7
-
-Albert Baghdasarian (2554)  
-Razmik Mehrabi (2666)
-
-Segrare
-
-Albert Baghdasarian (2554)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br>Bye (11100)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Bye (11100)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Patrick Kimari (2487)</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Siavash Hooshmand (2432)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Ali Marankoz (1972)</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Johan Norberg (2486)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Razmik Mehrabi (2666)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Albert Baghdasarian (2554)</p>
+</div>
+</div>

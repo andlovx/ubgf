@@ -1,62 +1,41 @@
 ---
-title: Pjslutspelvar23 slutspel var23
+title: UBGF Po�ngjaktsslutspel v�ren 2023, 2023-06-01
 visibility: public
 ---
-2023-06-01 UBGF Po�ngjaktsslutspel v�ren 2023 12 spelare
+## UBGF Po�ngjaktsslutspel v�ren 2023, 2023-06-01
 
-Omgĺng 1 till 5
+12 spelare
 
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-Bye (11100)
-
-Dan Sandberg (1021)  
-Anders L�vgren (2671)
-
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)  
-Bye (11100)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-[Fredrik Ĺngman](/p/spelarprofiler/fredrika) (2553)
-
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-Bye (11100)
-
-Siavash Hooshmand (2432)  
-Dennis Nilsson (1409)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-[Johan Norberg](/p/spelarprofiler/johan) (2486)  
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)
-
-Omgĺng 2 till 5
-
-Joakim Tengstrand (2421)  
-Dan Sandberg (1021)
-
-Razmik Mehrabi (2666)  
-Fredrik Ĺngman (2553)
-
-Mikael Nilsson (1790)  
-Dennis Nilsson (1409)
-
-Robert Karlsson (2596)  
-Johan Norberg (2486)
-
-Semifinal till 7
-
-Joakim Tengstrand (2421)  
-Razmik Mehrabi (2666)
-
-Mikael Nilsson (1790)  
-Johan Norberg (2486)
-
-Final till 7
-
-Joakim Tengstrand (2421)  
-Mikael Nilsson (1790)
-
-Segrare
-
-Joakim Tengstrand (2421)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgĺng 1 till 5</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br>Bye (11100)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Anders L�vgren (2671)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br><a href="/p/spelarprofiler/fredrika">Fredrik Ĺngman</a> (2553)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br>Bye (11100)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Dennis Nilsson (1409)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgĺng 2 till 5</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Fredrik Ĺngman (2553)</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Dennis Nilsson (1409)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Johan Norberg (2486)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Razmik Mehrabi (2666)</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Johan Norberg (2486)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Mikael Nilsson (1790)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Joakim Tengstrand (2421)</p>
+</div>
+</div>

@@ -1,62 +1,41 @@
 ---
-title: 2025 2025 10 09 1830 torsdagsturnering
+title: "UBGF torsdagsturnering HT #7, 2025-10-09"
 visibility: public
 ---
-2025-10-09 UBGF torsdagsturnering HT #7 13 spelare
+## UBGF torsdagsturnering HT \#7, 2025-10-09
 
-Omgång 1 till 7
+13 spelare
 
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Sara Nygren (3035)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)
-
-Daniel Robertsson (2688)  
-Zhouhaier Jha (2752)
-
-Andreas Gidlöf (755)  
-Ruzmik Shanazari (3211)
-
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-Jacob Appelblom (3056)
-
-Mehmet Özkan (2132)  
-Bye (11100)
-
-Dan Sandberg (1021)  
-Bye (11100)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bye (11100)
-
-Omgång 2 till 7
-
-Albert Baghdasarian (2554)  
-Cilla Clark (1942)
-
-Daniel Robertsson (2688)  
-Andreas Gidlöf (755)
-
-Ali Marankoz (1972)  
-Mehmet Özkan (2132)
-
-Dan Sandberg (1021)  
-Robert Karlsson (2596)
-
-Semifinal till 7
-
-Albert Baghdasarian (2554)  
-Daniel Robertsson (2688)
-
-Dan Sandberg (1021)  
-Ali Marankoz (1972)
-
-Final till 7
-
-Dan Sandberg (1021)  
-Albert Baghdasarian (2554)
-
-Segrare
-
-Dan Sandberg (1021)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Sara Nygren (3035)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)</p>
+<p class="bracket-match">Daniel Robertsson (2688)<br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Ruzmik Shanazari (3211)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br>Jacob Appelblom (3056)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Bye (11100)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Daniel Robertsson (2688)<br>Andreas Gidlöf (755)</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Robert Karlsson (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Daniel Robertsson (2688)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Ali Marankoz (1972)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Albert Baghdasarian (2554)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Dan Sandberg (1021)</p>
+</div>
+</div>

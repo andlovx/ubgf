@@ -1,62 +1,41 @@
 ---
-title: 2026 2026 02 26 1830 torsdagsturnering
+title: "UBGF torsdagsturnering VT #8, 2026-02-26"
 visibility: public
 ---
-2026-02-26 UBGF torsdagsturnering VT #8 12 spelare
+## UBGF torsdagsturnering VT \#8, 2026-02-26
 
-Omgång 1 till 7
+12 spelare
 
-Johan Källarsson (3244)  
-Bijan Rafiee (2781)
-
-Robert Ricciuti (1537)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-Hans Moberg (677)  
-Jacob Appelblom (3056)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Mattias Sundström (3245)
-
-Anders Lövgren (2671)  
-Bye (11100)
-
-Lars Kjestrup (780)  
-Bye (11100)
-
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-Bye (11100)
-
-Ruzmik Shanazari (3211)  
-Bye (11100)
-
-Omgång 2 till 7
-
-Robert Ricciuti (1537)  
-Johan Källarsson (3244)
-
-Robert Karlsson (2596)  
-Hans Moberg (677)
-
-Lars Kjestrup (780)  
-Anders Lövgren (2671)
-
-Fredrik Ångman (2553)  
-Ruzmik Shanazari (3211)
-
-Semifinal till 7
-
-Robert Karlsson (2596)  
-Robert Ricciuti (1537)
-
-Lars Kjestrup (780)  
-Fredrik Ångman (2553)
-
-Final till 7
-
-Robert Karlsson (2596)  
-Lars Kjestrup (780)
-
-Segrare
-
-Robert Karlsson (2596)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Johan Källarsson (3244)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match">Hans Moberg (677)<br>Jacob Appelblom (3056)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Mattias Sundström (3245)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Bye (11100)</p>
+<p class="bracket-match">Lars Kjestrup (780)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br>Bye (11100)</p>
+<p class="bracket-match">Ruzmik Shanazari (3211)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br>Johan Källarsson (3244)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Hans Moberg (677)</p>
+<p class="bracket-match">Lars Kjestrup (780)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Fredrik Ångman (2553)<br>Ruzmik Shanazari (3211)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Robert Ricciuti (1537)</p>
+<p class="bracket-match">Lars Kjestrup (780)<br>Fredrik Ångman (2553)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Lars Kjestrup (780)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Robert Karlsson (2596)</p>
+</div>
+</div>

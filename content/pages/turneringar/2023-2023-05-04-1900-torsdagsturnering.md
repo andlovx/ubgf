@@ -1,36 +1,30 @@
 ---
-title: 2023 2023 05 04 1900 torsdagsturnering
+title: UBGF Torsdagsturnering VT#17, 2023-05-04
 visibility: public
 ---
-2023-05-04 UBGF Torsdagsturnering VT#17 7 spelare
+## UBGF Torsdagsturnering VT\#17, 2023-05-04
 
-Omgång 1 till 5
+7 spelare
 
-Dan Sandberg (1021)  
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Anders Lövgren (2671)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)
-
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-Bye (11100)
-
-Semifinal till 7
-
-Joakim Tengstrand (2421)  
-Robert Karlsson (2596)
-
-Albert Baghdasarian (2554)  
-Mikael Nilsson (1790)
-
-Final till 7
-
-Robert Karlsson (2596)  
-Mikael Nilsson (1790)
-
-Segrare
-
-Mikael Nilsson (1790)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match">Dan Sandberg (1021)<br><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Joakim Tengstrand (2421)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Mikael Nilsson (1790)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Mikael Nilsson (1790)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Mikael Nilsson (1790)</p>
+</div>
+</div>

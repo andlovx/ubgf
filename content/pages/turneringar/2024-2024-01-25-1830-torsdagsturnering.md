@@ -1,62 +1,41 @@
 ---
-title: 2024 2024 01 25 1830 torsdagsturnering
+title: UBGF Torsdagsturnering VT#2, 2024-01-25
 visibility: public
 ---
-2024-01-25 UBGF Torsdagsturnering VT#2 16 spelare
+## UBGF Torsdagsturnering VT\#2, 2024-01-25
 
-Omgång 1 till 7
+16 spelare
 
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)
-
-Olsian Dule (2772)  
-Ani Vardanyan (2695)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Siavash Hooshmand (2432)
-
-[Charlie Victor](/p/spelarprofiler/charlie) (2485)  
-[Johan Norberg](/p/spelarprofiler/johan) (2486)
-
-Mehmet Özkan (2132)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-Linnea Edlund (2737)  
-Zhouhaier Jha (2752)
-
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-Anders Lövgren (2671)
-
-Mika Olavi (2677)  
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)
-
-Omgång 2 till 7
-
-Ali Marankoz (1972)  
-Ani Vardanyan (2695)
-
-Robert Karlsson (2596)  
-Johan Norberg (2486)
-
-Mehmet Özkan (2132)  
-Zhouhaier Jha (2752)
-
-Anders Lövgren (2671)  
-Joakim Tengstrand (2421)
-
-Semifinal till 7
-
-Ali Marankoz (1972)  
-Johan Norberg (2486)
-
-Mehmet Özkan (2132)  
-Anders Lövgren (2671)
-
-Final till 7
-
-Johan Norberg (2486)  
-Mehmet Özkan (2132)
-
-Segrare
-
-Johan Norberg (2486)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)</p>
+<p class="bracket-match">Olsian Dule (2772)<br>Ani Vardanyan (2695)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/charlie">Charlie Victor</a> (2485)<br><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match">Linnea Edlund (2737)<br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Mika Olavi (2677)<br><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Ani Vardanyan (2695)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Johan Norberg (2486)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Joakim Tengstrand (2421)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Johan Norberg (2486)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Anders Lövgren (2671)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Mehmet Özkan (2132)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Johan Norberg (2486)</p>
+</div>
+</div>

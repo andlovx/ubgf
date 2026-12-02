@@ -1,36 +1,30 @@
 ---
-title: 2026 2026 03 26 1830 torsdagsturnering
+title: "UBGF torsdagsturnering VT #12, 2026-03-26"
 visibility: public
 ---
-2026-03-26 UBGF torsdagsturnering VT #12 8 spelare
+## UBGF torsdagsturnering VT \#12, 2026-03-26
 
-Omgång 1 till 7
+8 spelare
 
-Zhouhaier Jha (2752)  
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-Dan Sandberg (1021)  
-Anders Lövgren (2671)
-
-Mehmet Özkan (2132)  
-Ruzmik Shanazari (3211)
-
-Semifinal till 7
-
-Robert Karlsson (2596)  
-Zhouhaier Jha (2752)
-
-Mehmet Özkan (2132)  
-Dan Sandberg (1021)
-
-Final till 7
-
-Robert Karlsson (2596)  
-Mehmet Özkan (2132)
-
-Segrare
-
-Robert Karlsson (2596)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Ruzmik Shanazari (3211)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Dan Sandberg (1021)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Mehmet Özkan (2132)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Robert Karlsson (2596)</p>
+</div>
+</div>

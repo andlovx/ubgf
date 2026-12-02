@@ -1,62 +1,41 @@
 ---
-title: 2024 2024 11 17 1300 uppsala klubbmasterskap 2024 consolation
+title: UBGF Uppsala klubbmästerskap 2024 - consolation, 2024-11-17
 visibility: public
 ---
-2024-11-17 UBGF Uppsala klubbmästerskap 2024 - consolation 10 spelare
+## UBGF Uppsala klubbmästerskap 2024 - consolation, 2024-11-17
 
-Omgång 1 till 9
+10 spelare
 
-Bijan Rafiee (2781)  
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)
-
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-Mehmet Özkan (2132)
-
-Siavash Hooshmand (2432)  
-Bye (11100)
-
-Elis Sadjak (3036)  
-Bye (11100)
-
-Linnea Edlund (2737)  
-Bye (11100)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-Bye (11100)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-Andreas Gidlöf (755)  
-Bye (11100)
-
-Omgång 2 till 9
-
-Razmik Mehrabi (2666)  
-Ali Marankoz (1972)
-
-Siavash Hooshmand (2432)  
-Elis Sadjak (3036)
-
-Linnea Edlund (2737)  
-Albert Baghdasarian (2554)
-
-Cilla Clark (1942)  
-Andreas Gidlöf (755)
-
-Semifinal till 11
-
-Ali Marankoz (1972)  
-Siavash Hooshmand (2432)
-
-Albert Baghdasarian (2554)  
-Andreas Gidlöf (755)
-
-Final till 13
-
-Siavash Hooshmand (2432)  
-Andreas Gidlöf (755)
-
-Segrare
-
-Andreas Gidlöf (755)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 9</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Bye (11100)</p>
+<p class="bracket-match">Elis Sadjak (3036)<br>Bye (11100)</p>
+<p class="bracket-match">Linnea Edlund (2737)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 9</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Ali Marankoz (1972)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Elis Sadjak (3036)</p>
+<p class="bracket-match">Linnea Edlund (2737)<br>Albert Baghdasarian (2554)</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Andreas Gidlöf (755)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 11</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Andreas Gidlöf (755)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 13</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Andreas Gidlöf (755)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Andreas Gidlöf (755)</p>
+</div>
+</div>

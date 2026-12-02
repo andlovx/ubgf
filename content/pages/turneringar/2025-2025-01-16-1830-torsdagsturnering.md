@@ -1,73 +1,40 @@
 ---
-title: 2025 2025 01 16 1830 torsdagsturnering
+title: UBGF Torsdagsturnering VT#1, 2025-01-16
 visibility: public
 ---
-2025-01-16 UBGF Torsdagsturnering VT#1 19 spelare
+## UBGF Torsdagsturnering VT\#1, 2025-01-16
 
-Semifinal till 9
+19 spelare
 
-Dan Sandberg (1021)  
-Siavash Hooshmand (2432)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)
-
-Roland Sahlén (252)  
-Martin Wester (3020)
-
-Bijan Rafiee (2781)  
-Robert Ricciuti (1537)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-Sara Nygren (3035)
-
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-[Mattias Rosendahl](/p/spelarprofiler/mattias) (1951)
-
-[Johan Norberg](/p/spelarprofiler/johan) (2486)  
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Anders Lövgren (2671)
-
-Daniel Robertsson (2688)  
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)
-
-Zhouhaier Jha (2752)  
-Bye (11100)
-
-Final till 9
-
-Zhouhaier Jha (2752)  
-Mattias Rosendahl (1951)
-
-Sara Nygren (3035)  
-Cilla Clark (1942)
-
-Martin Wester (3020)  
-Patrick Kimari (2487)
-
-Dan Sandberg (1021)  
-Siavash Hooshmand (2432)
-
-Razmik Mehrabi (2666)  
-Roland Sahlén (252)
-
-Albert Baghdasarian (2554)  
-Fredrik Ångman (2553)
-
-Johan Norberg (2486)  
-Ali Marankoz (1972)
-
-Anders Lövgren (2671)  
-Daniel Robertsson (2688)
-
-Robert Ricciuti (1537)  
-Robert Karlsson (2596)
-
-Bijan Rafiee (2781)  
-Bye (11100)
-
-Segrare
-
-\- (0)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 9</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match">Roland Sahlén (252)<br>Martin Wester (3020)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Robert Ricciuti (1537)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br>Sara Nygren (3035)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br><a href="/p/spelarprofiler/mattias">Mattias Rosendahl</a> (1951)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Daniel Robertsson (2688)<br><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 9</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Mattias Rosendahl (1951)</p>
+<p class="bracket-match">Sara Nygren (3035)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Martin Wester (3020)<br>Patrick Kimari (2487)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Roland Sahlén (252)</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Fredrik Ångman (2553)</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Ali Marankoz (1972)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Daniel Robertsson (2688)</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">- (0)</p>
+</div>
+</div>

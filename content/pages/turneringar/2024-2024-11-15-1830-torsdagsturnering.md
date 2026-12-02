@@ -1,62 +1,41 @@
 ---
-title: 2024 2024 11 15 1830 torsdagsturnering
+title: UBGF Torsdagsturnering HT#12, 2024-11-15
 visibility: public
 ---
-2024-11-15 UBGF Torsdagsturnering HT#12 16 spelare
+## UBGF Torsdagsturnering HT\#12, 2024-11-15
 
-Omgång 1 till 7
+16 spelare
 
-Sara Nygren (3035)  
-Dan Sandberg (1021)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)
-
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-Anders Lövgren (2671)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-Andreas Gidlöf (755)
-
-Zhouhaier Jha (2752)  
-Bijan Rafiee (2781)
-
-Siavash Hooshmand (2432)  
-[Mattias Rosendahl](/p/spelarprofiler/mattias) (1951)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-Daniel Robertsson (2688)  
-[Johan Norberg](/p/spelarprofiler/johan) (2486)
-
-Omgång 2 till 7
-
-Dan Sandberg (1021)  
-Patrick Kimari (2487)
-
-Ali Marankoz (1972)  
-Albert Baghdasarian (2554)
-
-Zhouhaier Jha (2752)  
-Siavash Hooshmand (2432)
-
-Robert Karlsson (2596)  
-Daniel Robertsson (2688)
-
-Semifinal till 7
-
-Patrick Kimari (2487)  
-Ali Marankoz (1972)
-
-Siavash Hooshmand (2432)  
-Robert Karlsson (2596)
-
-Final till 7
-
-Patrick Kimari (2487)  
-Siavash Hooshmand (2432)
-
-Segrare
-
-Siavash Hooshmand (2432)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Sara Nygren (3035)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br>Andreas Gidlöf (755)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br><a href="/p/spelarprofiler/mattias">Mattias Rosendahl</a> (1951)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+<p class="bracket-match">Daniel Robertsson (2688)<br><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Patrick Kimari (2487)</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Albert Baghdasarian (2554)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Daniel Robertsson (2688)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Ali Marankoz (1972)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Robert Karlsson (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Patrick Kimari (2487)<br>Siavash Hooshmand (2432)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Siavash Hooshmand (2432)</p>
+</div>
+</div>

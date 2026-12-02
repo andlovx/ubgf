@@ -1,62 +1,41 @@
 ---
-title: 2023 2023 02 23 1900 torsdagsturnering
+title: UBGF Torsdagsturnering VT#6, 2023-02-23
 visibility: public
 ---
-2023-02-23 UBGF Torsdagsturnering VT#6 10 spelare
+## UBGF Torsdagsturnering VT\#6, 2023-02-23
 
-Omgång 1 till 5
+10 spelare
 
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-Bye (11100)
-
-Anders Lövgren (2671)  
-Bye (11100)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-Bye (11100)
-
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)  
-Bye (11100)
-
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-Bye (11100)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-Siavash Hooshmand (2432)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-Dan Sandberg (1021)  
-Dennis Nilsson (1409)
-
-Omgång 2 till 5
-
-Mikael Nilsson (1790)  
-Anders Lövgren (2671)
-
-Albert Baghdasarian (2554)  
-Razmik Mehrabi (2666)
-
-Ali Marankoz (1972)  
-Cilla Clark (1942)
-
-Robert Karlsson (2596)  
-Dennis Nilsson (1409)
-
-Semifinal till 7
-
-Mikael Nilsson (1790)  
-Razmik Mehrabi (2666)
-
-Ali Marankoz (1972)  
-Robert Karlsson (2596)
-
-Final till 7
-
-Razmik Mehrabi (2666)  
-Ali Marankoz (1972)
-
-Segrare
-
-Razmik Mehrabi (2666)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br>Bye (11100)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Dennis Nilsson (1409)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 5</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Razmik Mehrabi (2666)</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Dennis Nilsson (1409)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Razmik Mehrabi (2666)</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Robert Karlsson (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Razmik Mehrabi (2666)<br>Ali Marankoz (1972)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Razmik Mehrabi (2666)</p>
+</div>
+</div>

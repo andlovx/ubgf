@@ -1,36 +1,30 @@
 ---
-title: 2026 2026 03 14 1300 uppsalamasterskapen
+title: Uppsalamästerskapen 2026, 2026-03-14
 visibility: public
 ---
-2026-03-14 Uppsalamästerskapen 2026 8 spelare
+## Uppsalamästerskapen 2026, 2026-03-14
 
-Omgång 1 till 15
+8 spelare
 
-Andreas Gidlöf (755)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-Mehmet Özkan (2132)  
-Bijan Rafiee (2781)
-
-Siavash Hooshmand (2432)  
-Daniel Robertsson (2688)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)
-
-Semifinal till 17
-
-Mehmet Özkan (2132)  
-Andreas Gidlöf (755)
-
-Cilla Clark (1942)  
-Siavash Hooshmand (2432)
-
-Final till 19
-
-Mehmet Özkan (2132)  
-Cilla Clark (1942)
-
-Segrare
-
-Mehmet Özkan (2132)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 15</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Daniel Robertsson (2688)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 17</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Andreas Gidlöf (755)</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Siavash Hooshmand (2432)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 19</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Cilla Clark (1942)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Mehmet Özkan (2132)</p>
+</div>
+</div>

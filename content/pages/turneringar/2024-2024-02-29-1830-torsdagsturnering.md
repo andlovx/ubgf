@@ -1,112 +1,60 @@
 ---
-title: 2024 2024 02 29 1830 torsdagsturnering
+title: UBGF Torsdagsturnering VT#7, 2024-02-29
 visibility: public
 ---
-2024-02-29 UBGF Torsdagsturnering VT#7 20 spelare
+## UBGF Torsdagsturnering VT\#7, 2024-02-29
 
-Omgång 1 till 7
+20 spelare
 
-Andreas Gidlöf (755)  
-Mattias Roos (2678)
-
-Hans Moberg (677)  
-Dan Sandberg (1021)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-[Ali Teymur Karaman](/p/spelarprofiler/karaman) (2429)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-Anders Lövgren (2671)
-
-Siavash Hooshmand (2432)  
-Bye (11100)
-
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)  
-Bye (11100)
-
-Mahmoud Khwaiter (2779)  
-Bye (11100)
-
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)  
-Bye (11100)
-
-[Charlie Victor](/p/spelarprofiler/charlie) (2485)  
-Bye (11100)
-
-[Johan Norberg](/p/spelarprofiler/johan) (2486)  
-Bye (11100)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-Bye (11100)
-
-Mehmet Özkan (2132)  
-Bye (11100)
-
-Lars Kjestrup (780)  
-Bye (11100)
-
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)  
-Bye (11100)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-Zhouhaier Jha (2752)  
-Bye (11100)
-
-Omgång 2 till 7
-
-Mattias Roos (2678)  
-Hans Moberg (677)
-
-Robert Karlsson (2596)  
-Anders Lövgren (2671)
-
-Siavash Hooshmand (2432)  
-Razmik Mehrabi (2666)
-
-Mahmoud Khwaiter (2779)  
-Ali Marankoz (1972)
-
-Charlie Victor (2485)  
-Johan Norberg (2486)
-
-Albert Baghdasarian (2554)  
-Mehmet Özkan (2132)
-
-Lars Kjestrup (780)  
-Mikael Nilsson (1790)
-
-Cilla Clark (1942)  
-Zhouhaier Jha (2752)
-
-Omgång 3 till 7
-
-Mattias Roos (2678)  
-Anders Lövgren (2671)
-
-Siavash Hooshmand (2432)  
-Ali Marankoz (1972)
-
-Johan Norberg (2486)  
-Albert Baghdasarian (2554)
-
-Mikael Nilsson (1790)  
-Zhouhaier Jha (2752)
-
-Semifinal till 7
-
-Mattias Roos (2678)  
-Ali Marankoz (1972)
-
-Johan Norberg (2486)  
-Mikael Nilsson (1790)
-
-Final till 7
-
-Ali Marankoz (1972)  
-Mikael Nilsson (1790)
-
-Segrare
-
-Mikael Nilsson (1790)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Mattias Roos (2678)</p>
+<p class="bracket-match">Hans Moberg (677)<br>Dan Sandberg (1021)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br><a href="/p/spelarprofiler/karaman">Ali Teymur Karaman</a> (2429)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)<br>Bye (11100)</p>
+<p class="bracket-match">Mahmoud Khwaiter (2779)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/charlie">Charlie Victor</a> (2485)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br>Bye (11100)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Bye (11100)</p>
+<p class="bracket-match">Lars Kjestrup (780)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match">Zhouhaier Jha (2752)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Mattias Roos (2678)<br>Hans Moberg (677)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Razmik Mehrabi (2666)</p>
+<p class="bracket-match">Mahmoud Khwaiter (2779)<br>Ali Marankoz (1972)</p>
+<p class="bracket-match">Charlie Victor (2485)<br>Johan Norberg (2486)</p>
+<p class="bracket-match">Albert Baghdasarian (2554)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">Lars Kjestrup (780)<br>Mikael Nilsson (1790)</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Zhouhaier Jha (2752)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 3 till 7</p>
+<p class="bracket-match">Mattias Roos (2678)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Ali Marankoz (1972)</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Albert Baghdasarian (2554)</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Zhouhaier Jha (2752)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Mattias Roos (2678)<br>Ali Marankoz (1972)</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Mikael Nilsson (1790)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Mikael Nilsson (1790)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Mikael Nilsson (1790)</p>
+</div>
+</div>

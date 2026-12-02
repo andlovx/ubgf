@@ -1,62 +1,41 @@
 ---
-title: 2026 2026 02 19 1830 torsdagsturnering
+title: "UBGF torsdagsturnering VT #7, 2026-02-19"
 visibility: public
 ---
-2026-02-19 UBGF torsdagsturnering VT #7 12 spelare
+## UBGF torsdagsturnering VT \#7, 2026-02-19
 
-Omgång 1 till 7
+12 spelare
 
-Robert Ricciuti (1537)  
-Ruzmik Shanazari (3211)
-
-Andreas Gidlöf (755)  
-Sara Nygren (3035)
-
-Jacob Appelblom (3056)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-Bijan Rafiee (2781)  
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-Anders Lövgren (2671)  
-Bye (11100)
-
-Dan Sandberg (1021)  
-Bye (11100)
-
-[Johan Norberg](/p/spelarprofiler/johan) (2486)  
-Bye (11100)
-
-Omgång 2 till 7
-
-Robert Ricciuti (1537)  
-Andreas Gidlöf (755)
-
-Jacob Appelblom (3056)  
-Bijan Rafiee (2781)
-
-Cilla Clark (1942)  
-Anders Lövgren (2671)
-
-Johan Norberg (2486)  
-Dan Sandberg (1021)
-
-Semifinal till 7
-
-Robert Ricciuti (1537)  
-Jacob Appelblom (3056)
-
-Johan Norberg (2486)  
-Cilla Clark (1942)
-
-Final till 7
-
-Robert Ricciuti (1537)  
-Johan Norberg (2486)
-
-Segrare
-
-Robert Ricciuti (1537)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br>Ruzmik Shanazari (3211)</p>
+<p class="bracket-match">Andreas Gidlöf (755)<br>Sara Nygren (3035)</p>
+<p class="bracket-match">Jacob Appelblom (3056)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+<p class="bracket-match">Bijan Rafiee (2781)<br><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Bye (11100)</p>
+<p class="bracket-match">Dan Sandberg (1021)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br>Andreas Gidlöf (755)</p>
+<p class="bracket-match">Jacob Appelblom (3056)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match">Cilla Clark (1942)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Dan Sandberg (1021)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br>Jacob Appelblom (3056)</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Cilla Clark (1942)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Robert Ricciuti (1537)<br>Johan Norberg (2486)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Robert Ricciuti (1537)</p>
+</div>
+</div>

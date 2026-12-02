@@ -1,62 +1,41 @@
 ---
-title: 2023 2023 12 07 1900 torsdagsturnering
+title: UBGF Torsdagsturnering HT#15, 2023-12-07
 visibility: public
 ---
-2023-12-07 UBGF Torsdagsturnering HT#15 15 spelare
+## UBGF Torsdagsturnering HT\#15, 2023-12-07
 
-Omgång 1 till 5
+15 spelare
 
-Dan Sandberg (1021)  
-[Mikael Nilsson](/p/spelarprofiler/micke) (1790)
-
-Siavash Hooshmand (2432)  
-Dennis Nilsson (1409)
-
-Anders Lövgren (2671)  
-[Ali Teymur Karaman](/p/spelarprofiler/karaman) (2429)
-
-[Fredrik Ångman](/p/spelarprofiler/fredrika) (2553)  
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)
-
-[Johan Norberg](/p/spelarprofiler/johan) (2486)  
-Mehmet Özkan (2132)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-[Razmik Mehrabi](/p/spelarprofiler/razmik) (2666)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)
-
-[Patrick Kimari](/p/spelarprofiler/patrick) (2487)  
-Bye (11100)
-
-Omgång 2 till 5
-
-Mikael Nilsson (1790)  
-Siavash Hooshmand (2432)
-
-Anders Lövgren (2671)  
-Robert Karlsson (2596)
-
-Johan Norberg (2486)  
-Razmik Mehrabi (2666)
-
-Ali Marankoz (1972)  
-Patrick Kimari (2487)
-
-Semifinal till 7
-
-Mikael Nilsson (1790)  
-Robert Karlsson (2596)
-
-Johan Norberg (2486)  
-Ali Marankoz (1972)
-
-Final till 7
-
-Robert Karlsson (2596)  
-Johan Norberg (2486)
-
-Segrare
-
-Johan Norberg (2486)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match">Dan Sandberg (1021)<br><a href="/p/spelarprofiler/micke">Mikael Nilsson</a> (1790)</p>
+<p class="bracket-match">Siavash Hooshmand (2432)<br>Dennis Nilsson (1409)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br><a href="/p/spelarprofiler/karaman">Ali Teymur Karaman</a> (2429)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br><a href="/p/spelarprofiler/razmik">Razmik Mehrabi</a> (2666)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 5</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Siavash Hooshmand (2432)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Razmik Mehrabi (2666)</p>
+<p class="bracket-match">Ali Marankoz (1972)<br>Patrick Kimari (2487)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Mikael Nilsson (1790)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Ali Marankoz (1972)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Johan Norberg (2486)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Johan Norberg (2486)</p>
+</div>
+</div>

@@ -1,62 +1,41 @@
 ---
-title: 2026 2026 10 08 1830 torsdagsturnering
+title: "UBGF torsdagsturnering HT #7, 2026-10-08"
 visibility: public
 ---
-2026-10-08 UBGF torsdagsturnering HT #7 15 spelare
+## UBGF torsdagsturnering HT \#7, 2026-10-08
 
-Omgång 1 till 7
+15 spelare
 
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-Bye (11100)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Bijan Rafiee (2781)
-
-Mehmet Özkan (2132)  
-Zhouhaier Jha (2752)
-
-Jonael Jerström Brewer (3347)  
-Julia Brzezinska (3034)
-
-[Albert Baghdasarian](/p/spelarprofiler/albertb) (2554)  
-Jon Brewer (3346)
-
-David Asplund (891)  
-Dennis Nilsson (1409)
-
-Anders Lövgren (2671)  
-Martin Wester (3020)
-
-Khatanbaatar Khandsuren (3356)  
-[Johan Norberg](/p/spelarprofiler/johan) (2486)
-
-Omgång 2 till 7
-
-Robert Karlsson (2596)  
-Cilla Clark (1942)
-
-Jonael Jerström Brewer (3347)  
-Mehmet Özkan (2132)
-
-David Asplund (891)  
-Albert Baghdasarian (2554)
-
-Anders Lövgren (2671)  
-Khatanbaatar Khandsuren (3356)
-
-Semifinal till 7
-
-Robert Karlsson (2596)  
-Jonael Jerström Brewer (3347)
-
-Anders Lövgren - w.o (2671)  
-David Asplund (891)
-
-Final till 7
-
-Anders Lövgren (2671)  
-Robert Karlsson (2596)
-
-Segrare
-
-Anders Lövgren (2671)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 7</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match">Mehmet Özkan (2132)<br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match">Jonael Jerström Brewer (3347)<br>Julia Brzezinska (3034)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br>Jon Brewer (3346)</p>
+<p class="bracket-match">David Asplund (891)<br>Dennis Nilsson (1409)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Martin Wester (3020)</p>
+<p class="bracket-match">Khatanbaatar Khandsuren (3356)<br><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 7</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Cilla Clark (1942)</p>
+<p class="bracket-match">Jonael Jerström Brewer (3347)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match">David Asplund (891)<br>Albert Baghdasarian (2554)</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Khatanbaatar Khandsuren (3356)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 7</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Jonael Jerström Brewer (3347)</p>
+<p class="bracket-match">Anders Lövgren - w.o (2671)<br>David Asplund (891)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Anders Lövgren (2671)<br>Robert Karlsson (2596)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Anders Lövgren (2671)</p>
+</div>
+</div>

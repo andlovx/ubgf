@@ -1,62 +1,41 @@
 ---
-title: 2021 2021 10 14 1900 torsdagsturnering
+title: UBGF Torsdagsturnering HT#06, 2021-10-14
 visibility: public
 ---
-2021-10-14 UBGF Torsdagsturnering HT#06 11 spelare
+## UBGF Torsdagsturnering HT\#06, 2021-10-14
 
-Omgång 1 till 5
+11 spelare
 
-Åsa Söderberg (2535)  
-[Simon Olsson](/p/spelarprofiler/simono) (2104)
-
-[Cilla Clark](/p/spelarprofiler/cilla) (1942)  
-[Ali Marankoz](/p/spelarprofiler/ali) (1972)
-
-[Robert Karlsson](/p/spelarprofiler/robertk) (2596)  
-Anders Lövgren (2671)
-
-[Joakim Tengstrand](/p/spelarprofiler/joakim) (2421)  
-Bye (11100)
-
-[Stefan Hogeborn](/p/spelarprofiler/stefanhog) (2536)  
-Bye (11100)
-
-Ulf Larsson (80)  
-Bye (11100)
-
-[Johan Norberg](/p/spelarprofiler/johan) (2486)  
-Bye (11100)
-
-Ani Vardanyan (2695)  
-Bye (11100)
-
-Omgång 2 till 5
-
-Åsa Söderberg (2535)  
-Ali Marankoz (1972)
-
-Robert Karlsson (2596)  
-Joakim Tengstrand (2421)
-
-Stefan Hogeborn (2536)  
-Ulf Larsson (80)
-
-Johan Norberg (2486)  
-Ani Vardanyan (2695)
-
-Semifinal till 5
-
-Åsa Söderberg (2535)  
-Robert Karlsson (2596)
-
-Ulf Larsson (80)  
-Ani Vardanyan (2695)
-
-Final till 7
-
-Åsa Söderberg (2535)  
-Ulf Larsson (80)
-
-Segrare
-
-Åsa Söderberg (2535)
+<div class="bracket">
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 1 till 5</p>
+<p class="bracket-match">Åsa Söderberg (2535)<br><a href="/p/spelarprofiler/simono">Simon Olsson</a> (2104)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/joakim">Joakim Tengstrand</a> (2421)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/stefanhog">Stefan Hogeborn</a> (2536)<br>Bye (11100)</p>
+<p class="bracket-match">Ulf Larsson (80)<br>Bye (11100)</p>
+<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br>Bye (11100)</p>
+<p class="bracket-match">Ani Vardanyan (2695)<br>Bye (11100)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Omgång 2 till 5</p>
+<p class="bracket-match">Åsa Söderberg (2535)<br>Ali Marankoz (1972)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br>Joakim Tengstrand (2421)</p>
+<p class="bracket-match">Stefan Hogeborn (2536)<br>Ulf Larsson (80)</p>
+<p class="bracket-match">Johan Norberg (2486)<br>Ani Vardanyan (2695)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Semifinal till 5</p>
+<p class="bracket-match">Åsa Söderberg (2535)<br>Robert Karlsson (2596)</p>
+<p class="bracket-match">Ulf Larsson (80)<br>Ani Vardanyan (2695)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Final till 7</p>
+<p class="bracket-match">Åsa Söderberg (2535)<br>Ulf Larsson (80)</p>
+</div>
+<div class="bracket-round">
+<p class="bracket-heading">Segrare</p>
+<p class="bracket-champion">Åsa Söderberg (2535)</p>
+</div>
+</div>
