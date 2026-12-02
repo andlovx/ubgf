@@ -26,6 +26,14 @@ export function Account() {
 
   if (!user) return <Login message="Logga in för att se ditt konto." />;
 
+  // The button is enabled only when the password can be saved; the fields say
+  // what is missing. A retyped password that still matches the start of the
+  // new one is being typed, so it is not marked as different yet.
+  const tooShort = next !== '' && [...next].length < MIN_PASSWORD_LENGTH;
+  const differs = again !== '' && !(again.length < next.length && next.startsWith(again));
+  const different = differs && again !== next;
+  const ready = next !== '' && !tooShort && again === next && (!user.hasPassword || current !== '');
+
   async function save(event: FormEvent) {
     event.preventDefault();
     if ([...next].length < MIN_PASSWORD_LENGTH) {
@@ -89,6 +97,7 @@ export function Account() {
               label="Nytt lösenord"
               autoComplete="new-password"
               helperText={`Minst ${MIN_PASSWORD_LENGTH} tecken. Gärna flera ord, som en mening.`}
+              error={tooShort}
               value={next}
               onChange={(event) => setNext(event.target.value)}
               required
@@ -96,13 +105,15 @@ export function Account() {
             <PasswordField
               label="Nytt lösenord igen"
               autoComplete="new-password"
+              error={different}
+              helperText={different ? 'Lösenorden är inte lika.' : undefined}
               value={again}
               onChange={(event) => setAgain(event.target.value)}
               required
             />
             {status && <Alert severity={status.ok ? 'success' : 'error'}>{status.text}</Alert>}
             <Box>
-              <Button type="submit" variant="contained" disabled={busy}>
+              <Button type="submit" variant="contained" disabled={busy || !ready}>
                 {busy ? 'Sparar…' : 'Spara lösenordet'}
               </Button>
             </Box>
