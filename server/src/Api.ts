@@ -28,6 +28,7 @@ export class Api {
     router.use(express.json({ limit: '2mb' }));
 
     router.get('/me', this.getMe);
+    router.patch('/me', Auth.requireUser, this.patchMe);
     router.put('/me/password', Auth.requireUser, this.putMyPassword);
     router.post('/signup', this.postSignup);
 
@@ -305,6 +306,64 @@ export class Api {
     if (!application) return;
     this.db.deleteUser(application.id);
     res.status(204).end();
+  };
+
+  /**
+   * A user changes their own name or email address. A new address needs the
+   * current password: logins match on the address, so with a password the
+   * user can always log in with the new one, and a session left open cannot be
+   * used to take over the account. Root users' name and address come from
+   * SUPER_USERS, so they cannot be changed here.
+   */
+  private readonly patchMe: RequestHandler = async (req, res) => {
+    const user = req.user!;
+    const { name, email, currentPassword } = (req.body ?? {}) as Record<string, unknown>;
+    if (user.role === 'root') {
+      res.status(403).json({
+        error:
+          'Namn och e-postadress för huvudadministratörer bestäms i serverns inställningar (SUPER_USERS).',
+      });
+      return;
+    }
+    const changes: Partial<UserInput> = {};
+    if (name !== undefined) {
+      if (typeof name !== 'string' || !name.trim() || name.length > 200) {
+        res.status(400).json({ error: 'Namnet får inte vara tomt och får vara högst 200 tecken' });
+        return;
+      }
+      changes.name = name.trim();
+    }
+    if (email !== undefined) {
+      const address = typeof email === 'string' ? email.trim().toLowerCase() : '';
+      if (!Db.isValidEmail(address)) {
+        res.status(400).json({ error: 'Ange en giltig e-postadress' });
+        return;
+      }
+      if (address !== user.email) {
+        if (!user.hasPassword) {
+          res.status(400).json({
+            error:
+              'Skapa ett lösenord innan du byter e-postadress, så att du kan logga in med den nya.',
+          });
+          return;
+        }
+        const confirmed = await this.passwords.confirm(
+          user,
+          typeof currentPassword === 'string' ? currentPassword : undefined,
+          req.ip ?? 'unknown',
+        );
+        if (!confirmed.ok) {
+          Api.refuse(res, confirmed);
+          return;
+        }
+        if (this.emailTaken(address)) {
+          res.status(409).json({ error: 'Den e-postadressen kan inte användas.' });
+          return;
+        }
+        changes.email = address;
+      }
+    }
+    res.json(Api.publicUser(this.db.updateUser(user.id, changes)!));
   };
 
   // --- passwords ----------------------------------------------------------

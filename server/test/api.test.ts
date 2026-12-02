@@ -348,6 +348,73 @@ describe('API permissions', () => {
     });
   });
 
+  describe('own name and email address', () => {
+    const PASSWORD = 'ett långt lösenord';
+
+    it('lets users change their name', async () => {
+      const user = await agentFor(USER);
+      const changed = await user.patch('/api/me').send({ name: '  Ulla Användare ' }).expect(200);
+      expect(changed.body.name).toBe('Ulla Användare');
+      await user.patch('/api/me').send({ name: '' }).expect(400);
+      expect((await user.get('/api/me')).body.user.name).toBe('Ulla Användare');
+    });
+
+    it('asks for the password before changing the address', async () => {
+      const user = await agentFor(USER);
+      // No password yet: the user could be locked out, so they must create one first.
+      const none = await user.patch('/api/me').send({ email: 'ny@example.com' }).expect(400);
+      expect(none.body.error).toMatch(/lösenord/);
+      await user.put('/api/me/password').send({ newPassword: PASSWORD }).expect(204);
+
+      await user
+        .patch('/api/me')
+        .send({ email: 'ny@example.com', currentPassword: 'fel lösenord' })
+        .expect(400);
+      await user
+        .patch('/api/me')
+        .send({ email: 'inte en adress', currentPassword: PASSWORD })
+        .expect(400);
+      const changed = await user
+        .patch('/api/me')
+        .send({ email: 'Ny@Example.com', currentPassword: PASSWORD })
+        .expect(200);
+      expect(changed.body.email).toBe('ny@example.com');
+
+      // The new address and the password log in; the old address no longer does.
+      await request
+        .agent(app)
+        .post('/auth/password')
+        .send({ email: 'ny@example.com', password: PASSWORD })
+        .expect(204);
+      await request
+        .agent(app)
+        .post('/auth/password')
+        .send({ email: USER, password: PASSWORD })
+        .expect(401);
+      // The same address again needs no password.
+      await user.patch('/api/me').send({ email: 'ny@example.com', name: 'Ny' }).expect(200);
+    });
+
+    it('refuses an address that is taken or belongs to a root user', async () => {
+      const user = await agentFor(USER);
+      await user.put('/api/me/password').send({ newPassword: PASSWORD }).expect(204);
+      for (const email of [ADMIN, ROOT]) {
+        const taken = await user
+          .patch('/api/me')
+          .send({ email, currentPassword: PASSWORD })
+          .expect(409);
+        expect(taken.body.error).toBe('Den e-postadressen kan inte användas.');
+      }
+      expect(db.getUserByEmail(USER)).toBeDefined();
+    });
+
+    it("leaves root users' name and address to SUPER_USERS", async () => {
+      const root = await agentFor(ROOT);
+      await root.patch('/api/me').send({ name: 'Någon annan' }).expect(403);
+      expect((await root.get('/api/me')).body.user.name).toBe('Rut Root');
+    });
+  });
+
   describe('applications for membership', () => {
     const PASSWORD = 'ett långt lösenord';
     const apply = (fields: Record<string, unknown>) =>
