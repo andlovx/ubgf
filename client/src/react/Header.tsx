@@ -1,7 +1,5 @@
-import AddIcon from '@mui/icons-material/Add';
 import MenuIcon from '@mui/icons-material/Menu';
 import AppBar from '@mui/material/AppBar';
-import Badge from '@mui/material/Badge';
 import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
 import Container from '@mui/material/Container';
@@ -17,8 +15,10 @@ import { Link, NavLink, useNavigate } from 'react-router-dom';
 import { api } from '../api/ApiClient';
 import { Permissions } from '../auth/Permissions';
 import { Menu } from '../menu/Menu';
+import { AccountMenu } from './AccountMenu';
 import { useSession } from './session';
 import { brand } from './theme';
+import { ThemeButton } from './ThemeMenu';
 import { ThemeSwitch } from './ThemeSwitch';
 
 const NIGHT = { color: brand.onNight, bgcolor: brand.night, backgroundImage: 'none' };
@@ -90,46 +90,16 @@ export function Header() {
                 </Button>
               ))}
             </Box>
-            <ThemeSwitch />
-            {isAdmin && (
-              <>
-                <Button component={NavLink} to="/new" startIcon={<AddIcon />} sx={LINK}>
-                  Ny sida
-                </Button>
-                <Button
-                  component={NavLink}
-                  to="/admin"
-                  sx={LINK}
-                  title={applications > 0 ? `${applications} ansökningar väntar` : undefined}
-                >
-                  <Badge
-                    badgeContent={applications}
-                    color="error"
-                    sx={{ '& .MuiBadge-badge': { right: -10 } }}
-                  >
-                    Admin
-                  </Badge>
-                </Button>
-              </>
-            )}
+            {/* Everything about the visitor in one place: a menu when logged in. */}
             {user ? (
+              <AccountMenu onLogout={() => void logout()} />
+            ) : (
               <>
-                <Button
-                  component={NavLink}
-                  to="/konto"
-                  title="Mitt konto"
-                  sx={{ ...LINK, color: brand.nightMuted, fontWeight: 400 }}
-                >
-                  {user.name}
-                </Button>
-                <Button variant="outlined" color="inherit" onClick={() => void logout()}>
-                  Logga ut
+                <ThemeButton />
+                <Button component={NavLink} to="/login" variant="contained" sx={LOGIN}>
+                  Logga in
                 </Button>
               </>
-            ) : (
-              <Button component={NavLink} to="/login" variant="contained" sx={LOGIN}>
-                Logga in
-              </Button>
             )}
           </Box>
 
