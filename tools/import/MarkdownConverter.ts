@@ -102,6 +102,7 @@ export class MarkdownConverter {
       this.turndown
         .turndown(html)
         .replace(/\u00a0/g, ' ')
+        .replace(/\ufeff/g, '') // a byte order mark left inside a page, where it means nothing
         .replace(/^[ \t]+$/gm, '') // lines of only spaces
         .replace(/[ \t]+\n(?=\n|$)/g, '\n') // a line break at the end of a paragraph does nothing
         .replace(/^ {1,3}(?=\S)/gm, '') // stray indentation; list continuations use four spaces
