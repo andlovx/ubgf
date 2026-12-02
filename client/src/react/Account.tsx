@@ -3,13 +3,13 @@ import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
 import Paper from '@mui/material/Paper';
 import Stack from '@mui/material/Stack';
-import TextField from '@mui/material/TextField';
 import Typography from '@mui/material/Typography';
 import { useState, type FormEvent } from 'react';
 import { api } from '../api/ApiClient';
 import { ROLE_NAMES } from '../text/labels';
 import { Login } from './Login';
 import { Page } from './Page';
+import { PasswordField } from './PasswordField';
 import { useSession } from './session';
 
 /** Mirrors the server's rule (PasswordHasher.problemWith), to answer before sending. */
@@ -101,8 +101,7 @@ export function Account() {
             {/* Lets the browser's password manager tie the new password to the right account. */}
             <input type="hidden" autoComplete="username" value={user.email} readOnly />
             {user.hasPassword && (
-              <TextField
-                type="password"
+              <PasswordField
                 label="Nuvarande lösenord"
                 autoComplete="current-password"
                 value={current}
@@ -110,8 +109,7 @@ export function Account() {
                 required
               />
             )}
-            <TextField
-              type="password"
+            <PasswordField
               label="Nytt lösenord"
               autoComplete="new-password"
               helperText={`Minst ${MIN_PASSWORD_LENGTH} tecken. Gärna flera ord, som en mening.`}
@@ -119,8 +117,7 @@ export function Account() {
               onChange={(event) => setNext(event.target.value)}
               required
             />
-            <TextField
-              type="password"
+            <PasswordField
               label="Nytt lösenord igen"
               autoComplete="new-password"
               value={again}

@@ -9,6 +9,7 @@ import { useState, type FormEvent } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { api } from '../api/ApiClient';
 import { Page } from './Page';
+import { PasswordField } from './PasswordField';
 import { useSession } from './session';
 
 const PROVIDER_LABELS: Record<string, string> = { google: 'Google', facebook: 'Facebook' };
@@ -85,8 +86,7 @@ export function Login({ message }: { message?: string }) {
                   onChange={(event) => setEmail(event.target.value)}
                   required
                 />
-                <TextField
-                  type="password"
+                <PasswordField
                   label="Lösenord"
                   autoComplete="current-password"
                   value={password}
