@@ -8,6 +8,7 @@ import { App } from '../src/App.js';
 import { Config } from '../src/Config.js';
 import { Db } from '../src/Db.js';
 import { ImageStore } from '../src/ImageStore.js';
+import { LoginThrottle } from '../src/LoginThrottle.js';
 import { PageStore } from '../src/PageStore.js';
 
 const ROOT = 'root@example.com';
@@ -39,7 +40,9 @@ describe('API permissions', () => {
     await pages.save('index', { title: 'Home', visibility: 'public', markdown: '# Welcome' });
     await pages.save('members', { title: 'Members', visibility: 'users', markdown: 'm' });
     await pages.save('draft', { title: 'Draft', visibility: 'admins', markdown: 'd' });
-    app = new App(config, db, pages, new ImageStore(path.join(dir, 'images'))).express;
+    // No pause before answering a password check, or the tests would take seconds each.
+    const throttle = new LoginThrottle({ baseDelayMs: 0 });
+    app = new App(config, db, pages, new ImageStore(path.join(dir, 'images')), throttle).express;
   });
 
   afterEach(async () => {
@@ -92,7 +95,9 @@ describe('API permissions', () => {
     // A page in a sub directory.
     const nested = { title: 'Spring', visibility: 'users', markdown: 'nested' };
     await admin.put('/api/pages/archive/spring-2026').send(nested).expect(200);
-    expect((await admin.get('/api/pages/archive/spring-2026').expect(200)).body.slug).toBe('archive/spring-2026');
+    expect((await admin.get('/api/pages/archive/spring-2026').expect(200)).body.slug).toBe(
+      'archive/spring-2026',
+    );
     expect((await admin.get('/api/page-sources/archive/spring-2026')).body.markdown).toBe('nested');
     const slugs = (await admin.get('/api/pages')).body.map((page: { slug: string }) => page.slug);
     expect(slugs).toContain('archive/spring-2026');
@@ -140,7 +145,10 @@ describe('API permissions', () => {
     await root.post('/api/users').send({ email: ADMIN, name: 'Dup', role: 'user' }).expect(409);
     await root.post('/api/users').send({ email: ROOT, name: 'Dup', role: 'user' }).expect(409);
     await root.post('/api/users').send({ email: 'bad', name: 'Bad', role: 'user' }).expect(400);
-    await root.post('/api/users').send({ email: 'r@example.com', name: 'R', role: 'root' }).expect(400);
+    await root
+      .post('/api/users')
+      .send({ email: 'r@example.com', name: 'R', role: 'root' })
+      .expect(400);
 
     const edited = await root.patch(`/api/users/${id}`).send({ name: 'Renamed', role: 'user' });
     expect(edited.body).toMatchObject({ name: 'Renamed', role: 'user', email: 'new@example.com' });
@@ -163,7 +171,10 @@ describe('API permissions', () => {
       .post('/api/users')
       .send({ email: 'member@example.com', name: 'Member', role: 'user' })
       .expect(201);
-    await admin.post('/api/users').send({ email: 'a@example.com', name: 'A', role: 'admin' }).expect(400);
+    await admin
+      .post('/api/users')
+      .send({ email: 'a@example.com', name: 'A', role: 'admin' })
+      .expect(400);
     await admin.patch(`/api/users/${userId}`).send({ name: 'Edited' }).expect(200);
     await admin.patch(`/api/users/${userId}`).send({ role: 'admin' }).expect(400);
     await admin.patch(`/api/users/${adminId}`).send({ name: 'Me' }).expect(403);
@@ -188,33 +199,153 @@ describe('API permissions', () => {
 
   it('lets administrators upload, list and delete images', async () => {
     const admin = await agentFor(ADMIN);
-    const png = Buffer.concat([Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]), Buffer.alloc(32)]);
+    const png = Buffer.concat([
+      Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]),
+      Buffer.alloc(32),
+    ]);
     const upload = (agent: typeof admin, name: string, data: Buffer) =>
-      agent.post(`/api/images?name=${encodeURIComponent(name)}`).type('image/png').send(data);
+      agent
+        .post(`/api/images?name=${encodeURIComponent(name)}`)
+        .type('image/png')
+        .send(data);
 
     const first = await upload(admin, 'Säsongens Turnering!.PNG', png).expect(201);
-    expect(first.body).toMatchObject({ name: 'sasongens-turnering.png', url: '/media/sasongens-turnering.png' });
+    expect(first.body).toMatchObject({
+      name: 'sasongens-turnering.png',
+      url: '/media/sasongens-turnering.png',
+    });
     const second = await upload(admin, '../../Säsongens turnering.png', png).expect(201);
     expect(second.body.name).toBe('sasongens-turnering-2.png');
 
     // Public, with a type taken from the extension and sniffing switched off.
-    const served = await request(app).get(first.body.url as string).expect(200);
+    const served = await request(app)
+      .get(first.body.url as string)
+      .expect(200);
     expect(served.headers['content-type']).toBe('image/png');
     expect(served.headers['x-content-type-options']).toBe('nosniff');
     expect((await admin.get('/api/images').expect(200)).body).toHaveLength(2);
 
     await upload(admin, 'evil.png', Buffer.from('<svg onload="alert(1)"/>')).expect(400);
-    await upload(admin, 'huge.png', Buffer.concat([png, Buffer.alloc(ImageStore.MAX_BYTES)])).expect(413);
+    await upload(
+      admin,
+      'huge.png',
+      Buffer.concat([png, Buffer.alloc(ImageStore.MAX_BYTES)]),
+    ).expect(413);
 
     await admin.delete('/api/images/sasongens-turnering.png').expect(204);
     await admin.delete('/api/images/sasongens-turnering.png').expect(404);
     await admin.delete('/api/images/..%2F..%2Fpackage.json').expect(404);
-    await request(app).get(first.body.url as string).expect(404);
+    await request(app)
+      .get(first.body.url as string)
+      .expect(404);
 
     const user = await agentFor(USER);
     await upload(user, 'x.png', png).expect(403);
     await user.get('/api/images').expect(403);
     await upload(request.agent(app), 'x.png', png).expect(401);
+  });
+
+  describe('passwords', () => {
+    const PASSWORD = 'ett långt lösenord';
+    const login = (agent: ReturnType<typeof request.agent>, email: string, password: string) =>
+      agent.post('/auth/password').send({ email, password });
+
+    async function withPassword(email: string) {
+      const root = await agentFor(ROOT);
+      const id = db.getUserByEmail(email)!.id;
+      const set = await root.put(`/api/users/${id}/password`).send({ password: PASSWORD });
+      expect(set.status).toBe(200);
+      return id;
+    }
+
+    it('lets a user log in with a password an administrator set', async () => {
+      await withPassword(USER);
+      const agent = request.agent(app);
+      await login(agent, 'User@Example.com', PASSWORD).expect(204);
+      const me = (await agent.get('/api/me')).body.user;
+      expect(me).toMatchObject({ email: USER, hasPassword: true });
+      expect(me.lastLoginAt).not.toBeNull();
+    });
+
+    it('never sends the password hash', async () => {
+      await withPassword(USER);
+      const root = await agentFor(ROOT);
+      const text = JSON.stringify((await root.get('/api/users')).body);
+      expect(text).not.toContain('scrypt');
+      expect(text).not.toContain('password_hash');
+      expect(db.passwordHash(USER)).toMatch(/^scrypt\$/);
+    });
+
+    it('gives the same answer for a wrong password and an unknown address', async () => {
+      await withPassword(USER);
+      const wrong = await login(request.agent(app), USER, 'fel lösenord här');
+      const unknown = await login(request.agent(app), 'nobody@example.com', PASSWORD);
+      const none = await login(request.agent(app), ADMIN, PASSWORD);
+      expect(wrong.status).toBe(401);
+      expect(unknown.status).toBe(401);
+      expect(none.status).toBe(401);
+      expect(unknown.body).toEqual(wrong.body);
+      expect(none.body).toEqual(wrong.body);
+    });
+
+    it('locks the account after five wrong passwords, even for the right one', async () => {
+      await withPassword(USER);
+      for (let i = 0; i < 5; i++)
+        await login(request.agent(app), USER, `gissning nummer ${i}`).expect(401);
+      const locked = await login(request.agent(app), USER, PASSWORD).expect(429);
+      expect(Number(locked.headers['retry-after'])).toBe(30);
+      expect(locked.body.error).toMatch(/Vänta 30 sekunder/);
+      // Other accounts are unaffected.
+      await withPassword(ADMIN);
+      await login(request.agent(app), ADMIN, PASSWORD).expect(204);
+    });
+
+    it('lets users set and change their own password', async () => {
+      const user = await agentFor(USER);
+      await user.put('/api/me/password').send({ newPassword: 'kort' }).expect(400);
+      // No password yet: logged in through another way, so no current password is asked for.
+      await user.put('/api/me/password').send({ newPassword: PASSWORD }).expect(204);
+      await user.put('/api/me/password').send({ newPassword: 'ett annat lösenord' }).expect(400);
+      await user
+        .put('/api/me/password')
+        .send({ currentPassword: 'fel lösenord', newPassword: 'ett annat lösenord' })
+        .expect(400);
+      await user
+        .put('/api/me/password')
+        .send({ currentPassword: PASSWORD, newPassword: 'ett annat lösenord' })
+        .expect(204);
+      await login(request.agent(app), USER, PASSWORD).expect(401);
+      await login(request.agent(app), USER, 'ett annat lösenord').expect(204);
+      await request(app).put('/api/me/password').send({ newPassword: PASSWORD }).expect(401);
+    });
+
+    it('lets administrators set passwords only for users they manage', async () => {
+      const admin = await agentFor(ADMIN);
+      const userId = db.getUserByEmail(USER)!.id;
+      const rootId = (await (await agentFor(ROOT)).get('/api/me')).body.user.id as number;
+      const adminId = db.getUserByEmail(ADMIN)!.id;
+      await admin.put(`/api/users/${userId}/password`).send({ password: PASSWORD }).expect(200);
+      await admin.put(`/api/users/${adminId}/password`).send({ password: PASSWORD }).expect(403);
+      await admin.put(`/api/users/${rootId}/password`).send({ password: PASSWORD }).expect(403);
+      await admin.put(`/api/users/${userId}/password`).send({ password: 'kort' }).expect(400);
+      const user = await agentFor(USER);
+      await user.put(`/api/users/${userId}/password`).send({ password: PASSWORD }).expect(403);
+
+      const removed = await admin.delete(`/api/users/${userId}/password`).expect(200);
+      expect(removed.body.hasPassword).toBe(false);
+      await login(request.agent(app), USER, PASSWORD).expect(401);
+    });
+
+    it('lets a root user from SUPER_USERS log in with a password', async () => {
+      const root = await agentFor(ROOT);
+      await root.put('/api/me/password').send({ newPassword: PASSWORD }).expect(204);
+      const agent = request.agent(app);
+      await login(agent, ROOT, PASSWORD).expect(204);
+      expect((await agent.get('/api/me')).body.user).toMatchObject({
+        role: 'root',
+        name: 'Rut Root',
+      });
+    });
   });
 
   it('ends the session on logout', async () => {
@@ -225,12 +356,16 @@ describe('API permissions', () => {
 
   it('reads SUPER_USERS as a list of names and email addresses', () => {
     const parse = (value: string) => new Config({ SUPER_USERS: value }).superUsers;
-    expect(parse('Anders <Anders@Gmail.com>')).toEqual([{ name: 'Anders', email: 'anders@gmail.com' }]);
-    expect(parse('Anna A <anna@example.com>, "Berg, Bo" <bo@example.com>,cia@example.com')).toEqual([
-      { name: 'Anna A', email: 'anna@example.com' },
-      { name: 'Berg, Bo', email: 'bo@example.com' },
-      { name: 'cia@example.com', email: 'cia@example.com' },
+    expect(parse('Anders <Anders@Gmail.com>')).toEqual([
+      { name: 'Anders', email: 'anders@gmail.com' },
     ]);
+    expect(parse('Anna A <anna@example.com>, "Berg, Bo" <bo@example.com>,cia@example.com')).toEqual(
+      [
+        { name: 'Anna A', email: 'anna@example.com' },
+        { name: 'Berg, Bo', email: 'bo@example.com' },
+        { name: 'cia@example.com', email: 'cia@example.com' },
+      ],
+    );
     expect(parse('')).toEqual([]);
     expect(() => parse('Anna Andersson')).toThrow(/SUPER_USERS/);
   });

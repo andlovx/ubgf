@@ -15,6 +15,8 @@ export interface User {
   role: Role;
   createdAt: string;
   lastLoginAt: string | null;
+  /** Whether the user can log in with a password. */
+  hasPassword: boolean;
 }
 
 /** A root (supervisor) account, defined by an entry of `SUPER_USERS` in `.env`. */
@@ -90,11 +92,18 @@ const MIGRATIONS = [
   DROP TABLE users;
   ALTER TABLE users_new RENAME TO users;
   `,
+  // An optional password, as a one-way hash (see PasswordHasher), for logging
+  // in without Google or Facebook.
+  `
+  ALTER TABLE users ADD COLUMN password_hash TEXT;
+  `,
 ];
 
+/** Never the password hash itself: only whether there is one. */
 const USER_COLUMNS = `
   id, email, name, avatar_url AS avatarUrl, role,
-  created_at AS createdAt, last_login_at AS lastLoginAt
+  created_at AS createdAt, last_login_at AS lastLoginAt,
+  password_hash IS NOT NULL AS hasPassword
 `;
 
 const EMAIL_PATTERN = /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/;
@@ -164,8 +173,11 @@ export class Db {
 
   /** Applies the super users from `.env` on top of a stored row: their role and name. */
   private effective<T extends User | undefined>(user: T): T {
-    const superUser = user && this.superUser(user.email);
-    return superUser ? { ...user, role: 'root', name: superUser.name } : user;
+    if (!user) return user;
+    // SQLite answers the IS NOT NULL test with 0 or 1.
+    const row = { ...user, hasPassword: Boolean(user.hasPassword) };
+    const superUser = this.superUser(row.email);
+    return (superUser ? { ...row, role: 'root', name: superUser.name } : row) as T;
   }
 
   private superUser(email: string): SuperUser | undefined {
@@ -180,8 +192,7 @@ export class Db {
   getUser(id: number): User | undefined {
     return this.effective(
       this.sqlite.prepare(`SELECT ${USER_COLUMNS} FROM users WHERE id = ?`).get(id) as
-        | User
-        | undefined,
+        User | undefined,
     );
   }
 
@@ -202,12 +213,47 @@ export class Db {
 
   /** The caller checks first that the email is free. */
   createUser(input: UserInput): User {
-    return this.sqlite
-      .prepare(
-        `INSERT INTO users (email, name, role) VALUES (@email, @name, @role)
-         RETURNING ${USER_COLUMNS}`,
-      )
-      .get({ ...input, email: input.email.toLowerCase() }) as User;
+    return this.effective(
+      this.sqlite
+        .prepare(
+          `INSERT INTO users (email, name, role) VALUES (@email, @name, @role)
+           RETURNING ${USER_COLUMNS}`,
+        )
+        .get({ ...input, email: input.email.toLowerCase() }) as User,
+    );
+  }
+
+  /**
+   * The stored password hash for an address, or undefined when the address
+   * has no account or the account no password. Only `Passwords` reads it.
+   */
+  passwordHash(email: string): string | undefined {
+    const row = this.sqlite
+      .prepare('SELECT password_hash AS hash FROM users WHERE email = ?')
+      .get(email.toLowerCase()) as { hash: string | null } | undefined;
+    return row?.hash ?? undefined;
+  }
+
+  /** Stores a password hash for a user, or removes the password with null. */
+  setPasswordHash(id: number, hash: string | null): void {
+    this.sqlite.prepare('UPDATE users SET password_hash = ? WHERE id = ?').run(hash, id);
+  }
+
+  /**
+   * Makes sure a super user from `.env` has a row, so a password can be set
+   * for them before their first login. Returns the account.
+   */
+  ensureSuperUser(email: string): User | undefined {
+    const superUser = this.superUser(email);
+    if (superUser) {
+      this.sqlite
+        .prepare(
+          `INSERT INTO users (email, name, role) VALUES (?, ?, 'user')
+           ON CONFLICT (email) DO NOTHING`,
+        )
+        .run(superUser.email, superUser.name);
+    }
+    return this.getUserByEmail(email);
   }
 
   /** Changes the given fields and leaves the others as they are. */
