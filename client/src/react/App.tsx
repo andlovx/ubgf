@@ -89,7 +89,7 @@ export function App() {
             }
           />
           <Route path="/login" element={<Login />} />
-          <Route path="/konto" element={<Account />} />
+          <Route path="/konto/*" element={<Account />} />
           <Route path="/registrera" element={<Signup />} />
           <Route path="*" element={<NotFound />} />
         </Routes>

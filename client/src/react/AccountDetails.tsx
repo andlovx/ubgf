@@ -1,11 +1,13 @@
 import Alert from '@mui/material/Alert';
 import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
+import Link from '@mui/material/Link';
 import Paper from '@mui/material/Paper';
 import Stack from '@mui/material/Stack';
 import TextField from '@mui/material/TextField';
 import Typography from '@mui/material/Typography';
 import { useState, type FormEvent } from 'react';
+import { Link as RouterLink } from 'react-router-dom';
 import { api } from '../api/ApiClient';
 import { ROLE_NAMES } from '../text/labels';
 import { PasswordField } from './PasswordField';
@@ -14,7 +16,7 @@ import { useSession } from './session';
 /**
  * The user's name and email address on Mitt konto, which they can change. A
  * new address needs the current password, and a user without a password must
- * create one first (further down the page): logins match on the address, so
+ * create one first, on the Lösenord tab: logins match on the address, so
  * the password keeps them from locking themselves out. Root users' name and
  * address are set in SUPER_USERS on the server and are only shown.
  */
@@ -120,8 +122,11 @@ export function AccountDetails() {
             />
           ) : (
             <Alert severity="info">
-              Skapa ett lösenord nedan innan du byter e-postadress, så att du säkert kan logga in
-              med den nya adressen.
+              Skapa först ett lösenord under{' '}
+              <Link component={RouterLink} to="/konto/losenord">
+                Lösenord
+              </Link>
+              , så att du säkert kan logga in med den nya adressen.
             </Alert>
           ))}
         {role}
