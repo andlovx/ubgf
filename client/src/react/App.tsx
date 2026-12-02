@@ -5,6 +5,7 @@ import { Route, Routes, useMatch, useParams } from 'react-router-dom';
 import { Permissions } from '../auth/Permissions';
 import { Account } from './Account';
 import { Admin } from './Admin';
+import { Signup } from './Signup';
 import { Footer } from './Footer';
 import { Header } from './Header';
 import { Hero } from './Hero';
@@ -89,6 +90,7 @@ export function App() {
           />
           <Route path="/login" element={<Login />} />
           <Route path="/konto" element={<Account />} />
+          <Route path="/registrera" element={<Signup />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </Box>

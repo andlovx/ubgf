@@ -24,9 +24,30 @@ export interface UserInput {
 export interface Me {
   user: User | null;
   providers: string[];
+  /** Whether visitors may apply for membership. */
+  signupOpen: boolean;
+  /** Applications waiting for approval; only sent to administrators. */
+  applications?: number;
+}
+
+/** An application for membership, as administrators see it. */
+export interface Application extends User {
+  /** What the applicant wrote to the board, if anything. */
+  note: string | null;
+  /** When the application was made (UTC, as SQLite writes it). */
+  createdAt: string;
+}
+
+export interface SignupInput {
+  name: string;
+  email: string;
+  password: string;
+  note: string;
 }
 
 export interface Settings {
+  /** '1' when visitors may apply for membership, '0' when not. */
+  signup_enabled: string;
   site_title: string;
   site_tagline: string;
   home_page: string;

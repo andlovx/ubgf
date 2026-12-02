@@ -1,5 +1,7 @@
 import { ApiError } from './ApiError';
 import type {
+  Application,
+  SignupInput,
   Me,
   PageInput,
   PageSourceDocument,
@@ -38,6 +40,23 @@ export class ApiClient {
 
   removeUserPassword(id: number): Promise<User> {
     return this.call('DELETE', `/api/users/${id}/password`);
+  }
+
+  /** Applies for membership. The answer is the same whether or not the address was free. */
+  signup(input: SignupInput): Promise<void> {
+    return this.call('POST', '/api/signup', input);
+  }
+
+  applications(): Promise<Application[]> {
+    return this.call('GET', '/api/applications');
+  }
+
+  approveApplication(id: number): Promise<User> {
+    return this.call('POST', `/api/applications/${id}/approve`);
+  }
+
+  rejectApplication(id: number): Promise<void> {
+    return this.call('DELETE', `/api/applications/${id}`);
   }
 
   devLogin(email: string): Promise<{ user: User }> {

@@ -95,10 +95,21 @@ const STYLES: Record<Provider, (theme: Theme) => SystemStyleObject<Theme>> = {
   }),
 };
 
+interface Props {
+  provider: Provider;
+  /**
+   * Set on the Bli medlem page: the visitor applies for membership, with this
+   * message to the board (which may be empty), instead of logging in.
+   */
+  signupNote?: string;
+}
+
 /** A button that starts the login with `provider`. A full page navigation: the flow leaves the app. */
-export function ProviderButton({ provider }: { provider: Provider }) {
+export function ProviderButton({ provider, signupNote }: Props) {
+  const query =
+    signupNote === undefined ? '' : `?${new URLSearchParams({ signup: '1', note: signupNote })}`;
   return (
-    <ButtonBase component="a" href={`/auth/${provider}`} sx={STYLES[provider]}>
+    <ButtonBase component="a" href={`/auth/${provider}${query}`} sx={STYLES[provider]}>
       <Box component="span" sx={{ display: 'inline-flex', flexShrink: 0 }}>
         {provider === 'google' ? <GoogleLogo /> : <FacebookLogo />}
       </Box>
