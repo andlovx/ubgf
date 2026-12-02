@@ -12,29 +12,29 @@ Diagram >= 1600
 
 | **Placering** | **Namn** | **Rating** |
 | --- | --- | --- |
-| 1 | Johan Norberg | 1735 \-6,7 |
+| 1 | Johan Norberg | 1735 <span class="down">-6,7</span> |
 | 2 | Dennis Nilsson | 1731 |
 | 3 | Patrick Kimari | 1728 |
 | 4 | Mikael Nilsson | 1669 |
-| 5 | Ali Marankoz | 1651 +1,4 |
+| 5 | Ali Marankoz | 1651 <span class="up">+1,4</span> |
 | 6 | Joakim Tengstrand | 1642 |
-| 7 | Mehmet Özkan | 1610 \-6,5 |
-| 8 ➚ | Andreas Gidlöf | 1587 +14,3 |
+| 7 | Mehmet Özkan | 1610 <span class="down">-6,5</span> |
+| 8 <span class="up">➚</span> | Andreas Gidlöf | 1587 <span class="up">+14,3</span> |
 
 Gräns för deltagande i Uppsalamästerskapen.
 
 | | | |
 | --- | --- | --- |
 | 9 | Roland Sahlén | 1584 |
-| 10 ➘ | Dan Sandberg | 1583 \-6,2 |
-| 11 ➚ | Daniel Robertsson | 1571 +12,4 |
-| 12 ➘ | Einar Tryggvason | 1569 |
+| 10 <span class="down">➘</span> | Dan Sandberg | 1583 <span class="down">-6,2</span> |
+| 11 <span class="up">➚</span> | Daniel Robertsson | 1571 <span class="up">+12,4</span> |
+| 12 <span class="down">➘</span> | Einar Tryggvason | 1569 |
 | 13 | Siavash Hooshmand | 1537 |
 | 14 | Zhina Bergström | 1526 |
-| 15 ➚ | Razmik Mehrabi | 1524 |
+| 15 <span class="up">➚</span> | Razmik Mehrabi | 1524 |
 | 16 ➚ | Andreas Widerlöv | 1523 |
 | 17 ➚ | Ola Hamring | 1522 |
-| 18 ➘ | Robert Karlsson | 1520 \-5 |
+| 18 <span class="down">➘</span> | Robert Karlsson | 1520 <span class="down">-5</span> |
 | 19 | Bijan Rafiee | 1519 |
 | 20 | Essi | 1519 |
 | 21 | Madelene von Gerber | 1516 |
@@ -73,17 +73,17 @@ Gräns för deltagande i Uppsalamästerskapen.
 | 54 | Lena Sahlen | 1487 |
 | 55 | Robert Ricciuti | 1485 |
 | 56 | Sara Nygren | 1483 |
-| 57 ➚ | Ruzmik Shanazari | 1481 +1,6 |
-| 58 ➘ | Michael Löfblad | 1480 |
-| 59 ➚ | Martin Wester | 1470 +7,6 |
+| 57 <span class="up">➚</span> | Ruzmik Shanazari | 1481 <span class="up">+1,6</span> |
+| 58 <span class="down">➘</span> | Michael Löfblad | 1480 |
+| 59 <span class="up">➚</span> | Martin Wester | 1470 <span class="up">+7,6</span> |
 | 60 | Lisa Larsson | 1470 |
-| 61 ➘ | Jacob Appelblom | 1469 \-3,9 |
-| 62 ➘ | Mattias Rosendahl | 1469 |
-| 63 ➘ | Nenne Grkovic | 1469 |
-| 64 ➘ | Albert Baghdasarian | 1463 |
+| 61 <span class="down">➘</span> | Jacob Appelblom | 1469 <span class="down">-3,9</span> |
+| 62 <span class="down">➘</span> | Mattias Rosendahl | 1469 |
+| 63 <span class="down">➘</span> | Nenne Grkovic | 1469 |
+| 64 <span class="down">➘</span> | Albert Baghdasarian | 1463 |
 | 65 | Linnea Edlund | 1421 |
 | 66 | Fredrik Ångman | 1414 |
-| 67 | Cilla Clark | 1409 \-3,4 |
+| 67 | Cilla Clark | 1409 <span class="down">-3,4</span> |
 | 68 | Zhouhaier Jha | 1399 |
 | 69 | Anders Lövgren | 1381 |
 | 70 | Simon Olsson | 1318 |
