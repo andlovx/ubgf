@@ -146,7 +146,11 @@ export function Admin() {
                 <Badge
                   badgeContent={applications}
                   color="error"
-                  sx={{ '& .MuiBadge-badge': { right: -12 } }}
+                  // Inline after the label: raised above it, the tab row would cut it off.
+                  sx={{
+                    alignItems: 'center',
+                    '& .MuiBadge-badge': { position: 'static', transform: 'none', ml: 1 },
+                  }}
                 >
                   {entry.label}
                 </Badge>
