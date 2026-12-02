@@ -9,10 +9,11 @@ import { useState, type FormEvent } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { api } from '../api/ApiClient';
 import { Page } from './Page';
+import { ProviderButton, type Provider } from './ProviderButton';
 import { PasswordField } from './PasswordField';
 import { useSession } from './session';
 
-const PROVIDER_LABELS: Record<string, string> = { google: 'Google', facebook: 'Facebook' };
+const PROVIDERS: readonly Provider[] = ['google', 'facebook'];
 
 export function Login({ message }: { message?: string }) {
   const { user, providers, refresh } = useSession();
@@ -36,7 +37,7 @@ export function Login({ message }: { message?: string }) {
     );
   }
 
-  const oauthProviders = providers.filter((provider) => provider in PROVIDER_LABELS);
+  const oauthProviders = PROVIDERS.filter((provider) => providers.includes(provider));
 
   /** Runs a login and, when it succeeds, loads the session and leaves the login page. */
   async function attempt(event: FormEvent, login: () => Promise<unknown>) {
@@ -64,10 +65,7 @@ export function Login({ message }: { message?: string }) {
           {error && <Alert severity="error">{error}</Alert>}
 
           {oauthProviders.map((provider) => (
-            // A full page navigation: the OAuth flow leaves the single-page app.
-            <Button key={provider} href={`/auth/${provider}`} variant="contained" size="large">
-              Fortsätt med {PROVIDER_LABELS[provider]}
-            </Button>
+            <ProviderButton key={provider} provider={provider} />
           ))}
 
           {providers.includes('password') && (
