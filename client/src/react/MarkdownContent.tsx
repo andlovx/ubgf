@@ -21,7 +21,16 @@ interface Block {
  * of the data in it, and `bibliotek` as the club's books, read from the server.
  * The block is hidden and its content drawn in an element placed after it.
  */
-export function MarkdownContent({ html, home }: { html: string; home?: boolean }) {
+export function MarkdownContent({
+  html,
+  home,
+  text,
+}: {
+  html: string;
+  home?: boolean;
+  /** A text page, in the narrow column: its text is as large as the home page's. */
+  text?: boolean;
+}) {
   const container = useRef<HTMLDivElement>(null);
   const [blocks, setBlocks] = useState<Block[]>([]);
 
@@ -55,8 +64,9 @@ export function MarkdownContent({ html, home }: { html: string; home?: boolean }
       {/* The server sanitizes rendered markdown (server/src/MarkdownRenderer.ts). */}
       <div
         ref={container}
-        // The home page sets its opening paragraph large and the rest in a narrower column.
-        className={home ? 'markdown home' : 'markdown'}
+        // The home page sets its opening paragraph large and the rest in a narrower column;
+        // text pages set their text as large as the home page's.
+        className={home ? 'markdown home' : text ? 'markdown text' : 'markdown'}
         dangerouslySetInnerHTML={{ __html: html }}
       />
       {blocks.map((block, index) =>

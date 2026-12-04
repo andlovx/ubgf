@@ -115,10 +115,12 @@ export function Header() {
 
           {/* Wide screens: everything inline. */}
           <Box sx={{ display: { xs: 'none', md: 'flex' }, flex: 1, alignItems: 'center', gap: 1 }}>
+            {/* Centred in the space left over, so that half of it is between the name and the
+                menu and half between the menu and the account. */}
             <Box
               component="nav"
               aria-label="Sidor"
-              sx={{ display: 'flex', flex: 1, flexWrap: 'wrap', justifyContent: 'flex-end' }}
+              sx={{ display: 'flex', flex: 1, flexWrap: 'wrap', justifyContent: 'center' }}
             >
               {menu.main.map((link) => (
                 <Button key={link.to} {...menuLinkProps(link)} sx={LINK}>

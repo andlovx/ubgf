@@ -46,6 +46,19 @@
   font-size: 1.3rem;
 }
 
+/*
+ * A text page (the class `text`: any page in the narrow column, see PageView) has
+ * the home page's size of text, and its sub headings grow with it. Pages in the
+ * wide column, with their tables, keep the smaller text.
+ */
+.markdown.text > :is(p, ul, ol) {
+  font-size: 1.4rem;
+}
+
+.markdown.text h3 {
+  font-size: 1.75rem;
+}
+
 .markdown a {
   color: inherit;
   text-underline-offset: 4px;
