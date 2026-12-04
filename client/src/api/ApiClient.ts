@@ -1,6 +1,12 @@
 import { ApiError } from './ApiError';
 import type {
   Application,
+  BookInput,
+  BookWish,
+  BookWishInput,
+  BookWithLoan,
+  CatalogueBook,
+  LoanInput,
   SignupInput,
   Me,
   PageInput,
@@ -206,6 +212,44 @@ export class ApiClient {
   /** "Räkna om allt": computes everything from the tournaments and writes the pages. */
   rebuildResults(): Promise<RebuildStatus> {
     return this.call('POST', '/api/results/rebuild');
+  }
+
+  // --- the library --------------------------------------------------------------
+
+  /** The library's books as anyone may see them: without borrowers. */
+  libraryCatalogue(): Promise<CatalogueBook[]> {
+    return this.call('GET', '/api/library/catalogue');
+  }
+
+  library(): Promise<{ books: BookWithLoan[]; wishes: BookWish[] }> {
+    return this.call('GET', '/api/library');
+  }
+
+  /** Saves a new book (`id` undefined) or the book with that id. */
+  saveBook(id: number | undefined, book: BookInput): Promise<BookWithLoan> {
+    return id === undefined
+      ? this.call('POST', '/api/library/books', book)
+      : this.call('PUT', `/api/library/books/${id}`, book);
+  }
+
+  deleteBook(id: number): Promise<void> {
+    return this.call('DELETE', `/api/library/books/${id}`);
+  }
+
+  lendBook(id: number, loan: LoanInput): Promise<BookWithLoan> {
+    return this.call('POST', `/api/library/books/${id}/loan`, loan);
+  }
+
+  returnBook(id: number): Promise<BookWithLoan> {
+    return this.call('POST', `/api/library/books/${id}/return`, {});
+  }
+
+  addBookWish(wish: BookWishInput): Promise<BookWish> {
+    return this.call('POST', '/api/library/wishes', wish);
+  }
+
+  deleteBookWish(id: number): Promise<void> {
+    return this.call('DELETE', `/api/library/wishes/${id}`);
   }
 
   private pageUrl(slug: string): string {

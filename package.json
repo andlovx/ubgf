@@ -20,6 +20,7 @@
     "import:ubgf": "tsx tools/import/import-site.ts",
     "password:set": "tsx tools/password/set-password.ts",
     "results:import": "tsx tools/results/import-results.ts",
+    "library:import": "tsx tools/library/import-library.ts",
     "results:rebuild": "tsx tools/results/rebuild-results.ts"
   },
   "devDependencies": {

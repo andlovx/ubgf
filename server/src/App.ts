@@ -5,6 +5,8 @@ import { Auth } from './Auth.js';
 import type { Config } from './Config.js';
 import type { Db } from './Db.js';
 import { ImageStore } from './ImageStore.js';
+import { Library } from './Library.js';
+import { LibraryApi } from './LibraryApi.js';
 import { LoginThrottle } from './LoginThrottle.js';
 import type { PageStore } from './PageStore.js';
 import { Passwords } from './Passwords.js';
@@ -39,6 +41,7 @@ export class App {
       '/api/results',
       new ResultsApi(results, new ResultsBuilder(results, pages), pages, new SbgfClient()).router,
     );
+    app.use('/api/library', new LibraryApi(new Library(db)).router);
     app.use('/api', new Api(db, pages, images, passwords, signups, auth.providers).router);
 
     // Uploaded images. They are public: anyone with the address can fetch one,

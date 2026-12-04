@@ -39,6 +39,10 @@ export const theme = createTheme(
       primary: { main: brand.ink, contrastText: '#2c2c2f' },
       secondary: { main: brand.soft, contrastText: '#2c2c2f' },
       error: { main: brand.red },
+      // A light yellow: what needs looking at, such as a book that should be back.
+      warning: { main: '#f4f4a1', contrastText: '#1f1f1f' },
+      // A book that can be borrowed: a filled green label with white text.
+      success: { main: '#2e7d4f', contrastText: '#ffffff' },
       background: { default: '#2c2c2f', paper: brand.band },
       text: { primary: brand.ink, secondary: '#aeaba4' },
       divider: 'rgba(255, 255, 255, 0.14)',
