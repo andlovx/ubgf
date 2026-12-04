@@ -1,3 +1,4 @@
+import { Comet } from './Comet';
 import { SnowSurface } from './SnowSurface';
 
 /** One flake: where it is, how it falls and how it looks. */
@@ -42,9 +43,11 @@ interface Lying {
  * changes direction. Flakes do not show through the surfaces on the page
  * (pictures and the ground). A surface can catch flakes on its upper edge
  * (the silhouette of Uppsala catches all); they slide slowly down any slope
- * there and melt after a while. The canvas covers the window; the caller sizes it
- * and calls `frame` for each animation frame, or `draw` once for snow that
- * stands still.
+ * there and melt after a while. Three seconds after the start a shooting
+ * star, and then every 5 to 12 seconds a shooting star or a comet, glides
+ * across the sky behind the snow and the surfaces (`Comet`). The canvas
+ * covers the window; the caller sizes it and calls `frame` for each animation
+ * frame, or `draw` once for snow that stands still.
  */
 export class Snowfall {
   /** The speed every flake falls at, give or take `SPEED_VARIATION`. */
@@ -77,6 +80,10 @@ export class Snowfall {
   private windLeft = 0;
 
   private flakes: Flake[] = [];
+  /** The comet crossing the sky now, if any, and the seconds until the next one. */
+  private comet: Comet | null = null;
+  private untilComet = Comet.FIRST;
+  private firstComet = true;
   private lying: Lying[] = [];
   private surfaces: SnowSurface[] = [];
   private width = 0;
@@ -147,6 +154,14 @@ export class Snowfall {
     }
     this.flakes = falling;
     this.lie(step);
+    this.untilComet -= step;
+    if (this.untilComet <= 0) {
+      this.untilComet += Comet.interval();
+      this.comet = new Comet(this.width, this.height, this.firstComet);
+      this.firstComet = false;
+    }
+    this.comet?.move(step);
+    if (this.comet && !this.comet.alive) this.comet = null;
     this.draw();
   }
 
@@ -155,6 +170,17 @@ export class Snowfall {
     if (!context) return;
     context.setTransform(1, 0, 0, 1, 0, 0);
     context.clearRect(0, 0, this.canvas.width, this.canvas.height);
+    // The comet is far away: behind the snow, and behind the pictures and the ground,
+    // which are cut out of it.
+    if (this.comet) {
+      this.comet.draw(context, this.ratio, this.color);
+      context.globalCompositeOperation = 'destination-out';
+      context.globalAlpha = 1;
+      context.fillStyle = '#000';
+      context.setTransform(this.ratio, 0, 0, this.ratio, 0, 0);
+      for (const surface of this.surfaces) surface.cover(context, this.height);
+      context.globalCompositeOperation = 'source-over';
+    }
     for (const flake of this.flakes) {
       const x = Snowfall.shown(flake);
       if (this.surfaces.some((surface) => surface.hides(x, flake.y))) continue;

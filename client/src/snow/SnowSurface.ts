@@ -78,6 +78,27 @@ export class SnowSurface {
     return y <= this.box.top + bottom;
   }
 
+  /**
+   * Fills the surface's shape on the context, in window coordinates, so that what was
+   * drawn behind it can be erased: the ground down to the bottom, a picture column by
+   * column, or its whole box while its shape is unknown.
+   */
+  cover(context: CanvasRenderingContext2D, bottom: number): void {
+    const { left, top, width, height } = this.box;
+    if (this.ground) {
+      context.fillRect(left, top, width, Math.max(0, bottom - top));
+    } else if (!this.tops || !this.bottoms) {
+      context.fillRect(left, top, width, height);
+    } else {
+      for (let column = 0; column < this.tops.length; column++) {
+        const first = this.tops[column] ?? -1;
+        if (first < 0) continue;
+        const last = this.bottoms[column] ?? first;
+        context.fillRect(left + column, top + first, 1, last - first + 1);
+      }
+    }
+  }
+
   /** Finds the solid rows of each column, drawing the picture as the page shows it. */
   private measure(image: HTMLImageElement): void {
     const width = Math.round(this.box.width);
