@@ -325,8 +325,8 @@
 
 /*
  * A row that marks a limit in a ranking (class "limit"), such as the play-off
- * places on Poängjakten: a darker band with a line of text. The band is the
- * cell that spans columns; cells beside it are left empty and show nothing.
+ * places on Poängjakten: a darker band with a line of text, one cell across
+ * the whole table.
  */
 .markdown tr.limit > td {
   border-bottom: none;
@@ -346,14 +346,6 @@
 /* A band across the whole table has room before its text. */
 .markdown tr.limit > td[colspan]:first-child {
   padding-left: 0.9rem;
-}
-
-/*
- * A band beside an empty cell keeps the column's own indent, so its text starts
- * where the names do; the band itself reaches a little further out to the left.
- */
-.markdown tr.limit > td:empty + td[colspan] {
-  box-shadow: -0.9rem 0 0 var(--mui-palette-background-paper);
 }
 
 /*
