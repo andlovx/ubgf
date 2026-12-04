@@ -18,17 +18,21 @@ const RACE_HEADINGS = [
   'V',
   '1:a',
   '2:a',
-  '%',
   'V/T',
   'P/T',
+  '%',
   'Matcher',
 ];
 /** The players above this rank qualify for the Uppsala championship. */
 const CHAMPIONSHIP_PLACES = 8;
 /** The players above this rank go straight to the quarter-final of the play-off. */
 const SEEDED_PLACES = 4;
-/** Empty cells that carry the rows of a player's matches on to the last column, Matcher. */
-const MATCH_FILL = '<td></td>'.repeat(5);
+/**
+ * In the rows of a player's matches the opponent spans three columns (T, M and V), so
+ * that a long name does not widen T, and empty cells carry the rows on to Matcher.
+ */
+const OPPONENT_SPAN = 3;
+const MATCH_FILL = '<td></td>'.repeat(3);
 /** The players above this rank reach the play-off of Poängjakten. */
 const PLAYOFF_PLACES = 12;
 
@@ -313,15 +317,15 @@ export class ResultsPages {
         `<td>${row.wins}</td>`,
         `<td>${row.firsts}</td>`,
         `<td>${row.seconds}</td>`,
-        `<td class="${ResultsPages.percentClass(row.winningPercent)}">${ResultsPages.number(row.winningPercent, 0)}%</td>`,
         `<td>${ResultsPages.number(row.winsPerTournament, 1)}</td>`,
         `<td>${ResultsPages.number(row.pointsPerTournament, 1)}</td>`,
+        `<td class="${ResultsPages.percentClass(row.winningPercent)}">${ResultsPages.number(row.winningPercent, 0)}%</td>`,
         '<td><details><summary>Matcher</summary></details></td>',
       ];
       previousPoints = row.points;
       lines.push('<tbody>', `<tr>${cells.join('')}</tr>`);
       lines.push(
-        `<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst</th><th>Final</th>${MATCH_FILL}</tr>`,
+        `<tr><td></td><th>Datum</th><th>Rond</th><th colspan="${OPPONENT_SPAN}">Motståndare</th><th>Poäng</th><th>Vinst</th><th>Final</th>${MATCH_FILL}</tr>`,
       );
       let shaded = false;
       let date = '';
@@ -333,9 +337,9 @@ export class ResultsPages {
         const final = match.final && !match.testformat;
         lines.push(
           `<tr${shaded ? ' class="shaded"' : ''}><td></td><td>${match.date}</td><td>${match.round}</td>` +
-            `<td>${ResultsPages.escape(match.opponent)}</td><td>${match.points}</td>` +
+            `<td colspan="${OPPONENT_SPAN}">${ResultsPages.escape(match.opponent)}</td><td>${match.points}</td>` +
             `<td>${match.won ? '<strong>Vinst</strong>' : ''}</td>` +
-            `<td>${final ? '<span class="down">Final</span>' : ''}</td>${MATCH_FILL}</tr>`,
+            `<td>${final ? '<strong>Final</strong>' : ''}</td>${MATCH_FILL}</tr>`,
         );
       }
       lines.push('</tbody>');

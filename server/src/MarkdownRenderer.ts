@@ -29,7 +29,7 @@ export class MarkdownRenderer {
       img: ['src', 'alt', 'title', 'width', 'height'],
       input: ['type', 'checked', 'disabled'],
       code: ['class'],
-      th: ['align'],
+      th: ['align', 'colspan'],
       // `colspan` lets a row hold one line across the table, such as a limit in a ranking.
       td: ['align', 'class', 'colspan'],
       tr: ['class'],
