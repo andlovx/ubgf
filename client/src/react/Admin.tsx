@@ -97,6 +97,17 @@ function SettingsForm() {
           }
           label="Ta emot ansökningar om medlemskap"
         />
+        <FormControlLabel
+          control={
+            <Switch
+              checked={values.snow_enabled === '1'}
+              onChange={(event) =>
+                setValues({ ...values, snow_enabled: event.target.checked ? '1' : '0' })
+              }
+            />
+          }
+          label="Snöfall på alla sidor"
+        />
         {status && <Alert severity={status.ok ? 'success' : 'error'}>{status.text}</Alert>}
         <Box>
           <Button type="submit" variant="contained">

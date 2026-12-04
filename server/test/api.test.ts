@@ -143,6 +143,9 @@ describe('API permissions', () => {
 
     const settings = await admin.put('/api/settings').send({ site_title: 'My site' }).expect(200);
     expect(settings.body.site_title).toBe('My site');
+    expect(settings.body.snow_enabled).toBe('0');
+    const snow = await admin.put('/api/settings').send({ snow_enabled: '1' }).expect(200);
+    expect(snow.body.snow_enabled).toBe('1');
     await admin.put('/api/settings').send({ nope: 'x' }).expect(400);
 
     await admin.delete('/api/pages/news').expect(204);

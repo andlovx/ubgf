@@ -66,11 +66,14 @@ export function Header() {
   }
 
   return (
+    // Positioned and given the app bar's z-index, so that it lies above the falling
+    // snow (react/Snow.tsx) and no snow falls over the header.
     <AppBar
-      position="static"
+      position="relative"
       elevation={0}
       sx={{
         ...BAND,
+        zIndex: 'appBar',
         borderTop: `2px solid ${brand.line}`,
         borderBottom: `3px solid ${brand.line}`,
       }}

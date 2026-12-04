@@ -25,6 +25,8 @@ export function Footer() {
         <Box
           component="img"
           src="/images/uppsala-silhouette.svg"
+          // Every snowflake that reaches the silhouette lands on it (react/Snow.tsx).
+          data-snow="sticky"
           alt="Uppsalas siluett med slottet och domkyrkan"
           sx={{
             display: 'block',
@@ -38,6 +40,8 @@ export function Footer() {
         />
       )}
       <Box
+        // The ground: snow does not fall through it (react/Snow.tsx).
+        data-snow="ground"
         sx={{
           display: { xs: other.length > 0 && !isHome ? 'none' : 'block', md: 'block' },
           color: brand.soft,
