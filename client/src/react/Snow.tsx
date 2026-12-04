@@ -1,0 +1,91 @@
+import { useTheme } from '@mui/material/styles';
+import { useEffect, useRef } from 'react';
+import { Snowfall } from '../snow/Snowfall';
+
+/**
+ * What the snow cannot fall through, found on the page as it is now: the pictures in
+ * page text and the ground (the footer's band) hide the flakes behind them, and the
+ * silhouette of Uppsala (`data-snow="sticky"`) also catches every flake that reaches it.
+ */
+function surfaces() {
+  const found: { element: HTMLElement; ground: boolean; landing: number }[] = [];
+  document.querySelectorAll<HTMLElement>('.markdown img').forEach((element) => {
+    found.push({ element, ground: false, landing: 0 });
+  });
+  document.querySelectorAll<HTMLElement>('[data-snow="sticky"]').forEach((element) => {
+    found.push({ element, ground: false, landing: 1 });
+  });
+  document.querySelectorAll<HTMLElement>('[data-snow="ground"]').forEach((element) => {
+    found.push({ element, ground: true, landing: 0 });
+  });
+  return found;
+}
+
+/**
+ * Snow falling over the whole site, turned on with the setting "Snöfall" under
+ * Admin. It lies over the page below the header, and lets clicks through. It
+ * does not show through pictures or the footer, and lands on them (see
+ * `snow/Snowfall.ts`). For visitors who have asked their device for less motion
+ * the snow stands still.
+ */
+export function Snow() {
+  const canvas = useRef<HTMLCanvasElement>(null);
+  const theme = useTheme();
+
+  useEffect(() => {
+    const element = canvas.current;
+    if (!element) return;
+    const snow = new Snowfall(element, theme.palette.text.primary);
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // Snow that stands still is drawn again when the page moves under it; a frame of
+    // no time moves no flakes.
+    const redraw = () => {
+      if (still) snow.frame(0);
+    };
+    const fit = () => {
+      snow.resize(window.innerWidth, window.innerHeight, window.devicePixelRatio || 1);
+      redraw();
+    };
+    // Pages change without the snow knowing, so it looks for the surfaces now and then.
+    const find = () => {
+      snow.setSurfaces(surfaces());
+      redraw();
+    };
+    find();
+    fit();
+    const finding = window.setInterval(find, 500);
+    window.addEventListener('resize', fit);
+    window.addEventListener('scroll', redraw, { passive: true });
+
+    let request = 0;
+    let last = performance.now();
+    const tick = (now: number) => {
+      snow.frame((now - last) / 1000);
+      last = now;
+      request = requestAnimationFrame(tick);
+    };
+    if (!still) request = requestAnimationFrame(tick);
+    return () => {
+      window.removeEventListener('resize', fit);
+      window.removeEventListener('scroll', redraw);
+      window.clearInterval(finding);
+      cancelAnimationFrame(request);
+    };
+  }, [theme]);
+
+  return (
+    <canvas
+      ref={canvas}
+      aria-hidden
+      style={{
+        position: 'fixed',
+        inset: 0,
+        width: '100%',
+        height: '100%',
+        pointerEvents: 'none',
+        // Below the header (appBar), so no snow falls over it, and below menus and dialogs.
+        zIndex: theme.zIndex.appBar - 1,
+      }}
+    />
+  );
+}

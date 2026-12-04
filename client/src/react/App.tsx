@@ -12,6 +12,7 @@ import { Login } from './Login';
 import { Page } from './Page';
 import { PageEditor } from './PageEditor';
 import { PageView } from './PageView';
+import { Snow } from './Snow';
 import { useSession } from './session';
 
 function AdminOnly({ children }: { children: ReactNode }) {
@@ -53,6 +54,7 @@ function NotFound() {
 }
 
 export function App() {
+  const { settings } = useSession();
   return (
     // A column at least as tall as the window, so the footer sits at the bottom of short pages.
     <Box sx={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
@@ -92,6 +94,7 @@ export function App() {
         </Routes>
       </Box>
       <Footer />
+      {settings.snow_enabled === '1' && <Snow />}
     </Box>
   );
 }
