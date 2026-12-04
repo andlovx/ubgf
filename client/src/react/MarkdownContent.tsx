@@ -1,5 +1,6 @@
 import { lazy, Suspense, useLayoutEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
+import { PictureRow } from '../markdown/PictureRow';
 import { LibraryCatalogue } from './LibraryCatalogue';
 
 // Loaded only when a page has a chart: the chart library is large and few pages need it.
@@ -27,6 +28,7 @@ export function MarkdownContent({ html, home }: { html: string; home?: boolean }
   // Runs whenever React has put new HTML in place. It leaves the hosts it adds
   // in the document, so running twice (as in development) finds them again.
   useLayoutEffect(() => {
+    if (container.current) PictureRow.fit(container.current);
     const found: Block[] = [];
     container.current
       ?.querySelectorAll('pre > code:is(.language-chart, .language-bibliotek)')
@@ -53,7 +55,7 @@ export function MarkdownContent({ html, home }: { html: string; home?: boolean }
       {/* The server sanitizes rendered markdown (server/src/MarkdownRenderer.ts). */}
       <div
         ref={container}
-        // The home page sets its opening paragraph large and its picture beside the text.
+        // The home page sets its opening paragraph large and the rest in a narrower column.
         className={home ? 'markdown home' : 'markdown'}
         dangerouslySetInnerHTML={{ __html: html }}
       />

@@ -57,10 +57,9 @@
 }
 
 /*
- * The home page: the opening paragraph large and in the serif, and a picture
- * set beside the text of its section rather than below it. Everything is in
- * the first column of a grid, except the opening, which spans both, and the
- * picture, which sits in the second column beside the paragraph before it.
+ * The home page: the opening paragraph large and in the serif, spanning the
+ * page, and the rest in a readable column. Pictures stay in the flow of the
+ * text, below the paragraph they belong to, aligned with it on the left.
  */
 .markdown.home > p:first-child {
   max-width: 62rem;
@@ -72,35 +71,20 @@
 }
 
 .markdown.home > :is(p, ul, ol) {
-  font-size: 1.15rem;
+  font-size: 1.4rem;
 }
 
-@media (min-width: 900px) {
-  .markdown.home {
-    display: grid;
-    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
-    column-gap: 4rem;
-    align-items: start;
-  }
+.markdown.home > :not(:first-child) {
+  max-width: 36rem;
+}
 
-  .markdown.home > * {
-    grid-column: 1;
-  }
+.markdown.home :is(img, .figure) {
+  margin-left: 0;
+}
 
-  .markdown.home > p:first-child {
-    grid-column: 1 / -1;
-  }
-
-  .markdown.home > p:has(> img:only-child) {
-    grid-column: 2;
-    /* Beside the paragraph before it: that paragraph is in the row above in the source. */
-    grid-row: 3;
-    margin: 0;
-  }
-
-  .markdown.home > p:has(> img:only-child) > img {
-    margin: 0.4rem 0 0;
-  }
+/* Pictures side by side may use the whole width. */
+.markdown.home > p:has(> :is(img, .figure) ~ :is(img, .figure)) {
+  max-width: none;
 }
 
 .markdown img {
@@ -109,6 +93,58 @@
   height: auto;
   margin: 1.5rem auto;
   border-radius: 18px;
+}
+
+/* A picture with a caption: its title, written below it (MarkdownRenderer.figure). */
+.markdown .figure {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 1.5rem auto;
+}
+
+.markdown .figure > img {
+  margin: 0;
+}
+
+/* A little smaller than the text around it, and in the same colour. */
+.markdown .caption {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.9em;
+  line-height: 1.4;
+}
+
+/*
+ * Pictures in the same paragraph side by side, all the same height: each one's
+ * share of the width follows its proportions (--ratio, set by markdown/PictureRow).
+ * On a narrow screen they are set below each other instead.
+ */
+.markdown p:has(> :is(img, .figure) ~ :is(img, .figure)) {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: flex-start;
+  margin: 1.5rem 0;
+}
+
+.markdown p:has(> :is(img, .figure) ~ :is(img, .figure)) > :is(img, .figure) {
+  min-width: 0;
+  margin: 0;
+}
+
+@media (min-width: 600px) {
+  .markdown p:has(> :is(img, .figure) ~ :is(img, .figure)) {
+    flex-direction: row;
+  }
+
+  .markdown p:has(> :is(img, .figure) ~ :is(img, .figure)) > :is(img, .figure) {
+    flex: var(--ratio, 1) 1 0;
+  }
+}
+
+.markdown p:has(> :is(img, .figure) ~ :is(img, .figure)) > .figure > img {
+  width: 100%;
 }
 
 /* Wide code and tables scroll inside themselves instead of widening the page. */

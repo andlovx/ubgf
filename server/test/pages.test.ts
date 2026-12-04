@@ -147,6 +147,19 @@ describe('MarkdownRenderer', () => {
     expect(html).toContain('<span class="muted">38%</span>');
     expect(html).toContain('<span>a</span>');
   });
+
+  it('gives a picture with a title its caption, which may hold a link', () => {
+    const html = renderer.render(
+      '![Robert](/media/a.jpg "Vinnaren 2026, [Robert Karlsson](/p/robert)") ' +
+        '![Albert](/media/b.jpg "<script>x</script>Albert") ![C](/media/c.jpg)',
+    );
+    expect(html).toContain(
+      '<span class="figure"><img src="/media/a.jpg" alt="Robert" />' +
+        '<span class="caption">Vinnaren 2026, <a href="/p/robert">Robert Karlsson</a></span></span>',
+    );
+    expect(html).toContain('<span class="caption">Albert</span>');
+    expect(html).toContain('<img src="/media/c.jpg" alt="C" />');
+  });
 });
 
 describe('PageStore', () => {
