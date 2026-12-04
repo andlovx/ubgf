@@ -1,19 +1,11 @@
 ---
-title: Alexy
+title: Alex Yazdani
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/spelarprofiler-spelarbilder-alex.png) | Namn | Alex Yazdani |
-| Födelseår |  | |
-| Civilstånd |  | |
-| Yrke |  | |
-| Spelat backgammon sedan |  | |
-| Medlemsnummer hos SBGF | 2604 | |
-| Högsta ranking hos SBGF |  | |
-| Backgammonmeriter |  | |
-| Spelar på internet? |  | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Alex Yazdani
+Bild: /media/spelarprofiler-spelarbilder-alex.png
+SBGF-nummer: 2604
+```
 
-Uppdaterad 12 August, 2004 20:39
+Uppdaterad 12 augusti 2004

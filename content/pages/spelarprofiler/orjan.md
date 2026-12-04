@@ -1,19 +1,14 @@
 ---
-title: Orjan
+title: Örjan Nordhage
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/bilder-orjan.jpg) | Namn | Örjan Nordhage |
-| Födelseår |  | |
-| Civilstånd |  | |
-| Yrke |  | |
-| Spelat backgammon sedan |  | |
-| Medlemsnummer hos SBGF |  | |
-| Högsta ranking hos SBGF |  | |
-| Backgammonmeriter | 1:a Uppsalamästerskapet 2001. | |
-| Spelar på internet? |  | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Örjan Nordhage
+Bild: /media/bilder-orjan.jpg
+```
 
-Uppdaterad 12 August, 2004 20:23
+## Meriter
+
+- 1:a Uppsalamästerskapet 2001
+
+Uppdaterad 12 augusti 2004

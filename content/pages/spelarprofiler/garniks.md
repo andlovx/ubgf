@@ -1,19 +1,11 @@
 ---
-title: Garniks
+title: Garnik Shahbandari
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/spelarprofiler-spelarbilder-garnik-s.png) | Namn | Garnik Shahbandari |
-| Födelseår |  | |
-| Civilstånd |  | |
-| Yrke |  | |
-| Spelat backgammon sedan |  | |
-| Medlemsnummer hos SBGF | 2659 | |
-| Högsta ranking hos SBGF |  | |
-| Backgammonmeriter |  | |
-| Spelar på internet? |  | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Garnik Shahbandari
+Bild: /media/spelarprofiler-spelarbilder-garnik-s.png
+SBGF-nummer: 2659
+```
 
-Uppdaterad 12 August, 2004 20:39
+Uppdaterad 12 augusti 2004

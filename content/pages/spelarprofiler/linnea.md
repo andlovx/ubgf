@@ -1,19 +1,16 @@
 ---
-title: Linnea
+title: Linnea Edlund
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/bilder-linnea.png) | Namn | Linnea Edlund |
-| Födelseår |  | |
-| Civilstånd |  | |
-| Yrke |  | |
-| Spelat backgammon sedan | 2023 | |
-| Medlemsnummer hos SBGF | 2737 | |
-| Högsta ranking hos SBGF |  | |
-| Backgammonmeriter | Vinnare av Dubbeln på Uppsala Open 2024 (tillsammans med [Patrick Kimari](/p/spelarprofiler/patrick)) | |
-| Spelar på internet? |  | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Linnea Edlund
+Bild: /media/bilder-linnea.png
+Spelar sedan: 2023
+SBGF-nummer: 2737
+```
 
-Uppdaterad 12 August, 2004 20:39
+## Meriter
+
+- Vinnare av Dubbeln på Uppsala Open 2024 (tillsammans med [Patrick Kimari](/p/spelarprofiler/patrick))
+
+Uppdaterad 12 augusti 2004

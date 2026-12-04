@@ -1,19 +1,11 @@
 ---
-title: Larsj
+title: Lars Järdö
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/spelarprofiler-spelarbilder-lars.png) | Namn | Lars Järdö |
-| Födelseår |  | |
-| Civilstånd |  | |
-| Yrke |  | |
-| Spelat backgammon sedan |  | |
-| Medlemsnummer hos SBGF | 2532 | |
-| Högsta ranking hos SBGF |  | |
-| Backgammonmeriter |  | |
-| Spelar på internet? |  | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Lars Järdö
+Bild: /media/spelarprofiler-spelarbilder-lars.png
+SBGF-nummer: 2532
+```
 
-Uppdaterad 12 August, 2004 20:39
+Uppdaterad 12 augusti 2004

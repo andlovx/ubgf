@@ -1,19 +1,16 @@
 ---
-title: Joakim
+title: Joakim Tengstrand
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/pj-pj2017-vinnare-host17.jpg) | Namn | Joakim Tengstrand |
-| Födelseår |  | |
-| Civilstånd |  | |
-| Yrke |  | |
-| Spelat backgammon sedan |  | |
-| Medlemsnummer hos SBGF | 2421 | |
-| Högsta ranking hos SBGF | 8 (Maxrating 1741) | |
-| Backgammonmeriter | Vinnare Uppsalamästerskapet 1997, Poängjakten Hösten 2017, Hösten 2018, Våren 2022 och 2023 samt Poängjaktslutspelet Våren 2018, Våren 2022 och 2023. | |
-| Spelar på internet? |  | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Joakim Tengstrand
+Bild: /media/pj-pj2017-vinnare-host17.jpg
+SBGF-nummer: 2421
+Högsta ranking: 8 (Maxrating 1741)
+```
 
-Uppdaterad
+## Meriter
+
+- Vinnare Uppsalamästerskapet 1997
+- Poängjakten hösten 2017, hösten 2018, våren 2022 och 2023
+- Poängjaktslutspelet våren 2018, våren 2022 och 2023

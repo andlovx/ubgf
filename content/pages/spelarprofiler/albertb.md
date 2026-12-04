@@ -1,19 +1,16 @@
 ---
-title: Albertb
+title: Albert Baghdasarian
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/pj-slutspel-pjslutspelvar24-vinnare.jpg) (Albert till höger) | Namn | Albert Baghdasarian |
-| Födelseår |  | |
-| Civilstånd |  | |
-| Yrke |  | |
-| Spelat backgammon sedan |  | |
-| Medlemsnummer hos SBGF | 2554 | |
-| Högsta ranking hos SBGF |  | |
-| Backgammonmeriter | Vinnare av Poängjaktslutspelet Våren 2024 och Våren 2026 | |
-| Spelar på internet? |  | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Albert Baghdasarian
+Bild: /media/pj-slutspel-pjslutspelvar24-vinnare.jpg
+Bildtext: (Albert till höger)
+SBGF-nummer: 2554
+```
 
-Uppdaterad 12 August, 2004 20:39
+## Meriter
+
+- Vinnare av Poängjaktslutspelet våren 2024 och våren 2026
+
+Uppdaterad 12 augusti 2004

@@ -162,6 +162,39 @@ describe('MarkdownRenderer', () => {
   });
 });
 
+describe('PlayerProfile', () => {
+  const renderer = new MarkdownRenderer();
+
+  it('renders a spelarprofil block as the picture, the name and the facts', () => {
+    const html = renderer.render(
+      [
+        '```spelarprofil',
+        'Namn: Robert Ricciuti',
+        'Bild: /media/robertr.jpg',
+        'Kallas vid brädet: Vargen',
+        'Född: 1963',
+        'Yrke:',
+        'Spelar på internet: [Heroes](https://heroes.example) <script>x</script>',
+        '```',
+        '',
+        '## Meriter',
+      ].join('\n'),
+    );
+    expect(html).toContain(
+      '<div class="profile-photo"><img src="/media/robertr.jpg" alt="Robert Ricciuti" />',
+    );
+    expect(html).toContain('<h1>Robert Ricciuti</h1>');
+    expect(html).toContain('<p class="profile-nickname">Kallas vid brädet ”Vargen”</p>');
+    expect(html).toContain(
+      '<span class="profile-label">Född</span><span class="profile-value">1963</span>',
+    );
+    expect(html).not.toContain('Yrke');
+    expect(html).toContain('<a href="https://heroes.example">Heroes</a>');
+    expect(html).not.toContain('<script');
+    expect(html).toContain('<h2>Meriter</h2>');
+  });
+});
+
 describe('PageStore', () => {
   let dir: string;
   let store: PageStore;

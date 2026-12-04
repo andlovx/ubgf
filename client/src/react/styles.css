@@ -551,3 +551,92 @@
 .mdxeditor [data-editor-block-type='image'] {
   display: block;
 }
+
+/*
+ * A player profile (a `spelarprofil` block, server/src/PlayerProfile.ts): the
+ * picture with the name, the nickname and the facts beside it, each fact a small
+ * label over its value. On a narrow screen the picture is above the rest.
+ */
+.markdown .profile {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem 3rem;
+  align-items: start;
+  margin-bottom: 2.5rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid var(--mui-palette-divider);
+}
+
+@media (min-width: 700px) {
+  .markdown .profile:has(> .profile-photo) {
+    grid-template-columns: minmax(0, 22rem) minmax(0, 1fr);
+  }
+}
+
+.markdown .profile-photo img {
+  width: 100%;
+  margin: 0;
+}
+
+.markdown .profile-caption {
+  margin: 0.5rem 0 0;
+  color: var(--mui-palette-text-secondary);
+  font-size: 0.95rem;
+}
+
+.markdown .profile-kicker,
+.markdown .profile-label {
+  color: var(--mui-palette-text-secondary);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.markdown .profile-kicker {
+  margin: 0 0 0.25rem;
+}
+
+.markdown .profile h1 {
+  margin: 0;
+}
+
+.markdown .profile-nickname {
+  margin: 0.5rem 0 0;
+  color: var(--mui-palette-text-secondary);
+  font-size: 1.15rem;
+  font-style: italic;
+}
+
+.markdown .profile-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+  gap: 1.25rem 2rem;
+  margin-top: 2rem;
+}
+
+.markdown .profile-fact > span {
+  display: block;
+}
+
+.markdown .profile-value {
+  margin-top: 0.15rem;
+  color: #dcd9d2;
+  font-size: 1.15rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+/* The text after a profile keeps the length of line of a reading column. */
+.markdown .profile ~ :is(p, ul, ol) {
+  max-width: 48rem;
+}
+
+/* The merits under a profile are listed with small red points, as in the sketch. */
+.markdown .profile ~ ul > li::marker {
+  color: #e0343c;
+}
+
+.markdown .profile ~ :is(ul, ol) > li {
+  margin: 0.3rem 0;
+}

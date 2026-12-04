@@ -94,6 +94,8 @@ Two folders are renamed so that their pages sit under the menu page they belong 
 
 Pages in sub directories do not appear in the menus. A visitor reaches them through the links, and each shows a link back to the top-level page with the same name as its directory, when there is one (`spelarprofiler/johan` links back to Spelarprofiler).
 
+The player profiles were rewritten once after the import, into a `spelarprofil` block with the facts and ordinary Markdown for the merits (see `server/src/PlayerProfile.ts`). Importing them again brings back the old tables of the old site.
+
 **One level at a time.** The newly imported pages contain links to the old site of their own. Those are left alone in the same run, which ends by saying how many remain. Each run reaches one level further into the old site; `--all` repeats the runs until one imports nothing new (at most 12). On the real site that took three rounds and gave about 1000 pages and 38 MB of images.
 
 **Running it again is safe.** A page that already exists is not fetched again (without `--force`), but links to it are still rewritten. Existing pages are changed only in their link addresses; the rest of their text, including hand edits, is untouched.

@@ -1,17 +1,9 @@
 ---
-title: Razmik
+title: Razmik Mehrabi
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/spelarprofiler-spelarbilder-razmik.jpg) | Namn | Razmik Mehrabi |
-| Födelseår |  | |
-| Civilstånd |  | |
-| Yrke |  | |
-| Spelat backgammon sedan |  | |
-| Medlemsnummer hos SBGF | 2666 | |
-| Högsta ranking hos SBGF |  | |
-| Backgammonmeriter |  | |
-| Spelar på internet? |  | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Razmik Mehrabi
+Bild: /media/spelarprofiler-spelarbilder-razmik.jpg
+SBGF-nummer: 2666
+```

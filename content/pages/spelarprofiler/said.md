@@ -1,19 +1,14 @@
 ---
-title: Said
+title: Said haffo
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/bilder-said.jpg) | Namn | Said haffo |
-| Födelseår |  | |
-| Civilstånd |  | |
-| Yrke |  | |
-| Spelat backgammon sedan |  | |
-| Medlemsnummer hos SBGF |  | |
-| Högsta ranking hos SBGF |  | |
-| Backgammonmeriter | Vinnare Poängjakten Hösten 2006 samt Hösten 2004. | |
-| Spelar på internet? |  | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Said haffo
+Bild: /media/bilder-said.jpg
+```
 
-Uppdaterad 8 September, 2010 20:03
+## Meriter
+
+- Vinnare Poängjakten hösten 2006 samt hösten 2004
+
+Uppdaterad 8 september 2010

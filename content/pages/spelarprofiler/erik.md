@@ -1,19 +1,10 @@
 ---
-title: Erik
+title: Erik Zetterman
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/bilder-erik.jpg) | Namn | Erik Zetterman |
-| Födelseår |  | |
-| Civilstånd |  | |
-| Yrke |  | |
-| Spelat backgammon sedan |  | |
-| Medlemsnummer hos SBGF |  | |
-| Högsta ranking hos SBGF |  | |
-| Backgammonmeriter |  | |
-| Spelar på internet? |  | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Erik Zetterman
+Bild: /media/bilder-erik.jpg
+```
 
-Uppdaterad 10 November, 2004 21:13
+Uppdaterad 10 november 2004

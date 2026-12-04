@@ -1,19 +1,15 @@
 ---
-title: Robertk
+title: Robert Karlsson
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/pj-slutspel-pjslutspelvar24-pj-vinnare-vt24.jpg) | Namn | Robert Karlsson |
-| Födelseår |  | |
-| Civilstånd |  | |
-| Yrke |  | |
-| Spelat backgammon sedan |  | |
-| Medlemsnummer hos SBGF | 2596 | |
-| Högsta ranking hos SBGF |  | |
-| Backgammonmeriter | Vinnare av Poängjakten Våren 2024och Våren 2026 | |
-| Spelar på internet? |  | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Robert Karlsson
+Bild: /media/pj-slutspel-pjslutspelvar24-pj-vinnare-vt24.jpg
+SBGF-nummer: 2596
+```
 
-Uppdaterad 12 August, 2004 20:39
+## Meriter
+
+- Vinnare av Poängjakten våren 2024 och våren 2026
+
+Uppdaterad 12 augusti 2004
