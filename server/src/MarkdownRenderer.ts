@@ -1,4 +1,4 @@
-import { marked } from 'marked';
+import { Marked, marked, type Tokens } from 'marked';
 import sanitizeHtml from 'sanitize-html';
 
 /** Renders Markdown to sanitized HTML. */
@@ -43,7 +43,8 @@ export class MarkdownRenderer {
       td: MarkdownRenderer.CELL_CLASSES,
       // Green or red text for a rise or a fall, such as the changes on the ranking list,
       // and grey text for what counts less, such as a player with too few matches.
-      span: ['up', 'down', 'muted'],
+      // And a picture with its caption (see `figure`).
+      span: ['up', 'down', 'muted', 'figure', 'caption'],
       // Tournament brackets: one column per round, each with its matches.
       // And panels side by side, such as the explanations under Poängjakten.
       div: ['bracket', 'bracket-round', 'panels', 'panel'],
@@ -51,9 +52,40 @@ export class MarkdownRenderer {
     },
   };
 
+  /**
+   * A picture with a title, `![alt](src "title")`, gets the title as a caption
+   * below it. The caption is Markdown, so it can hold a link:
+   * `![Robert](/media/a.jpg "Vinnare, [Robert Karlsson](/p/spelare)")`.
+   * Spans rather than `<figure>`, since the picture is inside a paragraph.
+   * Pictures in the same paragraph are set side by side (styles.css).
+   */
+  private static figure({ href, title, text }: Tokens.Image): string | false {
+    if (!title) return false;
+    const escape = MarkdownRenderer.escape;
+    const caption = marked.parseInline(title, { async: false, gfm: true });
+    return (
+      `<span class="figure"><img src="${escape(href)}" alt="${escape(text)}">` +
+      `<span class="caption">${caption}</span></span>`
+    );
+  }
+
+  private static escape(text: string): string {
+    return text
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  private readonly marked = new Marked({
+    async: false,
+    gfm: true,
+    renderer: { image: MarkdownRenderer.figure },
+  });
+
   /** Markdown to HTML. Output is sanitized, so it is safe to inject into the client. */
   render(markdown: string): string {
-    const html = marked.parse(markdown, { async: false, gfm: true });
+    const html = this.marked.parse(markdown, { async: false });
     return sanitizeHtml(html, MarkdownRenderer.SANITIZE_OPTIONS);
   }
 }
