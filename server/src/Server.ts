@@ -4,6 +4,7 @@ import { Config } from './Config.js';
 import { Db } from './Db.js';
 import { ImageStore } from './ImageStore.js';
 import { PageStore } from './PageStore.js';
+import { ResultsStore } from './ResultsStore.js';
 
 /** Wires the real dependencies together and runs the HTTP server. */
 export class Server {
@@ -20,6 +21,7 @@ export class Server {
       this.db,
       new PageStore(this.config.pagesDir),
       new ImageStore(this.config.imagesDir),
+      new ResultsStore(this.config.resultsDir),
     );
   }
 
@@ -55,7 +57,8 @@ export class Server {
       if (config.superUsers.length === 0) {
         console.warn('SUPER_USERS is empty: nobody can manage administrators; see .env.example.');
       }
-      if (config.devLogin) console.warn('DEV_LOGIN is enabled: anyone can log in as any existing user.');
+      if (config.devLogin)
+        console.warn('DEV_LOGIN is enabled: anyone can log in as any existing user.');
     });
 
     for (const signal of ['SIGINT', 'SIGTERM'] as const) {

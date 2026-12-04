@@ -87,3 +87,120 @@ export interface PageInput {
   /** Empty for a page shown as usual. */
   redirect: string;
 }
+
+// --- results: players, tournaments and Poängjakten ------------------------------
+
+/** A player in the club's list. A match names a player by `name` or `alias`. */
+export interface Player {
+  name: string;
+  alias?: string;
+  startRating: number;
+  sbgf?: number;
+  profile?: string;
+}
+
+/** A player with what the results say about them. */
+export interface PlayerRow extends Player {
+  rating: number;
+  lastMatch: string | null;
+  /** Has played a match in the last year. */
+  active: boolean;
+}
+
+export interface TournamentMatch {
+  p1: string;
+  p2: string;
+  s1?: number;
+  s2?: number;
+  /** Won on walk-over. */
+  wo?: boolean;
+  stream?: string;
+  xg?: { file: string; pr1?: number; pr2?: number };
+}
+
+export interface TournamentRound {
+  round: number;
+  length: number;
+  matches: TournamentMatch[];
+  /** The tournament's winner, on its last round. */
+  winner?: string;
+  /** Monrad: who won in this round. A cup leaves it out. */
+  winners?: string[];
+}
+
+export interface Tournament {
+  name: string;
+  poangjakt: boolean;
+  testformat?: boolean;
+  sbgfId?: number;
+  rounds: TournamentRound[];
+}
+
+/** A tournament in the list under Admin. */
+export interface TournamentSummary {
+  id: string;
+  date: string;
+  time: string;
+  name: string;
+  poangjakt: boolean;
+  monrad: boolean;
+  players: number;
+  winner: string | null;
+}
+
+export interface TournamentDocument {
+  id: string;
+  date: string;
+  time: string;
+  tournament: Tournament;
+}
+
+export interface TournamentInput {
+  date: string;
+  time: string;
+  tournament: Tournament;
+}
+
+export interface Season {
+  year: number;
+  term: 'var' | 'host';
+  start: string;
+  end: string;
+}
+
+/** What the last "Räkna om allt" did. */
+export interface RebuildStatus {
+  at: string;
+  ok: boolean;
+  tournaments: number;
+  players: number;
+  pagesWritten: number;
+  errors: string[];
+  warnings: string[];
+}
+
+/** A tournament SBGF has registered that is not fetched yet, with what the server proposes. */
+export interface SbgfTournament {
+  id: number;
+  date: string;
+  name: string;
+  /** The club's own, judging by its name. SBGF lists every club's tournaments. */
+  club: boolean;
+  /** Proposed to count in Poängjakten. */
+  poangjakt: boolean;
+}
+
+export interface SbgfSearch {
+  tournaments: SbgfTournament[];
+  /** How many tournaments of the period are already fetched, and so left out. */
+  alreadyFetched: number;
+}
+
+/** A tournament fetched from SBGF, to be checked and saved. */
+export interface SbgfDraft {
+  sbgfId: number;
+  date: string;
+  time: string;
+  tournament: Tournament;
+  unknownPlayers: { name: string; sbgf: number }[];
+}

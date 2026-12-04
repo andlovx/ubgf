@@ -1,0 +1,98 @@
+{
+  "name": "UBGF Poängjaktsslutspel våren 2023",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Anders",
+          "stream": "https://www.youtube.com/watch?v=-JRK185U-xU&list=PLWO5vijiDbcTySDYupNgL7FMrwSfiDMZN&index=2&pp=gAQBiAQB"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Dennis",
+          "stream": "https://www.youtube.com/watch?v=6zLkgQyue3M&list=PLWO5vijiDbcTySDYupNgL7FMrwSfiDMZN&index=1&pp=gAQBiAQB"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Albert"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Dan",
+          "stream": "https://www.youtube.com/watch?v=9GL6vFz5gzc&list=PLWO5vijiDbcTySDYupNgL7FMrwSfiDMZN&index=3&pp=gAQBiAQB"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Dennis",
+          "stream": "https://www.youtube.com/watch?v=z9lx09d-dSM&list=PLWO5vijiDbcTySDYupNgL7FMrwSfiDMZN&index=4&t=611s&pp=gAQBiAQB"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Johan"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Razmik",
+          "stream": "https://www.youtube.com/watch?v=ZO8OGVErAnE&list=PLWO5vijiDbcTySDYupNgL7FMrwSfiDMZN&index=5&pp=gAQBiAQB"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Johan",
+          "stream": "https://www.youtube.com/watch?v=r1g0w5eShjE&list=PLWO5vijiDbcTySDYupNgL7FMrwSfiDMZN&index=6&pp=gAQBiAQB"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=A2tvDHUcPi0&list=PLWO5vijiDbcTySDYupNgL7FMrwSfiDMZN&index=7&pp=gAQBiAQB"
+        }
+      ],
+      "winner": "Jocke"
+    }
+  ]
+}

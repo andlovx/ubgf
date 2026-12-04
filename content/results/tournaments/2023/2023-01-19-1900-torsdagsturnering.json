@@ -1,0 +1,102 @@
+{
+  "name": "UBGF Torsdagsturnering VT#1",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Bijan",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Mahmoud Kh",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Savas",
+          "p2": "Dennis"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Dennis"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Ali"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Dennis"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Ali",
+          "xg": {
+            "file": "2023-01-19-Ali-Jocke-7p.xg",
+            "pr1": 7.75,
+            "pr2": 9.82
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Dennis",
+          "p2": "Ali",
+          "stream": "https://www.youtube.com/watch?v=0el7G3bQLrY&list=PLWO5vijiDbcTjJ_IoGBxI3O_ngCLxuR5U&index=5",
+          "xg": {
+            "file": "2023-01-19-Dennis-Ali-torsdagsturnering-7p.xg",
+            "pr1": 7.25,
+            "pr2": 11.48
+          }
+        }
+      ],
+      "winner": "Ali"
+    }
+  ]
+}

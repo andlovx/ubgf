@@ -1,0 +1,115 @@
+{
+  "name": "UBGF Torsdagsturnering HT#5",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Ani"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Dan",
+          "stream": "https://www.youtube.com/watch?v=2N59IpOH99E&list=PLWO5vijiDbcS-lTWAn-acaAAjjmwAaDMz&index=1",
+          "xg": {
+            "file": "2022-09-29-Jocke-Dan-torsdagsturnering-5p.xg",
+            "pr1": 4.97,
+            "pr2": 5.84
+          }
+        },
+        {
+          "p1": "Einar",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Åsa G",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jonas",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Dan",
+          "stream": "https://www.youtube.com/watch?v=Z-MITgbAwc8&list=PLWO5vijiDbcS-lTWAn-acaAAjjmwAaDMz&index=2",
+          "xg": {
+            "file": "2022-09-29-Micke-Dan-torsdagsturnering-5p.xg",
+            "pr1": 9.81,
+            "pr2": 15.05
+          }
+        },
+        {
+          "p1": "Einar",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Åsa G"
+        },
+        {
+          "p1": "Jonas",
+          "p2": "Cilla"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Dan",
+          "p2": "Einar",
+          "stream": "https://www.youtube.com/watch?v=1snVbI6fuAk&list=PLWO5vijiDbcS-lTWAn-acaAAjjmwAaDMz&index=3",
+          "xg": {
+            "file": "2022-09-29-Einar-Dan-torsdagsturnering-5p.xg",
+            "pr1": 9.35,
+            "pr2": 4.36
+          }
+        },
+        {
+          "p1": "Sia",
+          "p2": "Jonas"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Dan",
+          "p2": "Jonas",
+          "stream": "https://www.youtube.com/watch?v=g_Hig9pzPRY&list=PLWO5vijiDbcS-lTWAn-acaAAjjmwAaDMz&index=4",
+          "xg": {
+            "file": "2022-09-29-Jonas-Dan-torsdagsturnering-7p.xg",
+            "pr1": 8.28,
+            "pr2": 11.97
+          }
+        }
+      ],
+      "winner": "Dan"
+    }
+  ]
+}

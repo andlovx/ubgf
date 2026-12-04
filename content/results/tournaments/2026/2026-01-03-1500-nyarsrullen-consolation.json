@@ -1,0 +1,121 @@
+{
+  "name": "Nyårsrullen Consolation",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Cilla Clark",
+          "p2": "Linnea Edlund",
+          "s1": 1942,
+          "s2": 2737
+        },
+        {
+          "p1": "Sara Nygren",
+          "p2": "Jalil Kiabi",
+          "s1": 3035,
+          "s2": 769
+        },
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Bye",
+          "s1": 2132,
+          "s2": 11100
+        },
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Bye",
+          "s1": 2554,
+          "s2": 11100
+        },
+        {
+          "p1": "Hans Moberg",
+          "p2": "Bye",
+          "s1": 677,
+          "s2": 11100
+        },
+        {
+          "p1": "Eva Castensson",
+          "p2": "Bye",
+          "s1": 1639,
+          "s2": 11100
+        },
+        {
+          "p1": "Jonas Bergkvist",
+          "p2": "Bye",
+          "s1": 2530,
+          "s2": 11100
+        },
+        {
+          "p1": "Zhina Bergström",
+          "p2": "Bye",
+          "s1": 1974,
+          "s2": 11100
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Sara Nygren",
+          "p2": "Cilla Clark",
+          "s1": 3035,
+          "s2": 1942
+        },
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Albert Baghdasarian",
+          "s1": 2132,
+          "s2": 2554
+        },
+        {
+          "p1": "Hans Moberg",
+          "p2": "Eva Castensson",
+          "s1": 677,
+          "s2": 1639
+        },
+        {
+          "p1": "Zhina Bergström",
+          "p2": "Jonas Bergkvist",
+          "s1": 1974,
+          "s2": 2530
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Sara Nygren",
+          "p2": "Mehmet Özkan",
+          "s1": 3035,
+          "s2": 2132
+        },
+        {
+          "p1": "Zhina Bergström",
+          "p2": "Hans Moberg",
+          "s1": 1974,
+          "s2": 677
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Sara Nygren",
+          "p2": "Zhina Bergström",
+          "s1": 3035,
+          "s2": 1974
+        }
+      ],
+      "winner": "Sara Nygren"
+    }
+  ]
+}

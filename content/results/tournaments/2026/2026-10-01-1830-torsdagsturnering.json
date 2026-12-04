@@ -1,0 +1,103 @@
+{
+  "name": "UBGF torsdagsturnering HT #6",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Bijan Rafiee",
+          "s1": 2132,
+          "s2": 2781
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Cilla Clark",
+          "s1": 2596,
+          "s2": 1942
+        },
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Jonael Jerström Brewer",
+          "s1": 1021,
+          "s2": 3347
+        },
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Bye",
+          "s1": 2752,
+          "s2": 11100
+        },
+        {
+          "p1": "Charlie Victor",
+          "p2": "Ruzmik Shanazari",
+          "s1": 2485,
+          "s2": 3211
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Bye",
+          "s1": 2132,
+          "s2": 11100
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Bye",
+          "s1": 2596,
+          "s2": 11100
+        },
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Bye",
+          "s1": 1021,
+          "s2": 11100
+        },
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Charlie Victor",
+          "s1": 2752,
+          "s2": 2485
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Mehmet Özkan",
+          "s1": 2596,
+          "s2": 2132
+        },
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Dan Sandberg",
+          "s1": 2752,
+          "s2": 1021
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Zhouhaier Jha",
+          "s1": 2596,
+          "s2": 2752
+        }
+      ],
+      "winner": "Robert Karlsson"
+    }
+  ]
+}

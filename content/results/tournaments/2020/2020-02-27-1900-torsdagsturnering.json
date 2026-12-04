@@ -1,0 +1,135 @@
+{
+  "name": "UBGF Torsdagsturnering VT#8",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Charlie",
+          "p2": "Johan",
+          "stream": "https://www.youtube.com/watch?v=5tiaUV6__n8",
+          "xg": {
+            "file": "2020-02-27-Johan-Charlie-torsdagsturnering-7p.xg",
+            "pr1": 10.33,
+            "pr2": 5.81
+          }
+        },
+        {
+          "p1": "Ali",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2020-02-27-Jocke-Robert-torsdagsturnering-7p.xg",
+            "pr1": 15,
+            "pr2": 3.48
+          }
+        },
+        {
+          "p1": "Mahmoud",
+          "p2": "Alex"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Azam",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Ali",
+          "xg": {
+            "file": "2020-02-27-Ali-Johan-torsdagsturnering-7p.xg",
+            "pr1": 6.75,
+            "pr2": 8.86
+          }
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Alex",
+          "xg": {
+            "file": "2020-02-27-Jocke-Alex-torsdagsturnering-7p.xg",
+            "pr1": 8.02,
+            "pr2": 31.64
+          }
+        },
+        {
+          "p1": "Micke",
+          "p2": "Azam",
+          "stream": "https://www.youtube.com/watch?v=1rqGCJW_BZM",
+          "xg": {
+            "file": "2020-02-27-Micke-Azam-torsdagsturnering-7p.xg",
+            "pr1": 7.37,
+            "pr2": 18.4
+          }
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Fredrik"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2020-02-27-Ali-Jocke-torsdagsturnering-7p.xg",
+            "pr1": 4.6,
+            "pr2": 9.98
+          }
+        },
+        {
+          "p1": "Micke",
+          "p2": "Fredrik",
+          "stream": "https://www.youtube.com/watch?v=s5-LEluQY0c",
+          "xg": {
+            "file": "2020-02-27-Micke-FredrikAA-torsdagsturnering-7p.xg",
+            "pr1": 5.71,
+            "pr2": 20.83
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=qtGwmQSx4P4",
+          "xg": {
+            "file": "2020-02-27-Ali-Micke-torsdagsturnering-9p.xg",
+            "pr1": 5.24,
+            "pr2": 9.66
+          }
+        }
+      ],
+      "winner": "Ali"
+    }
+  ]
+}

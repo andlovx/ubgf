@@ -1,0 +1,161 @@
+{
+  "name": "UBGF Uppsala klubbmästerskap 2024 - main",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 13,
+      "matches": [
+        {
+          "p1": "Daniel",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Johan"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Hans",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Linnea",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Andreas",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Elis",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Bijan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 13,
+      "matches": [
+        {
+          "p1": "Daniel",
+          "p2": "Johan"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Hans",
+          "p2": "Linnea"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Andreas"
+        },
+        {
+          "p1": "Elis",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bijan"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Patrick"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 13,
+      "matches": [
+        {
+          "p1": "Daniel",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Hans"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Patrick"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 15,
+      "matches": [
+        {
+          "p1": "Daniel",
+          "p2": "Hans"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Patrick"
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "length": 17,
+      "matches": [
+        {
+          "p1": "Daniel",
+          "p2": "Micke"
+        }
+      ],
+      "winner": "Micke"
+    }
+  ]
+}

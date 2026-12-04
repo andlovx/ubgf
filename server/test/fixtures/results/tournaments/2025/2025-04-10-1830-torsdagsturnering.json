@@ -1,0 +1,121 @@
+{
+  "name": "UBGF torsdagsturnering VT #13 [2025-04-10]",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Bijan Rafiee",
+          "p2": "Bye",
+          "s1": 2781,
+          "s2": 11100
+        },
+        {
+          "p1": "Anders Lövgren",
+          "p2": "Bye",
+          "s1": 2671,
+          "s2": 11100
+        },
+        {
+          "p1": "Ali Marankoz",
+          "p2": "Cilla Clark",
+          "s1": 1972,
+          "s2": 1942
+        },
+        {
+          "p1": "Sara Nygren",
+          "p2": "Robert Karlsson",
+          "s1": 3035,
+          "s2": 2596
+        },
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Albert Baghdasarian",
+          "s1": 755,
+          "s2": 2554
+        },
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Robert Ricciuti",
+          "s1": 2752,
+          "s2": 571
+        },
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Dan Sandberg",
+          "s1": 2132,
+          "s2": 1021
+        },
+        {
+          "p1": "Dennis Nilsson",
+          "p2": "Fredrik Ångman",
+          "s1": 1409,
+          "s2": 2553
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Bijan Rafiee",
+          "p2": "Anders Lövgren",
+          "s1": 2781,
+          "s2": 2671
+        },
+        {
+          "p1": "Sara Nygren",
+          "p2": "Ali Marankoz",
+          "s1": 3035,
+          "s2": 1972
+        },
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Zhouhaier Jha",
+          "s1": 755,
+          "s2": 2752
+        },
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Dennis Nilsson",
+          "s1": 2132,
+          "s2": 1409
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Bijan Rafiee",
+          "p2": "Sara Nygren",
+          "s1": 2781,
+          "s2": 3035
+        },
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Andreas Gidlöf",
+          "s1": 2132,
+          "s2": 755
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Bijan Rafiee",
+          "p2": "Mehmet Özkan",
+          "s1": 2781,
+          "s2": 2132
+        }
+      ],
+      "winner": "Bijan Rafiee"
+    }
+  ]
+}

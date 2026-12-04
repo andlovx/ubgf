@@ -1,0 +1,91 @@
+{
+  "name": "UBGF Torsdagsturnering HT#5",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Fredrik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Mahmoud Kh"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Einar",
+          "p2": "Bijan"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Fredrik",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Einar"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Fredrik",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Einar"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Jocke"
+        }
+      ],
+      "winner": "Cilla"
+    }
+  ]
+}

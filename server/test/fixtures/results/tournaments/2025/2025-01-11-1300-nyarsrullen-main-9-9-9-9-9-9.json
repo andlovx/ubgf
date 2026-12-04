@@ -1,0 +1,295 @@
+{
+  "name": "UBGF Nyårsrullen 2025 - Main",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Bijan",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Jamil"
+        },
+        {
+          "p1": "Omid",
+          "p2": "Micke P"
+        },
+        {
+          "p1": "Madelene",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Johannes",
+          "p2": "Stefan Hö"
+        },
+        {
+          "p1": "Jonas Boväng",
+          "p2": "Ola H"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Lövet"
+        },
+        {
+          "p1": "Acef",
+          "p2": "Petter B"
+        },
+        {
+          "p1": "Robert R",
+          "p2": "Andreas"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Einar"
+        },
+        {
+          "p1": "Lena S",
+          "p2": "Marcus E"
+        },
+        {
+          "p1": "Johan E",
+          "p2": "John D"
+        },
+        {
+          "p1": "Bahram",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Roland",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Daniel",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ardeshir",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Konrad",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Lorena",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Nenne",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Sara",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Mattias",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jalil",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Linnea",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Behyad",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Essi",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jamshid",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Tommy B",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Bijan",
+          "p2": "Johan"
+        },
+        {
+          "p1": "Omid",
+          "p2": "Madelene"
+        },
+        {
+          "p1": "Stefan Hö",
+          "p2": "Jonas Boväng"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Acef"
+        },
+        {
+          "p1": "Robert R",
+          "p2": "Einar"
+        },
+        {
+          "p1": "Marcus E",
+          "p2": "John D"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Roland"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Daniel"
+        },
+        {
+          "p1": "Ardeshir",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Konrad",
+          "p2": "Lorena"
+        },
+        {
+          "p1": "Nenne",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Sara",
+          "p2": "Mattias"
+        },
+        {
+          "p1": "Jalil",
+          "p2": "Linnea"
+        },
+        {
+          "p1": "Behyad",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Essi",
+          "p2": "Jamshid"
+        },
+        {
+          "p1": "Tommy B",
+          "p2": "Albert"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Madelene"
+        },
+        {
+          "p1": "Stefan Hö",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Einar",
+          "p2": "Marcus E"
+        },
+        {
+          "p1": "Roland",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Konrad"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Sara"
+        },
+        {
+          "p1": "Jalil",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Essi",
+          "p2": "Tommy B"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Madelene",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Marcus E",
+          "p2": "Roland"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Sara"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Tommy B"
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Patrick",
+          "p2": "Roland"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Robert"
+        }
+      ]
+    },
+    {
+      "round": 6,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Patrick",
+          "p2": "Robert"
+        }
+      ],
+      "winner": "Patrick"
+    }
+  ]
+}

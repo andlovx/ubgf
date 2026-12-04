@@ -1,0 +1,103 @@
+{
+  "name": "UBGF Torsdagsturnering VT#2",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Bijan",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Andreas",
+          "p2": "Robert R"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Daniel",
+          "p2": "Mattias"
+        },
+        {
+          "p1": "Zou",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Sia"
+        }
+      ],
+      "winners": [
+        "Bijan",
+        "Andreas",
+        "Dan",
+        "Razmik",
+        "Daniel",
+        "Ali",
+        "Robert",
+        "Sia"
+      ]
+    },
+    {
+      "round": 2,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Zou",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Robert R"
+        },
+        {
+          "p1": "Bijan",
+          "p2": "Daniel"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Mattias"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Andreas",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Patrick"
+        }
+      ],
+      "winners": [
+        "Razmik",
+        "Mehmet",
+        "Daniel",
+        "Ali",
+        "Dan",
+        "Sia",
+        "Cilla",
+        "Patrick"
+      ]
+    }
+  ],
+  "testformat": true
+}

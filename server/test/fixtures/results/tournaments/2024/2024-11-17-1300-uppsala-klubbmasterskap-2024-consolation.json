@@ -1,0 +1,91 @@
+{
+  "name": "UBGF Uppsala klubbmästerskap 2024 - consolation",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Bijan",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Elis",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Linnea",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Andreas",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Razmik",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Elis"
+        },
+        {
+          "p1": "Linnea",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Andreas"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 11,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Andreas"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 13,
+      "matches": [
+        {
+          "p1": "Sia",
+          "p2": "Andreas"
+        }
+      ],
+      "winner": "Andreas"
+    }
+  ]
+}

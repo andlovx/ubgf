@@ -1,0 +1,119 @@
+{
+  "name": "UBGF Torsdagsturnering HT#12",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Robert",
+          "xg": {
+            "file": "2022-11-17-Jocke-Robert-torsdagsturnering-5p.xg",
+            "pr1": 6.66,
+            "pr2": 6.51
+          }
+        },
+        {
+          "p1": "Mika",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Micke",
+          "xg": {
+            "file": "2022-11-17-Johan-Micke-torsdagsturnering-5p.xg",
+            "pr1": 4.59,
+            "pr2": 2.73
+          }
+        },
+        {
+          "p1": "Dan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Einar",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Mika"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Dan",
+          "stream": "https://www.youtube.com/watch?v=pILTF-nlhOo&list=PLWO5vijiDbcRxAVocbms69ADAFzNWQfQv&index=2",
+          "xg": {
+            "file": "2022-11-17-Micke-Dan-torsdagsturnering-5p.xg",
+            "pr1": 7.81,
+            "pr2": 14.52
+          }
+        },
+        {
+          "p1": "Anders",
+          "p2": "Einar"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Razmik"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=FzLlAvhjVwA&list=PLWO5vijiDbcRxAVocbms69ADAFzNWQfQv&index=3",
+          "xg": {
+            "file": "2022-11-17-Micke-Robert-torsdagsturnering-5p.xg",
+            "pr1": 6.74,
+            "pr2": 1.52
+          }
+        },
+        {
+          "p1": "Einar",
+          "p2": "Razmik"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Razmik",
+          "stream": "https://www.youtube.com/watch?v=urLVZ2aYCKQ&list=PLWO5vijiDbcRxAVocbms69ADAFzNWQfQv&index=4",
+          "xg": {
+            "file": "2022-11-17-Micke-Razmik-torsdagsturnering-7p.xg",
+            "pr1": 11.25,
+            "pr2": 9.87
+          }
+        }
+      ],
+      "winner": "Micke"
+    }
+  ]
+}

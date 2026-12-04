@@ -8,6 +8,8 @@ Resultaten från torsdagsturneringarna hösten 2026. Välj ett datum för att se
 
 | Datum | Turnering | Spelare | Segrare |
 | --- | --- | --- | --- |
+| [2026-12-03](/p/turneringar/2026-2026-12-03-1830-torsdagsturnering) | UBGF torsdagsturnering HT #15 | 18 | Charlie Victor (2485) |
+| [2026-11-26](/p/turneringar/2026-2026-11-26-1830-torsdagsturnering) | UBGF torsdagsturnering HT #14 | 11 | Anders Lövgren (2671) |
 | [2026-11-19](/p/turneringar/2026-2026-11-19-1830-torsdagsturnering) | UBGF torsdagsturnering HT #13 | 12 | Ruzmik Shanazari (3211) |
 | [2026-11-12](/p/turneringar/2026-2026-11-12-1830-torsdagsturnering) | UBGF torsdagsturnering HT #12 | 14 | Cilla Clark (1942) |
 | [2026-11-05](/p/turneringar/2026-2026-11-05-1830-torsdagsturnering) | UBGF torsdagsturnering HT #11 | 15 | Ruzmik Shanazari (3211) |

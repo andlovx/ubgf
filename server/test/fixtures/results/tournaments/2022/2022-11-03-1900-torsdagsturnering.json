@@ -1,0 +1,96 @@
+{
+  "name": "UBGF Torsdagsturnering HT#10",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Fredrik",
+          "p2": "Johan"
+        },
+        {
+          "p1": "Mika",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Jonas"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Fredrik",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Jonas",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Sia"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Razmik",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Jonas",
+          "p2": "Micke"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Micke",
+          "xg": {
+            "file": "2022-11-03-Jocke-Micke-torsdagsturnering-7p.xg",
+            "pr1": 5.19,
+            "pr2": 6.03
+          }
+        }
+      ],
+      "winner": "Micke"
+    }
+  ]
+}

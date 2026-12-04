@@ -13,8 +13,8 @@ Resultaten från torsdagsturneringarna, termin för termin. Den pågående termi
 | 2024 | [Våren 24](/p/turneringar/2024-jaktindex-var) | [Hösten 24](/p/turneringar/2024-jaktindex-host) |
 | 2023 | [Våren 23](/p/turneringar/2023-jaktindex-var) | [Hösten 23](/p/turneringar/2023-jaktindex-host) |
 | 2022 | [Våren 22](/p/turneringar/2022-jaktindex-var) | [Hösten 22](/p/turneringar/2022-jaktindex-host) |
-| 2021 |  | [Hösten 21](/p/turneringar/2021-jaktindex-host) |
-| 2020 | [Våren 20](/p/turneringar/2020-jaktindex-var) |  |
+| 2021 | – | [Hösten 21](/p/turneringar/2021-jaktindex-host) |
+| 2020 | [Våren 20](/p/turneringar/2020-jaktindex-var) | – |
 | 2019 | [Våren 19](/p/pj/pj2019-jaktv19index) | [Hösten 19](/p/pj/pj2019-jakth19index) |
 | 2018 | [Våren 18](/p/pj/pj2018-jaktv18index) | [Hösten 18](/p/pj/pj2018-jakth18index) |
 | 2017 | [Våren 17](/p/pj/pj2017-jaktv17index) | [Hösten 17](/p/pj/pj2017-jakth17index) |

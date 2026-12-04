@@ -1,0 +1,121 @@
+{
+  "name": "UBGF torsdagsturnering VT #8",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Johan Källarsson",
+          "p2": "Bijan Rafiee",
+          "s1": 3244,
+          "s2": 2781
+        },
+        {
+          "p1": "Robert Ricciuti",
+          "p2": "Cilla Clark",
+          "s1": 571,
+          "s2": 1942
+        },
+        {
+          "p1": "Hans Moberg",
+          "p2": "Jacob Appelblom",
+          "s1": 677,
+          "s2": 3056
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Mattias Sundström",
+          "s1": 2596,
+          "s2": 3245
+        },
+        {
+          "p1": "Anders Lövgren",
+          "p2": "Bye",
+          "s1": 2671,
+          "s2": 11100
+        },
+        {
+          "p1": "Lars Kjestrup",
+          "p2": "Bye",
+          "s1": 780,
+          "s2": 11100
+        },
+        {
+          "p1": "Fredrik Ångman",
+          "p2": "Bye",
+          "s1": 2553,
+          "s2": 11100
+        },
+        {
+          "p1": "Ruzmik Shanazari",
+          "p2": "Bye",
+          "s1": 3211,
+          "s2": 11100
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert Ricciuti",
+          "p2": "Johan Källarsson",
+          "s1": 571,
+          "s2": 3244
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Hans Moberg",
+          "s1": 2596,
+          "s2": 677
+        },
+        {
+          "p1": "Lars Kjestrup",
+          "p2": "Anders Lövgren",
+          "s1": 780,
+          "s2": 2671
+        },
+        {
+          "p1": "Fredrik Ångman",
+          "p2": "Ruzmik Shanazari",
+          "s1": 2553,
+          "s2": 3211
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Robert Ricciuti",
+          "s1": 2596,
+          "s2": 571
+        },
+        {
+          "p1": "Lars Kjestrup",
+          "p2": "Fredrik Ångman",
+          "s1": 780,
+          "s2": 2553
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Lars Kjestrup",
+          "s1": 2596,
+          "s2": 780
+        }
+      ],
+      "winner": "Robert Karlsson"
+    }
+  ]
+}

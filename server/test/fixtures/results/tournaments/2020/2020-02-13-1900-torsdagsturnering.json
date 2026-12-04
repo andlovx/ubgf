@@ -1,0 +1,124 @@
+{
+  "name": "UBGF Torsdagsturnering VT#6",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Grishan",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Micke",
+          "xg": {
+            "file": "2020-02-13-Jocke-Micke-torsdagsturnering-7p.xg",
+            "pr1": 13.71,
+            "pr2": 7.17
+          }
+        },
+        {
+          "p1": "Garnik S",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Johan",
+          "stream": "https://www.youtube.com/watch?v=IuVto4IH6E0",
+          "xg": {
+            "file": "2020-02-13-Cilla-Johan-torsdagsturnering-7p.xg",
+            "pr1": 14.08,
+            "pr2": 4.98
+          }
+        },
+        {
+          "p1": "Robert",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Azam",
+          "p2": "Alex"
+        },
+        {
+          "p1": "Mahmoud",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Stefan Hö",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Albert",
+          "p2": "Jocke",
+          "stream": "https://www.youtube.com/watch?v=27ZF-RdKYoQ",
+          "xg": {
+            "file": "2020-02-13-Jocke-Albert-torsdagsturnering-7p.xg",
+            "pr1": 15.72,
+            "pr2": 4.46
+          }
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Johan",
+          "stream": "https://www.youtube.com/watch?v=8DGX-4sRqsg",
+          "xg": {
+            "file": "2020-02-13-Johan-Razmik-torsdagsturnering-7p.xg",
+            "pr1": 11.3,
+            "pr2": 3.94
+          }
+        },
+        {
+          "p1": "Ali",
+          "p2": "Alex"
+        },
+        {
+          "p1": "Mahmoud",
+          "p2": "Stefan Hö"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Razmik",
+          "xg": {
+            "file": "2020-02-13-Jocke-Razmik-torsdagsturnering-7p.xg",
+            "pr1": 14.87,
+            "pr2": 21.54
+          }
+        },
+        {
+          "p1": "Ali",
+          "p2": "Mahmoud"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Mahmoud",
+          "xg": {
+            "file": "2020-02-13-Jocke-Mahmoud-torsdagsturnering-7p.xg",
+            "pr1": 9.64,
+            "pr2": 13.35
+          }
+        }
+      ],
+      "winner": "Jocke"
+    }
+  ]
+}

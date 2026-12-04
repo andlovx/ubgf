@@ -1,0 +1,81 @@
+{
+  "name": "UBGF Torsdagsturnering VT#16",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Razmik",
+          "p2": "Johan",
+          "xg": {
+            "file": "2022-04-21-Johan-Razmik-torsdagsturnering-5p.xg",
+            "pr1": 18.99,
+            "pr2": 5.15
+          }
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Patrick",
+          "stream": "https://www.youtube.com/watch?v=0oRdTUDNBsk&list=PLWO5vijiDbcSQWaFWP5dyF6lCnAC7xbX_&index=1",
+          "xg": {
+            "file": "2022-04-21-Jocke-Patrick-torsdagsturnering-5p.xg",
+            "pr1": 8.2,
+            "pr2": 4.69
+          }
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Cilla",
+          "xg": {
+            "file": "2022-04-21-Johan-Cilla-torsdagsturnering-5p.xg",
+            "pr1": 5.4,
+            "pr2": 20.43
+          }
+        },
+        {
+          "p1": "Micke",
+          "p2": "Jocke",
+          "stream": "https://www.youtube.com/watch?v=w0u3gBT0owQ&list=PLWO5vijiDbcSQWaFWP5dyF6lCnAC7xbX_&index=2",
+          "xg": {
+            "file": "2022-04-21-Jocke-Micke-torsdagsturnering-5p.xg",
+            "pr1": 4.97,
+            "pr2": 10.63
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Johan",
+          "stream": "https://www.youtube.com/watch?v=0iAZNf0E8hU&list=PLWO5vijiDbcSQWaFWP5dyF6lCnAC7xbX_&index=3",
+          "xg": {
+            "file": "2022-04-21-Jocke-Johan-torsdagsturnering-5p.xg",
+            "pr1": 8.03,
+            "pr2": 5.77
+          }
+        }
+      ],
+      "winner": "Jocke"
+    }
+  ]
+}

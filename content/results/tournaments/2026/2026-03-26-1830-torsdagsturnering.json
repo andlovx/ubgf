@@ -1,0 +1,67 @@
+{
+  "name": "UBGF torsdagsturnering VT #12",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Albert Baghdasarian",
+          "s1": 2752,
+          "s2": 2554
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Cilla Clark",
+          "s1": 2596,
+          "s2": 1942
+        },
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Anders Lövgren",
+          "s1": 1021,
+          "s2": 2671
+        },
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Ruzmik Shanazari",
+          "s1": 2132,
+          "s2": 3211
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Zhouhaier Jha",
+          "s1": 2596,
+          "s2": 2752
+        },
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Dan Sandberg",
+          "s1": 2132,
+          "s2": 1021
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Mehmet Özkan",
+          "s1": 2596,
+          "s2": 2132
+        }
+      ],
+      "winner": "Robert Karlsson"
+    }
+  ]
+}

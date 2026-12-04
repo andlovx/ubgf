@@ -1,0 +1,108 @@
+{
+  "name": "UBGF Torsdagsturnering VT#21",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Connie",
+          "xg": {
+            "file": "2022-05-26-Jocke-Connie-torsdagsturnering-5p.xg",
+            "pr1": 8.7,
+            "pr2": 36.41
+          }
+        },
+        {
+          "p1": "Sia",
+          "p2": "Robert",
+          "stream": "https://www.youtube.com/watch?v=s9hsPcbxy20&list=PLWO5vijiDbcRKCtc-B7E4yUjse_zTQ_1u&index=1"
+        },
+        {
+          "p1": "Raymond",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Simon",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Sia",
+          "xg": {
+            "file": "2022-05-26-Jocke-Sia-torsdagsturnering-5p.xg",
+            "pr1": 9.33,
+            "pr2": 6.51
+          }
+        },
+        {
+          "p1": "Raymond",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Simon",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Albert"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Sia",
+          "p2": "Raymond"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Albert",
+          "stream": "https://www.youtube.com/watch?v=5RUQHemgi8k&list=PLWO5vijiDbcRKCtc-B7E4yUjse_zTQ_1u&index=2",
+          "xg": {
+            "file": "2022-05-26-Micke-Albert-torsdagsturnering-5p.xg",
+            "pr1": 8.08,
+            "pr2": 14.6
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Sia",
+          "p2": "Albert"
+        }
+      ],
+      "winner": "Albert"
+    }
+  ]
+}

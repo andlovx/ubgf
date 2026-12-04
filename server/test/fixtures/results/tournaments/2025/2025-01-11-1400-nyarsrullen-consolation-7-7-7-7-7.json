@@ -1,0 +1,161 @@
+{
+  "name": "UBGF Nyårsrullen 2025 - Consolation",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Micke P",
+          "p2": "Nenne"
+        },
+        {
+          "p1": "Andreas",
+          "p2": "Petter B"
+        },
+        {
+          "p1": "Daniel",
+          "p2": "Jamshid"
+        },
+        {
+          "p1": "Linnea",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Ardeshir",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Johan E",
+          "p2": "Behyad"
+        },
+        {
+          "p1": "Jamil",
+          "p2": "Johannes"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ola H",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Lorena",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Lövet",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Mattias",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Bye",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Bahram",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Lena S",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Micke P",
+          "p2": "Andreas"
+        },
+        {
+          "p1": "Jamshid",
+          "p2": "Linnea"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Behyad"
+        },
+        {
+          "p1": "Johannes",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Ola H",
+          "p2": "Lorena"
+        },
+        {
+          "p1": "Lövet",
+          "p2": "Mattias"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Bahram",
+          "p2": "Lena S"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Andreas",
+          "p2": "Jamshid"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Ola H",
+          "p2": "Mattias"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Bahram"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Andreas",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Mattias",
+          "p2": "Mehmet"
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Andreas",
+          "p2": "Mehmet"
+        }
+      ],
+      "winner": "Mehmet"
+    }
+  ]
+}

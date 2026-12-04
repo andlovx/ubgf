@@ -1,0 +1,121 @@
+{
+  "name": "UBGF Klubbmästerskap",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 13,
+      "matches": [
+        {
+          "p1": "Cilla Clark",
+          "p2": "Mehmet Özkan",
+          "s1": 1942,
+          "s2": 2132
+        },
+        {
+          "p1": "Johan Norberg",
+          "p2": "Jakob Johansson",
+          "s1": 2486,
+          "s2": 3207
+        },
+        {
+          "p1": "Daniel Robertsson",
+          "p2": "Robert Karlsson",
+          "s1": 2688,
+          "s2": 2596
+        },
+        {
+          "p1": "Ruzmik Shanazari",
+          "p2": "Bye",
+          "s1": 3211,
+          "s2": 11100
+        },
+        {
+          "p1": "Anders Lövgren",
+          "p2": "Bye",
+          "s1": 2671,
+          "s2": 11100
+        },
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Bye",
+          "s1": 2752,
+          "s2": 11100
+        },
+        {
+          "p1": "Patrick Kimari",
+          "p2": "Bye",
+          "s1": 2487,
+          "s2": 11100
+        },
+        {
+          "p1": "Ali Marankoz",
+          "p2": "Bye",
+          "s1": 1972,
+          "s2": 11100
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 13,
+      "matches": [
+        {
+          "p1": "Johan Norberg",
+          "p2": "Cilla Clark",
+          "s1": 2486,
+          "s2": 1942
+        },
+        {
+          "p1": "Daniel Robertsson",
+          "p2": "Ruzmik Shanazari",
+          "s1": 2688,
+          "s2": 3211
+        },
+        {
+          "p1": "Anders Lövgren",
+          "p2": "Zhouhaier Jha",
+          "s1": 2671,
+          "s2": 2752
+        },
+        {
+          "p1": "Ali Marankoz",
+          "p2": "Patrick Kimari",
+          "s1": 1972,
+          "s2": 2487
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 15,
+      "matches": [
+        {
+          "p1": "Daniel Robertsson",
+          "p2": "Johan Norberg",
+          "s1": 2688,
+          "s2": 2486
+        },
+        {
+          "p1": "Ali Marankoz",
+          "p2": "Anders Lövgren",
+          "s1": 1972,
+          "s2": 2671
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 17,
+      "matches": [
+        {
+          "p1": "Ali Marankoz",
+          "p2": "Daniel Robertsson",
+          "s1": 1972,
+          "s2": 2688
+        }
+      ],
+      "winner": "Ali Marankoz"
+    }
+  ]
+}

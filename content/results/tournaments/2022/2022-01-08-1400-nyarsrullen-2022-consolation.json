@@ -1,0 +1,94 @@
+{
+  "name": "UBGF Nyårsrullen 2022 - Consolation",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 13,
+      "matches": [
+        {
+          "p1": "Bye",
+          "p2": "Jokern"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Åsa S"
+        },
+        {
+          "p1": "Lars J",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Bye",
+          "p2": "Annelie S"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Bye",
+          "p2": "Mattias"
+        },
+        {
+          "p1": "Bye",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "David A",
+          "p2": "Jalil"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 13,
+      "matches": [
+        {
+          "p1": "Jokern",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Annelie S"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Mattias",
+          "stream": "https://www.youtube.com/watch?v=bQ_n3ePY8QU&list=PLWO5vijiDbcRyXg1NvrR8XLJYf1Dw6POW&index=4"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Jalil"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 13,
+      "matches": [
+        {
+          "p1": "Jokern",
+          "p2": "Annelie S"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Jalil",
+          "stream": "https://www.youtube.com/watch?v=rLGPRn1sOAg&list=PLWO5vijiDbcRyXg1NvrR8XLJYf1Dw6POW&index=5"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 13,
+      "matches": [
+        {
+          "p1": "Annelie S",
+          "p2": "Johan",
+          "stream": "https://www.youtube.com/watch?v=QYF0W0e04hM&list=PLWO5vijiDbcRyXg1NvrR8XLJYf1Dw6POW&index=8"
+        }
+      ],
+      "winner": "Annelie S"
+    }
+  ]
+}

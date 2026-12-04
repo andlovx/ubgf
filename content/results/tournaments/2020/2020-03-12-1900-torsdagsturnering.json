@@ -1,0 +1,119 @@
+{
+  "name": "UBGF Torsdagsturnering VT#10",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Charlie",
+          "stream": "https://www.youtube.com/watch?v=asG-1xdFst8",
+          "xg": {
+            "file": "2020-03-12-Charlie-Micke-torsdagsturnering-7p.xg",
+            "pr1": 12.55,
+            "pr2": 16.3
+          }
+        },
+        {
+          "p1": "Albert",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Alex",
+          "p2": "Patrick",
+          "xg": {
+            "file": "2020-03-12-Patrick-Alex-torsdagsturnerig-7p.xg",
+            "pr1": 12.6,
+            "pr2": 7.72
+          }
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Meruzhan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Charlie",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Jocke",
+          "stream": "https://www.youtube.com/watch?v=8BvDR6CTLk8",
+          "xg": {
+            "file": "2020-03-12-Patrick-Jocke-torsdagsturnering-7p.xg",
+            "pr1": 15.43,
+            "pr2": 21.38
+          }
+        },
+        {
+          "p1": "Meruzhan",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Robert"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Charlie",
+          "p2": "Patrick",
+          "stream": "https://www.youtube.com/watch?v=vV3NVG_KiF0",
+          "xg": {
+            "file": "2020-03-12-Patrick-Charlie-torsdagsturnering-7p.xg",
+            "pr1": 10.16,
+            "pr2": 2.82
+          }
+        },
+        {
+          "p1": "Ali",
+          "p2": "Cilla"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Patrick",
+          "p2": "Ali",
+          "xg": {
+            "file": "2020-03-12-Ali-Patrick-torsdagsturnering-9p.xg",
+            "pr1": 4.13,
+            "pr2": 6.58
+          }
+        }
+      ],
+      "winner": "Ali"
+    }
+  ]
+}

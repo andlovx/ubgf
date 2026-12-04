@@ -1,0 +1,91 @@
+{
+  "name": "UBGF Torsdagsturnering HT#10",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Karaman"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Mehmet",
+          "p2": "Karaman"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Cilla"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Mehmet",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Dennis"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Patrick",
+          "p2": "Dennis"
+        }
+      ],
+      "winner": "Patrick"
+    }
+  ]
+}

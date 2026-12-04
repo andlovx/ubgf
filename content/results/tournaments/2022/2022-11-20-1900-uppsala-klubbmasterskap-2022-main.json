@@ -1,0 +1,91 @@
+{
+  "name": "UBGF Uppsala klubbmästerskap 2022 - main",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 13,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 13,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Jocke"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 15,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Robert"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 17,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Robert"
+        }
+      ],
+      "winner": "Ali"
+    }
+  ]
+}

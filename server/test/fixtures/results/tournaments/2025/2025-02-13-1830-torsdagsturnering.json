@@ -1,0 +1,161 @@
+{
+  "name": "UBGF Torsdagsturnering VT#5",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Karaman",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Bijan",
+          "p2": "Robert R"
+        },
+        {
+          "p1": "Elis",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Sara",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Daniel",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Zou",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Mattias",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Andreas",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Karaman",
+          "p2": "Bijan"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Elis"
+        },
+        {
+          "p1": "Daniel",
+          "p2": "Sara"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Zou"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Mattias"
+        },
+        {
+          "p1": "Andreas",
+          "p2": "Robert"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Karaman",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Daniel",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Andreas",
+          "p2": "Dan"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Daniel",
+          "p2": "Karaman"
+        },
+        {
+          "p1": "Andreas",
+          "p2": "Fredrik"
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Daniel",
+          "p2": "Andreas"
+        }
+      ],
+      "winner": "Daniel"
+    }
+  ]
+}

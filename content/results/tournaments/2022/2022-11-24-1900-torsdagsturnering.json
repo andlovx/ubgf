@@ -1,0 +1,101 @@
+{
+  "name": "UBGF Torsdagsturnering HT#13",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Albert"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Mehmet",
+          "p2": "Patrick",
+          "xg": {
+            "file": "2022-11-24-Mehmet-Patrick-torsdagsturnering-5p.xg",
+            "pr1": 4.09,
+            "pr2": 4.7
+          }
+        },
+        {
+          "p1": "Robert",
+          "p2": "Anders"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Patrick",
+          "p2": "Robert",
+          "xg": {
+            "file": "2022-11-24-Robert-Patrick-torsdagsturnering-7p.xg",
+            "pr1": 5.15,
+            "pr2": 7.81
+          }
+        }
+      ],
+      "winner": "Robert"
+    }
+  ]
+}

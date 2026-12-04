@@ -1,4 +1,3 @@
-import DeleteOutlined from '@mui/icons-material/DeleteOutlined';
 import EditOutlined from '@mui/icons-material/EditOutlined';
 import KeyOutlined from '@mui/icons-material/KeyOutlined';
 import PersonAddAlt1 from '@mui/icons-material/PersonAddAlt1';
@@ -27,6 +26,7 @@ import { Permissions } from '../auth/Permissions';
 import { ROLE_NAMES } from '../text/labels';
 import { useSession } from './session';
 import { UserDialog } from './UserDialog';
+import { TrashIcon } from './TrashIcon';
 
 const ROLE_COLORS: Record<Role, 'default' | 'primary' | 'secondary'> = {
   user: 'default',
@@ -139,7 +139,7 @@ export function Users() {
                         title="Ta bort"
                         onClick={() => setRemoving(user)}
                       >
-                        <DeleteOutlined fontSize="small" />
+                        <TrashIcon fontSize="small" />
                       </IconButton>
                     </>
                   )}

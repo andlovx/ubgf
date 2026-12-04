@@ -1,0 +1,108 @@
+{
+  "name": "UBGF Torsdagsturnering VT#11",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Johannes",
+          "p2": "Jocke",
+          "stream": "https://www.youtube.com/watch?v=b83u2Lljlk0&list=PLWO5vijiDbcRN-0F1o4mcln63pfSNktZK&index=2",
+          "xg": {
+            "file": "2023-03-30-Jocke-Johannes-5p.xg",
+            "pr1": 8.19,
+            "pr2": 11.31
+          }
+        },
+        {
+          "p1": "Sia",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Linnea",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Georg",
+          "stream": "https://www.youtube.com/watch?v=BmiYhOSnQYI&list=PLWO5vijiDbcRN-0F1o4mcln63pfSNktZK&index=1"
+        },
+        {
+          "p1": "Mattias",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Razmik"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Sia",
+          "stream": "https://www.youtube.com/watch?v=UMPl5ugruA0&list=PLWO5vijiDbcRN-0F1o4mcln63pfSNktZK&index=4"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Georg",
+          "p2": "Mattias",
+          "stream": "https://www.youtube.com/watch?v=M5EJLhcLAEM&list=PLWO5vijiDbcRN-0F1o4mcln63pfSNktZK&index=3"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Razmik"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=3yZUYAJeIP8&list=PLWO5vijiDbcRN-0F1o4mcln63pfSNktZK&index=6"
+        },
+        {
+          "p1": "Georg",
+          "p2": "Razmik",
+          "stream": "https://www.youtube.com/watch?v=Cdl_r69hOcs&list=PLWO5vijiDbcRN-0F1o4mcln63pfSNktZK&index=5"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Georg",
+          "stream": "https://www.youtube.com/watch?v=Q9OrZ8ItdlA&list=PLWO5vijiDbcRN-0F1o4mcln63pfSNktZK&index=7",
+          "xg": {
+            "file": "2023-03-30-Jocke-Georg-7p.xg",
+            "pr1": 8.81,
+            "pr2": 11.24
+          }
+        }
+      ],
+      "winner": "Jocke"
+    }
+  ]
+}

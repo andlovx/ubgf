@@ -1,0 +1,91 @@
+{
+  "name": "UBGF Torsdagsturnering HT#7",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Anders",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Karaman",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Dan"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Anders",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Karaman"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Dan"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Dan"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Fredrik"
+        }
+      ],
+      "winner": "Jocke"
+    }
+  ]
+}

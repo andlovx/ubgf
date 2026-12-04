@@ -1,0 +1,63 @@
+{
+  "name": "UBGF Torsdagsturnering HT#11",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Albert",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Anders"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Fredrik",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Razmik",
+          "xg": {
+            "file": "2022-11-10-Micke-Razmik-torsdagsturnering-5p.xg",
+            "pr1": 11.66,
+            "pr2": 10.86
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Dan",
+          "p2": "Micke",
+          "xg": {
+            "file": "2022-11-10-Micke-Dan-torsdagsturnering-7p.xg",
+            "pr1": 10.43,
+            "pr2": 24.35
+          }
+        }
+      ],
+      "winner": "Micke"
+    }
+  ]
+}

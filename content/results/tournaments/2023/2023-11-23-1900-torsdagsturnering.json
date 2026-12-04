@@ -1,0 +1,91 @@
+{
+  "name": "UBGF Torsdagsturnering HT#13",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Albert",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Albert",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Johan"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Cilla"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Albert",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Dennis"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Albert",
+          "p2": "Dennis"
+        }
+      ],
+      "winner": "Dennis"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "name": "UBGF Torsdagsturnering VT#15",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Albert",
+          "stream": "https://www.youtube.com/watch?v=gQbiQAGbU40"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Martin",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Dennis"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Martin"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Mehmet"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Dennis",
+          "p2": "Martin"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Razmik",
+          "xg": {
+            "file": "2022-04-14-Jocke-Razmik-torsdagsturnering-5p.xg",
+            "pr1": 6.77,
+            "pr2": 10.92
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Martin",
+          "p2": "Razmik"
+        }
+      ],
+      "winner": "Martin"
+    }
+  ]
+}

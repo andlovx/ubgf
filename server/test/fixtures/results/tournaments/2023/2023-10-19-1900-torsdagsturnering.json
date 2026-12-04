@@ -1,0 +1,91 @@
+{
+  "name": "UBGF Torsdagsturnering HT#8",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Karaman"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Anders"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Sia",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Anders"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Sia",
+          "p2": "Patrick"
+        }
+      ],
+      "winner": "Patrick"
+    }
+  ]
+}

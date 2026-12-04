@@ -1,0 +1,161 @@
+{
+  "name": "UBGF Torsdagsturnering HT#14",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Razmik",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Andreas",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Penny",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Stefan Ho",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Zou",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Åsa S",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Elis",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Rastkar",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Bijan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Patrick",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Andreas",
+          "p2": "Penny"
+        },
+        {
+          "p1": "Stefan Ho",
+          "p2": "Zou"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Åsa S"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Elis"
+        },
+        {
+          "p1": "Rastkar",
+          "p2": "Dennis"
+        },
+        {
+          "p1": "Bijan",
+          "p2": "Robert"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Andreas"
+        },
+        {
+          "p1": "Stefan Ho",
+          "p2": "Åsa S"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Johan"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Robert"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Andreas",
+          "p2": "Stefan Ho"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Dennis"
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Andreas",
+          "p2": "Johan"
+        }
+      ],
+      "winner": "Andreas"
+    }
+  ]
+}

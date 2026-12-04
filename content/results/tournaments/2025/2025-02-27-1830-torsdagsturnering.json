@@ -1,0 +1,91 @@
+{
+  "name": "UBGF Torsdagsturnering VT#7",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Zou",
+          "p2": "Jacob A"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Daniel"
+        },
+        {
+          "p1": "Robert R",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Mattias",
+          "p2": "Bijan"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Andreas",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Zou",
+          "p2": "Johan"
+        },
+        {
+          "p1": "Robert R",
+          "p2": "Mattias"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Andreas"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Robert"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Mattias"
+        },
+        {
+          "p1": "Andreas",
+          "p2": "Robert"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Andreas"
+        }
+      ],
+      "winner": "Johan"
+    }
+  ]
+}

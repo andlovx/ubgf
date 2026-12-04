@@ -1,0 +1,106 @@
+{
+  "name": "UBGF Torsdagsturnering VT#12",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Dennis",
+          "p2": "Jocke",
+          "stream": "https://www.youtube.com/watch?v=y-GlGaSxP0c&list=PLWO5vijiDbcQQEpYamJOyM66i71AeOg2K&index=1&t=6s&pp=gAQBiAQB",
+          "xg": {
+            "file": "2023-04-06-Jocke-Dennis-5p.xg",
+            "pr1": 3.78,
+            "pr2": 5.98
+          }
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Johan",
+          "stream": "https://www.youtube.com/watch?v=zy1Fis2hYtM&list=PLWO5vijiDbcQQEpYamJOyM66i71AeOg2K&index=2&pp=gAQBiAQB",
+          "xg": {
+            "file": "2023-04-06-Fredrik-Johan.xg",
+            "pr1": 13.92,
+            "pr2": 8.06
+          }
+        },
+        {
+          "p1": "Harry",
+          "p2": "Mattias"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Linnea",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Fredrik",
+          "stream": "https://www.youtube.com/watch?v=A4qtZNMJtj8&list=PLWO5vijiDbcQQEpYamJOyM66i71AeOg2K&index=3&pp=gAQBiAQB"
+        },
+        {
+          "p1": "Harry",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Linnea",
+          "p2": "Albert"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Harry",
+          "stream": "https://www.youtube.com/watch?v=bcAg5BX96XM&list=PLWO5vijiDbcQQEpYamJOyM66i71AeOg2K&index=4&pp=gAQBiAQB"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Albert"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Harry",
+          "p2": "Robert",
+          "stream": "https://www.youtube.com/watch?v=TksCsy05NPM&list=PLWO5vijiDbcQQEpYamJOyM66i71AeOg2K&index=6"
+        }
+      ],
+      "winner": "Robert"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "name": "UBGF torsdagsturnering HT #2",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Anders Lövgren",
+          "p2": "Cilla Clark",
+          "s1": 2671,
+          "s2": 1942
+        },
+        {
+          "p1": "Hans Moberg",
+          "p2": "Bye",
+          "s1": 677,
+          "s2": 11100
+        },
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Bye",
+          "s1": 755,
+          "s2": 11100
+        },
+        {
+          "p1": "Lars Kjestrup",
+          "p2": "Bye",
+          "s1": 780,
+          "s2": 11100
+        },
+        {
+          "p1": "Ali Marankoz",
+          "p2": "Bye",
+          "s1": 1972,
+          "s2": 11100
+        },
+        {
+          "p1": "Simon Olsson",
+          "p2": "Bye",
+          "s1": 2104,
+          "s2": 11100
+        },
+        {
+          "p1": "Linnea Edlund",
+          "p2": "Bye",
+          "s1": 2737,
+          "s2": 11100
+        },
+        {
+          "p1": "Patrick Kimari",
+          "p2": "Bye",
+          "s1": 2487,
+          "s2": 11100
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Bye",
+          "s1": 2596,
+          "s2": 11100
+        },
+        {
+          "p1": "Dennis Nilsson",
+          "p2": "Bye",
+          "s1": 1409,
+          "s2": 11100
+        },
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Bye",
+          "s1": 1021,
+          "s2": 11100
+        },
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Bye",
+          "s1": 2752,
+          "s2": 11100
+        },
+        {
+          "p1": "Sara Nygren",
+          "p2": "Bye",
+          "s1": 3035,
+          "s2": 11100
+        },
+        {
+          "p1": "Jacob Appelblom",
+          "p2": "Bye",
+          "s1": 3056,
+          "s2": 11100
+        },
+        {
+          "p1": "Daniel Robertsson",
+          "p2": "Bye",
+          "s1": 2688,
+          "s2": 11100
+        },
+        {
+          "p1": "Johan Norberg",
+          "p2": "Bye",
+          "s1": 2486,
+          "s2": 11100
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Hans Moberg",
+          "p2": "Anders Lövgren",
+          "s1": 677,
+          "s2": 2671
+        },
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Lars Kjestrup",
+          "s1": 755,
+          "s2": 780
+        },
+        {
+          "p1": "Ali Marankoz",
+          "p2": "Simon Olsson",
+          "s1": 1972,
+          "s2": 2104
+        },
+        {
+          "p1": "Linnea Edlund",
+          "p2": "Patrick Kimari",
+          "s1": 2737,
+          "s2": 2487
+        },
+        {
+          "p1": "Dennis Nilsson",
+          "p2": "Robert Karlsson",
+          "s1": 1409,
+          "s2": 2596
+        },
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Dan Sandberg",
+          "s1": 2752,
+          "s2": 1021
+        },
+        {
+          "p1": "Sara Nygren",
+          "p2": "Jacob Appelblom",
+          "s1": 3035,
+          "s2": 3056
+        },
+        {
+          "p1": "Johan Norberg",
+          "p2": "Daniel Robertsson",
+          "s1": 2486,
+          "s2": 2688
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Hans Moberg",
+          "s1": 755,
+          "s2": 677
+        },
+        {
+          "p1": "Linnea Edlund",
+          "p2": "Ali Marankoz",
+          "s1": 2737,
+          "s2": 1972
+        },
+        {
+          "p1": "Dennis Nilsson",
+          "p2": "Zhouhaier Jha",
+          "s1": 1409,
+          "s2": 2752
+        },
+        {
+          "p1": "Sara Nygren",
+          "p2": "Johan Norberg",
+          "s1": 3035,
+          "s2": 2486
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Linnea Edlund",
+          "s1": 755,
+          "s2": 2737
+        },
+        {
+          "p1": "Dennis Nilsson",
+          "p2": "Sara Nygren",
+          "s1": 1409,
+          "s2": 3035
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Dennis Nilsson",
+          "p2": "Andreas Gidlöf",
+          "s1": 1409,
+          "s2": 755
+        }
+      ],
+      "winner": "Dennis Nilsson"
+    }
+  ]
+}

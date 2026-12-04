@@ -1,0 +1,106 @@
+{
+  "name": "UBGF Torsdagsturnering HT#1",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Einar",
+          "p2": "Ani"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Simon",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Ani",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Simon",
+          "xg": {
+            "file": "2022-09-01-Jocke-Simon-torsdagsturnering-5p.xg",
+            "pr1": 10.94,
+            "pr2": 21.91
+          }
+        },
+        {
+          "p1": "Robert",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Sia"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Razmik",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2022-09-01-Jocke-Razmik-torsdagsturnering-5p.xg",
+            "pr1": 21.42,
+            "pr2": 4.14
+          }
+        },
+        {
+          "p1": "Robert",
+          "p2": "Sia"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Sia",
+          "xg": {
+            "file": "2022-09-01-Jocke-Sia-torsdagsturnering-7p.xg",
+            "pr1": 6.11,
+            "pr2": 9.29
+          }
+        }
+      ],
+      "winner": "Sia"
+    }
+  ]
+}

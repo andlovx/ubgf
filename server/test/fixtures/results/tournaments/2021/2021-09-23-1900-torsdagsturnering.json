@@ -1,0 +1,102 @@
+{
+  "name": "UBGF Torsdagsturnering HT#03",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Björn F",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jonas",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2021-09-23-Jocke-Robert-torsdagsturnering-5p.xg",
+            "pr1": 17.84,
+            "pr2": 5.11
+          }
+        },
+        {
+          "p1": "Ani",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Vian",
+          "stream": "https://www.youtube.com/watch?v=S_CgI6HcdfY&list=PLWO5vijiDbcTEiUQHvVsHs62ax-TrZD0D"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Björn F",
+          "p2": "Jonas"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Johan"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jonas",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Micke"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Jonas",
+          "p2": "Micke",
+          "xg": {
+            "file": "2021-09-23-Micke-Jonas-torsdagsturnering-9p.xg",
+            "pr1": 13.84,
+            "pr2": 6.3
+          }
+        }
+      ],
+      "winner": "Jonas"
+    }
+  ]
+}

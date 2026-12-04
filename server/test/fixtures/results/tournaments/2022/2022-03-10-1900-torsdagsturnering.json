@@ -1,0 +1,104 @@
+{
+  "name": "UBGF Torsdagsturnering VT#10",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Patrick",
+          "p2": "Micke",
+          "xg": {
+            "file": "2022-03-10-Micke-Patrick-torsdagsturnering-5p.xg",
+            "pr1": 4.23,
+            "pr2": 6.09
+          }
+        },
+        {
+          "p1": "Ani",
+          "p2": "Lena S"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Roland"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Ani",
+          "stream": "https://www.youtube.com/watch?v=EgR_KOsXHV4&list=PLWO5vijiDbcSHDP5wReOaMLH2EvK3WZSs&index=2"
+        },
+        {
+          "p1": "Roland",
+          "p2": "Johan"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Robert"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Ani",
+          "p2": "Roland",
+          "stream": "https://www.youtube.com/watch?v=QCkPZ0ASJz8&list=PLWO5vijiDbcSHDP5wReOaMLH2EvK3WZSs&index=3",
+          "xg": {
+            "file": "2022-03-10-Roland-Ani-torsdagsturnering-5p.xg",
+            "pr1": 5.13,
+            "pr2": 2.41
+          }
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Robert"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Ani",
+          "p2": "Jocke",
+          "stream": "https://www.youtube.com/watch?v=4bLMHD7QpM8&list=PLWO5vijiDbcSHDP5wReOaMLH2EvK3WZSs&index=4&t=6s"
+        }
+      ],
+      "winner": "Ani"
+    }
+  ]
+}

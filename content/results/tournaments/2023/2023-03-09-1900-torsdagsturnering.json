@@ -1,0 +1,106 @@
+{
+  "name": "UBGF Torsdagsturnering VT#8",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Robert"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Cilla",
+          "stream": "https://www.youtube.com/watch?v=PuPqZgYNN5w&list=PLWO5vijiDbcSK5eyo55MzRDrbzQHKtUG1&index=2"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Robert",
+          "stream": "https://www.youtube.com/watch?v=akYMFVXKTRg&list=PLWO5vijiDbcSK5eyo55MzRDrbzQHKtUG1&index=3&t=21s"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=F8OapbWRe40&list=PLWO5vijiDbcSK5eyo55MzRDrbzQHKtUG1&index=4&t=1811s",
+          "xg": {
+            "file": "2023-03-09-Micke-Jocke-7p.xg",
+            "pr1": 5.52,
+            "pr2": 15.18
+          }
+        },
+        {
+          "p1": "Dan",
+          "p2": "Robert",
+          "stream": "https://www.youtube.com/watch?v=qyBDMWrqfD4&list=PLWO5vijiDbcSK5eyo55MzRDrbzQHKtUG1&index=6"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Dan",
+          "stream": "https://www.youtube.com/watch?v=HOV0N8yPBx8&list=PLWO5vijiDbcSK5eyo55MzRDrbzQHKtUG1&index=5",
+          "xg": {
+            "file": "2023-03-09-Micke-Dan-7p.xg",
+            "pr1": 7.36,
+            "pr2": 11.25
+          }
+        }
+      ],
+      "winner": "Micke"
+    }
+  ]
+}

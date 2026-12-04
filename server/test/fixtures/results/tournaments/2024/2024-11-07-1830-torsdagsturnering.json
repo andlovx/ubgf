@@ -1,0 +1,161 @@
+{
+  "name": "UBGF Torsdagsturnering HT#11",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Ani",
+          "p2": "Olsian"
+        },
+        {
+          "p1": "Bijan",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Rastkar"
+        },
+        {
+          "p1": "Mahmoud Kh",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Andreas",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Linnea",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Daniel",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jonas",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Zou",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Ani",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Mahmoud Kh"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Andreas"
+        },
+        {
+          "p1": "Linnea",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Daniel"
+        },
+        {
+          "p1": "Jonas",
+          "p2": "Zou"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Ani",
+          "p2": "Mahmoud Kh"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Andreas",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Daniel",
+          "p2": "Jonas"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Ani",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Jonas"
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Ani",
+          "p2": "Ali"
+        }
+      ],
+      "winner": "Ani"
+    }
+  ]
+}

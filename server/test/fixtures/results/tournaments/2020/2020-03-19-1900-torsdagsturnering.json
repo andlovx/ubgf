@@ -1,0 +1,72 @@
+{
+  "name": "UBGF Torsdagsturnering VT#11",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Razmik",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Alex",
+          "xg": {
+            "file": "2020-03-19-Jocke-Alex-torsdagsturnering-7p.xg",
+            "pr1": 4.29,
+            "pr2": 11.76
+          }
+        },
+        {
+          "p1": "Johan",
+          "p2": "Anders",
+          "stream": "https://www.youtube.com/watch?v=2orVMPODaCk"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Robert",
+          "stream": "https://www.youtube.com/watch?v=NMLK_uhHGVw",
+          "xg": {
+            "file": "2020-03-19-Micke-Robert-torsdagsturnering-7p.xg",
+            "pr1": 7.67,
+            "pr2": 19.04
+          }
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Robert",
+          "stream": "https://www.youtube.com/watch?v=svJJjW69oKU"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Johan",
+          "stream": "https://www.youtube.com/watch?v=rWTr5PiJThg",
+          "xg": {
+            "file": "2020-03-19-Johan-Ali-torsdagsturnering-9p.xg",
+            "pr1": 2.94,
+            "pr2": 4.05
+          }
+        }
+      ],
+      "winner": "Johan"
+    }
+  ]
+}

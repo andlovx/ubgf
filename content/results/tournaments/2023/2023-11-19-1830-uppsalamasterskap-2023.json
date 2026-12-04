@@ -1,0 +1,53 @@
+{
+  "name": "UBGF Uppsalamästerskap 2023",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 15,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Johan"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Einar"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Micke"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 17,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Johan"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Patrick"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 19,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Dennis"
+        }
+      ],
+      "winner": "Johan"
+    }
+  ]
+}

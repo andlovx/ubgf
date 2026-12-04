@@ -1,0 +1,91 @@
+{
+  "name": "UBGF Torsdagsturnering HT#7",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Dan",
+          "p2": "Martin W"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Zou",
+          "p2": "Johan"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Bijan",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Dan",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bijan"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Bijan"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Fredrik",
+          "p2": "Johan"
+        }
+      ],
+      "winner": "Johan"
+    }
+  ]
+}

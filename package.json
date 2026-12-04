@@ -18,7 +18,9 @@
     "lint": "eslint .",
     "typecheck": "npm run typecheck -w server && npm run typecheck -w client && tsc --noEmit -p tools",
     "import:ubgf": "tsx tools/import/import-site.ts",
-    "password:set": "tsx tools/password/set-password.ts"
+    "password:set": "tsx tools/password/set-password.ts",
+    "results:import": "tsx tools/results/import-results.ts",
+    "results:rebuild": "tsx tools/results/rebuild-results.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -26,6 +28,7 @@
     "cheerio": "^1.2.0",
     "concurrently": "^10.0.7",
     "domhandler": "^6.0.1",
+    "edn-data": "^1.2.3",
     "eslint": "^10.15.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "globals": "^17.14.0",

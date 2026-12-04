@@ -10,6 +10,7 @@ import { Db } from '../src/Db.js';
 import { ImageStore } from '../src/ImageStore.js';
 import { LoginThrottle } from '../src/LoginThrottle.js';
 import { PageStore } from '../src/PageStore.js';
+import { ResultsStore } from '../src/ResultsStore.js';
 
 const ROOT = 'root@example.com';
 const ADMIN = 'admin@example.com';
@@ -42,7 +43,14 @@ describe('API permissions', () => {
     await pages.save('draft', { title: 'Draft', visibility: 'admins', markdown: 'd' });
     // No pause before answering a password check, or the tests would take seconds each.
     const throttle = new LoginThrottle({ baseDelayMs: 0 });
-    app = new App(config, db, pages, new ImageStore(path.join(dir, 'images')), throttle).express;
+    app = new App(
+      config,
+      db,
+      pages,
+      new ImageStore(path.join(dir, 'images')),
+      new ResultsStore(path.join(dir, 'results')),
+      throttle,
+    ).express;
   });
 
   afterEach(async () => {
@@ -107,15 +115,26 @@ describe('API permissions', () => {
     await admin.delete('/api/pages/archive/spring-2026').expect(204);
 
     // A page that sends its visitors to another site.
-    const away = { title: 'Away', visibility: 'public', markdown: '', redirect: 'https://example.org/x' };
+    const away = {
+      title: 'Away',
+      visibility: 'public',
+      markdown: '',
+      redirect: 'https://example.org/x',
+    };
     await admin.put('/api/pages/away').send(away).expect(200);
     const listed = (await request(app).get('/api/pages')).body.find(
       (page: { slug: string }) => page.slug === 'away',
     );
     expect(listed.redirect).toBe('https://example.org/x');
     expect((await admin.get('/api/page-sources/away')).body.redirect).toBe('https://example.org/x');
-    await admin.put('/api/pages/away').send({ ...away, redirect: 'javascript:alert(1)' }).expect(400);
-    await admin.put('/api/pages/away').send({ ...away, redirect: '' }).expect(200);
+    await admin
+      .put('/api/pages/away')
+      .send({ ...away, redirect: 'javascript:alert(1)' })
+      .expect(400);
+    await admin
+      .put('/api/pages/away')
+      .send({ ...away, redirect: '' })
+      .expect(200);
     expect((await admin.get('/api/pages/away')).body.redirect).toBeUndefined();
     await admin.delete('/api/pages/away').expect(204);
 

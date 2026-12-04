@@ -8,6 +8,10 @@ import { ImageStore } from './ImageStore.js';
 import { LoginThrottle } from './LoginThrottle.js';
 import type { PageStore } from './PageStore.js';
 import { Passwords } from './Passwords.js';
+import { ResultsApi } from './ResultsApi.js';
+import { ResultsBuilder } from './ResultsBuilder.js';
+import type { ResultsStore } from './ResultsStore.js';
+import { SbgfClient } from './SbgfClient.js';
 import { Signups } from './Signups.js';
 
 /** The Express app. All dependencies are injected so tests can supply their own. */
@@ -20,6 +24,7 @@ export class App {
     db: Db,
     pages: PageStore,
     images: ImageStore,
+    results: ResultsStore,
     throttle = new LoginThrottle(),
   ) {
     const app = this.express;
@@ -29,6 +34,11 @@ export class App {
     const signups = new Signups(db, throttle);
     const auth = new Auth(config, db, passwords, signups);
     auth.install(app);
+    // Before the other API routes, which end by answering 404 for anything unknown.
+    app.use(
+      '/api/results',
+      new ResultsApi(results, new ResultsBuilder(results, pages), pages, new SbgfClient()).router,
+    );
     app.use('/api', new Api(db, pages, images, passwords, signups, auth.providers).router);
 
     // Uploaded images. They are public: anyone with the address can fetch one,

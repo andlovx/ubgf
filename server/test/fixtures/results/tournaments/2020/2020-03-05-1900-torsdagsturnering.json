@@ -1,0 +1,130 @@
+{
+  "name": "UBGF Torsdagsturnering VT#9",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Alex",
+          "p2": "Garnik S"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=Huvfz9sBz7o",
+          "xg": {
+            "file": "2020-03-05-Micke-Patrick-torsdagsturnering-7p.xg",
+            "pr1": 8.27,
+            "pr2": 4.35
+          }
+        },
+        {
+          "p1": "Ali",
+          "p2": "Cilla",
+          "xg": {
+            "file": "2020-03-05-Ali-Cilla-torsdagsturnering-7p.xg",
+            "pr1": 9.72,
+            "pr2": 13.19
+          }
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2020-03-05-Jocke-Razmik-torsdagsturnering-7p.xg",
+            "pr1": 24.63,
+            "pr2": 6.99
+          }
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Meruzhan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Mahmoud",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Alex",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=2mfDFbVRz8I",
+          "xg": {
+            "file": "2020-03-05-Alex-Micke-torsdagsturnering-7p.xg",
+            "pr1": 8.27,
+            "pr2": 4.35
+          }
+        },
+        {
+          "p1": "Ali",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2020-03-05-Ali-Jocke-torsdagsturnering-7p.xg",
+            "pr1": 8.26,
+            "pr2": 11.37
+          }
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Meruzhan"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Mahmoud"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Alex",
+          "p2": "Ali",
+          "stream": "https://www.youtube.com/watch?v=HStL16DbtLI",
+          "xg": {
+            "file": "2020-03-05-Ali-Alex-torsdagsturnering-7p.xg",
+            "pr1": 11.34,
+            "pr2": 5.4
+          }
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Robert"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Robert",
+          "stream": "https://www.youtube.com/watch?v=O9FHoo5MZRw",
+          "xg": {
+            "file": "2020-03-05-Robert-Ali-torsdagsturnering-9p.xg",
+            "pr1": 10.94,
+            "pr2": 12.1
+          }
+        }
+      ],
+      "winner": "Robert"
+    }
+  ]
+}

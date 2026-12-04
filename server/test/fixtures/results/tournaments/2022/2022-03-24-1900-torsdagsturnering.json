@@ -1,0 +1,119 @@
+{
+  "name": "UBGF Torsdagsturnering VT#12",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Simon"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Robert",
+          "stream": "https://www.youtube.com/watch?v=BtmoHGLcJPs&list=PLWO5vijiDbcSDmzGI_Rg6X1lhxPdAoFFU&index=1",
+          "xg": {
+            "file": "2022-03-24-Robert-Albert-torsdagsturnering-5p.xg",
+            "pr1": 16.21,
+            "pr2": 12.43
+          }
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Micke",
+          "xg": {
+            "file": "2022-03-24-Jocke-Micke-torsdagsturnering-5p.xg",
+            "pr1": 14.29,
+            "pr2": 15.92
+          }
+        },
+        {
+          "p1": "Ani",
+          "p2": "Johan",
+          "xg": {
+            "file": "2022-03-24-Johan-Ani-torsdagsturnering-5p.xg",
+            "pr1": 14.79,
+            "pr2": 3.65
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Robert",
+          "stream": "https://www.youtube.com/watch?v=w9xPUFTLK0M&list=PLWO5vijiDbcSDmzGI_Rg6X1lhxPdAoFFU&index=2",
+          "xg": {
+            "file": "2022-03-24-Robert-Ali-torsdagsturnering-5p.xg",
+            "pr1": 1.96,
+            "pr2": 7.37
+          }
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Johan"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Johan",
+          "stream": "https://www.youtube.com/watch?v=POhpxJEl-tw&list=PLWO5vijiDbcSDmzGI_Rg6X1lhxPdAoFFU&index=3",
+          "xg": {
+            "file": "2022-03-24-Robert-Johan-torsdagsturnering-7p.xg",
+            "pr1": 5.62,
+            "pr2": 4.54
+          }
+        }
+      ],
+      "winner": "Robert"
+    }
+  ]
+}

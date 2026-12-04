@@ -1,0 +1,31 @@
+{
+  "name": "UBGF Torsdagsturnering VT#19",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Anders"
+        }
+      ],
+      "winner": "Anders"
+    }
+  ]
+}

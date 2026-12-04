@@ -1,0 +1,161 @@
+{
+  "name": "UBGF Nyårsrullen 2024 - Main",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Ola H",
+          "p2": "Johannes"
+        },
+        {
+          "p1": "Josef M",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Ulrika Hammarström",
+          "p2": "Åsa S"
+        },
+        {
+          "p1": "Manouchehr",
+          "p2": "Linnea"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Mats S"
+        },
+        {
+          "p1": "Peter Thorander",
+          "p2": "Henri V"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Essi"
+        },
+        {
+          "p1": "Georg",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Charlie",
+          "p2": "Dennis"
+        },
+        {
+          "p1": "Erik Z",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Karaman",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Jokern",
+          "p2": "Ani"
+        },
+        {
+          "p1": "Konrad",
+          "p2": "Lövet"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Azad"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Ola H",
+          "p2": "Josef M"
+        },
+        {
+          "p1": "Ulrika Hammarström",
+          "p2": "Manouchehr"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Henri V"
+        },
+        {
+          "p1": "Essi",
+          "p2": "Georg"
+        },
+        {
+          "p1": "Charlie",
+          "p2": "Erik Z"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Jokern"
+        },
+        {
+          "p1": "Konrad",
+          "p2": "Azad"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Ola H",
+          "p2": "Ulrika Hammarström"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Henri V"
+        },
+        {
+          "p1": "Essi",
+          "p2": "Charlie"
+        },
+        {
+          "p1": "Jokern",
+          "p2": "Konrad"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Ola H",
+          "p2": "Henri V"
+        },
+        {
+          "p1": "Essi",
+          "p2": "Jokern"
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Ola H",
+          "p2": "Essi"
+        }
+      ],
+      "winner": "Ola H"
+    }
+  ]
+}

@@ -19,7 +19,11 @@ import type { Settings } from '../api/types';
 import { Menu } from '../menu/Menu';
 import { Applications } from './Applications';
 import { Page } from './Page';
+import { Players } from './Players';
+import { SeasonsPanel } from './SeasonsPanel';
 import { useSession } from './session';
+import { TournamentEditor } from './TournamentEditor';
+import { Tournaments } from './Tournaments';
 import { Users } from './Users';
 
 function SettingsForm() {
@@ -107,18 +111,25 @@ function SettingsForm() {
 const TABS = [
   { slug: 'anvandare', label: 'Användare' },
   { slug: 'ansokningar', label: 'Ansökningar' },
+  { slug: 'turneringar', label: 'Turneringar' },
+  { slug: 'spelare', label: 'Spelare' },
   { slug: 'installningar', label: 'Inställningar' },
 ] as const;
 
 /**
- * The Admin page: users, applications for membership and settings, each on a
- * tab of its own. `/admin` opens the applications when some are waiting, so
+ * The Admin page: users, applications for membership, tournaments, players and
+ * settings, each on a tab of its own. Below the tournaments tab is the editor
+ * of one tournament, `/admin/turneringar/<id>`, or `ny` for a new one. `/admin` opens the applications when some are waiting, so
  * the count in the header leads straight to them, and the users otherwise.
  */
 export function Admin() {
   const { applications } = useSession();
-  const { '*': slug = '' } = useParams();
-  const tab = TABS.find((entry) => entry.slug === slug);
+  const { '*': path = '' } = useParams();
+  const [slug, item, ...rest] = path.split('/');
+  const tab =
+    rest.length === 0 && (item === undefined || slug === 'turneringar')
+      ? TABS.find((entry) => entry.slug === slug)
+      : undefined;
   if (!tab) {
     return <Navigate to={`/admin/${applications > 0 ? 'ansokningar' : 'anvandare'}`} replace />;
   }
@@ -163,7 +174,15 @@ export function Admin() {
       </Tabs>
       {tab.slug === 'anvandare' && <Users />}
       {tab.slug === 'ansokningar' && <Applications />}
-      {tab.slug === 'installningar' && <SettingsForm />}
+      {tab.slug === 'turneringar' &&
+        (item ? <TournamentEditor id={item === 'ny' ? undefined : item} /> : <Tournaments />)}
+      {tab.slug === 'spelare' && <Players />}
+      {tab.slug === 'installningar' && (
+        <Stack spacing={3}>
+          <SettingsForm />
+          <SeasonsPanel />
+        </Stack>
+      )}
     </Page>
   );
 }

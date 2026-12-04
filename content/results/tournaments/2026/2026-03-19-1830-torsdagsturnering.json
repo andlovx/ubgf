@@ -1,0 +1,121 @@
+{
+  "name": "UBGF torsdagsturnering VT #11",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Ruzmik Shanazari",
+          "p2": "Bye",
+          "s1": 3211,
+          "s2": 11100
+        },
+        {
+          "p1": "Johan Norberg",
+          "p2": "Bye",
+          "s1": 2486,
+          "s2": 11100
+        },
+        {
+          "p1": "Mika Olavi",
+          "p2": "Bye",
+          "s1": 2677,
+          "s2": 11100
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Bye",
+          "s1": 2596,
+          "s2": 11100
+        },
+        {
+          "p1": "Anders Lövgren",
+          "p2": "Patrick Kimari",
+          "s1": 2671,
+          "s2": 2487
+        },
+        {
+          "p1": "Bijan Rafiee",
+          "p2": "Cilla Clark",
+          "s1": 2781,
+          "s2": 1942
+        },
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Hans Moberg",
+          "s1": 1021,
+          "s2": 677
+        },
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Mattias Rosendahl",
+          "s1": 2132,
+          "s2": 1951
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Johan Norberg",
+          "p2": "Ruzmik Shanazari",
+          "s1": 2486,
+          "s2": 3211
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Mika Olavi",
+          "s1": 2596,
+          "s2": 2677
+        },
+        {
+          "p1": "Anders Lövgren",
+          "p2": "Bijan Rafiee",
+          "s1": 2671,
+          "s2": 2781
+        },
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Dan Sandberg",
+          "s1": 2132,
+          "s2": 1021
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Johan Norberg",
+          "s1": 2596,
+          "s2": 2486
+        },
+        {
+          "p1": "Anders Lövgren",
+          "p2": "Mehmet Özkan",
+          "s1": 2671,
+          "s2": 2132
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Anders Lövgren",
+          "s1": 2596,
+          "s2": 2671
+        }
+      ],
+      "winner": "Robert Karlsson"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "UBGF Uppsalamästerskapet 2024",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 15,
+      "matches": [
+        {
+          "p1": "Dennis",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Micke"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 17,
+      "matches": [
+        {
+          "p1": "Dan",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Micke"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 19,
+      "matches": [
+        {
+          "p1": "Dan",
+          "p2": "Micke"
+        }
+      ],
+      "winner": "Dan"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "name": "UBGF Torsdagsturnering VT#11",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Bijan",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Hans",
+          "p2": "Andreas"
+        },
+        {
+          "p1": "Linnea",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Mattias",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Lars K",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Warner",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Daniel",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Zou",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Sara",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert R",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Hans",
+          "p2": "Bijan"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Linnea"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Mattias"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Lars K"
+        },
+        {
+          "p1": "Warner",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Daniel",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Sara",
+          "p2": "Zou"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Robert R"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Hans"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Warner",
+          "p2": "Daniel"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Sara"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Mehmet",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Warner",
+          "p2": "Dan"
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Mehmet",
+          "p2": "Warner"
+        }
+      ],
+      "winner": "Mehmet"
+    }
+  ]
+}

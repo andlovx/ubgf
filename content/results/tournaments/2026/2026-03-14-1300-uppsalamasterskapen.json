@@ -1,0 +1,67 @@
+{
+  "name": "Uppsalamästerskapen 2026",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 15,
+      "matches": [
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Robert Karlsson",
+          "s1": 755,
+          "s2": 2596
+        },
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Bijan Rafiee",
+          "s1": 2132,
+          "s2": 2781
+        },
+        {
+          "p1": "Siavash Hooshmand",
+          "p2": "Daniel Robertsson",
+          "s1": 2432,
+          "s2": 2688
+        },
+        {
+          "p1": "Cilla Clark",
+          "p2": "Patrick Kimari",
+          "s1": 1942,
+          "s2": 2487
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 17,
+      "matches": [
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Andreas Gidlöf",
+          "s1": 2132,
+          "s2": 755
+        },
+        {
+          "p1": "Cilla Clark",
+          "p2": "Siavash Hooshmand",
+          "s1": 1942,
+          "s2": 2432
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 19,
+      "matches": [
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Cilla Clark",
+          "s1": 2132,
+          "s2": 1942
+        }
+      ],
+      "winner": "Mehmet Özkan"
+    }
+  ]
+}

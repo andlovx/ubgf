@@ -1,0 +1,111 @@
+{
+  "name": "UBGF Torsdagsturnering VT#19",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Fredrik",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Albert",
+          "xg": {
+            "file": "2022-05-12-Jocke-Albert-torsdagsturnering-5p.xg",
+            "pr1": 11.39,
+            "pr2": 5.86
+          }
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Ani"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Johan"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Patrick"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Cilla",
+          "xg": {
+            "file": "2022-05-12-Micke-Cilla-torsdagsturnering-5p.xg",
+            "pr1": 7.17,
+            "pr2": 11.81
+          }
+        },
+        {
+          "p1": "Robert",
+          "p2": "Patrick",
+          "xg": {
+            "file": "2022-05-12-Patrick-Robert-torsdagsturnering-5p.xg",
+            "pr1": 3.65,
+            "pr2": 2.87
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Patrick",
+          "xg": {
+            "file": "2022-05-12-Micke-Patrick-torsdagsturnering-7p.xg",
+            "pr1": 4.3,
+            "pr2": 5.87
+          }
+        }
+      ],
+      "winner": "Patrick"
+    }
+  ]
+}

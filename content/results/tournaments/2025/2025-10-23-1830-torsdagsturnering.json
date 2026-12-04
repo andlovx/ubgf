@@ -1,0 +1,121 @@
+{
+  "name": "UBGF torsdagsturnering HT #9",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Martin Wester",
+          "p2": "Bye",
+          "s1": 3020,
+          "s2": 11100
+        },
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Bye",
+          "s1": 2554,
+          "s2": 11100
+        },
+        {
+          "p1": "Cilla Clark",
+          "p2": "Dan Sandberg",
+          "s1": 1942,
+          "s2": 1021
+        },
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Simon Olsson",
+          "s1": 2752,
+          "s2": 2104
+        },
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Patrick Kimari",
+          "s1": 755,
+          "s2": 2487
+        },
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Dennis Nilsson",
+          "s1": 2132,
+          "s2": 1409
+        },
+        {
+          "p1": "Jacob Appelblom",
+          "p2": "Ali Marankoz",
+          "s1": 3056,
+          "s2": 1972
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Johan Norberg",
+          "s1": 2596,
+          "s2": 2486
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Martin Wester",
+          "s1": 2554,
+          "s2": 3020
+        },
+        {
+          "p1": "Cilla Clark",
+          "p2": "Zhouhaier Jha",
+          "s1": 1942,
+          "s2": 2752
+        },
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Mehmet Özkan",
+          "s1": 755,
+          "s2": 2132
+        },
+        {
+          "p1": "Jacob Appelblom",
+          "p2": "Robert Karlsson",
+          "s1": 3056,
+          "s2": 2596
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Cilla Clark",
+          "s1": 2554,
+          "s2": 1942
+        },
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Jacob Appelblom",
+          "s1": 755,
+          "s2": 3056
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Albert Baghdasarian",
+          "s1": 755,
+          "s2": 2554
+        }
+      ],
+      "winner": "Andreas Gidlöf"
+    }
+  ]
+}

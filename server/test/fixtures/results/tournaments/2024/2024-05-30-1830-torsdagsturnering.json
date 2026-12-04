@@ -1,0 +1,91 @@
+{
+  "name": "UBGF Torsdagsturnering VT#20",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Simon"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Johan"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Bijan"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Mahmoud"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Zou"
+        },
+        {
+          "p1": "Ramtin",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Mattias"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Johan"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Mahmoud",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Mattias"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Mehmet"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Mehmet"
+        }
+      ],
+      "winner": "Johan"
+    }
+  ]
+}

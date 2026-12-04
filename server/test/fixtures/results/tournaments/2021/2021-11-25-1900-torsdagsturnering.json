@@ -1,0 +1,68 @@
+{
+  "name": "UBGF Torsdagsturnering HT#12",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Razmik",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Cilla",
+          "xg": {
+            "file": "2021-11-25-Jocke-Cilla-torsdagsturnering-5p.xg",
+            "pr1": 7.21,
+            "pr2": 18.83
+          }
+        },
+        {
+          "p1": "Robert",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Razmik",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2021-11-25-Jocke-Razmik-torsdagsturnering-5p.xg",
+            "pr1": 9.48,
+            "pr2": 5.53
+          }
+        },
+        {
+          "p1": "Robert",
+          "p2": "Fredrik"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Fredrik",
+          "xg": {
+            "file": "2021-11-25-Jocke-FredrikAA-torsdagsturnering-7p.xg",
+            "pr1": 8.5,
+            "pr2": 14.84
+          }
+        }
+      ],
+      "winner": "Jocke"
+    }
+  ]
+}

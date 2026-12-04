@@ -1,0 +1,91 @@
+{
+  "name": "UBGF Uppsala klubbmästerskap 2023 - main",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 13,
+      "matches": [
+        {
+          "p1": "Karaman",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Simon",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 13,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Simon"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 15,
+      "matches": [
+        {
+          "p1": "Dan",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Mehmet"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 17,
+      "matches": [
+        {
+          "p1": "Dan",
+          "p2": "Mehmet"
+        }
+      ],
+      "winner": "Dan"
+    }
+  ]
+}

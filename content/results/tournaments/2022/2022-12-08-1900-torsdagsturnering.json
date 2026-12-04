@@ -1,0 +1,106 @@
+{
+  "name": "UBGF Torsdagsturnering HT#15",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Anders",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Johan"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Einar"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Sia",
+          "p2": "Dennis"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Robert",
+          "xg": {
+            "file": "2022-12-08-Jocke-Robert-torsdagsturnering-5p.xg",
+            "pr1": 7.83,
+            "pr2": 7.68
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Dennis",
+          "p2": "Dan",
+          "xg": {
+            "file": "2022-12-08-Dennis-Dan-torsdagsturnering-5p.xg",
+            "pr1": 0,
+            "pr2": 0
+          }
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Robert"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Dennis",
+          "p2": "Robert",
+          "xg": {
+            "file": "2022-12-08-Dennis-Robert-torsdagsturnering-7p.xg",
+            "pr1": 2.87,
+            "pr2": 5.83
+          }
+        }
+      ],
+      "winner": "Robert"
+    }
+  ]
+}
