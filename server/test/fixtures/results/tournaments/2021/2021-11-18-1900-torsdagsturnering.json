@@ -1,0 +1,110 @@
+{
+  "name": "UBGF Torsdagsturnering HT#11",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Sia",
+          "p2": "Ani"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Mika",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Mehmet",
+          "stream": "https://www.youtube.com/watch?v=E44YZGX0GzM&list=PLWO5vijiDbcRssEoWxxzavcHW2dDHHAmn"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Johan",
+          "xg": {
+            "file": "2021-11-18-Johan-Albert-torsdagsturnering-5p.xg",
+            "pr1": 14.72,
+            "pr2": 8.32
+          }
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Uffe",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Ani",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Mika",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=e4F2qA3HrLE"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Patrick",
+          "xg": {
+            "file": "2021-11-18-Patrick-Albert-torsdagsturnering-5p.xg",
+            "pr1": 25.02,
+            "pr2": 4.76
+          }
+        },
+        {
+          "p1": "Uffe",
+          "p2": "Ali"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Mika",
+          "stream": "https://www.youtube.com/watch?v=pBLnyy2hN_Y"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Ali"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Ali",
+          "stream": "https://www.youtube.com/watch?v=AbfZyKqKqrk",
+          "xg": {
+            "file": "2021-11-18-Robert-Ali-torsdagsturnering-7p.xg",
+            "pr1": 8.11,
+            "pr2": 4.38
+          }
+        }
+      ],
+      "winner": "Ali"
+    }
+  ]
+}

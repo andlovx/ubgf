@@ -1,0 +1,94 @@
+{
+  "name": "UBGF Torsdagsturnering VT#16",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Einar"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Einar"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Jocke",
+          "stream": "https://www.youtube.com/watch?v=IQMqFE8ljYA&list=PLWO5vijiDbcSyaPOLNzIbMehXiIkWlVyW&index=2&pp=iAQB"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Anders"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Mehmet",
+          "stream": "https://www.youtube.com/watch?v=SH6nRFYNVKk&list=PLWO5vijiDbcSyaPOLNzIbMehXiIkWlVyW&index=1&pp=iAQB"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Jocke",
+          "stream": "https://www.youtube.com/watch?v=GZV1cBg28is&list=PLWO5vijiDbcSyaPOLNzIbMehXiIkWlVyW&index=3&pp=iAQB"
+        }
+      ],
+      "winner": "Johan"
+    }
+  ]
+}

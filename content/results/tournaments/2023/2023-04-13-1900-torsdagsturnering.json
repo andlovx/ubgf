@@ -1,0 +1,73 @@
+{
+  "name": "UBGF Torsdagsturnering VT#14",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Razmik",
+          "p2": "Johan",
+          "stream": "https://www.youtube.com/watch?v=kRQj8EiQ6Ao&list=PLWO5vijiDbcT7fmEjWoP2Xm4DVyGNyNu5&index=2&pp=iAQB",
+          "xg": {
+            "file": "2023-04-13-Johan-Razmik.xg",
+            "pr1": 15.38,
+            "pr2": 5.14
+          }
+        },
+        {
+          "p1": "Micke",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Dennis"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Albert",
+          "stream": "https://www.youtube.com/watch?v=Tls2Zox7rVs&list=PLWO5vijiDbcT7fmEjWoP2Xm4DVyGNyNu5&index=1&pp=iAQB"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=3Yp6Zo0KwFQ&list=PLWO5vijiDbcT7fmEjWoP2Xm4DVyGNyNu5&index=3&pp=iAQB",
+          "xg": {
+            "file": "2023-04-13-Johan-Micke.xg",
+            "pr1": 7.03,
+            "pr2": 10.83
+          }
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Albert",
+          "stream": "https://www.youtube.com/watch?v=bqHq6RXEY0U&list=PLWO5vijiDbcT7fmEjWoP2Xm4DVyGNyNu5&index=4&pp=iAQB"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Albert",
+          "stream": "https://www.youtube.com/watch?v=UUG_5lvWfME&list=PLWO5vijiDbcT7fmEjWoP2Xm4DVyGNyNu5&index=5&pp=iAQB",
+          "xg": {
+            "file": "2023-04-13-Micke-Albert.xg",
+            "pr1": 10.75,
+            "pr2": 19.61
+          }
+        }
+      ],
+      "winner": "Micke"
+    }
+  ]
+}

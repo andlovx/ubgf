@@ -1,0 +1,121 @@
+{
+  "name": "UBGF torsdagsturnering HT #6",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Ruzmik Shanazari",
+          "p2": "Robert Karlsson",
+          "s1": 3211,
+          "s2": 2596
+        },
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Dan Sandberg",
+          "s1": 2752,
+          "s2": 1021
+        },
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Daniel Robertsson",
+          "s1": 2132,
+          "s2": 2688
+        },
+        {
+          "p1": "Dennis Nilsson",
+          "p2": "Linnea Edlund",
+          "s1": 1409,
+          "s2": 2737
+        },
+        {
+          "p1": "Patrick Kimari",
+          "p2": "Jacob Appelblom",
+          "s1": 2487,
+          "s2": 3056
+        },
+        {
+          "p1": "Ali Marankoz",
+          "p2": "Albert Baghdasarian",
+          "s1": 1972,
+          "s2": 2554
+        },
+        {
+          "p1": "Johan Norberg",
+          "p2": "Andreas Gidlöf",
+          "s1": 2486,
+          "s2": 755
+        },
+        {
+          "p1": "Mattias Rosendahl",
+          "p2": "Cilla Clark",
+          "s1": 1951,
+          "s2": 1942
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Ruzmik Shanazari",
+          "s1": 2752,
+          "s2": 3211
+        },
+        {
+          "p1": "Dennis Nilsson",
+          "p2": "Mehmet Özkan",
+          "s1": 1409,
+          "s2": 2132
+        },
+        {
+          "p1": "Ali Marankoz",
+          "p2": "Patrick Kimari",
+          "s1": 1972,
+          "s2": 2487
+        },
+        {
+          "p1": "Johan Norberg",
+          "p2": "Mattias Rosendahl",
+          "s1": 2486,
+          "s2": 1951
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Dennis Nilsson",
+          "p2": "Zhouhaier Jha",
+          "s1": 1409,
+          "s2": 2752
+        },
+        {
+          "p1": "Johan Norberg",
+          "p2": "Ali Marankoz",
+          "s1": 2486,
+          "s2": 1972
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Johan Norberg",
+          "p2": "Dennis Nilsson",
+          "s1": 2486,
+          "s2": 1409
+        }
+      ],
+      "winner": "Johan Norberg"
+    }
+  ]
+}

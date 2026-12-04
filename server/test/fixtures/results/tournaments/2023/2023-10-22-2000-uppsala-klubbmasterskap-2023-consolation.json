@@ -1,0 +1,53 @@
+{
+  "name": "UBGF Uppsala klubbmästerskap 2023 - consolation",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Karaman",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Simon"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 11,
+      "matches": [
+        {
+          "p1": "Albert",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Karaman",
+          "p2": "Simon"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 13,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Karaman"
+        }
+      ],
+      "winner": "Micke"
+    }
+  ]
+}

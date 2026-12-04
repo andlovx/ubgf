@@ -1,0 +1,63 @@
+{
+  "name": "UBGF Torsdagsturnering VT#09",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Niko"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Sia",
+          "xg": {
+            "file": "2022-03-03-Johan-Sia-torsdagsturnering-5p.xg",
+            "pr1": 5.05,
+            "pr2": 8.79
+          }
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Niko",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Johan"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Johan",
+          "xg": {
+            "file": "2022-03-03-Johan-Jocke-torsdagsturnering-7p.xg",
+            "pr1": 6.96,
+            "pr2": 2.91
+          }
+        }
+      ],
+      "winner": "Johan"
+    }
+  ]
+}

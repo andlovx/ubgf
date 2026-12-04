@@ -1,0 +1,95 @@
+{
+  "name": "UBGF Torsdagsturnering VT#11",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Patrick",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Patrick",
+          "p2": "Ani"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Robert",
+          "stream": "https://www.youtube.com/watch?v=idJ4C54QqLk&list=PLWO5vijiDbcTHKoopf9ifqdctYGY73l_Z&index=1"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Micke"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Patrick",
+          "p2": "Ali",
+          "stream": "https://www.youtube.com/watch?v=fiFDBRZgUgY&list=PLWO5vijiDbcTHKoopf9ifqdctYGY73l_Z&index=3"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=i3B13LXjeGU&list=PLWO5vijiDbcTHKoopf9ifqdctYGY73l_Z&index=2"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=lJRCQ2vDqwE&list=PLWO5vijiDbcTHKoopf9ifqdctYGY73l_Z&index=4"
+        }
+      ],
+      "winner": "Ali"
+    }
+  ]
+}

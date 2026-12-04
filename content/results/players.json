@@ -1,0 +1,1482 @@
+[
+  {
+    "name": "AC Feldt",
+    "startRating": 1500.93
+  },
+  {
+    "name": "Acef Kia Kajouri",
+    "startRating": 1500,
+    "alias": "Acef",
+    "sbgf": 2244
+  },
+  {
+    "name": "Adam Frydman",
+    "startRating": 1476
+  },
+  {
+    "name": "Adam Sandberg Lööf",
+    "startRating": 1492.64
+  },
+  {
+    "name": "Agnes Sandin",
+    "startRating": 1500,
+    "alias": "Agnes"
+  },
+  {
+    "name": "Aida",
+    "startRating": 1495.19,
+    "alias": "Aida"
+  },
+  {
+    "name": "Aidin Geranmayeh",
+    "startRating": 1495.65
+  },
+  {
+    "name": "Albert Baghdasarian",
+    "startRating": 1464.17,
+    "alias": "Albert",
+    "sbgf": 2554,
+    "profile": "albertb.htm"
+  },
+  {
+    "name": "Alex Bäckgren",
+    "startRating": 1500
+  },
+  {
+    "name": "Alex Gholila",
+    "startRating": 1500,
+    "alias": "Alex G",
+    "sbgf": 2785
+  },
+  {
+    "name": "Alex Yazdani",
+    "startRating": 1448.61,
+    "alias": "Alex",
+    "sbgf": 2604,
+    "profile": "alexy.htm"
+  },
+  {
+    "name": "Ali Azarbad",
+    "startRating": 1500
+  },
+  {
+    "name": "Ali Cicek",
+    "startRating": 1464.16
+  },
+  {
+    "name": "Ali Kiruk",
+    "startRating": 1486.87
+  },
+  {
+    "name": "Ali Marankoz",
+    "startRating": 1718.86,
+    "alias": "Ali",
+    "sbgf": 1972,
+    "profile": "ali.htm"
+  },
+  {
+    "name": "Ali Teymur Karaman",
+    "startRating": 1500.25,
+    "alias": "Karaman",
+    "sbgf": 2429,
+    "profile": "karaman.htm"
+  },
+  {
+    "name": "Anders Blixt",
+    "startRating": 1495.52
+  },
+  {
+    "name": "Anders Edenskär",
+    "startRating": 1500,
+    "alias": "Anders E",
+    "sbgf": 3363
+  },
+  {
+    "name": "Anders Lövgren",
+    "startRating": 1500,
+    "alias": "Anders",
+    "sbgf": 2671
+  },
+  {
+    "name": "Anders N",
+    "startRating": 1500
+  },
+  {
+    "name": "Anders Uselius",
+    "startRating": 1500
+  },
+  {
+    "name": "Andreas Engström",
+    "startRating": 1493.87
+  },
+  {
+    "name": "Andreas Gidlöf",
+    "startRating": 1500,
+    "alias": "Andreas",
+    "sbgf": 755
+  },
+  {
+    "name": "Andreas Widerlöv",
+    "startRating": 1500,
+    "alias": "Andreas W",
+    "sbgf": 3222
+  },
+  {
+    "name": "Ani Vardanyan",
+    "startRating": 1500,
+    "alias": "Ani",
+    "sbgf": 2695
+  },
+  {
+    "name": "Anna Jändel",
+    "startRating": 1496.53
+  },
+  {
+    "name": "Anna K",
+    "startRating": 1500
+  },
+  {
+    "name": "Anna-Maj",
+    "startRating": 1496
+  },
+  {
+    "name": "Annelie Skoglund",
+    "startRating": 1500,
+    "alias": "Annelie S",
+    "sbgf": 1957
+  },
+  {
+    "name": "Annica Beil",
+    "startRating": 1495.27,
+    "alias": "Annica B",
+    "sbgf": 2597
+  },
+  {
+    "name": "Anton Lagerbäck",
+    "startRating": 1494.42
+  },
+  {
+    "name": "Ara Matevoorian",
+    "startRating": 1500
+  },
+  {
+    "name": "Ardeshir",
+    "startRating": 1500,
+    "sbgf": 2778
+  },
+  {
+    "name": "Armik Aghakhan",
+    "startRating": 1481.29
+  },
+  {
+    "name": "Atilla Karan",
+    "startRating": 1496
+  },
+  {
+    "name": "Axel",
+    "startRating": 1494.51,
+    "alias": "Axel"
+  },
+  {
+    "name": "Azad Kabodi",
+    "startRating": 1500,
+    "alias": "Azad",
+    "sbgf": 2719
+  },
+  {
+    "name": "Azam Kabire",
+    "startRating": 1309.67,
+    "alias": "Azam",
+    "sbgf": 2320,
+    "profile": "azamk.htm"
+  },
+  {
+    "name": "Bahram Khalagi",
+    "startRating": 1500,
+    "alias": "Bahram",
+    "sbgf": 1837
+  },
+  {
+    "name": "Basel Aiesh",
+    "startRating": 1500
+  },
+  {
+    "name": "Behyad Haji Shah",
+    "startRating": 1500,
+    "alias": "Behyad",
+    "sbgf": 2913
+  },
+  {
+    "name": "Benjamin Spörndly",
+    "startRating": 1500,
+    "alias": "Benjamin"
+  },
+  {
+    "name": "Bertil Söderberg",
+    "startRating": 1496
+  },
+  {
+    "name": "Bijan Rafiee",
+    "startRating": 1500,
+    "alias": "Bijan",
+    "sbgf": 2781
+  },
+  {
+    "name": "Björn Alenfalk",
+    "startRating": 1500,
+    "alias": "Falken"
+  },
+  {
+    "name": "Björn Ekström",
+    "startRating": 1498.07,
+    "alias": "Björn E"
+  },
+  {
+    "name": "Björn Fröding",
+    "startRating": 1481.78,
+    "alias": "Björn F",
+    "sbgf": 2539
+  },
+  {
+    "name": "Björn Malmström",
+    "startRating": 1500
+  },
+  {
+    "name": "Bulent Balikci",
+    "startRating": 1500
+  },
+  {
+    "name": "Carin",
+    "startRating": 1496
+  },
+  {
+    "name": "Casper",
+    "startRating": 1500
+  },
+  {
+    "name": "Charlie Victor",
+    "startRating": 1452.96,
+    "alias": "Charlie",
+    "sbgf": 2485,
+    "profile": "charlie.htm"
+  },
+  {
+    "name": "Charlott",
+    "startRating": 1496
+  },
+  {
+    "name": "Christofer Ricciuti",
+    "startRating": 1500
+  },
+  {
+    "name": "Cilla Clark",
+    "startRating": 1444.29,
+    "alias": "Cilla",
+    "sbgf": 1942,
+    "profile": "cilla.htm"
+  },
+  {
+    "name": "Connie",
+    "startRating": 1500,
+    "alias": "Connie"
+  },
+  {
+    "name": "Cy Vafa",
+    "startRating": 1500,
+    "alias": "Cy",
+    "sbgf": 401
+  },
+  {
+    "name": "Dan B",
+    "startRating": 1500,
+    "sbgf": 2753
+  },
+  {
+    "name": "Dan Sandberg",
+    "startRating": 1503.34,
+    "alias": "Dan",
+    "sbgf": 1021
+  },
+  {
+    "name": "Daniel Haffo",
+    "startRating": 1493.65
+  },
+  {
+    "name": "Daniel Robertsson",
+    "startRating": 1500,
+    "alias": "Daniel",
+    "sbgf": 2688
+  },
+  {
+    "name": "David",
+    "startRating": 1495.23
+  },
+  {
+    "name": "David Asplund",
+    "startRating": 1500,
+    "alias": "David A",
+    "sbgf": 891
+  },
+  {
+    "name": "David Llerena",
+    "startRating": 1500,
+    "alias": "David L"
+  },
+  {
+    "name": "Denho Haffo",
+    "startRating": 1500
+  },
+  {
+    "name": "Dennis Nilsson",
+    "startRating": 1748.58,
+    "alias": "Dennis",
+    "sbgf": 1409
+  },
+  {
+    "name": "Einar Tryggvason",
+    "startRating": 1526.75,
+    "alias": "Einar",
+    "sbgf": 1023,
+    "profile": "einar.htm"
+  },
+  {
+    "name": "Elias Håkansson",
+    "startRating": 1474.48
+  },
+  {
+    "name": "Elis Sadjak",
+    "startRating": 1500.57,
+    "alias": "Elis",
+    "sbgf": 3036
+  },
+  {
+    "name": "Emil Lennartsson",
+    "startRating": 1526.75,
+    "alias": "Emil",
+    "sbgf": 2769
+  },
+  {
+    "name": "Enny",
+    "startRating": 1484
+  },
+  {
+    "name": "Ercan Kirik",
+    "startRating": 1494.63
+  },
+  {
+    "name": "Erik Zetterman",
+    "startRating": 1500,
+    "alias": "Erik Z"
+  },
+  {
+    "name": "Ersan Tume",
+    "startRating": 1500
+  },
+  {
+    "name": "Ersin",
+    "startRating": 1486.22
+  },
+  {
+    "name": "Essi",
+    "startRating": 1500,
+    "sbgf": 1717
+  },
+  {
+    "name": "Eva Castensson",
+    "startRating": 1500,
+    "sbgf": 1639
+  },
+  {
+    "name": "Fredrik Hoff",
+    "startRating": 1500
+  },
+  {
+    "name": "Fredrik Lindström",
+    "startRating": 1527.2,
+    "alias": "Fredrik L",
+    "sbgf": 2208,
+    "profile": "fredrikl.htm"
+  },
+  {
+    "name": "Fredrik Ångman",
+    "startRating": 1497.8,
+    "alias": "Fredrik",
+    "sbgf": 2553,
+    "profile": "fredrika.htm"
+  },
+  {
+    "name": "Fritiof Sinclair",
+    "startRating": 1500
+  },
+  {
+    "name": "Gabriel Bodair",
+    "startRating": 1500,
+    "alias": "Ibrahim",
+    "sbgf": 2783,
+    "profile": "garnikb.htm"
+  },
+  {
+    "name": "Gal Thelander",
+    "startRating": 1500,
+    "alias": "Gal",
+    "sbgf": 3352
+  },
+  {
+    "name": "Garnik Babakhanlou",
+    "startRating": 1501.63,
+    "alias": "Garnik B",
+    "profile": "garnikb.htm"
+  },
+  {
+    "name": "Garnik Shahbandari",
+    "startRating": 1491.04,
+    "alias": "Garnik S",
+    "sbgf": 2659,
+    "profile": "garniks.htm"
+  },
+  {
+    "name": "Georg Wallin",
+    "startRating": 1500,
+    "alias": "Georg",
+    "sbgf": 848
+  },
+  {
+    "name": "Gerhard",
+    "startRating": 1500
+  },
+  {
+    "name": "Grigore Wiklund",
+    "startRating": 1480.38,
+    "alias": "Grishan",
+    "sbgf": 2652,
+    "profile": "grishan.htm"
+  },
+  {
+    "name": "Gustav Hannerz",
+    "startRating": 1482.02
+  },
+  {
+    "name": "Göran Heldersten",
+    "startRating": 1492
+  },
+  {
+    "name": "Göran Karlsson",
+    "startRating": 1620.27
+  },
+  {
+    "name": "Hamid Shahbaz",
+    "startRating": 1433.68
+  },
+  {
+    "name": "Hanna Pettersson",
+    "startRating": 1496.73
+  },
+  {
+    "name": "Hanne Konradsen",
+    "startRating": 1489.19
+  },
+  {
+    "name": "Hannes Hällgren",
+    "startRating": 1497
+  },
+  {
+    "name": "Hans Moberg",
+    "startRating": 1497.8,
+    "alias": "Hans",
+    "sbgf": 677
+  },
+  {
+    "name": "Harald Schneilinger",
+    "startRating": 1500,
+    "alias": "Harald",
+    "sbgf": 12
+  },
+  {
+    "name": "Harry Schüssler",
+    "startRating": 1500,
+    "alias": "Harry"
+  },
+  {
+    "name": "Hassan Aram",
+    "startRating": 1500
+  },
+  {
+    "name": "Henri Virta",
+    "startRating": 1500,
+    "alias": "Henri V",
+    "sbgf": 2046
+  },
+  {
+    "name": "Henrik Karlsson",
+    "startRating": 1495.69
+  },
+  {
+    "name": "Hesam",
+    "startRating": 1488
+  },
+  {
+    "name": "Håkan Åkerstrand",
+    "startRating": 1500
+  },
+  {
+    "name": "Igor Pilz",
+    "startRating": 1495.04
+  },
+  {
+    "name": "Isak Moberg",
+    "startRating": 1500,
+    "alias": "Isak",
+    "sbgf": 3223
+  },
+  {
+    "name": "Isa Solmus",
+    "startRating": 1492
+  },
+  {
+    "name": "Ismail Al-Afifi",
+    "startRating": 1484.75
+  },
+  {
+    "name": "Jacob",
+    "startRating": 1495.48
+  },
+  {
+    "name": "Jacob Appelblom",
+    "startRating": 1500,
+    "alias": "Jacob A",
+    "sbgf": 3056
+  },
+  {
+    "name": "Jakob Johansson",
+    "startRating": 1500,
+    "alias": "Jakob J",
+    "sbgf": 3207
+  },
+  {
+    "name": "Jalil Kiabi",
+    "startRating": 1500,
+    "alias": "Jalil",
+    "sbgf": 769
+  },
+  {
+    "name": "Jamil Mammadzsde",
+    "startRating": 1500,
+    "alias": "Jamil",
+    "sbgf": 2663
+  },
+  {
+    "name": "Jamshid Arani",
+    "startRating": 1500,
+    "alias": "Jamshid",
+    "sbgf": 1991
+  },
+  {
+    "name": "Jan-Erik Skoglund",
+    "startRating": 1492.62
+  },
+  {
+    "name": "Jan-Olov Jansson",
+    "startRating": 1496
+  },
+  {
+    "name": "Jens Berger",
+    "startRating": 1496.62,
+    "alias": "Jens B"
+  },
+  {
+    "name": "Joakim Nordlindh",
+    "startRating": 1507.2
+  },
+  {
+    "name": "Joakim Roggetin",
+    "startRating": 1496.98
+  },
+  {
+    "name": "Joakim Tengstrand",
+    "startRating": 1677.21,
+    "alias": "Jocke",
+    "sbgf": 2421,
+    "profile": "joakim.htm"
+  },
+  {
+    "name": "Joel Forssell",
+    "startRating": 1496
+  },
+  {
+    "name": "Joel Sjelin",
+    "startRating": 1476
+  },
+  {
+    "name": "Johan Eriksson",
+    "startRating": 1504.28,
+    "alias": "Johan E",
+    "sbgf": 1783
+  },
+  {
+    "name": "Johan K",
+    "startRating": 1484
+  },
+  {
+    "name": "Johan Källarsson",
+    "startRating": 1500,
+    "sbgf": 3244
+  },
+  {
+    "name": "Johan Mistell",
+    "startRating": 1500
+  },
+  {
+    "name": "Johan Norberg",
+    "startRating": 1618.04,
+    "alias": "Johan",
+    "sbgf": 2486,
+    "profile": "johan.htm"
+  },
+  {
+    "name": "Johan Uggla",
+    "startRating": 1500,
+    "sbgf": 3125
+  },
+  {
+    "name": "Johan Uselius",
+    "startRating": 1500
+  },
+  {
+    "name": "Johan Utternäs",
+    "startRating": 1496
+  },
+  {
+    "name": "Johan Walkey",
+    "startRating": 1496
+  },
+  {
+    "name": "Johannes Mårlöv",
+    "startRating": 1500,
+    "alias": "Johannes",
+    "sbgf": 803
+  },
+  {
+    "name": "John Dahlberg",
+    "startRating": 1500,
+    "alias": "John D",
+    "sbgf": 738
+  },
+  {
+    "name": "Jon Brewer",
+    "startRating": 1496,
+    "sbgf": 3346
+  },
+  {
+    "name": "Jonael Jerström Brewer",
+    "startRating": 1500,
+    "alias": "Jonael",
+    "sbgf": 3347
+  },
+  {
+    "name": "Jonas Bergkvist",
+    "startRating": 1546.76,
+    "alias": "Jonas",
+    "sbgf": 2530,
+    "profile": "jonas.htm"
+  },
+  {
+    "name": "Jonas Boväng",
+    "startRating": 1500,
+    "sbgf": 2790
+  },
+  {
+    "name": "Jonny",
+    "startRating": 1496
+  },
+  {
+    "name": "Josef Moazzami",
+    "startRating": 1500,
+    "alias": "Josef M",
+    "sbgf": 94
+  },
+  {
+    "name": "Josef Solymani",
+    "startRating": 1495.07,
+    "alias": "Josef S"
+  },
+  {
+    "name": "Jukka",
+    "startRating": 1496
+  },
+  {
+    "name": "Julia Brzezinska",
+    "startRating": 1500,
+    "sbgf": 3034
+  },
+  {
+    "name": "Jörgen Granstedt",
+    "startRating": 1500,
+    "alias": "Jokern",
+    "sbgf": 45
+  },
+  {
+    "name": "Kemal Gök",
+    "startRating": 1487.58
+  },
+  {
+    "name": "Kim C",
+    "startRating": 1500
+  },
+  {
+    "name": "Khatanbaatar Khandsuren",
+    "startRating": 1500,
+    "sbgf": 3356
+  },
+  {
+    "name": "Kim Westerlundh",
+    "startRating": 1500,
+    "alias": "Kim",
+    "sbgf": 2085
+  },
+  {
+    "name": "Kimberly",
+    "startRating": 1494.46
+  },
+  {
+    "name": "Klara Widerström",
+    "startRating": 1490.62
+  },
+  {
+    "name": "Klas B",
+    "startRating": 1496
+  },
+  {
+    "name": "Konrad Fröschl",
+    "startRating": 1500,
+    "alias": "Konrad",
+    "sbgf": 563
+  },
+  {
+    "name": "Laila Leonhardt",
+    "startRating": 1512.47,
+    "alias": "Laila",
+    "sbgf": 2036,
+    "profile": "laila.htm"
+  },
+  {
+    "name": "Lars Järdö",
+    "startRating": 1518.8,
+    "alias": "Lars J",
+    "sbgf": 2532,
+    "profile": "larsj.htm"
+  },
+  {
+    "name": "Lars Kjestrup",
+    "startRating": 1500,
+    "alias": "Lars K",
+    "sbgf": 780
+  },
+  {
+    "name": "Lars Larsson",
+    "startRating": 1503.59
+  },
+  {
+    "name": "Lasse Floberg",
+    "startRating": 1496
+  },
+  {
+    "name": "Lena Sahlen",
+    "startRating": 1500,
+    "alias": "Lena S",
+    "sbgf": 104
+  },
+  {
+    "name": "Lille-Ba Richthoff",
+    "startRating": 1472
+  },
+  {
+    "name": "Linnea Edlund",
+    "startRating": 1500,
+    "alias": "Linnea",
+    "sbgf": 2737
+  },
+  {
+    "name": "Lisa Larsson",
+    "startRating": 1500,
+    "alias": "Lisa",
+    "sbgf": 2759
+  },
+  {
+    "name": "Lorena Masi",
+    "startRating": 1500,
+    "alias": "Lorena",
+    "sbgf": 2786
+  },
+  {
+    "name": "Lukas Hallberg",
+    "startRating": 1500,
+    "alias": "Lukas",
+    "sbgf": 3351
+  },
+  {
+    "name": "Madeleine Sandström",
+    "startRating": 1496
+  },
+  {
+    "name": "Madelene von Gerber",
+    "startRating": 1500,
+    "alias": "Madelene",
+    "sbgf": 2586
+  },
+  {
+    "name": "Magnus Andersson",
+    "startRating": 1523.56
+  },
+  {
+    "name": "Magnus Envall",
+    "startRating": 1492
+  },
+  {
+    "name": "Mahbod Ahmadpouryazdi",
+    "startRating": 1500,
+    "sbgf": 3130
+  },
+  {
+    "name": "Mahmoud Gramin",
+    "startRating": 1538.8,
+    "alias": "Mahmoud",
+    "sbgf": 1516,
+    "profile": "mahmoud.htm"
+  },
+  {
+    "name": "Mahmoud Khwaiter",
+    "startRating": 1500,
+    "alias": "Mahmoud Kh",
+    "sbgf": 2779
+  },
+  {
+    "name": "Manouchehr Parchami-Araghi",
+    "startRating": 1500,
+    "alias": "Manouchehr"
+  },
+  {
+    "name": "Marcus Ekholm",
+    "startRating": 1500,
+    "alias": "Marcus E",
+    "sbgf": 1970
+  },
+  {
+    "name": "Marianne Lind",
+    "startRating": 1495.9,
+    "alias": "Marianne L"
+  },
+  {
+    "name": "Martin Adenhav",
+    "startRating": 1492
+  },
+  {
+    "name": "Martin Alm",
+    "startRating": 1597.8,
+    "alias": "Martin",
+    "sbgf": 1134
+  },
+  {
+    "name": "Martin B",
+    "startRating": 1496
+  },
+  {
+    "name": "Martin Wester",
+    "startRating": 1500,
+    "alias": "Martin W",
+    "sbgf": 3020
+  },
+  {
+    "name": "Mats Elzén",
+    "startRating": 1494.35
+  },
+  {
+    "name": "Mats Lindberg",
+    "startRating": 1500
+  },
+  {
+    "name": "Mats Sandberg",
+    "startRating": 1499.74,
+    "alias": "Mats S",
+    "sbgf": 1784
+  },
+  {
+    "name": "Mats Westin",
+    "startRating": 1500,
+    "alias": "Mats W",
+    "sbgf": 2077
+  },
+  {
+    "name": "Mattias Roos",
+    "startRating": 1500,
+    "sbgf": 2678
+  },
+  {
+    "name": "Mattias Rosendahl",
+    "startRating": 1535.59,
+    "alias": "Mattias",
+    "sbgf": 1951,
+    "profile": "mattias.htm"
+  },
+  {
+    "name": "Mattias Sundström",
+    "startRating": 1500,
+    "sbgf": 3245
+  },
+  {
+    "name": "Mattias Tengstrand",
+    "startRating": 1493.63,
+    "alias": "Mattias T"
+  },
+  {
+    "name": "Maud Akguder",
+    "startRating": 1484.79
+  },
+  {
+    "name": "Max",
+    "startRating": 1492
+  },
+  {
+    "name": "Mehdi",
+    "startRating": 1500
+  },
+  {
+    "name": "Mehmet Kirik",
+    "startRating": 1592
+  },
+  {
+    "name": "Mehmet Özkan",
+    "startRating": 1511.25,
+    "alias": "Mehmet",
+    "sbgf": 2132
+  },
+  {
+    "name": "Meruzhan",
+    "startRating": 1500,
+    "alias": "Meruzhan"
+  },
+  {
+    "name": "Mia Ebbesson",
+    "startRating": 1500
+  },
+  {
+    "name": "Michael Löfblad",
+    "startRating": 1500,
+    "alias": "Lövet",
+    "sbgf": 514
+  },
+  {
+    "name": "Mika Olavi",
+    "startRating": 1491.08,
+    "alias": "Mika",
+    "sbgf": 2677
+  },
+  {
+    "name": "Mikael L Lindgren",
+    "startRating": 1500
+  },
+  {
+    "name": "Mikael Nilsson",
+    "startRating": 1659.18,
+    "alias": "Micke",
+    "sbgf": 1790,
+    "profile": "micke.htm"
+  },
+  {
+    "name": "Mikael Primer",
+    "startRating": 1500,
+    "alias": "Micke P",
+    "sbgf": 2742
+  },
+  {
+    "name": "Mikael Sundqvist",
+    "startRating": 1496
+  },
+  {
+    "name": "Mikael Wemming",
+    "startRating": 1500
+  },
+  {
+    "name": "Milorad",
+    "startRating": 1500
+  },
+  {
+    "name": "Mohamad Badiei",
+    "startRating": 1500,
+    "alias": "Omid",
+    "sbgf": 723
+  },
+  {
+    "name": "Mohsen Gharagozloo",
+    "startRating": 1490.2
+  },
+  {
+    "name": "Mose Musa",
+    "startRating": 1500,
+    "alias": "Mose",
+    "sbgf": 2782
+  },
+  {
+    "name": "Nader Keshavarz",
+    "startRating": 1500,
+    "alias": "Nader K",
+    "sbgf": 1346
+  },
+  {
+    "name": "Nader Vosough Sharei",
+    "startRating": 1500,
+    "alias": "Nader V",
+    "sbgf": 3126
+  },
+  {
+    "name": "Nenne Grkovic",
+    "startRating": 1481.19,
+    "alias": "Nenne",
+    "sbgf": 89
+  },
+  {
+    "name": "Nicolas Lysandrides",
+    "startRating": 1504.61
+  },
+  {
+    "name": "Niklas Farhat",
+    "startRating": 1588.29
+  },
+  {
+    "name": "Niko ghos Yeghiazaryan",
+    "startRating": 1500,
+    "alias": "Niko"
+  },
+  {
+    "name": "Nino Poli",
+    "startRating": 1500
+  },
+  {
+    "name": "Ola Hamring",
+    "startRating": 1500,
+    "alias": "Ola H",
+    "sbgf": 212
+  },
+  {
+    "name": "Olle Bäckgren",
+    "startRating": 1500
+  },
+  {
+    "name": "Olsian Dule",
+    "startRating": 1500,
+    "alias": "Olsian",
+    "sbgf": 2772
+  },
+  {
+    "name": "Omar Marwan Bawab",
+    "startRating": 1500,
+    "alias": "Omar",
+    "sbgf": 2696
+  },
+  {
+    "name": "Patrick Kimari",
+    "startRating": 1743.2,
+    "alias": "Patrick",
+    "sbgf": 2487,
+    "profile": "patrick.htm"
+  },
+  {
+    "name": "Patrik Johansson",
+    "startRating": 1500
+  },
+  {
+    "name": "Pelle",
+    "startRating": 1493.94
+  },
+  {
+    "name": "Pelle Eriksson",
+    "startRating": 1459
+  },
+  {
+    "name": "Pelle Wärngren",
+    "startRating": 1496
+  },
+  {
+    "name": "Pendar Khalati",
+    "startRating": 1493.72
+  },
+  {
+    "name": "Penelope Ripley",
+    "startRating": 1500,
+    "alias": "Penny",
+    "sbgf": 2780
+  },
+  {
+    "name": "Per",
+    "startRating": 1489
+  },
+  {
+    "name": "Per Stenberg",
+    "startRating": 1500,
+    "alias": "Per S",
+    "sbgf": 23
+  },
+  {
+    "name": "Peter Bleckert",
+    "startRating": 1496
+  },
+  {
+    "name": "Peter Hedbrandt",
+    "startRating": 1492
+  },
+  {
+    "name": "Peter Thorander",
+    "startRating": 1500,
+    "sbgf": 376
+  },
+  {
+    "name": "Pether Ekman",
+    "startRating": 1500,
+    "alias": "Pether",
+    "sbgf": 2773
+  },
+  {
+    "name": "Petter Bengtsson",
+    "startRating": 1500,
+    "alias": "Petter B",
+    "sbgf": 1179
+  },
+  {
+    "name": "Petter Ferm",
+    "startRating": 1500,
+    "sbgf": 3246
+  },
+  {
+    "name": "Petter Sjöberg",
+    "startRating": 1500
+  },
+  {
+    "name": "Peyman Solymani",
+    "startRating": 1525.49,
+    "alias": "Peyman",
+    "sbgf": 2657,
+    "profile": "peyman.htm"
+  },
+  {
+    "name": "Ramtin Rafiee",
+    "startRating": 1500,
+    "alias": "Ramtin",
+    "sbgf": 2791
+  },
+  {
+    "name": "Rastkar Rauf",
+    "startRating": 1500,
+    "alias": "Rastkar",
+    "sbgf": 3032
+  },
+  {
+    "name": "Raymond Baghdasarian",
+    "startRating": 1500,
+    "alias": "Raymond"
+  },
+  {
+    "name": "Razmik Mehrabi",
+    "startRating": 1500,
+    "alias": "Razmik",
+    "sbgf": 2666,
+    "profile": "razmik.htm"
+  },
+  {
+    "name": "Rickard Hellman",
+    "startRating": 1484
+  },
+  {
+    "name": "Rickard Lorenzen",
+    "startRating": 1475
+  },
+  {
+    "name": "Rickard Åkerstrand",
+    "startRating": 1492
+  },
+  {
+    "name": "Rickie Silverhorn",
+    "startRating": 1500
+  },
+  {
+    "name": "Rizgar Kurdi",
+    "startRating": 1661.29
+  },
+  {
+    "name": "Robert Karlsson",
+    "startRating": 1449.5,
+    "alias": "Robert",
+    "sbgf": 2596,
+    "profile": "robertk.htm"
+  },
+  {
+    "name": "Robert Ricciuti",
+    "startRating": 1500,
+    "alias": "Robert R",
+    "sbgf": 1537
+  },
+  {
+    "name": "Robert Sundström",
+    "startRating": 1500
+  },
+  {
+    "name": "Roger Samuelsson",
+    "startRating": 1496
+  },
+  {
+    "name": "Roland Sahlén",
+    "startRating": 1500,
+    "alias": "Roland",
+    "sbgf": 252
+  },
+  {
+    "name": "Roland Sundqvist",
+    "startRating": 1500
+  },
+  {
+    "name": "Ronny Sandström",
+    "startRating": 1486.62
+  },
+  {
+    "name": "Ronny Selin",
+    "startRating": 1499.73
+  },
+  {
+    "name": "Ruzmik Shanazari",
+    "startRating": 1500,
+    "alias": "Ruzmik",
+    "sbgf": 3211
+  },
+  {
+    "name": "Said Haffo",
+    "startRating": 1500
+  },
+  {
+    "name": "Sait I",
+    "startRating": 1500
+  },
+  {
+    "name": "Salim Chabo",
+    "startRating": 1500
+  },
+  {
+    "name": "Samir Farhat",
+    "startRating": 1500
+  },
+  {
+    "name": "Samuel Rosendahl",
+    "startRating": 1487.75
+  },
+  {
+    "name": "Sandra Blixt-Fjellner",
+    "startRating": 1489.63,
+    "alias": "Sandra BF",
+    "sbgf": 2589
+  },
+  {
+    "name": "Sara Karlsson",
+    "startRating": 1500
+  },
+  {
+    "name": "Sara Nygren",
+    "startRating": 1500,
+    "alias": "Sara",
+    "sbgf": 3035
+  },
+  {
+    "name": "Sara Strid",
+    "startRating": 1494.53
+  },
+  {
+    "name": "Savas",
+    "startRating": 1500,
+    "alias": "Savas"
+  },
+  {
+    "name": "Shahin Sateei",
+    "startRating": 1494.23
+  },
+  {
+    "name": "Siavash Hooshmand",
+    "startRating": 1435.66,
+    "alias": "Sia",
+    "sbgf": 2432
+  },
+  {
+    "name": "Simon Olsson",
+    "startRating": 1327.04,
+    "alias": "Simon",
+    "sbgf": 2104,
+    "profile": "simono.htm"
+  },
+  {
+    "name": "Souti",
+    "startRating": 1476
+  },
+  {
+    "name": "Stefan Hogeborn",
+    "startRating": 1486.46,
+    "alias": "Stefan Ho",
+    "sbgf": 2536,
+    "profile": "stefanhog.htm"
+  },
+  {
+    "name": "Stefan Hörbing",
+    "startRating": 1498.21,
+    "alias": "Stefan Hö",
+    "sbgf": 2506,
+    "profile": "stefanhor.htm"
+  },
+  {
+    "name": "Stefan Poon",
+    "startRating": 1500
+  },
+  {
+    "name": "Stig Landström",
+    "startRating": 1500
+  },
+  {
+    "name": "Sture Lifh",
+    "startRating": 1500,
+    "alias": "Sture L",
+    "sbgf": 554
+  },
+  {
+    "name": "Ted Massoud",
+    "startRating": 1492
+  },
+  {
+    "name": "Therese Bäckgren",
+    "startRating": 1496
+  },
+  {
+    "name": "Thomas Rönn",
+    "startRating": 1500,
+    "alias": "Rönn",
+    "sbgf": 853
+  },
+  {
+    "name": "Tim",
+    "startRating": 1500
+  },
+  {
+    "name": "Tim A",
+    "startRating": 1421
+  },
+  {
+    "name": "Tina",
+    "startRating": 1496
+  },
+  {
+    "name": "Tobias Risemark",
+    "startRating": 1500,
+    "sbgf": 3251
+  },
+  {
+    "name": "Tobias Schön",
+    "startRating": 1500,
+    "alias": "Tobias S",
+    "sbgf": 2203
+  },
+  {
+    "name": "Tommy Anderssom",
+    "startRating": 1500,
+    "alias": "Tommy A",
+    "sbgf": 1495
+  },
+  {
+    "name": "Tommy Berggren",
+    "startRating": 1500,
+    "alias": "Tommy B",
+    "sbgf": 1917
+  },
+  {
+    "name": "Turgay",
+    "startRating": 1496
+  },
+  {
+    "name": "Ulf Brinkkjaer",
+    "startRating": 1500
+  },
+  {
+    "name": "Ulf Kristiansson",
+    "startRating": 1517.67
+  },
+  {
+    "name": "Ulf Larsson",
+    "startRating": 1500,
+    "alias": "Uffe",
+    "sbgf": 80
+  },
+  {
+    "name": "Ulrika Hammarström",
+    "startRating": 1500,
+    "sbgf": 974
+  },
+  {
+    "name": "Vera Jerfelt",
+    "startRating": 1500,
+    "alias": "Vera"
+  },
+  {
+    "name": "Vian Sadwand",
+    "startRating": 1486.1,
+    "alias": "Vian",
+    "sbgf": 2540
+  },
+  {
+    "name": "Viktor Elm",
+    "startRating": 1489.45
+  },
+  {
+    "name": "Warner Solomon (GB)",
+    "startRating": 1500,
+    "alias": "Warner",
+    "sbgf": 3054
+  },
+  {
+    "name": "Welat Ektiren",
+    "startRating": 1495
+  },
+  {
+    "name": "Yazdan Shah Hosseini",
+    "startRating": 1448.18
+  },
+  {
+    "name": "Zeki",
+    "startRating": 1492
+  },
+  {
+    "name": "Zhina Bergström",
+    "startRating": 1517.07,
+    "alias": "Zhina",
+    "sbgf": 1974
+  },
+  {
+    "name": "Zhouhaier Jha",
+    "startRating": 1500,
+    "alias": "Zou",
+    "sbgf": 2752
+  },
+  {
+    "name": "Åsa Georgson",
+    "startRating": 1500,
+    "alias": "Åsa G"
+  },
+  {
+    "name": "Åsa Starfjord",
+    "startRating": 1496
+  },
+  {
+    "name": "Åsa Söderberg",
+    "startRating": 1501.22,
+    "alias": "Åsa S",
+    "sbgf": 2535
+  },
+  {
+    "name": "Öner Cicek",
+    "startRating": 1485.38
+  },
+  {
+    "name": "Örjan Nordhage",
+    "startRating": 1500
+  }
+]

@@ -1,0 +1,115 @@
+{
+  "name": "UBGF Torsdagsturnering VT#7",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Anders",
+          "stream": "https://www.youtube.com/watch?v=znVNNgIrE3w&list=PLWO5vijiDbcQz-23iUQsacsUQHuECwDO4&index=2",
+          "xg": {
+            "file": "2023-03-02-Jocke-Anders-5p.xg",
+            "pr1": 8.48,
+            "pr2": 28.18
+          }
+        },
+        {
+          "p1": "Einar",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Dennis"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Johan"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Cilla",
+          "stream": "https://www.youtube.com/watch?v=KeTY4l9WCoI&list=PLWO5vijiDbcQz-23iUQsacsUQHuECwDO4&index=3",
+          "xg": {
+            "file": "2023-03-02-Jocke-Cilla-5p.xg",
+            "pr1": 10.8,
+            "pr2": 18.64
+          }
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Dan"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Ali",
+          "stream": "https://www.youtube.com/watch?v=Bb2piQmn7ck&list=PLWO5vijiDbcQz-23iUQsacsUQHuECwDO4&index=4",
+          "xg": {
+            "file": "2023-03-02-Jocke-Ali-7p.xg",
+            "pr1": 7.64,
+            "pr2": 12.17
+          }
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Dan"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Dan",
+          "stream": "https://www.youtube.com/watch?v=r67K3xElDI0&list=PLWO5vijiDbcQz-23iUQsacsUQHuECwDO4&index=5",
+          "xg": {
+            "file": "2023-03-02-Jocke-Dan-7p.xg",
+            "pr1": 9.87,
+            "pr2": 15.96
+          }
+        }
+      ],
+      "winner": "Jocke"
+    }
+  ]
+}

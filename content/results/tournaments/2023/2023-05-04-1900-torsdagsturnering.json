@@ -1,0 +1,57 @@
+{
+  "name": "UBGF Torsdagsturnering VT#17",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Dan",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Albert",
+          "stream": "https://www.youtube.com/watch?v=PBR6DA-sHXA&list=PLWO5vijiDbcRLGM2hSJIxcrl0M-yaCU7G&index=1&pp=iAQB"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Robert",
+          "stream": "https://www.youtube.com/watch?v=cU3iRDM-yrQ&list=PLWO5vijiDbcRLGM2hSJIxcrl0M-yaCU7G&index=4&pp=iAQB"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=NUv406FNJ3M&list=PLWO5vijiDbcRLGM2hSJIxcrl0M-yaCU7G&index=3&pp=iAQB"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=ZV3nOo58WSA&list=PLWO5vijiDbcRLGM2hSJIxcrl0M-yaCU7G&index=5&pp=iAQB"
+        }
+      ],
+      "winner": "Micke"
+    }
+  ]
+}

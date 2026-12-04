@@ -1,0 +1,121 @@
+{
+  "name": "UBGF Torsdagsturnering VT#5",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Ani",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2023-02-16-Jocke-Ani-5p.xg",
+            "pr1": 8.28,
+            "pr2": 3.25
+          }
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Fredrik",
+          "xg": {
+            "file": "2023-02-16-Jocke-Fredrik-5p.xg",
+            "pr1": 3.63,
+            "pr2": 18.38
+          }
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Robert",
+          "xg": {
+            "file": "2023-02-16-Robert-Johan-5p.xg",
+            "pr1": 4.05,
+            "pr2": 8.68
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Dan",
+          "xg": {
+            "file": "2023-02-16-Jocke-Dan-7p.xg",
+            "pr1": 8.25,
+            "pr2": 9.59
+          }
+        },
+        {
+          "p1": "Albert",
+          "p2": "Johan",
+          "xg": {
+            "file": "2023-02-16-Albert-Johan-5p.xg",
+            "pr1": 30.69,
+            "pr2": 5.69
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Johan",
+          "xg": {
+            "file": "2023-02-16-Johan-Jocke-7p.xg",
+            "pr1": 9.42,
+            "pr2": 3.9
+          }
+        }
+      ],
+      "winner": "Johan"
+    }
+  ]
+}

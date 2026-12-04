@@ -1,0 +1,109 @@
+{
+  "name": "UBGF torsdagsturnering HT #10",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Cilla Clark",
+          "p2": "Ruzmik Shanazari",
+          "s1": 1942,
+          "s2": 3211
+        },
+        {
+          "p1": "Anders Lövgren",
+          "p2": "Robert Ricciuti",
+          "s1": 2671,
+          "s2": 571
+        },
+        {
+          "p1": "Jonael Jerström Brewer",
+          "p2": "Jon Brewer",
+          "s1": 3347,
+          "s2": 3346
+        },
+        {
+          "p1": "Bijan Rafiee",
+          "p2": "Albert Baghdasarian",
+          "s1": 2781,
+          "s2": 2554
+        },
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Johan Norberg",
+          "s1": 2752,
+          "s2": 2486
+        },
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Fredrik Ångman",
+          "s1": 1021,
+          "s2": 2553
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Cilla Clark",
+          "p2": "Bye",
+          "s1": 1942,
+          "s2": 11100
+        },
+        {
+          "p1": "Anders Lövgren",
+          "p2": "Bye",
+          "s1": 2671,
+          "s2": 11100
+        },
+        {
+          "p1": "Jonael Jerström Brewer",
+          "p2": "Bijan Rafiee",
+          "s1": 3347,
+          "s2": 2781
+        },
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Zhouhaier Jha",
+          "s1": 1021,
+          "s2": 2752
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Cilla Clark",
+          "p2": "Anders Lövgren",
+          "s1": 1942,
+          "s2": 2671
+        },
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Jonael Jerström Brewer",
+          "s1": 1021,
+          "s2": 3347
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Cilla Clark",
+          "s1": 1021,
+          "s2": 1942
+        }
+      ],
+      "winner": "Dan Sandberg"
+    }
+  ]
+}

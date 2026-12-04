@@ -1,0 +1,161 @@
+{
+  "name": "UBGF Torsdagsturnering HT#4",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Johannes",
+          "p2": "Daniel"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Karaman",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Zou",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Mattias",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Bijan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Johannes",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Karaman",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Zou"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Bijan",
+          "p2": "Mattias"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Dan"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Karaman",
+          "p2": "Johannes"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Bijan",
+          "p2": "Anders"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Sia",
+          "p2": "Karaman"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Bijan"
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Sia"
+        }
+      ],
+      "winner": "Johan"
+    }
+  ]
+}

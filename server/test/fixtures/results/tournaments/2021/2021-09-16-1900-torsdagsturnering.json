@@ -1,0 +1,114 @@
+{
+  "name": "UBGF Torsdagsturnering HT#02",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jonas",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=dDPdM2fkycM"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jonas",
+          "p2": "Johan",
+          "xg": {
+            "file": "2021-09-16-Jonas-Johan-torsdagsturnering-7p.xg",
+            "pr1": 8.57,
+            "pr2": 4.06
+          }
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Fredrik",
+          "xg": {
+            "file": "2021-09-16-Jocke-FredrikAA-torsdagsturnering-7p.xg",
+            "pr1": 8.09,
+            "pr2": 19.52
+          }
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Patrick",
+          "stream": "https://www.youtube.com/watch?v=O6SqeiieraM"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2021-09-16-Johan-Jocke-torsdagsturnering-7p.xg",
+            "pr1": 7.17,
+            "pr2": 10.79
+          }
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Ali"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Cilla",
+          "stream": "https://www.youtube.com/watch?v=weshekPHG9E",
+          "xg": {
+            "file": "2021-09-16-Johan-Cilla-torsdagsturnering-9p.xg",
+            "pr1": 26.63,
+            "pr2": 8
+          }
+        }
+      ],
+      "winner": "Johan"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "name": "UBGF Torsdagsturnering HT#2",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Linnea",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Mattias",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bijan"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Penny",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Mehmet",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Mattias",
+          "p2": "Bijan"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Penny"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Dan",
+          "p2": "Mattias"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Robert"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Dan",
+          "p2": "Albert"
+        }
+      ],
+      "winner": "Dan"
+    }
+  ]
+}

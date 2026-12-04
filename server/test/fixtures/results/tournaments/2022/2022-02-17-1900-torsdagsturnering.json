@@ -1,0 +1,115 @@
+{
+  "name": "UBGF Torsdagsturnering VT#07",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Jocke",
+          "stream": "https://www.youtube.com/watch?v=CvoNrG4aD7o&list=PLWO5vijiDbcTghfodoMnEBwxe2PEujhcK&index=1",
+          "xg": {
+            "file": "2022-02-17-Micke-Jocke-torsdagsturnering-5p.xg",
+            "pr1": 8.18,
+            "pr2": 9.58
+          }
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Patrick",
+          "stream": "https://www.youtube.com/watch?v=fvDOKSk1_zk&list=PLWO5vijiDbcTghfodoMnEBwxe2PEujhcK&index=2",
+          "xg": {
+            "file": "2022-02-17-Patrick-Jocke-torsdagsturnering-5p.xg",
+            "pr1": 4.07,
+            "pr2": 7.67
+          }
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Ani"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Fredrik"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Patrick",
+          "p2": "Ani",
+          "stream": "https://www.youtube.com/watch?v=LgwlQbkO_3A&list=PLWO5vijiDbcTghfodoMnEBwxe2PEujhcK&index=3",
+          "xg": {
+            "file": "2022-02-17-Patrick-Ani-torsdagsturnering-5p.xg",
+            "pr1": 7.67,
+            "pr2": 10.08
+          }
+        },
+        {
+          "p1": "Albert",
+          "p2": "Fredrik"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Patrick",
+          "p2": "Fredrik",
+          "stream": "https://www.youtube.com/watch?v=G6Jc9KbpciA&list=PLWO5vijiDbcTghfodoMnEBwxe2PEujhcK&index=4",
+          "xg": {
+            "file": "2022-02-17-Patrick-FredrikAA-torsdagsturnering-5p.xg",
+            "pr1": 4.34,
+            "pr2": 18.65
+          }
+        }
+      ],
+      "winner": "Patrick"
+    }
+  ]
+}

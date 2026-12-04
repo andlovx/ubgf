@@ -1,0 +1,115 @@
+{
+  "name": "UBGF Torsdagsturnering VT#4",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Razmik",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Sia",
+          "stream": "https://www.youtube.com/watch?v=JRulaG2XGrw&list=PLWO5vijiDbcS5_AqkVdUIk25Ordv4TYOR&index=1"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Dan",
+          "xg": {
+            "file": "2023-02-09-Jocke-Dan-5p.xg",
+            "pr1": 6.59,
+            "pr2": 12.49
+          }
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Johan",
+          "xg": {
+            "file": "2023-02-09-Johan-Cilla-5p.xg",
+            "pr1": 18.21,
+            "pr2": 7.91
+          }
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Razmik",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Patrick",
+          "stream": "https://www.youtube.com/watch?v=vWqbnIrleEY&list=PLWO5vijiDbcS5_AqkVdUIk25Ordv4TYOR&index=2",
+          "xg": {
+            "file": "2023-02-09-Johan-Patrick-5p.xg",
+            "pr1": 4.49,
+            "pr2": 3.02
+          }
+        },
+        {
+          "p1": "Ani",
+          "p2": "Micke"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Sia",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=crDjRcwn5CY&list=PLWO5vijiDbcS5_AqkVdUIk25Ordv4TYOR&index=3",
+          "xg": {
+            "file": "2023-02-09-Micke-Patrick-7p.xg",
+            "pr1": 5.8,
+            "pr2": 9.75
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Sia",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=MdeABFL6rss&list=PLWO5vijiDbcS5_AqkVdUIk25Ordv4TYOR&index=4"
+        }
+      ],
+      "winner": "Micke"
+    }
+  ]
+}

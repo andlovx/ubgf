@@ -1,0 +1,119 @@
+{
+  "name": "UBGF Torsdagsturnering HT#14",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=4W54qQfOuVA&list=PLWO5vijiDbcTplkbECbbQDMAWhTn_H2nZ&index=3",
+          "xg": {
+            "file": "2021-12-09-Micke-Ali-torsdagsturnering-5p.xg",
+            "pr1": 10.37,
+            "pr2": 8.21
+          }
+        },
+        {
+          "p1": "Åsa S",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Uffe",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Stefan Ho",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Razmik",
+          "xg": {
+            "file": "2021-12-09-Razmik-Ali-torsdagsturnering-5p.xg",
+            "pr1": 6.58,
+            "pr2": 19.82
+          }
+        },
+        {
+          "p1": "Uffe",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Robert",
+          "xg": {
+            "file": "2021-12-09-Jocke-Robert-torsdagsturnering-5p.xg",
+            "pr1": 5.12,
+            "pr2": 13.48
+          }
+        },
+        {
+          "p1": "Ani",
+          "p2": "Stefan Ho"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Uffe",
+          "stream": "https://www.youtube.com/watch?v=KWIpFX3bYnE&list=PLWO5vijiDbcTplkbECbbQDMAWhTn_H2nZ&index=2",
+          "xg": {
+            "file": "2021-12-09-Uffe-Ali-torsdagsturnering-5p.xg",
+            "pr1": 5.73,
+            "pr2": 16.86
+          }
+        },
+        {
+          "p1": "Robert",
+          "p2": "Stefan Ho"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Uffe",
+          "p2": "Stefan Ho",
+          "stream": "https://www.youtube.com/watch?v=gA4lmIWpsIU&list=PLWO5vijiDbcTplkbECbbQDMAWhTn_H2nZ&index=1",
+          "xg": {
+            "file": "2021-12-09-Uffe-StefanHo-torsdagsturnering-7p.xg",
+            "pr1": 10.1,
+            "pr2": 15.35
+          }
+        }
+      ],
+      "winner": "Uffe"
+    }
+  ]
+}

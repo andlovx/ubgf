@@ -276,7 +276,7 @@ visibility: public
 <tr><td></td><td>2025-01-16</td><td>2</td><td>Anders</td><td>1</td><td></td><td></td></tr>
 </tbody>
 <tbody>
-<tr><td>7</td><td class="yellow"><a href="/p/spelarprofiler/robertk">Robert</a></td><td>37</td><td>20</td><td>31</td><td>12</td><td>0</td><td>0</td><td class="percent30">39%</td><td>0,6</td><td>1,9</td><td><details><summary>...</summary></details></td></tr>
+<tr><td>7</td><td class="yellow"><a href="/p/spelarprofiler/robertk">Robert</a></td><td>37</td><td>20</td><td>31</td><td>12</td><td>0</td><td>0</td><td class="percent30">39%</td><td>0,6</td><td>1,8</td><td><details><summary>...</summary></details></td></tr>
 <tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>
 <tr class="shaded"><td></td><td>2025-05-29</td><td>1</td><td>Linnea</td><td>1</td><td class="percent60">Vinst</td><td></td></tr>
 <tr class="shaded"><td></td><td>2025-05-29</td><td>2</td><td>Mehmet</td><td>1</td><td></td><td></td></tr>
@@ -772,5 +772,3 @@ Andra plats 3 p
 Övrig placering 1 p
 
 Dessutom får alla +1 p per vunnen match.
-
-Uppdaterad tisdag 2026-12-01 18:27

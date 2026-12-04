@@ -1,0 +1,114 @@
+{
+  "name": "UBGF Torsdagsturnering VT#18",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Karaman",
+          "p2": "Simon"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Cilla"
+        }
+      ],
+      "winners": [
+        "Simon",
+        "Cilla"
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Simon",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Bijan",
+          "p2": "Zou"
+        },
+        {
+          "p1": "Mahmoud Kh",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Ramtin",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Robert"
+        }
+      ],
+      "winners": [
+        "Cilla",
+        "Zou",
+        "Razmik",
+        "Dan",
+        "Dennis",
+        "Robert"
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Zou"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Robert"
+        }
+      ],
+      "winners": [
+        "Cilla",
+        "Razmik",
+        "Robert"
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        }
+      ],
+      "winners": [
+        "Razmik",
+        "Robert"
+      ]
+    },
+    {
+      "round": 5,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Razmik",
+          "p2": "Robert"
+        }
+      ],
+      "winner": "Robert"
+    }
+  ]
+}

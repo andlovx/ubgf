@@ -1,0 +1,113 @@
+{
+  "name": "UBGF Torsdagsturnering HT#04",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Björn F"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Åsa S",
+          "p2": "Omar"
+        },
+        {
+          "p1": "Stefan Ho",
+          "p2": "Johan"
+        },
+        {
+          "p1": "Jonas",
+          "p2": "Simon"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Jocke",
+          "stream": "https://www.youtube.com/watch?v=SjY6DMkVwEI&list=PLWO5vijiDbcQkLQofzg24QbazFwfdzKNN&index=1",
+          "xg": {
+            "file": "2021-09-30-Micke-Jocke-torsdagsturnering-5p.xg",
+            "pr1": 7.94,
+            "pr2": 5.46
+          }
+        },
+        {
+          "p1": "Anders",
+          "p2": "Ani"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Sia"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Åsa S",
+          "p2": "Johan",
+          "xg": {
+            "file": "2021-09-30-Johan-AAsaS-torsdagsturnering-5p.xg",
+            "pr1": 10.17,
+            "pr2": 4.17
+          }
+        },
+        {
+          "p1": "Simon",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Sia"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Johan",
+          "stream": "https://www.youtube.com/watch?v=67db2QONtyg&list=PLWO5vijiDbcQkLQofzg24QbazFwfdzKNN&index=3",
+          "xg": {
+            "file": "2021-09-30-Johan-Ali-torsdagsturnering-5p.xg",
+            "pr1": 6.74,
+            "pr2": 6.65
+          }
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Sia"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2021-09-30-Ali-Jocke-torsdagsturnering-7p.xg",
+            "pr1": 2.12,
+            "pr2": 8.82
+          }
+        }
+      ],
+      "winner": "Ali"
+    }
+  ]
+}

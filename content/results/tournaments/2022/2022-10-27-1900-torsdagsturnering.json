@@ -1,0 +1,111 @@
+{
+  "name": "UBGF Torsdagsturnering HT#9",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Einar",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Agnes"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Mika"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Einar"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Mika"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Cilla",
+          "xg": {
+            "file": "2022-10-27-Patrick-Cilla-torsdagsturnering-5p.xg",
+            "pr1": 6.17,
+            "pr2": 22.66
+          }
+        },
+        {
+          "p1": "Dan",
+          "p2": "Micke"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Einar",
+          "p2": "Sia",
+          "xg": {
+            "file": "2022-10-27-Siavash-Einar-torsdagsturnering-5-p.xg",
+            "pr1": 3.9,
+            "pr2": 2.76
+          }
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Micke",
+          "xg": {
+            "file": "2022-10-27-Patrick-Micke-torsdagsturnering-5p.xg",
+            "pr1": 6.56,
+            "pr2": 1.11
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Einar",
+          "p2": "Patrick",
+          "xg": {
+            "file": "2022-10-27-Patrick-Einar-torsdagsturnering-7-p.xg",
+            "pr1": 3.23,
+            "pr2": 3.11
+          }
+        }
+      ],
+      "winner": "Einar"
+    }
+  ]
+}

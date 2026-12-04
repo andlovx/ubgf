@@ -1,0 +1,56 @@
+{
+  "name": "UBGF Torsdagsturnering VT#20",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Anders",
+          "stream": "https://www.youtube.com/watch?v=iZ8kEHSou6Y&list=PLWO5vijiDbcQ7d6cNYZ9s5eeD6nAX3FyJ&index=1&pp=gAQBiAQB"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=ka5Apu0swzA&list=PLWO5vijiDbcQ7d6cNYZ9s5eeD6nAX3FyJ&index=2&pp=gAQBiAQB"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=WdfptxeckXI&list=PLWO5vijiDbcQ7d6cNYZ9s5eeD6nAX3FyJ&index=3&pp=gAQBiAQB"
+        }
+      ],
+      "winner": "Micke"
+    }
+  ]
+}

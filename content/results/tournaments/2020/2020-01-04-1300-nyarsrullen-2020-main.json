@@ -1,0 +1,115 @@
+{
+  "name": "UBGF Nyårsrullen - Main",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 13,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Mahmoud"
+        },
+        {
+          "p1": "Stefan Ho",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Charlie",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=H44gY7V0xsw",
+          "xg": {
+            "file": "2020-01-04-Micke-Charlie-nyaarsrullen-main-13p.xg",
+            "pr1": 10.08,
+            "pr2": 9
+          }
+        },
+        {
+          "p1": "Stefan Hö",
+          "p2": "Roland"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Åsa S"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Mattias",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 13,
+      "matches": [
+        {
+          "p1": "Patrick",
+          "p2": "Mahmoud"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Charlie"
+        },
+        {
+          "p1": "Roland",
+          "p2": "Ali",
+          "stream": "https://www.youtube.com/watch?v=Q3IEBDJutfQ",
+          "xg": {
+            "file": "2020-01-04-Roland-Ali-nyaarsrullen-main-13p.xg",
+            "pr1": 1.76,
+            "pr2": 4.25
+          }
+        },
+        {
+          "p1": "Albert",
+          "p2": "Mattias"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 13,
+      "matches": [
+        {
+          "p1": "Mahmoud",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Roland",
+          "p2": "Albert",
+          "stream": "https://www.youtube.com/watch?v=BM_Hcfkiqzk",
+          "xg": {
+            "file": "2020-01-04-Roland-Albert-nyaarsrullen-main-13p.xg",
+            "pr1": 5.31,
+            "pr2": 14.19
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 13,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Roland",
+          "stream": "https://www.youtube.com/watch?v=gO07_6evnFM",
+          "xg": {
+            "file": "2020-01-04-Roland-Jocke-nyaarsrullen-main-13p.xg",
+            "pr1": 5.51,
+            "pr2": 4.53
+          }
+        }
+      ],
+      "winner": "Roland"
+    }
+  ]
+}

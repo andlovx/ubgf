@@ -1,0 +1,91 @@
+{
+  "name": "Poängjaktsslutspel VT 2024",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Zou",
+          "p2": "Albert"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Razmik",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Sia"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Razmik",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Johan"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Albert",
+          "p2": "Razmik"
+        }
+      ],
+      "winner": "Albert"
+    }
+  ]
+}

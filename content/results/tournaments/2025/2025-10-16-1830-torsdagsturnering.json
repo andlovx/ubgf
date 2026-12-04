@@ -1,0 +1,121 @@
+{
+  "name": "UBGF torsdagsturnering HT #8",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Ruzmik Shanazari",
+          "p2": "Robert Karlsson",
+          "s1": 3211,
+          "s2": 2596
+        },
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Dan Sandberg",
+          "s1": 2132,
+          "s2": 1021
+        },
+        {
+          "p1": "Ali Marankoz",
+          "p2": "Bye",
+          "s1": 1972,
+          "s2": 11100
+        },
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Bye",
+          "s1": 2752,
+          "s2": 11100
+        },
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Bye",
+          "s1": 2554,
+          "s2": 11100
+        },
+        {
+          "p1": "Cilla Clark",
+          "p2": "Bye",
+          "s1": 1942,
+          "s2": 11100
+        },
+        {
+          "p1": "Jacob Appelblom",
+          "p2": "Bye",
+          "s1": 3056,
+          "s2": 11100
+        },
+        {
+          "p1": "Fredrik Ångman",
+          "p2": "Bye",
+          "s1": 2553,
+          "s2": 11100
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Ruzmik Shanazari",
+          "s1": 2132,
+          "s2": 3211
+        },
+        {
+          "p1": "Ali Marankoz",
+          "p2": "Zhouhaier Jha",
+          "s1": 1972,
+          "s2": 2752
+        },
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Cilla Clark",
+          "s1": 2554,
+          "s2": 1942
+        },
+        {
+          "p1": "Jacob Appelblom",
+          "p2": "Fredrik Ångman",
+          "s1": 3056,
+          "s2": 2553
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Ali Marankoz",
+          "s1": 2132,
+          "s2": 1972
+        },
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Jacob Appelblom",
+          "s1": 2554,
+          "s2": 3056
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Albert Baghdasarian",
+          "s1": 2132,
+          "s2": 2554
+        }
+      ],
+      "winner": "Mehmet Özkan"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "name": "UBGF torsdagsturnering VT #15",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Fredrik Ångman",
+          "p2": "Bye",
+          "s1": 2553,
+          "s2": 11100
+        },
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Bye",
+          "s1": 2752,
+          "s2": 11100
+        },
+        {
+          "p1": "Patrick Kimari",
+          "p2": "Johan Norberg",
+          "s1": 2487,
+          "s2": 2486
+        },
+        {
+          "p1": "Anders Lövgren",
+          "p2": "Ruzmik Shanazari",
+          "s1": 2671,
+          "s2": 3211
+        },
+        {
+          "p1": "Siavash Hooshmand",
+          "p2": "Albert Baghdasarian",
+          "s1": 2432,
+          "s2": 2554
+        },
+        {
+          "p1": "Mattias Roos",
+          "p2": "Mehmet Özkan",
+          "s1": 2678,
+          "s2": 2132
+        },
+        {
+          "p1": "Jacob Appelblom",
+          "p2": "Dan Sandberg",
+          "s1": 3056,
+          "s2": 1021
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Mattias Rosendahl",
+          "s1": 2596,
+          "s2": 1951
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Fredrik Ångman",
+          "s1": 2752,
+          "s2": 2553
+        },
+        {
+          "p1": "Patrick Kimari",
+          "p2": "Anders Lövgren",
+          "s1": 2487,
+          "s2": 2671
+        },
+        {
+          "p1": "Mattias Roos",
+          "p2": "Siavash Hooshmand",
+          "s1": 2678,
+          "s2": 2432
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Jacob Appelblom",
+          "s1": 2596,
+          "s2": 3056
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Patrick Kimari",
+          "s1": 2752,
+          "s2": 2487
+        },
+        {
+          "p1": "Mattias Roos",
+          "p2": "Robert Karlsson",
+          "s1": 2678,
+          "s2": 2596
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Mattias Roos",
+          "p2": "Zhouhaier Jha",
+          "s1": 2678,
+          "s2": 2752
+        }
+      ],
+      "winner": "Mattias Roos"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "name": "UBGF Torsdagsturnering HT#3",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Patrick",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Simon",
+          "p2": "Åsa G"
+        },
+        {
+          "p1": "Einar",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=KZI9MZnCTpY&list=PLWO5vijiDbcRYja59G1ORFfNIyTi0dPop&index=2"
+        },
+        {
+          "p1": "Karaman",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Dennis"
+        },
+        {
+          "p1": "Åsa G",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Karaman",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2022-09-15-Jocke-Karaman-torsdagsturnering-5p.xg",
+            "pr1": 3.54,
+            "pr2": 14.77
+          }
+        },
+        {
+          "p1": "Sia",
+          "p2": "Cilla"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Dennis",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=CLUNpWYxBEg&list=PLWO5vijiDbcRYja59G1ORFfNIyTi0dPop&index=3",
+          "xg": {
+            "file": "2022-09-15-Micke-Dennis-torsdagsturnering-5p.xg",
+            "pr1": 8.39,
+            "pr2": 9.43
+          }
+        },
+        {
+          "p1": "Karaman",
+          "p2": "Sia",
+          "stream": "https://www.youtube.com/watch?v=nFZ45G-VGFU&list=PLWO5vijiDbcRYja59G1ORFfNIyTi0dPop&index=1"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Karaman",
+          "stream": "https://www.youtube.com/watch?v=eK_MU_mv0zM&list=PLWO5vijiDbcRYja59G1ORFfNIyTi0dPop&index=4",
+          "xg": {
+            "file": "2022-09-15-Micke-Teymur-torsdagsturnering-7p.xg",
+            "pr1": 12.84,
+            "pr2": 10.75
+          }
+        }
+      ],
+      "winner": "Micke"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "UBGF Torsdagsturnering VT#4",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Lisa"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Sara",
+          "p2": "Robert R"
+        },
+        {
+          "p1": "Zou",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bijan"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Andreas"
+        }
+      ],
+      "winners": [
+        "Johan",
+        "Patrick",
+        "Sara",
+        "Zou",
+        "Dan",
+        "Robert",
+        "Mehmet"
+      ]
+    },
+    {
+      "round": 2,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Mehmet",
+          "p2": "Lisa"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Sara"
+        },
+        {
+          "p1": "Robert R",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Zou",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Bijan",
+          "p2": "Andreas"
+        }
+      ],
+      "winners": [
+        "Mehmet",
+        "Johan",
+        "Patrick",
+        "Robert R",
+        "Zou",
+        "Robert",
+        "Bijan"
+      ]
+    }
+  ],
+  "testformat": true
+}

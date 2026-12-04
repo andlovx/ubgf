@@ -37,7 +37,7 @@ Add dependencies to a workspace with `npm install <pkg> -w server` (or `-w clien
 
 Configuration is environment variables, loaded from `.env` in the repository root; `.env.example` documents all of them. For local work without OAuth credentials, set `DEV_LOGIN=1` and list yourself in `SUPER_USERS` (`Name <email>`): the login page then offers a password-less login for any existing user.
 
-`tools/` has maintenance scripts, one directory per tool, each with its own README. `tools/import/` (`npm run import:ubgf`) imports the menu pages of the old site, http://ubgf.se/, as Markdown pages and images, and with `--links` the pages and files those link to, into sub directories; `docs/importing-the-old-site.md` covers the procedure and the conversion rules. `tools/password/` (`npm run password:set -- <email>`) sets a user's password from the command line, for the first login on a new installation. `tools/certificate/renew-certificate.sh` obtains and renews the Let's Encrypt certificate for the web server in front of the Node server; it is run daily from cron on the production host. The import tool imports code from `server/src` (for example `PageFile`), so it writes the same formats as the server.
+`tools/` has maintenance scripts, one directory per tool, each with its own README. `tools/import/` (`npm run import:ubgf`) imports the menu pages of the old site, http://ubgf.se/, as Markdown pages and images, and with `--links` the pages and files those link to, into sub directories; `docs/importing-the-old-site.md` covers the procedure and the conversion rules. `tools/results/` imports the players and tournaments of the club's earlier results program (`npm run results:import -- <directory>`) and runs "Räkna om allt" from the command line (`npm run results:rebuild`). `tools/password/` (`npm run password:set -- <email>`) sets a user's password from the command line, for the first login on a new installation. `tools/certificate/renew-certificate.sh` obtains and renews the Let's Encrypt certificate for the web server in front of the Node server; it is run daily from cron on the production host. The import tool imports code from `server/src` (for example `PageFile`), so it writes the same formats as the server.
 
 ## Architecture
 
@@ -45,13 +45,14 @@ Configuration is environment variables, loaded from `.env` in the repository roo
 
 - **SQLite** (`data/ubgf.sqlite`, git-ignored) holds settings, users and sessions. Schema changes go in the `MIGRATIONS` array in `server/src/Db.ts`: append a new entry, never edit an existing one (`PRAGMA user_version` tracks how many have run).
 - **Uploaded images are files** too: `content/images/` (`IMAGES_DIR`), written by `ImageStore` and served publicly under `/media/`. Its `files/` folder holds documents (PDF, Word, Excel) copied from the old site by the import tool; the server only serves them, and the image dialog does not list them.
+- **Results are files** as well: `content/results/` (`RESULTS_DIR`) holds the players, one JSON file per tournament and the seasons of Poängjakten, read and written by `ResultsStore`. The ranking, Poängjakten, the statistics and the tournament pages are ordinary pages that `ResultsBuilder` ("Räkna om allt") writes from those files, always computing everything from the beginning; `docs/results.md` describes it. Do not edit those pages by hand: the next rebuild overwrites them.
 - **Pages are files**, not database rows: `content/pages/<slug>.md` with YAML front matter (`title`, `visibility`, and optionally `redirect`). They are committed to git and may be edited outside the app.
 - **A page can redirect** to another site (`redirect`, set as "Vidarekoppla till" in the editor; Youtube and Facebook use it). The menus then link straight to that address, and `react/PageView.tsx` sends visitors who open the page on with `location.replace`; administrators see the page with a notice instead, so they can still edit it. `PageFile.isRedirect` accepts only complete `http://` and `https://` addresses, so a `javascript:` address can never be followed; an invalid one in a file is ignored.
 - Settings are a fixed set of keys defined by `SETTING_DEFAULTS` in `Db.ts`. They are all readable without login, so secrets do not belong there. Adding a setting means adding it there and to the `Settings` type in `client/src/api/types.ts`.
 
 ### Server (`server/src`)
 
-One class per file, with the file named after the class (see `docs/coding-standard.md`). `index.ts` only starts `Server`, which wires the real dependencies together. `new App(config, db, pages, images)` takes everything injected, so tests can build an app with an in-memory database and a temporary pages directory; the Express instance is its `express` property.
+One class per file, with the file named after the class (see `docs/coding-standard.md`). `index.ts` only starts `Server`, which wires the real dependencies together. `new App(config, db, pages, images, results)` takes everything injected, so tests can build an app with an in-memory database and temporary pages and results directories; the Express instance is its `express` property.
 
 - `Config`: configuration read from environment variables (`new Config(env)`).
 - `Db`: the SQLite database: migrations, settings and users.
@@ -61,6 +62,7 @@ One class per file, with the file named after the class (see `docs/coding-standa
 - `ImageStore`: images uploaded in the page editor.
 - `Auth`: sessions (stored in SQLite through `SqliteSessionStore`), Passport strategies and the `/auth/*` routes. A provider is only registered when its credentials are configured. `Auth.requireAdmin` is the admin guard.
 - `Api`: every `/api/*` route.
+- `ResultsApi`: the `/api/results/*` routes of the results administration, all for administrators. `ResultsStore` holds the files, `ResultsCalculator` computes (with `RatingCalculator`, `RatingFormula`, `PointsRace`, `TournamentReader`, `PlayerList`), `ResultsPages` writes the pages, `ResultsBuilder` ties them together, and `SbgfClient` fetches tournaments from the Swedish federation.
 - `PageStore`: page file access plus the render cache. `PageFile` parses and serializes the file format, `MarkdownRenderer` turns Markdown into sanitized HTML, and `PageAccess` holds the read-permission check.
 
 ### Permission model
@@ -109,6 +111,7 @@ React code and other code are kept apart:
 - `auth/`: `Permissions`, the client's copy of the server's role rules.
 - `menu/`: `Menu`, which splits the visible pages into main and other links.
 - `charts/`: `ChartSpec`, which parses and checks the data of a `chart` block.
+- `results/`: `TournamentForm`, what the tournament editor knows about a tournament (who won each match, cup or Monrad, unknown players).
 - `markdown/`: `MarkdownLayout`, which decides from a page's HTML whether it needs the wide column.
 
 New non-React code goes in its own folder beside these, never in `react/`.
@@ -119,7 +122,7 @@ On wide screens everything about the logged-in user is in one button at the righ
 
 Navigation comes in two groups. The `main_menu` setting lists the slugs of the most important pages, in order; `react/Header.tsx` shows those in the header. All other visible pages are secondary: `react/Footer.tsx` lists them on wide screens, and on narrow screens the header's menu drawer lists both groups with a separator between them (the footer is hidden there). Pages in sub directories are in neither group: they are reached through links on other pages, and `react/PageView.tsx` gives each a link back to the top-level page its directory is named after, when there is one. The setting is edited as "Huvudmeny" under Admin.
 
-Routes: `/` shows the page named by the `home_page` setting, `/p/*` shows a page, `/edit/*` and `/new` are the editor, `/admin` has three tabs with their own addresses: `/admin/anvandare` (users), `/admin/ansokningar` (applications for membership) and `/admin/installningar` (settings); `/admin` itself opens the applications when some are waiting, and the users otherwise. The `*` is the slug, with its slash for a page in a sub directory. `/konto` ("Mitt konto") is the user's own account page, with two tabs like Admin: `/konto/uppgifter` (`react/AccountDetails.tsx`) for their name and email address and `/konto/losenord` (`react/AccountPassword.tsx`) for their password (`PATCH /api/me`, `PUT /api/me/password`). A new email address needs the current password, and a user without one must create one first, so they cannot lock themselves out; root users' name and address come from `SUPER_USERS` and cannot be changed there. `/registrera` ("Bli medlem") is where visitors apply for membership.
+Routes: `/` shows the page named by the `home_page` setting, `/p/*` shows a page, `/edit/*` and `/new` are the editor, `/admin` has five tabs with their own addresses: `/admin/anvandare` (users), `/admin/ansokningar` (applications for membership), `/admin/turneringar` (tournaments, with the editor of one at `/admin/turneringar/<id>` or `ny`), `/admin/spelare` (players) and `/admin/installningar` (settings and the seasons of Poängjakten); `/admin` itself opens the applications when some are waiting, and the users otherwise. The `*` is the slug, with its slash for a page in a sub directory. `/konto` ("Mitt konto") is the user's own account page, with two tabs like Admin: `/konto/uppgifter` (`react/AccountDetails.tsx`) for their name and email address and `/konto/losenord` (`react/AccountPassword.tsx`) for their password (`PATCH /api/me`, `PUT /api/me/password`). A new email address needs the current password, and a user without one must create one first, so they cannot lock themselves out; root users' name and address come from `SUPER_USERS` and cannot be changed there. `/registrera` ("Bli medlem") is where visitors apply for membership.
 
 ### UI components and theme
 

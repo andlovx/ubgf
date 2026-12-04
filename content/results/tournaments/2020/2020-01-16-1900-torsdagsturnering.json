@@ -1,0 +1,116 @@
+{
+  "name": "UBGF Torsdagsturnering VT#2",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Albert",
+          "p2": "Micke",
+          "xg": {
+            "file": "2020-01-16-Albert-Micke-torsdagsturnering-7p.xg",
+            "pr1": 21.79,
+            "pr2": 12.34
+          }
+        },
+        {
+          "p1": "Grishan",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Simon",
+          "p2": "Patrick",
+          "xg": {
+            "file": "2020-01-16-Simon-Patrick-torsdagsturnering-7p.xg",
+            "pr1": 13.5,
+            "pr2": 8.46
+          }
+        },
+        {
+          "p1": "Mahmoud",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2020-01-16-Jocke-Mahmoud-torsdagsturnering-7p.xg",
+            "pr1": 13.09,
+            "pr2": 9.65
+          }
+        },
+        {
+          "p1": "Johan",
+          "p2": "Fredrik",
+          "xg": {
+            "file": "2020-01-16-FredrikAA-Johan-torsdagsturnering-7p.xg",
+            "pr1": 7.46,
+            "pr2": 11.11
+          }
+        },
+        {
+          "p1": "Alex",
+          "p2": "Garnik S"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Azam"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Albert",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Simon",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2020-01-16-Simon-Jocke-torsdagsturnering-7p.xg",
+            "pr1": 15.67,
+            "pr2": 8.92
+          }
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Alex"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Robert"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Simon"
+        },
+        {
+          "p1": "Alex",
+          "p2": "Ali"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Ali"
+        }
+      ],
+      "winner": "Ali"
+    }
+  ]
+}

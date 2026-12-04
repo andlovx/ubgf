@@ -1,0 +1,110 @@
+{
+  "name": "UBGF Torsdagsturnering VT#9",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Olsian",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Jocke",
+          "stream": "https://www.youtube.com/watch?v=iwjFaW4ETVk&list=PLWO5vijiDbcTxmwTeWs_R1AamEE21by8o&index=1",
+          "xg": {
+            "file": "2023-03-16-Jocke-Ani-5p.xg",
+            "pr1": 9.06,
+            "pr2": 4.52
+          }
+        },
+        {
+          "p1": "Sia",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Mehmet",
+          "p2": "Jocke",
+          "stream": "https://www.youtube.com/watch?v=IokSc_pujGs&list=PLWO5vijiDbcTxmwTeWs_R1AamEE21by8o&index=2",
+          "xg": {
+            "file": "2023-03-16-Jocke-Mehmet-5p.xg",
+            "pr1": 12.71,
+            "pr2": 19.36
+          }
+        },
+        {
+          "p1": "Sia",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Anders"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Albert",
+          "stream": "https://www.youtube.com/watch?v=aGGcMIP3bTg&list=PLWO5vijiDbcTxmwTeWs_R1AamEE21by8o&index=3"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Dennis"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Dennis",
+          "stream": "https://www.youtube.com/watch?v=3gw93GHDNsQ&list=PLWO5vijiDbcTxmwTeWs_R1AamEE21by8o&index=4",
+          "xg": {
+            "file": "2023-03-16-Jocke-Dennis-7p.xg",
+            "pr1": 10.24,
+            "pr2": 6.91
+          }
+        }
+      ],
+      "winner": "Jocke"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "name": "UBGF Torsdagsturnering HT#13",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Razmik",
+          "p2": "Johan",
+          "xg": {
+            "file": "2021-12-02-Johan-Razmik-torsdagsturnering-5p.xg",
+            "pr1": 14.63,
+            "pr2": 3.14
+          }
+        },
+        {
+          "p1": "Albert",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Cilla",
+          "xg": {
+            "file": "2021-12-02-Jocke-Cilla-torsdagsturnering-5p.xg",
+            "pr1": 7.57,
+            "pr2": 22.26
+          }
+        },
+        {
+          "p1": "Robert",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Mika",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Charlie",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Uffe",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Mehmet",
+          "xg": {
+            "file": "2021-12-02-Johan-Mehmet-torsdagsturnering-5p.xg",
+            "pr1": 4.65,
+            "pr2": 8.45
+          }
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Mika",
+          "stream": "https://www.youtube.com/watch?v=gJk4euVuU6U&list=PLWO5vijiDbcTYC7uTq4o44xSf8PgRaAwj&index=2",
+          "xg": {
+            "file": "2021-12-02-MikaO-Ali-torsdagsturnering-5p.xg",
+            "pr1": 6.12,
+            "pr2": 22.31
+          }
+        },
+        {
+          "p1": "Charlie",
+          "p2": "Uffe"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Mehmet",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Mika",
+          "p2": "Charlie",
+          "stream": "https://www.youtube.com/watch?v=hEpOjBR_Jcw&list=PLWO5vijiDbcTYC7uTq4o44xSf8PgRaAwj&index=3",
+          "xg": {
+            "file": "2021-12-02-MikaO-Charlie-torsdagsturnering-5p.xg",
+            "pr1": 14.86,
+            "pr2": 10.41
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Charlie",
+          "stream": "https://www.youtube.com/watch?v=uZcaWdn5sxU&list=PLWO5vijiDbcTYC7uTq4o44xSf8PgRaAwj&index=4",
+          "xg": {
+            "file": "2021-12-02-Cilla-Charlie-torsdagsturnering-7p.xg",
+            "pr1": 16.46,
+            "pr2": 6.37
+          }
+        }
+      ],
+      "winner": "Cilla"
+    }
+  ]
+}

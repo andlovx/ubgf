@@ -1,0 +1,91 @@
+{
+  "name": "UBGF Torsdagsturnering HT#14",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Razmik"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Micke"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Albert"
+        }
+      ],
+      "winner": "Robert"
+    }
+  ]
+}

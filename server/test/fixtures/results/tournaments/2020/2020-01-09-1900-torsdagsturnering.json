@@ -1,0 +1,133 @@
+{
+  "name": "UBGF Torsdagsturnering VT#1",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Garnik S",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Åsa G"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Anders",
+          "xg": {
+            "file": "2020-01-09-Johan-Anders-torsdagsturnering-7p.xg",
+            "pr1": 2.29,
+            "pr2": 32.88
+          }
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Ali",
+          "stream": "https://www.youtube.com/watch?v=KYAxOjihYUk",
+          "xg": {
+            "file": "2020-01-09-Ali-Jocke-torsdagsturnering-7p.xg",
+            "pr1": 11.14,
+            "pr2": 5.08
+          }
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Garnik S"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Robert",
+          "xg": {
+            "file": "2020-01-09-Patrick-Robert-torsdagsturnering-7p.xg",
+            "pr1": 11.27,
+            "pr2": 7.69
+          }
+        },
+        {
+          "p1": "Johan",
+          "p2": "Albert",
+          "xg": {
+            "file": "2020-01-09-Johan-Albert-torsdagsturnering-7p.xg",
+            "pr1": 2.57,
+            "pr2": 11.52
+          }
+        },
+        {
+          "p1": "Micke",
+          "p2": "Ali",
+          "xg": {
+            "file": "2020-01-09-Micke-Ali-torsdagsturnering-7p.xg",
+            "pr1": 10.28,
+            "pr2": 6.49
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Patrick",
+          "xg": {
+            "file": "2020-01-09-Patrick-Cilla-torsdagsturnering-7p.xg",
+            "pr1": 15.28,
+            "pr2": 8.26
+          }
+        },
+        {
+          "p1": "Johan",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=A0gutOTwERc",
+          "xg": {
+            "file": "2020-01-09-Johan-Micke-torsdagsturnering-7p.xg",
+            "pr1": 5.57,
+            "pr2": 4.13
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Patrick",
+          "xg": {
+            "file": "2020-01-09-Johan-Patrick-torsdagsturnering-9p.xg",
+            "pr1": 10.36,
+            "pr2": 4.57
+          }
+        }
+      ],
+      "winner": "Johan"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "name": "UBGF Poängjaktsslutspel VT 2022",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Simon",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=wqXh6g9gmWI&list=PLWO5vijiDbcQ9dHnH9RU9YG19v8o3QVzT&index=1",
+          "xg": {
+            "file": "2022-06-02-Micke-Ali-poaengjaktslutspel-5p.xg",
+            "pr1": 7.48,
+            "pr2": 7
+          }
+        },
+        {
+          "p1": "Johan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Sia",
+          "xg": {
+            "file": "2022-06-02-Jocke-Sia-poaengjaktsslutspel-5p.xg",
+            "pr1": 4.8,
+            "pr2": 6.31
+          }
+        },
+        {
+          "p1": "Robert",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=OcpRqqokuy4&list=PLWO5vijiDbcQ9dHnH9RU9YG19v8o3QVzT&index=2",
+          "xg": {
+            "file": "2022-06-02-Micke-Patrick-poaengjaktslutspel-5p.xg",
+            "pr1": 5.94,
+            "pr2": 6.65
+          }
+        },
+        {
+          "p1": "Johan",
+          "p2": "Razmik",
+          "xg": {
+            "file": "2022-06-02-Razmik-Johan-poaengjaktsslutspel-5p.xg",
+            "pr1": 2.88,
+            "pr2": 7.53
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Robert",
+          "xg": {
+            "file": "2022-06-02-Jocke-Robert-poaengjaktsslutspel-5p.xg",
+            "pr1": 6.06,
+            "pr2": 10.2
+          }
+        },
+        {
+          "p1": "Micke",
+          "p2": "Razmik",
+          "stream": "https://www.youtube.com/watch?v=0C0cF1y3gmQ&list=PLWO5vijiDbcQ9dHnH9RU9YG19v8o3QVzT&index=3",
+          "xg": {
+            "file": "2022-06-02-Micke-Razmik-poaengjaktsslutspel-5p.xg",
+            "pr1": 5.23,
+            "pr2": 26.91
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Razmik",
+          "stream": "https://www.youtube.com/watch?v=0C0cF1y3gmQ&list=PLWO5vijiDbcQ9dHnH9RU9YG19v8o3QVzT&index=3",
+          "xg": {
+            "file": "2022-06-02-Jocke-Razmik-poaengjaktslutspel-7p.xg",
+            "pr1": 7.72,
+            "pr2": 12.65
+          }
+        }
+      ],
+      "winner": "Jocke"
+    }
+  ]
+}

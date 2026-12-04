@@ -1,0 +1,121 @@
+{
+  "name": "UBGF Poängjaktsslutspel",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Patrick Kimari",
+          "p2": "Bye",
+          "s1": 2487,
+          "s2": 11100
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Anders Lövgren",
+          "s1": 2596,
+          "s2": 2671
+        },
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Bye",
+          "s1": 2132,
+          "s2": 11100
+        },
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Andreas Gidlöf",
+          "s1": 2554,
+          "s2": 755
+        },
+        {
+          "p1": "Bijan Rafiee",
+          "p2": "Bye",
+          "s1": 2781,
+          "s2": 11100
+        },
+        {
+          "p1": "Dennis Nilsson",
+          "p2": "Razmik Mehrabi",
+          "s1": 1409,
+          "s2": 2666
+        },
+        {
+          "p1": "Daniel Robertsson",
+          "p2": "Bye",
+          "s1": 2688,
+          "s2": 11100
+        },
+        {
+          "p1": "Ali Marankoz",
+          "p2": "Siavash Hooshmand",
+          "s1": 1972,
+          "s2": 2432
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Patrick Kimari",
+          "p2": "Robert Karlsson",
+          "s1": 2487,
+          "s2": 2596
+        },
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Mehmet Özkan",
+          "s1": 2554,
+          "s2": 2132
+        },
+        {
+          "p1": "Dennis Nilsson",
+          "p2": "Bijan Rafiee",
+          "s1": 1409,
+          "s2": 2781
+        },
+        {
+          "p1": "Ali Marankoz",
+          "p2": "Daniel Robertsson",
+          "s1": 1972,
+          "s2": 2688
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Patrick Kimari",
+          "p2": "Albert Baghdasarian",
+          "s1": 2487,
+          "s2": 2554
+        },
+        {
+          "p1": "Ali Marankoz",
+          "p2": "Dennis Nilsson",
+          "s1": 1972,
+          "s2": 1409
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Patrick Kimari",
+          "p2": "Ali Marankoz",
+          "s1": 2487,
+          "s2": 1972
+        }
+      ],
+      "winner": "Patrick Kimari"
+    }
+  ]
+}

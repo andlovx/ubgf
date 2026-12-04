@@ -1,0 +1,105 @@
+{
+  "name": "UBGF Torsdagsturnering VT#18",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Patrick",
+          "stream": "https://www.youtube.com/watch?v=59xs1_O6stE&list=PLWO5vijiDbcQsz7rOagvAbLwVk-8FM-dM&index=1"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Mehmet",
+          "stream": "https://www.youtube.com/watch?v=ss3va9n9zmQ&list=PLWO5vijiDbcQsz7rOagvAbLwVk-8FM-dM&index=2"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2022-05-05-Jocke-Razmik-torsdagsturnering-5p.xg",
+            "pr1": 15.56,
+            "pr2": 16.47
+          }
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Johan"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Mehmet",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=vUjH-FXCKis&list=PLWO5vijiDbcQsz7rOagvAbLwVk-8FM-dM&index=3"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Johan"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Razmik",
+          "stream": "https://www.youtube.com/watch?v=snX661bvyzE&list=PLWO5vijiDbcQsz7rOagvAbLwVk-8FM-dM&index=4",
+          "xg": {
+            "file": "2022-05-05-Razmik-Micke-torsdagsturnering-5p.xg",
+            "pr1": 5.86,
+            "pr2": 11.39
+          }
+        }
+      ],
+      "winner": "Razmik"
+    }
+  ]
+}

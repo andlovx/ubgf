@@ -1,0 +1,186 @@
+{
+  "name": "Nyårsrullen 2023 - consolation",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Fredrik",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Bijan",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Linnea"
+        },
+        {
+          "p1": "Mahmoud Kh",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Mika",
+          "p2": "Mats W"
+        },
+        {
+          "p1": "Henri V",
+          "p2": "Robert"
+        }
+      ],
+      "winners": [
+        "Fredrik",
+        "Anders",
+        "Linnea",
+        "Mahmoud Kh",
+        "Mika",
+        "Henri V"
+      ]
+    },
+    {
+      "round": 2,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Tommy B",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Lena S",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Olsian",
+          "p2": "Linnea"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Bye",
+          "p2": "Mika"
+        },
+        {
+          "p1": "Stefan Hö",
+          "p2": "Henri V"
+        }
+      ],
+      "winners": [
+        "Fredrik",
+        "Lena S",
+        "Olsian",
+        "Ani",
+        "Mika",
+        "Stefan Hö"
+      ]
+    },
+    {
+      "round": 3,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Fredrik",
+          "p2": "Lena S"
+        },
+        {
+          "p1": "Olsian",
+          "p2": "Ani"
+        },
+        {
+          "p1": "Mika",
+          "p2": "Stefan Hö"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Rönn",
+          "stream": "https://www.youtube.com/watch?v=pVVNnN7W3u8&list=PLWO5vijiDbcTrXw9s8nONlkBG9wDXdN9D&index=3"
+        }
+      ],
+      "winners": [
+        "Lena S",
+        "Olsian",
+        "Mika",
+        "Rönn"
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Åsa S",
+          "p2": "Lena S"
+        },
+        {
+          "p1": "Stefan Hö",
+          "p2": "Olsian"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Mika"
+        },
+        {
+          "p1": "Roland",
+          "p2": "Rönn"
+        }
+      ],
+      "winners": [
+        "Åsa S",
+        "Stefan Hö",
+        "Mika",
+        "Roland"
+      ]
+    },
+    {
+      "round": 5,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Åsa S",
+          "p2": "Stefan Hö"
+        },
+        {
+          "p1": "Mika",
+          "p2": "Roland"
+        }
+      ],
+      "winners": [
+        "Åsa S",
+        "Roland"
+      ]
+    },
+    {
+      "round": 6,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Zhina",
+          "p2": "Åsa S"
+        },
+        {
+          "p1": "Tobias S",
+          "p2": "Roland"
+        }
+      ],
+      "winners": [
+        "Zhina",
+        "Roland"
+      ]
+    },
+    {
+      "round": 7,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Zhina",
+          "p2": "Roland"
+        }
+      ],
+      "winner": "Roland"
+    }
+  ]
+}

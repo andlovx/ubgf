@@ -1,0 +1,121 @@
+{
+  "name": "UBGF torsdagsturnering VT #4",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert Ricciuti",
+          "p2": "Patrick Kimari",
+          "s1": 571,
+          "s2": 2487
+        },
+        {
+          "p1": "Jacob Appelblom",
+          "p2": "Ruzmik Shanazari",
+          "s1": 3056,
+          "s2": 3211
+        },
+        {
+          "p1": "Fredrik Ångman",
+          "p2": "Robert Karlsson",
+          "s1": 2553,
+          "s2": 2596
+        },
+        {
+          "p1": "Sara Nygren",
+          "p2": "Bye",
+          "s1": 3035,
+          "s2": 11100
+        },
+        {
+          "p1": "Anders Lövgren",
+          "p2": "Bye",
+          "s1": 2671,
+          "s2": 11100
+        },
+        {
+          "p1": "Dennis Nilsson",
+          "p2": "Bye",
+          "s1": 1409,
+          "s2": 11100
+        },
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Bye",
+          "s1": 1021,
+          "s2": 11100
+        },
+        {
+          "p1": "Cilla Clark",
+          "p2": "Bye",
+          "s1": 1942,
+          "s2": 11100
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert Ricciuti",
+          "p2": "Jacob Appelblom",
+          "s1": 571,
+          "s2": 3056
+        },
+        {
+          "p1": "Sara Nygren",
+          "p2": "Fredrik Ångman",
+          "s1": 3035,
+          "s2": 2553
+        },
+        {
+          "p1": "Dennis Nilsson",
+          "p2": "Anders Lövgren",
+          "s1": 1409,
+          "s2": 2671
+        },
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Cilla Clark",
+          "s1": 1021,
+          "s2": 1942
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Sara Nygren",
+          "p2": "Robert Ricciuti",
+          "s1": 3035,
+          "s2": 571
+        },
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Dennis Nilsson",
+          "s1": 1021,
+          "s2": 1409
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Sara Nygren",
+          "s1": 1021,
+          "s2": 3035
+        }
+      ],
+      "winner": "Dan Sandberg"
+    }
+  ]
+}

@@ -23,12 +23,13 @@ Three things change while the site runs:
 | Database: users, sessions, settings | `data/ubgf.sqlite` | `DATABASE_FILE` |
 | Pages, as Markdown files | `content/pages/` | `PAGES_DIR` |
 | Uploaded images | `content/images/` | `IMAGES_DIR` |
+| Players and tournaments | `content/results/` | `RESULTS_DIR` |
 
-By default all three are inside the code checkout, and the pages and images there are tracked by git. That is convenient in development, but in production it means that editing a page in the browser modifies the checkout, and a later `git pull` can conflict with it.
+By default all of them are inside the code checkout, and the pages, images and results there are tracked by git. That is convenient in development, but in production it means that editing a page in the browser modifies the checkout, and a later `git pull` can conflict with it.
 
-This guide therefore moves all three to `/var/lib/ubgf`, outside the checkout. Updating the code then never touches the content, and one directory holds everything that must be backed up. The pages and images in the repository are copied there once, as the starting content.
+This guide therefore moves all of them to `/var/lib/ubgf`, outside the checkout. Updating the code then never touches the content, and one directory holds everything that must be backed up. The pages, images and results in the repository are copied there once, as the starting content.
 
-If you would rather keep the content in git, leave `PAGES_DIR` and `IMAGES_DIR` unset and commit the changes from the server regularly. Then the checkout on the server is the master copy of the content.
+If you would rather keep the content in git, leave `PAGES_DIR`, `IMAGES_DIR` and `RESULTS_DIR` unset and commit the changes from the server regularly. Then the checkout on the server is the master copy of the content.
 
 ## First installation
 
@@ -50,7 +51,7 @@ sudo -u ubgf npm run build
 Copy the starting content out of the checkout:
 
 ```sh
-sudo -u ubgf cp -r /srv/ubgf/content/pages /srv/ubgf/content/images /var/lib/ubgf/
+sudo -u ubgf cp -r /srv/ubgf/content/pages /srv/ubgf/content/images /srv/ubgf/content/results /var/lib/ubgf/
 ```
 
 ### 2. Configuration
@@ -72,6 +73,7 @@ FACEBOOK_CLIENT_SECRET=...
 DATABASE_FILE=/var/lib/ubgf/ubgf.sqlite
 PAGES_DIR=/var/lib/ubgf/pages
 IMAGES_DIR=/var/lib/ubgf/images
+RESULTS_DIR=/var/lib/ubgf/results
 ```
 
 - `PUBLIC_URL` is the address visitors use, without a trailing slash. The login callback addresses are built from it, and its `https://` is what turns on secure cookies.

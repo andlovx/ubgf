@@ -1,0 +1,161 @@
+{
+  "name": "UBGF Torsdagsturnering HT#8",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Martin W",
+          "p2": "Johan"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Bijan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Daniel",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Mattias",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Karaman",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Zou",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Olsian",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Martin W",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Bijan",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Daniel",
+          "p2": "Mattias"
+        },
+        {
+          "p1": "Karaman",
+          "p2": "Zou"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Dennis"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Olsian"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Mehmet",
+          "p2": "Bijan"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Daniel",
+          "p2": "Karaman"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Olsian"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Bijan",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Daniel",
+          "p2": "Olsian"
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Bijan",
+          "p2": "Daniel"
+        }
+      ],
+      "winner": "Daniel"
+    }
+  ]
+}

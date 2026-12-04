@@ -1,0 +1,91 @@
+{
+  "name": "UBGF Torsdagsturnering VT#1",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Emil"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Patrick"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Patrick"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Patrick"
+        }
+      ],
+      "winner": "Patrick"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "name": "UBGF Torsdagsturnering VT#4",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Razmik",
+          "p2": "Johan",
+          "xg": {
+            "file": "2020-01-30-Johan-Razmik-torsdagsturnering-7p.xg",
+            "pr1": 31.49,
+            "pr2": 4.59
+          }
+        },
+        {
+          "p1": "Ali",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=IGTf_u_T8qU&fbclid=IwAR2988Qm5C69ypV2nt7B1SOE0272ZHJR6-i7WE05UvDb3Widy05fSk8CfPE",
+          "xg": {
+            "file": "2020-01-30-Micke-Ali-torsdagsturnering-7p.xg",
+            "pr1": 5.87,
+            "pr2": 2.61
+          }
+        },
+        {
+          "p1": "Albert",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Azam",
+          "xg": {
+            "file": "2020-01-30-Patrick-Azam-torsdagsturnering-7p.xg",
+            "pr1": 8.09,
+            "pr2": 69.76
+          }
+        },
+        {
+          "p1": "Mahmoud",
+          "p2": "Grishan"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Garnik S",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=NmSmnbka77A",
+          "xg": {
+            "file": "2020-01-30-Micke-Johan-torsdagsturnering-7p.xg",
+            "pr1": 3.03,
+            "pr2": 6.31
+          }
+        },
+        {
+          "p1": "Robert",
+          "p2": "Patrick",
+          "xg": {
+            "file": "2020-01-30-Patrick-Robert-torsdagsturnering-7p.xg",
+            "pr1": 14.93,
+            "pr2": 3.5
+          }
+        },
+        {
+          "p1": "Mahmoud",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Garnik S"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Patrick",
+          "stream": "https://www.youtube.com/watch?v=W3HrsuNnFG8",
+          "xg": {
+            "file": "2020-01-30-Micke-Patrick-torsdagsturnering-7p.xg",
+            "pr1": 4.67,
+            "pr2": 4.91
+          }
+        },
+        {
+          "p1": "Mahmoud",
+          "p2": "Jocke",
+          "stream": "https://www.youtube.com/watch?v=YBXQHPASPTc",
+          "xg": {
+            "file": "2020-01-30-Jocke-Mahmoud-torsdagsturnering-7p.xg",
+            "pr1": 13.92,
+            "pr2": 7.39
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Jocke",
+          "stream": "https://www.youtube.com/watch?v=UfokCwEtSHo",
+          "xg": {
+            "file": "2020-01-30-Jocke-Micke-torsdagsturnering-9p.xg",
+            "pr1": 9,
+            "pr2": 17.18
+          }
+        }
+      ],
+      "winner": "Jocke"
+    }
+  ]
+}

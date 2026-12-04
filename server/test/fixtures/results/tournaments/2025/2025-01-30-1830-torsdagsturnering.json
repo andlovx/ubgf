@@ -1,0 +1,113 @@
+{
+  "name": "UBGF Torsdagsturnering VT#3",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Penny",
+          "p2": "Andreas"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Robert R"
+        },
+        {
+          "p1": "Zou",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Roland"
+        },
+        {
+          "p1": "Elis",
+          "p2": "Sara"
+        }
+      ],
+      "winners": [
+        "Penny",
+        "Sia",
+        "Ali",
+        "Dan",
+        "Razmik",
+        "Zou",
+        "Albert",
+        "Robert",
+        "Elis"
+      ]
+    },
+    {
+      "round": 2,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Roland",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Sara"
+        },
+        {
+          "p1": "Penny",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Elis"
+        },
+        {
+          "p1": "Andreas",
+          "p2": "Zou"
+        },
+        {
+          "p1": "Robert R",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Razmik"
+        }
+      ],
+      "winners": [
+        "Roland",
+        "Sia",
+        "Penny",
+        "Jocke",
+        "Cilla",
+        "Anders",
+        "Andreas",
+        "Robert R",
+        "Albert"
+      ]
+    }
+  ],
+  "testformat": true
+}

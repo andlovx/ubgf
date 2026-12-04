@@ -1,0 +1,112 @@
+{
+  "name": "UBGF Torsdagsturnering VT#10",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Ani",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Cilla",
+          "stream": "https://www.youtube.com/watch?v=o51Lu-38iro&list=PLWO5vijiDbcS7cJDsRvS9kKjk-NHHi-Bx&index=1",
+          "xg": {
+            "file": "2023-03-23-Johan-Cilla-5p.xg",
+            "pr1": 5.51,
+            "pr2": 38.21
+          }
+        },
+        {
+          "p1": "Micke",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Vera",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Linnea",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Razmik",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=ugjVsvfBjxc&list=PLWO5vijiDbcS7cJDsRvS9kKjk-NHHi-Bx&index=3",
+          "xg": {
+            "file": "2023-03-23-Johan-Micke-5p.xg",
+            "pr1": 2.94,
+            "pr2": 5.73
+          }
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Robert",
+          "stream": "https://www.youtube.com/watch?v=77pSJFCEF4I&list=PLWO5vijiDbcS7cJDsRvS9kKjk-NHHi-Bx&index=2"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Linnea"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Albert",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=shR8Hqcq7QI&list=PLWO5vijiDbcS7cJDsRvS9kKjk-NHHi-Bx&index=5&t=1179s"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Linnea",
+          "stream": "https://www.youtube.com/watch?v=1rFM-Jr9B7M&list=PLWO5vijiDbcS7cJDsRvS9kKjk-NHHi-Bx&index=6",
+          "xg": {
+            "file": "2023-03-23-Jocke-Linnea-7p.xg",
+            "pr1": 8.63,
+            "pr2": 15.86
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Albert",
+          "p2": "Jocke",
+          "stream": "https://www.youtube.com/watch?v=oYwumwpeRpE&list=PLWO5vijiDbcS7cJDsRvS9kKjk-NHHi-Bx&index=7"
+        }
+      ],
+      "winner": "Jocke"
+    }
+  ]
+}

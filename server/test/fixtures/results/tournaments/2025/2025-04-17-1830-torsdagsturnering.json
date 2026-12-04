@@ -1,0 +1,121 @@
+{
+  "name": "UBGF torsdagsturnering VT #14",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Daniel Robertsson",
+          "p2": "Robert Karlsson",
+          "s1": 2688,
+          "s2": 2596
+        },
+        {
+          "p1": "Razmik Mehrabi",
+          "p2": "Johan Uggla",
+          "s1": 2666,
+          "s2": 3125
+        },
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Anders Lövgren",
+          "s1": 1021,
+          "s2": 2671
+        },
+        {
+          "p1": "Mattias Rosendahl",
+          "p2": "Zhouhaier Jha",
+          "s1": 1951,
+          "s2": 2752
+        },
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Mehmet Özkan",
+          "s1": 2554,
+          "s2": 2132
+        },
+        {
+          "p1": "Fredrik Ångman",
+          "p2": "Andreas Gidlöf",
+          "s1": 2553,
+          "s2": 755
+        },
+        {
+          "p1": "Dennis Nilsson",
+          "p2": "Cilla Clark",
+          "s1": 1409,
+          "s2": 1942
+        },
+        {
+          "p1": "Patrick Kimari",
+          "p2": "Bijan Rafiee",
+          "s1": 2487,
+          "s2": 2781
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Daniel Robertsson",
+          "p2": "Razmik Mehrabi",
+          "s1": 2688,
+          "s2": 2666
+        },
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Mattias Rosendahl",
+          "s1": 1021,
+          "s2": 1951
+        },
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Fredrik Ångman",
+          "s1": 2554,
+          "s2": 2553
+        },
+        {
+          "p1": "Dennis Nilsson",
+          "p2": "Patrick Kimari",
+          "s1": 1409,
+          "s2": 2487
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Daniel Robertsson",
+          "p2": "Dan Sandberg",
+          "s1": 2688,
+          "s2": 1021
+        },
+        {
+          "p1": "Dennis Nilsson",
+          "p2": "Albert Baghdasarian",
+          "s1": 1409,
+          "s2": 2554
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Daniel Robertsson",
+          "p2": "Dennis Nilsson",
+          "s1": 2688,
+          "s2": 1409
+        }
+      ],
+      "winner": "Daniel Robertsson"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "name": "UBGF Poängjaktsslutspel HT 2021",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Uffe",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=Hp-QK4WQgkI&list=PLWO5vijiDbcQWp4kMUl_MppoQORH1qjol&index=1",
+          "xg": {
+            "file": "2021-12-16-Micke-Uffe-pjslutspelet-7p.xg",
+            "pr1": 15.74,
+            "pr2": 6.83
+          }
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Stefan Ho",
+          "p2": "Åsa S"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Jonas"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Ani"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=0EFx0H-VpLk&list=PLWO5vijiDbcQWp4kMUl_MppoQORH1qjol&index=2",
+          "xg": {
+            "file": "2021-12-16-Micke-Cilla-pjslutspelet-7p.xg",
+            "pr1": 14.03,
+            "pr2": 4.63
+          }
+        },
+        {
+          "p1": "Robert",
+          "p2": "Stefan Ho"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Johan"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Cilla",
+          "stream": "https://www.youtube.com/watch?v=1rc9240U0Jo&list=PLWO5vijiDbcQWp4kMUl_MppoQORH1qjol&index=3",
+          "xg": {
+            "file": "2021-12-16-Cilla-Ali-pjslutspelet-7p.xg",
+            "pr1": 6.24,
+            "pr2": 11.39
+          }
+        },
+        {
+          "p1": "Stefan Ho",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2021-12-16-Jocke-StefanHo-pjslutspelet-7p.xg",
+            "pr1": 15.02,
+            "pr2": 8.84
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Jocke",
+          "stream": "https://www.youtube.com/watch?v=cQgrqEkaN84&list=PLWO5vijiDbcQWp4kMUl_MppoQORH1qjol&index=4",
+          "xg": {
+            "file": "2021-12-16-Jocke-Ali-pjslutspelet-9p.xg",
+            "pr1": 5.54,
+            "pr2": 5.38
+          }
+        }
+      ],
+      "winner": "Ali"
+    }
+  ]
+}

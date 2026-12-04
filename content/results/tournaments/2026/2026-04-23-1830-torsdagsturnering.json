@@ -1,0 +1,121 @@
+{
+  "name": "UBGF torsdagsturnering VT #16",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Lars Kjestrup",
+          "p2": "Bye",
+          "s1": 780,
+          "s2": 11100
+        },
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Robert Karlsson",
+          "s1": 2132,
+          "s2": 2596
+        },
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Dan Sandberg",
+          "s1": 755,
+          "s2": 1021
+        },
+        {
+          "p1": "Anders Lövgren",
+          "p2": "Bijan Rafiee",
+          "s1": 2671,
+          "s2": 2781
+        },
+        {
+          "p1": "Cilla Clark",
+          "p2": "Petter Ferm",
+          "s1": 1942,
+          "s2": 3246
+        },
+        {
+          "p1": "Ruzmik Shanazari",
+          "p2": "Tobias Risemark",
+          "s1": 3211,
+          "s2": 3251
+        },
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Jacob Appelblom",
+          "s1": 2752,
+          "s2": 3056
+        },
+        {
+          "p1": "Hans Moberg",
+          "p2": "Johan Källarsson",
+          "s1": 677,
+          "s2": 3244
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Lars Kjestrup",
+          "s1": 2132,
+          "s2": 780
+        },
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Anders Lövgren",
+          "s1": 755,
+          "s2": 2671
+        },
+        {
+          "p1": "Cilla Clark",
+          "p2": "Ruzmik Shanazari",
+          "s1": 1942,
+          "s2": 3211
+        },
+        {
+          "p1": "Hans Moberg",
+          "p2": "Zhouhaier Jha",
+          "s1": 677,
+          "s2": 2752
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Andreas Gidlöf",
+          "s1": 2132,
+          "s2": 755
+        },
+        {
+          "p1": "Cilla Clark",
+          "p2": "Hans Moberg",
+          "s1": 1942,
+          "s2": 677
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Cilla Clark",
+          "p2": "Mehmet Özkan",
+          "s1": 1942,
+          "s2": 2132
+        }
+      ],
+      "winner": "Cilla Clark"
+    }
+  ]
+}

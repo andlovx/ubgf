@@ -1,0 +1,99 @@
+{
+  "name": "UBGF Torsdagsturnering HT#14",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Dan",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Dan",
+          "p2": "Robert",
+          "stream": "https://www.youtube.com/watch?v=23WMDJr6v-k&list=PLWO5vijiDbcQCOzF67rSq1h1Pa-o9oHIm&index=2"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Patrick"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Dan",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=aMM2qIbR_bw&list=PLWO5vijiDbcQCOzF67rSq1h1Pa-o9oHIm&index=3"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Patrick"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Dan",
+          "p2": "Patrick",
+          "stream": "https://www.youtube.com/watch?v=8lo5tt4XA20&list=PLWO5vijiDbcQCOzF67rSq1h1Pa-o9oHIm&index=4",
+          "xg": {
+            "file": "2022-12-01-Patrick-Dan-torsdagsturnering-7p.xg",
+            "pr1": 5.09,
+            "pr2": 4.13
+          }
+        }
+      ],
+      "winner": "Patrick"
+    }
+  ]
+}

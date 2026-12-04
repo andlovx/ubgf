@@ -1,0 +1,96 @@
+{
+  "name": "UBGF Torsdagsturnering HT#2",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Einar",
+          "p2": "Johan",
+          "xg": {
+            "file": "2022-09-08-Einar-Johan-torsdagsturnering-5p.xg",
+            "pr1": 3.59,
+            "pr2": 3.64
+          }
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Einar",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Sia"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Ani"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Micke"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Ani",
+          "p2": "Jocke"
+        }
+      ],
+      "winner": "Ani"
+    }
+  ]
+}

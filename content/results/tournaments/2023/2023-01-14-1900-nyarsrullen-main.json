@@ -1,0 +1,185 @@
+{
+  "name": "Nyårsrullen 2023 - main",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 11,
+      "matches": [
+        {
+          "p1": "Tobias S",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Åsa S",
+          "p2": "Bijan"
+        },
+        {
+          "p1": "Stefan Ho",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Dennis",
+          "stream": "https://www.youtube.com/watch?v=HoqTfRGsRQM&list=PLWO5vijiDbcTrXw9s8nONlkBG9wDXdN9D&index=1"
+        },
+        {
+          "p1": "Linnea",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Stefan Hö",
+          "p2": "Mahmoud Kh"
+        },
+        {
+          "p1": "Rönn",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Mika",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Mats W",
+          "p2": "Tommy B"
+        },
+        {
+          "p1": "Henri V",
+          "p2": "Lena S"
+        },
+        {
+          "p1": "Zhina",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Roland",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Olsian",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 11,
+      "matches": [
+        {
+          "p1": "Tobias S",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Åsa S",
+          "p2": "Stefan Ho"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Stefan Hö",
+          "p2": "Rönn"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Tommy B"
+        },
+        {
+          "p1": "Lena S",
+          "p2": "Zhina",
+          "stream": "https://www.youtube.com/watch?v=ky5YOD4BFrU&list=PLWO5vijiDbcTrXw9s8nONlkBG9wDXdN9D&index=2"
+        },
+        {
+          "p1": "Roland",
+          "p2": "Olsian"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Ani",
+          "xg": {
+            "file": "2023-01-14-Jocke-Ani-nyarsrullen-main-11p.xg",
+            "pr1": 13.86,
+            "pr2": 5.41
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 11,
+      "matches": [
+        {
+          "p1": "Tobias S",
+          "p2": "Åsa S"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Stefan Hö"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Zhina"
+        },
+        {
+          "p1": "Roland",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2023-01-14-Jocke-Roland-nyarsrullen-main-11p.xg",
+            "pr1": 3.21,
+            "pr2": 7.2
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 11,
+      "matches": [
+        {
+          "p1": "Tobias S",
+          "p2": "Dennis"
+        },
+        {
+          "p1": "Zhina",
+          "p2": "Jocke",
+          "stream": "https://www.youtube.com/watch?v=k87af2MpXyU&list=PLWO5vijiDbcTrXw9s8nONlkBG9wDXdN9D&index=4",
+          "xg": {
+            "file": "2023-01-14-Zhina-Jocke-nyarsrullen-main-11p.xg",
+            "pr1": 10.24,
+            "pr2": 6.08
+          }
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "length": 11,
+      "matches": [
+        {
+          "p1": "Dennis",
+          "p2": "Jocke",
+          "stream": "https://www.youtube.com/watch?v=Bwoxwr_o3UI&list=PLWO5vijiDbcTrXw9s8nONlkBG9wDXdN9D&index=5",
+          "xg": {
+            "file": "2023-01-14-Dennis-Jocke-nyarsrullen-main-11p.xg",
+            "pr1": 4.83,
+            "pr2": 11.49
+          }
+        }
+      ],
+      "winner": "Dennis"
+    }
+  ]
+}

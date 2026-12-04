@@ -1,0 +1,67 @@
+{
+  "name": "UBGF torsdagsturnering VT #17",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Ruzmik Shanazari",
+          "p2": "Bye",
+          "s1": 3211,
+          "s2": 11100
+        },
+        {
+          "p1": "Anders Lövgren",
+          "p2": "Bye",
+          "s1": 2671,
+          "s2": 11100
+        },
+        {
+          "p1": "Cilla Clark",
+          "p2": "Fredrik Ångman",
+          "s1": 1942,
+          "s2": 2553
+        },
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Robert Karlsson",
+          "s1": 2752,
+          "s2": 2596
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Anders Lövgren",
+          "p2": "Ruzmik Shanazari",
+          "s1": 2671,
+          "s2": 3211
+        },
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Cilla Clark",
+          "s1": 2752,
+          "s2": 1942
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Anders Lövgren",
+          "p2": "Zhouhaier Jha",
+          "s1": 2671,
+          "s2": 2752
+        }
+      ],
+      "winner": "Anders Lövgren"
+    }
+  ]
+}

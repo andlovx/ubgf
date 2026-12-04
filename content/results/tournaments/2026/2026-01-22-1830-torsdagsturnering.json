@@ -1,0 +1,121 @@
+{
+  "name": "UBGF torsdagsturnering VT #3",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Robert Ricciuti",
+          "s1": 755,
+          "s2": 571
+        },
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Fredrik Ångman",
+          "s1": 2132,
+          "s2": 2553
+        },
+        {
+          "p1": "Jacob Appelblom",
+          "p2": "Anders Lövgren",
+          "s1": 3056,
+          "s2": 2671
+        },
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Patrick Kimari",
+          "s1": 2554,
+          "s2": 2487
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Mika Olavi",
+          "s1": 2596,
+          "s2": 2677
+        },
+        {
+          "p1": "Johan Norberg",
+          "p2": "Ruzmik Shanazari",
+          "s1": 2486,
+          "s2": 3211
+        },
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Bye",
+          "s1": 1021,
+          "s2": 11100
+        },
+        {
+          "p1": "Cilla Clark",
+          "p2": "Bye",
+          "s1": 1942,
+          "s2": 11100
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Mehmet Özkan",
+          "s1": 755,
+          "s2": 2132
+        },
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Jacob Appelblom",
+          "s1": 2554,
+          "s2": 3056
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Johan Norberg",
+          "s1": 2596,
+          "s2": 2486
+        },
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Cilla Clark",
+          "s1": 1021,
+          "s2": 1942
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Albert Baghdasarian",
+          "s1": 755,
+          "s2": 2554
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Dan Sandberg",
+          "s1": 2596,
+          "s2": 1021
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Andreas Gidlöf",
+          "s1": 2596,
+          "s2": 755
+        }
+      ],
+      "winner": "Robert Karlsson"
+    }
+  ]
+}

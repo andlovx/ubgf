@@ -1,0 +1,91 @@
+{
+  "name": "UBGF Torsdagsturnering HT#9",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Mehmet",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Karaman",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Linnea",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Dan"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Karaman"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Johan"
+        },
+        {
+          "p1": "Linnea",
+          "p2": "Dan"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Karaman",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Linnea"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Karaman",
+          "p2": "Robert"
+        }
+      ],
+      "winner": "Robert"
+    }
+  ]
+}

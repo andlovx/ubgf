@@ -1,0 +1,106 @@
+{
+  "name": "UBGF Torsdagsturnering HT#07",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Fredrik",
+          "xg": {
+            "file": "2021-10-21-Micke-FredrikAA-torsdagsturnering-5p.xg",
+            "pr1": 2.96,
+            "pr2": 15.24
+          }
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Uffe",
+          "xg": {
+            "file": "2021-10-21-Jocke-Uffe-torsdagsturnering-5p.xg",
+            "pr1": 7.45,
+            "pr2": 7.88
+          }
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Mattias"
+        },
+        {
+          "p1": "Jonas",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2021-10-21-Micke-Jocke-torsdagsturnering-5p.xg",
+            "pr1": 11,
+            "pr2": 11.71
+          }
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Jonas"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Ani"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Sia"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Robert"
+        }
+      ],
+      "winner": "Micke"
+    }
+  ]
+}

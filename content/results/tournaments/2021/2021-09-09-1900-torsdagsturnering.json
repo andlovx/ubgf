@@ -1,0 +1,53 @@
+{
+  "name": "UBGF Torsdagsturnering HT#01",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Ani"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Omar"
+        },
+        {
+          "p1": "Jonas",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Björn F"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Omar"
+        },
+        {
+          "p1": "Jonas",
+          "p2": "Robert"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Jonas"
+        }
+      ],
+      "winner": "Jonas"
+    }
+  ]
+}

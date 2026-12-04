@@ -1,0 +1,111 @@
+{
+  "name": "UBGF Torsdagsturnering HT#08",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Stefan Ho",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Uffe",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Åsa S",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Robert",
+          "xg": {
+            "file": "2021-10-28-Micke-Robert-torsdagsturnering-5p.xg",
+            "pr1": 3.36,
+            "pr2": 12.21
+          }
+        },
+        {
+          "p1": "Uffe",
+          "p2": "Johan",
+          "xg": {
+            "file": "2021-10-28-Johan-Uffe-torsdagsturnering-5p.xg",
+            "pr1": 13.21,
+            "pr2": 5.56
+          }
+        },
+        {
+          "p1": "Åsa S",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Ali"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Johan",
+          "xg": {
+            "file": "2021-10-28-Johan-Robert-torsdagsturnering-5p.xg",
+            "pr1": 5.19,
+            "pr2": 3.74
+          }
+        },
+        {
+          "p1": "Sia",
+          "p2": "Ali"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Sia",
+          "xg": {
+            "file": "2021-10-28-Johan-Sia-torsdagsturnering-5p.xg",
+            "pr1": 9.83,
+            "pr2": 13.25
+          }
+        }
+      ],
+      "winner": "Sia"
+    }
+  ]
+}

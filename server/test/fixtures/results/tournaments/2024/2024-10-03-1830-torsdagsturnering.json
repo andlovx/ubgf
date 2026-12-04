@@ -1,0 +1,91 @@
+{
+  "name": "UBGF Torsdagsturnering HT#6",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Olsian",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Bijan",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Zou"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Olsian",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Bijan",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Sia"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Ali"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Razmik",
+          "p2": "Ali"
+        }
+      ],
+      "winner": "Razmik"
+    }
+  ]
+}

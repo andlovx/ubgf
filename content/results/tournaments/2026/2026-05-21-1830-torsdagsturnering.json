@@ -1,0 +1,121 @@
+{
+  "name": "UBGF torsdagsturnering VT #20",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Bye",
+          "s1": 755,
+          "s2": 11100
+        },
+        {
+          "p1": "Jacob Appelblom",
+          "p2": "Bye",
+          "s1": 3056,
+          "s2": 11100
+        },
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Bye",
+          "s1": 2132,
+          "s2": 11100
+        },
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Bye",
+          "s1": 2752,
+          "s2": 11100
+        },
+        {
+          "p1": "Ruzmik Shanazari",
+          "p2": "Bijan Rafiee",
+          "s1": 3211,
+          "s2": 2781
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Dan Sandberg",
+          "s1": 2596,
+          "s2": 1021
+        },
+        {
+          "p1": "Fredrik Ångman",
+          "p2": "Anders Lövgren",
+          "s1": 2553,
+          "s2": 2671
+        },
+        {
+          "p1": "Cilla Clark",
+          "p2": "Sara Nygren",
+          "s1": 1942,
+          "s2": 3035
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Jacob Appelblom",
+          "s1": 755,
+          "s2": 3056
+        },
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Zhouhaier Jha",
+          "s1": 2132,
+          "s2": 2752
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Ruzmik Shanazari",
+          "s1": 2596,
+          "s2": 3211
+        },
+        {
+          "p1": "Fredrik Ångman",
+          "p2": "Cilla Clark",
+          "s1": 2553,
+          "s2": 1942
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Andreas Gidlöf",
+          "s1": 2132,
+          "s2": 755
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Fredrik Ångman",
+          "s1": 2596,
+          "s2": 2553
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Mehmet Özkan",
+          "s1": 2596,
+          "s2": 2132
+        }
+      ],
+      "winner": "Robert Karlsson"
+    }
+  ]
+}

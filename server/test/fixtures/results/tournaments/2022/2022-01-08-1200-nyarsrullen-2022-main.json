@@ -1,0 +1,186 @@
+{
+  "name": "UBGF Nyårsrullen 2022 - Main",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 11,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Ani",
+          "stream": "https://www.youtube.com/watch?v=wRRWz1Cf4gg&list=PLWO5vijiDbcRyXg1NvrR8XLJYf1Dw6POW&index=2"
+        },
+        {
+          "p1": "Zhina",
+          "p2": "Mattias"
+        },
+        {
+          "p1": "Lena S",
+          "p2": "Annelie S"
+        },
+        {
+          "p1": "Rönn",
+          "p2": "Lars J"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Cilla",
+          "xg": {
+            "file": "2022-01-08-Jocke-Cilla-nyaarsrullen-2022-main-11p.xg",
+            "pr1": 15,
+            "pr2": 28.59
+          }
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "David A",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jalil",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Åsa S",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Per S",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Konrad",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jokern",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cy",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 11,
+      "matches": [
+        {
+          "p1": "Ani",
+          "p2": "Zhina"
+        },
+        {
+          "p1": "Lena S",
+          "p2": "Rönn",
+          "stream": "https://www.youtube.com/watch?v=7hgR4TgWsIM&list=PLWO5vijiDbcRyXg1NvrR8XLJYf1Dw6POW&index=3",
+          "xg": {
+            "file": "2022-01-08-Roenn-LenaS-nyaarsrullen-2022-main-11p.xg",
+            "pr1": 11.13,
+            "pr2": 2.11
+          }
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Albert",
+          "p2": "David A"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Jalil"
+        },
+        {
+          "p1": "Åsa S",
+          "p2": "Per S"
+        },
+        {
+          "p1": "Konrad",
+          "p2": "Jokern"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Cy"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 11,
+      "matches": [
+        {
+          "p1": "Ani",
+          "p2": "Rönn"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Per S"
+        },
+        {
+          "p1": "Konrad",
+          "p2": "Cy"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 11,
+      "matches": [
+        {
+          "p1": "Rönn",
+          "p2": "Patrick",
+          "stream": "https://www.youtube.com/watch?v=8-JhAFXmNQs&list=PLWO5vijiDbcRyXg1NvrR8XLJYf1Dw6POW&index=7",
+          "xg": {
+            "file": "2022-01-08-Patrick-Roenn-nyaarsrullen-2022-main-11p.xg",
+            "pr1": 2.57,
+            "pr2": 3.6
+          }
+        },
+        {
+          "p1": "Per S",
+          "p2": "Cy",
+          "stream": "https://www.youtube.com/watch?v=6-_y2eCai_I&list=PLWO5vijiDbcRyXg1NvrR8XLJYf1Dw6POW&index=6"
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "length": 11,
+      "matches": [
+        {
+          "p1": "Rönn",
+          "p2": "Per S",
+          "stream": "https://www.youtube.com/watch?v=U3uN1N2HfvQ&list=PLWO5vijiDbcRyXg1NvrR8XLJYf1Dw6POW&index=9",
+          "xg": {
+            "file": "2022-01-08-PerS-Roenn-nyaarsrullen-2022-main-11p.xg",
+            "pr1": 3.94,
+            "pr2": 6.51
+          }
+        }
+      ],
+      "winner": "Rönn"
+    }
+  ]
+}

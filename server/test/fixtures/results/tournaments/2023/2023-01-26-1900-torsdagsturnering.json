@@ -1,0 +1,176 @@
+{
+  "name": "UBGF Torsdagsturnering VT#2",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Mattias T",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Linnea",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Dennis"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Linnea"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Patrick",
+          "xg": {
+            "file": "2023-01-26-Micke-Patrick-5p.xg",
+            "pr1": 4.24,
+            "pr2": 12.02
+          }
+        },
+        {
+          "p1": "Albert",
+          "p2": "Razmik"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Anders",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Linnea"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2023-01-26-Ali-Jocke-5p.xg",
+            "pr1": 4.64,
+            "pr2": 7.84
+          }
+        },
+        {
+          "p1": "Micke",
+          "p2": "Razmik"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Sia",
+          "p2": "Dennis"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Razmik",
+          "xg": {
+            "file": "2023-01-26-Ali-Razmik-7p.xg",
+            "pr1": 10.93,
+            "pr2": 12.04
+          }
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Sia",
+          "p2": "Razmik"
+        }
+      ],
+      "winner": "Razmik"
+    }
+  ]
+}

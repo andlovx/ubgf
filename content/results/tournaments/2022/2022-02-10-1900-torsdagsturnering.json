@@ -1,0 +1,96 @@
+{
+  "name": "UBGF Torsdagsturnering VT#06",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Simon"
+        },
+        {
+          "p1": "Jonas",
+          "p2": "Mika"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Roland"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Lena S"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Fredrik",
+          "xg": {
+            "file": "2022-02-10-FredrikAA-Jocke-torsdagsturnering-5p.xg",
+            "pr1": 5.7,
+            "pr2": 11.55
+          }
+        },
+        {
+          "p1": "Mehmet",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Mika"
+        },
+        {
+          "p1": "Roland",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Johan"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Roland"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Albert"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Roland",
+          "p2": "Albert"
+        }
+      ],
+      "winner": "Roland"
+    }
+  ]
+}

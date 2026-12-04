@@ -1,0 +1,91 @@
+{
+  "name": "UBGF Torsdagsturnering HT#15",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Dan",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Dennis"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Karaman"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Patrick"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Ali"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Johan"
+        }
+      ],
+      "winner": "Johan"
+    }
+  ]
+}

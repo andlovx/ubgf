@@ -1,0 +1,120 @@
+{
+  "name": "UBGF Torsdagsturnering HT#8",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Mehmet",
+          "p2": "Jonas"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Dan",
+          "xg": {
+            "file": "2022-10-20-Jocke-Dan-torsdagsturnering-5p.xg",
+            "pr1": 10.27,
+            "pr2": 5.86
+          }
+        },
+        {
+          "p1": "Micke",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Laila",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Mehmet",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2022-10-20-Jocke-Mehmet-torsdagsturnering-5p.xg",
+            "pr1": 9.79,
+            "pr2": 16.14
+          }
+        },
+        {
+          "p1": "Micke",
+          "p2": "Razmik",
+          "stream": "https://www.youtube.com/watch?v=2RFNHiPGsgE&list=PLWO5vijiDbcT_3E1HuiaUNx-W_CudChi7&index=2"
+        },
+        {
+          "p1": "Laila",
+          "p2": "Sia",
+          "stream": "https://www.youtube.com/watch?v=pQN1Kokiydk&list=PLWO5vijiDbcT_3E1HuiaUNx-W_CudChi7&index=1",
+          "xg": {
+            "file": "2022-10-20-Laila-Siavash-torsdagsturnering-5p.xg",
+            "pr1": 0.46,
+            "pr2": 12.04
+          }
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Anders"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Razmik",
+          "stream": "https://www.youtube.com/watch?v=iaUmdY3dlaI&list=PLWO5vijiDbcT_3E1HuiaUNx-W_CudChi7&index=3",
+          "xg": {
+            "file": "2022-10-20-Jocke-Razmik-torsdagsturnering-5p.xg",
+            "pr1": 6.01,
+            "pr2": 16.9
+          }
+        },
+        {
+          "p1": "Sia",
+          "p2": "Cilla"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Cilla",
+          "stream": "https://www.youtube.com/watch?v=j3A0lkmfYrA&list=PLWO5vijiDbcT_3E1HuiaUNx-W_CudChi7&index=4&t=2s",
+          "xg": {
+            "file": "2022-10-20-Jocke-Cilla-torsdagsturnering-7p.xg",
+            "pr1": 11.27,
+            "pr2": 19.7
+          }
+        }
+      ],
+      "winner": "Cilla"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "name": "UBGF Torsdagsturnering HT#10",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Razmik",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Karaman",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Ani"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Uffe",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Omar",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Razmik",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Uffe",
+          "p2": "Omar"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Ali",
+          "xg": {
+            "file": "2021-11-11-Micke-Ali-torsdagsturnering-5p.xg",
+            "pr1": 7.62,
+            "pr2": 6.09
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Razmik",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2021-11-11-Razmik-Jocke-torsdagsturnering-5p.xg",
+            "pr1": 14.66,
+            "pr2": 8.04
+          }
+        },
+        {
+          "p1": "Uffe",
+          "p2": "Ali",
+          "xg": {
+            "file": "2021-11-11-Uffe-Ali-torsdagsturnering-5p.xg",
+            "pr1": 15.69,
+            "pr2": 4.01
+          }
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Jocke",
+          "p2": "Ali",
+          "xg": {
+            "file": "2021-11-11-Ali-Jocke-torsdagsturnering-5p.xg",
+            "pr1": 7.09,
+            "pr2": 8.08
+          }
+        }
+      ],
+      "winner": "Jocke"
+    }
+  ]
+}

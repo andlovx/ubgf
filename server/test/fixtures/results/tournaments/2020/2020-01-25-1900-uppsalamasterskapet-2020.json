@@ -1,0 +1,86 @@
+{
+  "name": "Uppsalamästerskapet 2020",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 15,
+      "matches": [
+        {
+          "p1": "Patrick",
+          "p2": "Mattias",
+          "xg": {
+            "file": "2020-01-25-Mattias-Patrick-uppsalamaesterskapet-15p.xg",
+            "pr1": 10.89,
+            "pr2": 6.62
+          }
+        },
+        {
+          "p1": "Micke",
+          "p2": "Johan",
+          "stream": "https://www.youtube.com/watch?v=G1wbUyU-3-A",
+          "xg": {
+            "file": "2020-01-25-Johan-Micke-uppsalamaesterskapet-15p.xg",
+            "pr1": 6.7,
+            "pr2": 5.55
+          }
+        },
+        {
+          "p1": "Ali",
+          "p2": "Mahmoud"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Jonas",
+          "xg": {
+            "file": "2020-01-25-Jocke-Jonas-uppsalamaesterskapet-15p.xg",
+            "pr1": 6.38,
+            "pr2": 12.36
+          }
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 17,
+      "matches": [
+        {
+          "p1": "Mattias",
+          "p2": "Johan",
+          "stream": "https://www.youtube.com/watch?v=GasWrSJnk_s",
+          "xg": {
+            "file": "2020-01-25-Johan-Mattias-uppsalamaesterskapet-17p.xg",
+            "pr1": 9.21,
+            "pr2": 6.89
+          }
+        },
+        {
+          "p1": "Ali",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2020-01-25-Ali-Jocke-uppsalamaesterskapet-17p.xg",
+            "pr1": 9.56,
+            "pr2": 12.36
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 19,
+      "matches": [
+        {
+          "p1": "Johan",
+          "p2": "Ali",
+          "stream": "https://www.youtube.com/watch?v=lXoTHg7IrCA",
+          "xg": {
+            "file": "2020-01-25-Johan-Ali-uppsalamaesterskapet-19p.xg",
+            "pr1": 5.13,
+            "pr2": 3.15
+          }
+        }
+      ],
+      "winner": "Johan"
+    }
+  ]
+}

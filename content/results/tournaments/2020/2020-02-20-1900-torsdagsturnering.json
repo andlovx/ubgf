@@ -1,0 +1,124 @@
+{
+  "name": "UBGF Torsdagsturnering VT#7",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Anders",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Azam",
+          "stream": "https://www.youtube.com/watch?v=1pKqsVhiKG0",
+          "xg": {
+            "file": "2020-02-20-Micke-Azam-torsdagsturnering-7p.xg",
+            "pr1": 6.55,
+            "pr2": 24.82
+          }
+        },
+        {
+          "p1": "Ali",
+          "p2": "Meruzhan"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Alex",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Garnik S",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=0A1qejVEVbI",
+          "xg": {
+            "file": "2020-02-20-Micke-Robert-torsdagsturnering-7p.xg",
+            "pr1": 12.74,
+            "pr2": 5.12
+          }
+        },
+        {
+          "p1": "Ali",
+          "p2": "Patrick",
+          "xg": {
+            "file": "2020-02-20-Ali-Patrick-torsdagsturnering-7p.xg",
+            "pr1": 4.84,
+            "pr2": 9.96
+          }
+        },
+        {
+          "p1": "Alex",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Garnik S",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2020-02-20-Jocke-GarnikS-torsdagsturnering-7p.xg",
+            "pr1": 24.68,
+            "pr2": 14.51
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Micke",
+          "p2": "Ali",
+          "stream": "https://www.youtube.com/watch?v=Hkt3uTdZFyA",
+          "xg": {
+            "file": "2020-02-20-Ali-Micke-torsdagsturnering-7p.xg",
+            "pr1": 6.56,
+            "pr2": 8.64
+          }
+        },
+        {
+          "p1": "Alex",
+          "p2": "Garnik S"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Garnik S",
+          "xg": {
+            "file": "2020-02-20-Ali-GarnikS-torsdagsturnering-7p.xg",
+            "pr1": 7.74,
+            "pr2": 32.13
+          }
+        }
+      ],
+      "winner": "Ali"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "name": "UBGF torsdagsturnering VT #9",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Bye",
+          "s1": 2554,
+          "s2": 11100
+        },
+        {
+          "p1": "Zhina Bergström",
+          "p2": "Bye",
+          "s1": 1974,
+          "s2": 11100
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Bye",
+          "s1": 2596,
+          "s2": 11100
+        },
+        {
+          "p1": "Cilla Clark",
+          "p2": "Bye",
+          "s1": 1942,
+          "s2": 11100
+        },
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Bye",
+          "s1": 1021,
+          "s2": 11100
+        },
+        {
+          "p1": "Johan Norberg",
+          "p2": "Robert Ricciuti",
+          "s1": 2486,
+          "s2": 571
+        },
+        {
+          "p1": "Ruzmik Shanazari",
+          "p2": "Bijan Rafiee",
+          "s1": 3211,
+          "s2": 2781
+        },
+        {
+          "p1": "Jacob Appelblom",
+          "p2": "Anders Lövgren",
+          "s1": 3056,
+          "s2": 2671
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Zhina Bergström",
+          "s1": 2554,
+          "s2": 1974
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Cilla Clark",
+          "s1": 2596,
+          "s2": 1942
+        },
+        {
+          "p1": "Johan Norberg",
+          "p2": "Dan Sandberg",
+          "s1": 2486,
+          "s2": 1021
+        },
+        {
+          "p1": "Jacob Appelblom",
+          "p2": "Ruzmik Shanazari",
+          "s1": 3056,
+          "s2": 3211
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Albert Baghdasarian",
+          "s1": 2596,
+          "s2": 2554
+        },
+        {
+          "p1": "Johan Norberg",
+          "p2": "Jacob Appelblom",
+          "s1": 2486,
+          "s2": 3056
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Johan Norberg",
+          "s1": 2596,
+          "s2": 2486
+        }
+      ],
+      "winner": "Robert Karlsson"
+    }
+  ]
+}

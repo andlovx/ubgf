@@ -1,0 +1,91 @@
+{
+  "name": "UBGF Nyårsrullen 2024 - Consolation",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Johannes",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Åsa S",
+          "p2": "Linnea"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Mats S",
+          "p2": "Peter Thorander"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Karaman",
+          "p2": "Ani"
+        },
+        {
+          "p1": "Lövet",
+          "p2": "Robert"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Johannes",
+          "p2": "Åsa S"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Mats S"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Dennis"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Robert"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Johannes",
+          "p2": "Mats S"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Ani"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Mats S",
+          "p2": "Ani"
+        }
+      ],
+      "winner": "Mats S"
+    }
+  ]
+}

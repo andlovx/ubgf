@@ -1,0 +1,187 @@
+{
+  "name": "UBGF torsdagsturnering HT #5",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Elis Sadjak",
+          "s1": 1021,
+          "s2": 3036
+        },
+        {
+          "p1": "Jon Brewer",
+          "p2": "Stefan Hörbing",
+          "s1": 3346,
+          "s2": 2506
+        },
+        {
+          "p1": "Patrick Kimari",
+          "p2": "Albert Baghdasarian",
+          "s1": 2487,
+          "s2": 2554
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Charlie Victor",
+          "s1": 2596,
+          "s2": 2485
+        },
+        {
+          "p1": "Cilla Clark",
+          "p2": "Ruzmik Shanazari",
+          "s1": 1942,
+          "s2": 3211
+        },
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Gal Thelander",
+          "s1": 755,
+          "s2": 3352
+        },
+        {
+          "p1": "Anders Lövgren",
+          "p2": "Bye",
+          "s1": 2671,
+          "s2": 11100
+        },
+        {
+          "p1": "Bijan Rafiee",
+          "p2": "Jonael Jerström Brewer",
+          "s1": 2781,
+          "s2": 3347
+        },
+        {
+          "p1": "Robert Ricciuti",
+          "p2": "Johan Norberg",
+          "s1": 571,
+          "s2": 2486
+        },
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Mehmet Özkan",
+          "s1": 2752,
+          "s2": 2132
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Bye",
+          "s1": 1021,
+          "s2": 11100
+        },
+        {
+          "p1": "Jon Brewer",
+          "p2": "Bye",
+          "s1": 3346,
+          "s2": 11100
+        },
+        {
+          "p1": "Patrick Kimari",
+          "p2": "Bye",
+          "s1": 2487,
+          "s2": 11100
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Bye",
+          "s1": 2596,
+          "s2": 11100
+        },
+        {
+          "p1": "Cilla Clark",
+          "p2": "Bye",
+          "s1": 1942,
+          "s2": 11100
+        },
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Bye",
+          "s1": 755,
+          "s2": 11100
+        },
+        {
+          "p1": "Anders Lövgren",
+          "p2": "Bijan Rafiee",
+          "s1": 2671,
+          "s2": 2781
+        },
+        {
+          "p1": "Robert Ricciuti",
+          "p2": "Zhouhaier Jha",
+          "s1": 571,
+          "s2": 2752
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Jon Brewer",
+          "s1": 1021,
+          "s2": 3346
+        },
+        {
+          "p1": "Patrick Kimari",
+          "p2": "Robert Karlsson",
+          "s1": 2487,
+          "s2": 2596
+        },
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Cilla Clark",
+          "s1": 755,
+          "s2": 1942
+        },
+        {
+          "p1": "Robert Ricciuti",
+          "p2": "Anders Lövgren",
+          "s1": 571,
+          "s2": 2671
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Patrick Kimari",
+          "s1": 1021,
+          "s2": 2487
+        },
+        {
+          "p1": "Robert Ricciuti",
+          "p2": "Andreas Gidlöf",
+          "s1": 571,
+          "s2": 755
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert Ricciuti",
+          "p2": "Dan Sandberg",
+          "s1": 571,
+          "s2": 1021
+        }
+      ],
+      "winner": "Robert Ricciuti"
+    }
+  ]
+}

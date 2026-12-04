@@ -6,8 +6,17 @@ import type {
   PageInput,
   PageSourceDocument,
   PageSummary,
+  Player,
+  PlayerRow,
+  RebuildStatus,
   RenderedPage,
+  SbgfDraft,
+  SbgfSearch,
+  Season,
   Settings,
+  TournamentDocument,
+  TournamentInput,
+  TournamentSummary,
   UploadedImage,
   User,
   UserInput,
@@ -131,6 +140,72 @@ export class ApiClient {
 
   deleteUser(id: number): Promise<void> {
     return this.call('DELETE', `/api/users/${id}`);
+  }
+
+  // --- results --------------------------------------------------------------------
+
+  tournaments(): Promise<{ seasons: Season[]; tournaments: TournamentSummary[] }> {
+    return this.call('GET', '/api/results/tournaments');
+  }
+
+  tournament(id: string): Promise<TournamentDocument> {
+    return this.call('GET', `/api/results/tournaments/${encodeURIComponent(id)}`);
+  }
+
+  /** Saves a new tournament (`id` undefined) or an existing one; the pages are rebuilt. */
+  saveTournament(
+    id: string | undefined,
+    input: TournamentInput,
+  ): Promise<{ id: string; status: RebuildStatus }> {
+    return id
+      ? this.call('PUT', `/api/results/tournaments/${encodeURIComponent(id)}`, input)
+      : this.call('POST', '/api/results/tournaments', input);
+  }
+
+  deleteTournament(id: string): Promise<{ status: RebuildStatus }> {
+    return this.call('DELETE', `/api/results/tournaments/${encodeURIComponent(id)}`);
+  }
+
+  /** What SBGF has registered in the last `days` days and is not fetched yet. */
+  sbgfTournaments(days: number): Promise<SbgfSearch> {
+    return this.call('GET', `/api/results/sbgf?days=${days}`);
+  }
+
+  sbgfDraft(id: number): Promise<SbgfDraft> {
+    return this.call('GET', `/api/results/sbgf/${id}`);
+  }
+
+  players(): Promise<PlayerRow[]> {
+    return this.call('GET', '/api/results/players');
+  }
+
+  /** Saves a new player (`name` undefined) or the player with that name. */
+  savePlayer(name: string | undefined, player: Player): Promise<{ player: Player }> {
+    return name === undefined
+      ? this.call('POST', '/api/results/players', player)
+      : this.call('PUT', `/api/results/players/${encodeURIComponent(name)}`, player);
+  }
+
+  deletePlayer(name: string): Promise<void> {
+    return this.call('DELETE', `/api/results/players/${encodeURIComponent(name)}`);
+  }
+
+  seasons(): Promise<Season[]> {
+    return this.call('GET', '/api/results/seasons');
+  }
+
+  saveSeasons(seasons: Season[]): Promise<{ seasons: Season[]; status: RebuildStatus }> {
+    return this.call('PUT', '/api/results/seasons', seasons);
+  }
+
+  /** The last "Räkna om allt", or null when none has run. */
+  resultsStatus(): Promise<RebuildStatus | null> {
+    return this.call('GET', '/api/results/status');
+  }
+
+  /** "Räkna om allt": computes everything from the tournaments and writes the pages. */
+  rebuildResults(): Promise<RebuildStatus> {
+    return this.call('POST', '/api/results/rebuild');
   }
 
   private pageUrl(slug: string): string {

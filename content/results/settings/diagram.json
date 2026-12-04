@@ -1,0 +1,111 @@
+{
+  "startYear": 2022,
+  "under1600": [
+    {
+      "name": "Albert Baghdasarian",
+      "color": [
+        123,
+        148,
+        192
+      ]
+    },
+    {
+      "name": "Ani Vardanyan",
+      "color": [
+        130,
+        0,
+        130
+      ]
+    },
+    {
+      "name": "Dan Sandberg",
+      "color": [
+        180,
+        180,
+        50
+      ]
+    },
+    {
+      "name": "Cilla Clark",
+      "color": [
+        255,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "Razmik Mehrabi",
+      "color": [
+        253,
+        148,
+        124
+      ]
+    },
+    {
+      "name": "Siavash Hooshmand",
+      "color": [
+        200,
+        120,
+        50
+      ]
+    },
+    {
+      "name": "Simon Olsson",
+      "color": [
+        150,
+        150,
+        150
+      ]
+    }
+  ],
+  "over1600": [
+    {
+      "name": "Dennis Nilsson",
+      "color": [
+        210,
+        105,
+        30
+      ]
+    },
+    {
+      "name": "Ali Marankoz",
+      "color": [
+        255,
+        88,
+        93
+      ]
+    },
+    {
+      "name": "Patrick Kimari",
+      "color": [
+        0,
+        100,
+        200
+      ]
+    },
+    {
+      "name": "Johan Norberg",
+      "color": [
+        0,
+        220,
+        0
+      ]
+    },
+    {
+      "name": "Robert Karlsson",
+      "color": [
+        120,
+        190,
+        235
+      ]
+    },
+    {
+      "name": "Dan Sandberg",
+      "color": [
+        255,
+        155,
+        255
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "name": "UBGF Torsdagsturnering VT#13",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Fredrik",
+          "p2": "Razmik",
+          "stream": "https://www.youtube.com/watch?v=Yds7wYAU_I8&list=PLWO5vijiDbcTZgp-aq1yTLxSwvLjwkBkx&index=1"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Micke"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Fredrik",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Micke",
+          "stream": "https://www.youtube.com/watch?v=SoTZIXqU4TU&list=PLWO5vijiDbcTZgp-aq1yTLxSwvLjwkBkx&index=2"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Patrick",
+          "p2": "Jocke",
+          "stream": "https://www.youtube.com/watch?v=jttJhhRGnIM&list=PLWO5vijiDbcTZgp-aq1yTLxSwvLjwkBkx&index=3",
+          "xg": {
+            "file": "2022-03-31-Patrick-Jocke-torsdagsturnering-7p.xg",
+            "pr1": 6.43,
+            "pr2": 9.84
+          }
+        }
+      ],
+      "winner": "Patrick"
+    }
+  ]
+}

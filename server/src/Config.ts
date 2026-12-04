@@ -22,6 +22,8 @@ export class Config {
   readonly pagesDir: string;
   /** Where images uploaded in the page editor are stored. */
   readonly imagesDir: string;
+  /** Where the players, tournaments and settings behind the results pages are stored. */
+  readonly resultsDir: string;
   /** Built client to serve, or null when the Vite dev server serves it. */
   readonly clientDir: string | null;
   /** Vite dev server that page requests are redirected to in development, else null. */
@@ -48,6 +50,7 @@ export class Config {
     this.databaseFile = Config.resolve(env.DATABASE_FILE, 'data/ubgf.sqlite');
     this.pagesDir = Config.resolve(env.PAGES_DIR, 'content/pages');
     this.imagesDir = Config.resolve(env.IMAGES_DIR, 'content/images');
+    this.resultsDir = Config.resolve(env.RESULTS_DIR, 'content/results');
     this.clientDir = this.production ? path.join(Config.ROOT, 'client/dist') : null;
     this.devClientUrl = this.production
       ? null

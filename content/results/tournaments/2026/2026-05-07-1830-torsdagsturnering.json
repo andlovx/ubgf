@@ -1,0 +1,121 @@
+{
+  "name": "UBGF torsdagsturnering VT #18",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Ruzmik Shanazari",
+          "p2": "Bye",
+          "s1": 3211,
+          "s2": 11100
+        },
+        {
+          "p1": "Cilla Clark",
+          "p2": "Bye",
+          "s1": 1942,
+          "s2": 11100
+        },
+        {
+          "p1": "Fredrik Ångman",
+          "p2": "Bye",
+          "s1": 2553,
+          "s2": 11100
+        },
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Bye",
+          "s1": 2554,
+          "s2": 11100
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Bye",
+          "s1": 2596,
+          "s2": 11100
+        },
+        {
+          "p1": "Bijan Rafiee",
+          "p2": "Hans Moberg",
+          "s1": 2781,
+          "s2": 677
+        },
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Anders Lövgren",
+          "s1": 1021,
+          "s2": 2671
+        },
+        {
+          "p1": "Andreas Gidlöf",
+          "p2": "Mehmet Özkan",
+          "s1": 755,
+          "s2": 2132
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Cilla Clark",
+          "p2": "Ruzmik Shanazari",
+          "s1": 1942,
+          "s2": 3211
+        },
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Fredrik Ångman",
+          "s1": 2554,
+          "s2": 2553
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Bijan Rafiee",
+          "s1": 2596,
+          "s2": 2781
+        },
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Andreas Gidlöf",
+          "s1": 1021,
+          "s2": 755
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Cilla Clark",
+          "s1": 2554,
+          "s2": 1942
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Dan Sandberg",
+          "s1": 2596,
+          "s2": 1021
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Robert Karlsson",
+          "s1": 2554,
+          "s2": 2596
+        }
+      ],
+      "winner": "Albert Baghdasarian"
+    }
+  ]
+}

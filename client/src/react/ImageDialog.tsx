@@ -1,4 +1,3 @@
-import DeleteOutlined from '@mui/icons-material/DeleteOutlined';
 import UploadFile from '@mui/icons-material/UploadFile';
 import Alert from '@mui/material/Alert';
 import Box from '@mui/material/Box';
@@ -13,6 +12,7 @@ import Typography from '@mui/material/Typography';
 import { useEffect, useState, type ChangeEvent } from 'react';
 import { api } from '../api/ApiClient';
 import type { UploadedImage } from '../api/types';
+import { TrashIcon } from './TrashIcon';
 
 /** The formats the server accepts, and its size limit (ImageStore on the server). */
 const ACCEPT = 'image/png,image/jpeg,image/gif,image/webp';
@@ -132,7 +132,7 @@ export function ImageDialog({ onClose, onInsert }: Props) {
                       '&:hover': { bgcolor: 'background.paper' },
                     }}
                   >
-                    <DeleteOutlined fontSize="small" />
+                    <TrashIcon fontSize="small" />
                   </IconButton>
                 </Box>
               ))}

@@ -1,0 +1,121 @@
+{
+  "name": "UBGF torsdagsturnering HT #4",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Mattias Rosendahl",
+          "p2": "Bye",
+          "s1": 1951,
+          "s2": 11100
+        },
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Bye",
+          "s1": 2132,
+          "s2": 11100
+        },
+        {
+          "p1": "Zhouhaier Jha",
+          "p2": "Bye",
+          "s1": 2752,
+          "s2": 11100
+        },
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Bye",
+          "s1": 2554,
+          "s2": 11100
+        },
+        {
+          "p1": "Fredrik Ångman",
+          "p2": "Bye",
+          "s1": 2553,
+          "s2": 11100
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Cilla Clark",
+          "s1": 2596,
+          "s2": 1942
+        },
+        {
+          "p1": "Ali Marankoz",
+          "p2": "Sara Nygren",
+          "s1": 1972,
+          "s2": 3035
+        },
+        {
+          "p1": "Patrick Kimari",
+          "p2": "Dan Sandberg",
+          "s1": 2487,
+          "s2": 1021
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Mattias Rosendahl",
+          "s1": 2132,
+          "s2": 1951
+        },
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Zhouhaier Jha",
+          "s1": 2554,
+          "s2": 2752
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Fredrik Ångman",
+          "s1": 2596,
+          "s2": 2553
+        },
+        {
+          "p1": "Patrick Kimari",
+          "p2": "Ali Marankoz",
+          "s1": 2487,
+          "s2": 1972
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Mehmet Özkan",
+          "s1": 2554,
+          "s2": 2132
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Patrick Kimari",
+          "s1": 2596,
+          "s2": 2487
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Albert Baghdasarian",
+          "s1": 2596,
+          "s2": 2554
+        }
+      ],
+      "winner": "Robert Karlsson"
+    }
+  ]
+}

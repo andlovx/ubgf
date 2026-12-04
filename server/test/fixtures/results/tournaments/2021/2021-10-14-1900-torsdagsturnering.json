@@ -1,0 +1,96 @@
+{
+  "name": "UBGF Torsdagsturnering HT#06",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Åsa S",
+          "p2": "Simon"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Stefan Ho",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Uffe",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Ani",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Åsa S",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2021-10-14-Jocke-Robert-torsdagsturnering-5p.xg",
+            "pr1": 6.65,
+            "pr2": 5.28
+          }
+        },
+        {
+          "p1": "Stefan Ho",
+          "p2": "Uffe"
+        },
+        {
+          "p1": "Johan",
+          "p2": "Ani"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Åsa S",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Uffe",
+          "p2": "Ani"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Åsa S",
+          "p2": "Uffe"
+        }
+      ],
+      "winner": "Åsa S"
+    }
+  ]
+}

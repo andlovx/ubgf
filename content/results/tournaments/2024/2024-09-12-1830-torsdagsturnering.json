@@ -1,0 +1,91 @@
+{
+  "name": "UBGF Torsdagsturnering HT#3",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Anders",
+          "p2": "Mahmoud Kh"
+        },
+        {
+          "p1": "Mattias",
+          "p2": "Bijan"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Simon",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Zou",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Anders",
+          "p2": "Mattias"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Simon"
+        },
+        {
+          "p1": "Zou",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Razmik"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Zou",
+          "p2": "Dan"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Cilla",
+          "p2": "Zou"
+        }
+      ],
+      "winner": "Cilla"
+    }
+  ]
+}

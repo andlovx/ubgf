@@ -1,0 +1,101 @@
+{
+  "name": "UBGF Torsdagsturnering HT#05",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jonas",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Uffe",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Jocke",
+          "p2": "Robert",
+          "xg": {
+            "file": "2021-10-07-Jocke-Robert-torsdagsturnering-5p.xg",
+            "pr1": 9.68,
+            "pr2": 11.33
+          }
+        },
+        {
+          "p1": "Benjamin",
+          "p2": "Bye"
+        },
+        {
+          "p1": "David L",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Björn F",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Jonas",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Uffe",
+          "p2": "Jocke",
+          "xg": {
+            "file": "2021-10-07-Jocke-Uffe-torsdagsturnering-5p.xg",
+            "pr1": 28.3,
+            "pr2": 11.19
+          }
+        },
+        {
+          "p1": "Benjamin",
+          "p2": "David L"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Björn F"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Fredrik",
+          "p2": "Jocke"
+        },
+        {
+          "p1": "Benjamin",
+          "p2": "Cilla"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Fredrik",
+          "p2": "Cilla"
+        }
+      ],
+      "winner": "Cilla"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "name": "UBGF Torsdagsturnering VT#3",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Anna K",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Fredrik"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Anders",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Gerhard",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Bye"
+        },
+        {
+          "p1": "Dan",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Gerhard",
+          "p2": "Dennis"
+        },
+        {
+          "p1": "Razmik",
+          "p2": "Dan"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Mehmet"
+        },
+        {
+          "p1": "Dennis",
+          "p2": "Dan"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Dan"
+        }
+      ],
+      "winner": "Robert"
+    }
+  ]
+}

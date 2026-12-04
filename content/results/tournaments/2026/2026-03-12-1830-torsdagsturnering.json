@@ -1,0 +1,121 @@
+{
+  "name": "UBGF torsdagsturnering VT #10",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Hans Moberg",
+          "p2": "Bye",
+          "s1": 677,
+          "s2": 11100
+        },
+        {
+          "p1": "Patrick Kimari",
+          "p2": "Bye",
+          "s1": 2487,
+          "s2": 11100
+        },
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Bijan Rafiee",
+          "s1": 1021,
+          "s2": 2781
+        },
+        {
+          "p1": "Mehmet Özkan",
+          "p2": "Cilla Clark",
+          "s1": 2132,
+          "s2": 1942
+        },
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Anders Lövgren",
+          "s1": 2554,
+          "s2": 2671
+        },
+        {
+          "p1": "Petter Ferm",
+          "p2": "Robert Ricciuti",
+          "s1": 3246,
+          "s2": 571
+        },
+        {
+          "p1": "Johan Norberg",
+          "p2": "Lars Kjestrup",
+          "s1": 2486,
+          "s2": 780
+        },
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Ruzmik Shanazari",
+          "s1": 2596,
+          "s2": 3211
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Hans Moberg",
+          "p2": "Patrick Kimari",
+          "s1": 677,
+          "s2": 2487
+        },
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Mehmet Özkan",
+          "s1": 1021,
+          "s2": 2132
+        },
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Petter Ferm",
+          "s1": 2554,
+          "s2": 3246
+        },
+        {
+          "p1": "Johan Norberg",
+          "p2": "Robert Karlsson",
+          "s1": 2486,
+          "s2": 2596
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Hans Moberg",
+          "p2": "Dan Sandberg",
+          "s1": 677,
+          "s2": 1021
+        },
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Johan Norberg",
+          "s1": 2554,
+          "s2": 2486
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Albert Baghdasarian",
+          "p2": "Hans Moberg",
+          "s1": 2554,
+          "s2": 677
+        }
+      ],
+      "winner": "Albert Baghdasarian"
+    }
+  ]
+}

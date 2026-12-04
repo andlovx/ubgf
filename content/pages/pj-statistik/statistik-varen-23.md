@@ -401,5 +401,3 @@ Andra plats 3 p
 Övrig placering 1 p
 
 Dessutom får alla +1 p per vunnen match.
-
-Uppdaterad tisdag 2026-12-01 18:27

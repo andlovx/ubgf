@@ -1,0 +1,85 @@
+{
+  "name": "UBGF Nyårsrullen - Consolation",
+  "poangjakt": false,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Stefan Ho",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Stefan Hö",
+          "p2": "Åsa S"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Mattias",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Stefan Ho"
+        },
+        {
+          "p1": "Charlie",
+          "p2": "Stefan Hö"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Bye"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Mattias",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Charlie",
+          "p2": "Patrick"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Albert",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Mahmoud"
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "length": 9,
+      "matches": [
+        {
+          "p1": "Ali",
+          "p2": "Mahmoud"
+        }
+      ],
+      "winner": "Ali"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "name": "UBGF Torsdagsturnering HT#12",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Sara",
+          "p2": "Dan"
+        },
+        {
+          "p1": "Patrick",
+          "p2": "Razmik"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Anders"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Andreas"
+        },
+        {
+          "p1": "Zou",
+          "p2": "Bijan"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Mattias"
+        },
+        {
+          "p1": "Cilla",
+          "p2": "Robert"
+        },
+        {
+          "p1": "Daniel",
+          "p2": "Johan"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Dan",
+          "p2": "Patrick"
+        },
+        {
+          "p1": "Ali",
+          "p2": "Albert"
+        },
+        {
+          "p1": "Zou",
+          "p2": "Sia"
+        },
+        {
+          "p1": "Robert",
+          "p2": "Daniel"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Patrick",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Sia",
+          "p2": "Robert"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Patrick",
+          "p2": "Sia"
+        }
+      ],
+      "winner": "Sia"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "UBGF Torsdagsturnering HT#09",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Uffe"
+        },
+        {
+          "p1": "Micke",
+          "p2": "Cilla"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Ali"
+        },
+        {
+          "p1": "Mika",
+          "p2": "Sia"
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 5,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Micke"
+        },
+        {
+          "p1": "Albert",
+          "p2": "Sia"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert",
+          "p2": "Sia"
+        }
+      ],
+      "winner": "Robert"
+    }
+  ]
+}
