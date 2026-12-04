@@ -204,3 +204,59 @@ export interface SbgfDraft {
   tournament: Tournament;
   unknownPlayers: { name: string; sbgf: number }[];
 }
+
+// --- the club's library -----------------------------------------------------------
+
+export interface Book {
+  id: number;
+  title: string;
+  author: string;
+  /** The club ("UBGF") or a member who lends the book out. */
+  owner: string;
+  kind: string;
+  /** What a new copy costs, as written. */
+  price: string;
+  /** Where a new copy can be bought. */
+  source: string;
+  note: string;
+  missing: boolean;
+}
+
+export type BookInput = Omit<Book, 'id'>;
+
+export interface Loan {
+  id: number;
+  bookId: number;
+  borrowerName: string;
+  userId: number | null;
+  lentOn: string;
+  dueOn: string | null;
+  note: string;
+  returnedOn: string | null;
+}
+
+export type LoanInput = Pick<Loan, 'borrowerName' | 'userId' | 'lentOn' | 'dueOn' | 'note'>;
+
+export interface BookWithLoan extends Book {
+  /** The loan the book is out on, or null when it is in. */
+  loan: Loan | null;
+}
+
+/** A book the club may buy. */
+export interface BookWish {
+  id: number;
+  title: string;
+  author: string;
+  link: string;
+}
+
+export type BookWishInput = Omit<BookWish, 'id'>;
+
+/** A book as anyone may see it, on the page Bibliotek (`klubb-bibliotek`). */
+export interface CatalogueBook {
+  title: string;
+  author: string;
+  owner: string;
+  kind: string;
+  status: 'in' | 'out' | 'missing';
+}

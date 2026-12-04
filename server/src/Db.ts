@@ -52,7 +52,7 @@ export const SETTING_DEFAULTS = {
   site_tagline: 'Uppsala Backgammonförening',
   home_page: 'index',
   /** Slugs of the pages in the header's main menu, in order, comma-separated. */
-  main_menu: 'turneringar,poangjakten,rankinglista,youtube,facebook',
+  main_menu: 'turneringar,poangjakten,rankinglista,klubb-bibliotek,youtube,facebook',
 } as const;
 
 export type SettingKey = keyof typeof SETTING_DEFAULTS;
@@ -115,6 +115,41 @@ const MIGRATIONS = [
   ALTER TABLE users ADD COLUMN status TEXT NOT NULL DEFAULT 'active'
     CHECK (status IN ('active', 'pending'));
   ALTER TABLE users ADD COLUMN signup_note TEXT;
+  `,
+  // The club's library: its books, who has borrowed them, and books the club
+  // may buy. A loan keeps the borrower's name even when it also names a user,
+  // so it survives that user being removed.
+  `
+  CREATE TABLE books (
+    id         INTEGER PRIMARY KEY,
+    title      TEXT NOT NULL,
+    author     TEXT NOT NULL DEFAULT '',
+    owner      TEXT NOT NULL DEFAULT '',
+    kind       TEXT NOT NULL DEFAULT 'Bok',
+    price      TEXT NOT NULL DEFAULT '',
+    source     TEXT NOT NULL DEFAULT '',
+    note       TEXT NOT NULL DEFAULT '',
+    missing    INTEGER NOT NULL DEFAULT 0 CHECK (missing IN (0, 1)),
+    created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+  );
+  CREATE TABLE loans (
+    id            INTEGER PRIMARY KEY,
+    book_id       INTEGER NOT NULL REFERENCES books (id) ON DELETE CASCADE,
+    borrower_name TEXT NOT NULL,
+    user_id       INTEGER REFERENCES users (id) ON DELETE SET NULL,
+    lent_on       TEXT NOT NULL,
+    due_on        TEXT,
+    note          TEXT NOT NULL DEFAULT '',
+    returned_on   TEXT
+  );
+  CREATE INDEX loans_book ON loans (book_id);
+  CREATE UNIQUE INDEX loans_one_open_per_book ON loans (book_id) WHERE returned_on IS NULL;
+  CREATE TABLE book_wishes (
+    id     INTEGER PRIMARY KEY,
+    title  TEXT NOT NULL,
+    author TEXT NOT NULL DEFAULT '',
+    link   TEXT NOT NULL DEFAULT ''
+  );
   `,
 ];
 
