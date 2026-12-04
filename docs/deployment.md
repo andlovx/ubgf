@@ -20,7 +20,7 @@ Three things change while the site runs:
 
 | what | default location | setting |
 | --- | --- | --- |
-| Database: users, sessions, settings | `data/ubgf.sqlite` | `DATABASE_FILE` |
+| Database: users, sessions, settings and the club's library (books, loans, books to buy) | `data/ubgf.sqlite` | `DATABASE_FILE` |
 | Pages, as Markdown files | `content/pages/` | `PAGES_DIR` |
 | Uploaded images | `content/images/` | `IMAGES_DIR` |
 | Players and tournaments | `content/results/` | `RESULTS_DIR` |
@@ -202,6 +202,15 @@ Then, under Admin:
 
 - add the other users and administrators,
 - check the site title, the start page and the main menu.
+
+The club's library is kept in the database, so it does not come with the repository. To bring over the books, the loans and the books to buy from the club's spreadsheet, export the spreadsheet as CSV, copy it to the server and import it once; `tools/library/README.md` describes the file:
+
+```sh
+cd /srv/ubgf
+sudo -u ubgf npm run library:import -- /tmp/books.csv
+```
+
+The import refuses to run when the library already has books, so it cannot add them twice. From then on the library is kept only under Admin → Bibliotek.
 
 ## Updating
 
