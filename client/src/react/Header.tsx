@@ -16,6 +16,7 @@ import { api } from '../api/ApiClient';
 import { Permissions } from '../auth/Permissions';
 import { Menu } from '../menu/Menu';
 import { AccountMenu } from './AccountMenu';
+import { menuLinkProps } from './menuLinkProps';
 import { useSession } from './session';
 import { brand } from './theme';
 
@@ -117,7 +118,7 @@ export function Header() {
               sx={{ display: 'flex', flex: 1, flexWrap: 'wrap', justifyContent: 'flex-end' }}
             >
               {menu.main.map((link) => (
-                <Button key={link.to} component={NavLink} to={link.to} sx={LINK}>
+                <Button key={link.to} {...menuLinkProps(link)} sx={LINK}>
                   {link.label}
                 </Button>
               ))}
@@ -154,7 +155,7 @@ export function Header() {
       >
         <List component="nav" aria-label="Sidor" onClick={closeMenu}>
           {menu.main.map((link) => (
-            <ListItemButton key={link.to} component={NavLink} to={link.to} sx={LINK}>
+            <ListItemButton key={link.to} {...menuLinkProps(link)} sx={LINK}>
               <ListItemText primary={link.label} />
             </ListItemButton>
           ))}
@@ -163,7 +164,7 @@ export function Header() {
             <Divider sx={{ my: 1, borderColor: 'divider' }} />
           )}
           {menu.other.map((link) => (
-            <ListItemButton key={link.to} component={NavLink} to={link.to} dense sx={LINK}>
+            <ListItemButton key={link.to} {...menuLinkProps(link)} dense sx={LINK}>
               <ListItemText primary={link.label} />
             </ListItemButton>
           ))}

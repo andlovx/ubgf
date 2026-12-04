@@ -1,8 +1,9 @@
 import Box from '@mui/material/Box';
 import Container from '@mui/material/Container';
 import Link from '@mui/material/Link';
-import { NavLink, useMatch } from 'react-router-dom';
+import { useMatch } from 'react-router-dom';
 import { Menu } from '../menu/Menu';
+import { menuLinkProps } from './menuLinkProps';
 import { useSession } from './session';
 import { brand } from './theme';
 
@@ -59,8 +60,7 @@ export function Footer() {
             {other.map((link) => (
               <Link
                 key={link.to}
-                component={NavLink}
-                to={link.to}
+                {...menuLinkProps(link)}
                 underline="hover"
                 sx={{ '&.active': { color: brand.ink, textDecoration: 'underline' } }}
               >

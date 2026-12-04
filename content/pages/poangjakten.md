@@ -151,7 +151,7 @@ visibility: public
 <tr><td></td><td>2026-09-03</td><td>1</td><td>Dan</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 </tbody>
 <tbody>
-<tr class="limit"><td></td><td colspan="10">Plats 1–4 går direkt till kvartsfinal i Poängjaktsslutspelet</td><td></td></tr>
+<tr class="limit"><td colspan="12">Plats 1–4 går direkt till kvartsfinal i Poängjaktsslutspelet</td></tr>
 </tbody>
 <tbody>
 <tr><td>5</td><td class="yellow"><a href="/p/spelarprofiler/robertk">Robert</a></td><td><strong>34</strong></td><td>13</td><td>27</td><td>15</td><td>1</td><td>1</td><td class="percent50">56%</td><td>1,2</td><td>2,6</td><td><details><summary>Matcher</summary></details></td></tr>
@@ -387,7 +387,7 @@ visibility: public
 <tr class="shaded"><td></td><td>2026-08-27</td><td>1</td><td>Andreas</td><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
 </tbody>
 <tbody>
-<tr class="limit"><td></td><td colspan="10">Gräns för deltagande i Poängjaktsslutspelet</td><td></td></tr>
+<tr class="limit"><td colspan="12">Gräns för deltagande i Poängjaktsslutspelet</td></tr>
 </tbody>
 <tbody>
 <tr><td>13</td><td>Jon Brewer</td><td><strong>16</strong></td><td>11</td><td>16</td><td>5</td><td>0</td><td>0</td><td class="percent30">31%</td><td>0,5</td><td>1,5</td><td><details><summary>Matcher</summary></details></td></tr>

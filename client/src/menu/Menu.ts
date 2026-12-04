@@ -5,6 +5,8 @@ export interface MenuLink {
   /** A page's address, or for a page that redirects, the other site's address. */
   to: string;
   label: string;
+  /** The link leads to another site (the page redirects there), and opens in a new tab. */
+  external: boolean;
 }
 
 /**
@@ -35,13 +37,20 @@ export class Menu {
 
   /** The `main_menu` setting is a comma-separated list of page slugs. */
   static slugs(setting: string): string[] {
-    return [...new Set(setting.split(',').map((slug) => slug.trim()).filter(Boolean))];
+    return [
+      ...new Set(
+        setting
+          .split(',')
+          .map((slug) => slug.trim())
+          .filter(Boolean),
+      ),
+    ];
   }
 
   private static link(page: PageSummary): MenuLink {
     return {
-      // React Router follows an address on another site as an ordinary link.
       to: page.redirect ?? `/p/${page.slug}`,
+      external: page.redirect !== undefined,
       // Pages that not everyone can see say so, for those who can.
       label:
         page.visibility === 'public'

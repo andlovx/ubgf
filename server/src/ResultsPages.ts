@@ -363,11 +363,10 @@ export class ResultsPages {
   }
 
   /**
-   * A line across the standings: a band from the name column to the last
-   * column of figures, with the place and the Matcher columns left free.
+   * A line across the standings: a band over the whole width of the table.
    */
   private static raceLimit(text: string): string {
-    return `<tbody>\n<tr class="limit"><td></td><td colspan="${RACE_HEADINGS.length - 2}">${text}</td><td></td></tr>\n</tbody>`;
+    return `<tbody>\n<tr class="limit"><td colspan="${RACE_HEADINGS.length}">${text}</td></tr>\n</tbody>`;
   }
 
   /** What the columns mean and how the points are counted, as two panels. */
