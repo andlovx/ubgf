@@ -20,7 +20,6 @@ import { Permissions } from '../auth/Permissions';
 import { ROLE_NAMES } from '../text/labels';
 import { useSession } from './session';
 import { brand } from './theme';
-import { themeMenuItems, useThemeMode } from './ThemeMenu';
 
 /** Up to two initials, for a user without a picture from Google or Facebook. */
 function initials(name: string): string {
@@ -41,7 +40,6 @@ function initials(name: string): string {
 export function AccountMenu({ onLogout }: { onLogout: () => void }) {
   const { user, applications } = useSession();
   const [anchor, setAnchor] = useState<HTMLElement | null>(null);
-  const [mode, setMode] = useThemeMode();
   if (!user) return null;
 
   const isAdmin = Permissions.isAdmin(user);
@@ -65,7 +63,14 @@ export function AccountMenu({ onLogout }: { onLogout: () => void }) {
             alt=""
             // Pictures from Google are refused when the request names the site.
             slotProps={{ img: { referrerPolicy: 'no-referrer' } }}
-            sx={{ width: 32, height: 32, fontSize: 14, color: brand.night, bgcolor: brand.gold }}
+            sx={{
+              width: 40,
+              height: 40,
+              fontSize: 15,
+              fontWeight: 600,
+              color: brand.ink,
+              bgcolor: brand.deepRed,
+            }}
           >
             {initials(user.name)}
           </Avatar>
@@ -79,7 +84,6 @@ export function AccountMenu({ onLogout }: { onLogout: () => void }) {
       </Button>
 
       <Menu
-        // Keyboard focus starts at the first entry, not at the chosen colour theme.
         variant="menu"
         anchorEl={anchor}
         open={anchor !== null}
@@ -126,8 +130,6 @@ export function AccountMenu({ onLogout }: { onLogout: () => void }) {
             )}
           </MenuItem>,
         ]}
-        <Divider key="divider-theme" />
-        {themeMenuItems(mode, setMode)}
         <Divider key="divider-logout" />
         <MenuItem
           key="logout"

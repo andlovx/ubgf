@@ -49,7 +49,7 @@ export const SETTING_DEFAULTS = {
   /** '1' when visitors may apply for membership on the Bli medlem page, '0' when not. */
   signup_enabled: '1',
   site_title: 'UBGF',
-  site_tagline: 'Uppsala Backgammon Förening',
+  site_tagline: 'Uppsala Backgammonförening',
   home_page: 'index',
   /** Slugs of the pages in the header's main menu, in order, comma-separated. */
   main_menu: 'turneringar,poangjakten,rankinglista,youtube,facebook',

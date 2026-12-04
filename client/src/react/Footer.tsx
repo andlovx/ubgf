@@ -1,62 +1,75 @@
 import Box from '@mui/material/Box';
 import Container from '@mui/material/Container';
 import Link from '@mui/material/Link';
-import Typography from '@mui/material/Typography';
-import { NavLink } from 'react-router-dom';
+import { NavLink, useMatch } from 'react-router-dom';
 import { Menu } from '../menu/Menu';
 import { useSession } from './session';
 import { brand } from './theme';
 
 /**
- * The site footer: the pages that are not in the header's main menu. Wide
- * screens only; on narrow screens the menu drawer lists every page instead.
+ * The site footer: the pages that are not in the header's main menu, on a
+ * darker band. On the home page the band is the ground under the town: the
+ * silhouette of Uppsala stands on it, in the same colour. The links are for
+ * wide screens only; on narrow screens the menu drawer lists every page.
  */
 export function Footer() {
   const { pages, settings } = useSession();
   const { other } = new Menu(pages, settings);
-  if (other.length === 0) return null;
+  const isHome = useMatch('/') !== null;
+  if (other.length === 0 && !isHome) return null;
 
   return (
-    <Box
-      component="footer"
-      sx={{ display: { xs: 'none', md: 'block' }, color: brand.onNight, bgcolor: brand.night }}
-    >
-      <Container maxWidth="lg" sx={{ py: 4 }}>
-        <Typography
-          component="h2"
-          sx={{
-            mb: 1.5,
-            color: brand.gold,
-            fontSize: '0.8rem',
-            fontWeight: 700,
-            letterSpacing: '0.16em',
-            textTransform: 'uppercase',
-          }}
-        >
-          Fler sidor
-        </Typography>
+    <Box component="footer">
+      {isHome && (
         <Box
-          component="nav"
-          aria-label="Fler sidor"
+          component="img"
+          src="/images/uppsala-silhouette.svg"
+          alt="Uppsalas siluett med slottet och domkyrkan"
           sx={{
-            display: 'grid',
-            gap: 1,
-            gridTemplateColumns: 'repeat(auto-fill, minmax(180px, 1fr))',
+            display: 'block',
+            width: '100%',
+            // The artwork is cropped at its sides on narrow screens, never squeezed.
+            height: 'clamp(140px, 21vw, 300px)',
+            mt: { xs: 2, md: 6 },
+            objectFit: 'cover',
+            objectPosition: 'center bottom',
           }}
-        >
-          {other.map((link) => (
-            <Link
-              key={link.to}
-              component={NavLink}
-              to={link.to}
-              underline="hover"
-              sx={{ color: 'inherit', '&.active': { color: brand.gold } }}
-            >
-              {link.label}
-            </Link>
-          ))}
-        </Box>
-      </Container>
+        />
+      )}
+      <Box
+        sx={{
+          display: { xs: other.length > 0 && !isHome ? 'none' : 'block', md: 'block' },
+          color: brand.soft,
+          bgcolor: isHome ? brand.ground : brand.band,
+          borderTop: isHome ? 'none' : `3px solid ${brand.line}`,
+          // The silhouette's ground continues into the band without a seam.
+          mt: isHome ? '-1px' : 0,
+        }}
+      >
+        <Container maxWidth="lg" sx={{ py: { xs: 2, md: 5 } }}>
+          <Box
+            component="nav"
+            aria-label="Fler sidor"
+            sx={{
+              display: { xs: 'none', md: 'grid' },
+              gap: 1.5,
+              gridTemplateColumns: 'repeat(auto-fill, minmax(180px, 1fr))',
+            }}
+          >
+            {other.map((link) => (
+              <Link
+                key={link.to}
+                component={NavLink}
+                to={link.to}
+                underline="hover"
+                sx={{ '&.active': { color: brand.ink, textDecoration: 'underline' } }}
+              >
+                {link.label}
+              </Link>
+            ))}
+          </Box>
+        </Container>
+      </Box>
     </Box>
   );
 }

@@ -2,7 +2,7 @@
 title: Hem
 visibility: public
 ---
-Uppsala Backgammon Förening, UBGF, är backgammonklubben i Uppsala. Vi samlar alla som tycker om spelet, från den som slår sina första tärningar till rutinerade turneringsspelare.
+Uppsala backgammonförening (UBGF) är backgammonklubben i Uppsala. Vi samlar alla som tycker om spelet, från den som slår sina första tärningar till rutinerade turneringsspelare.
 
 ## Spelet
 

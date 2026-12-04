@@ -36,7 +36,7 @@ The preview in the editor shows the chart, or a message saying what is wrong wit
 
 A page with a chart opens in the Markdown mode, because the formatted editor cannot show a chart. It says so in a notice.
 
-The charts follow the site's light and dark mode and fit the width of the screen. On a chart with many labels, such as one point per week, the x-axis shows only some of them, spaced evenly; pointing at the chart shows each value.
+The charts follow the site's colours and fit the width of the screen. On a chart with many labels, such as one point per week, the x-axis shows only some of them, spaced evenly; pointing at the chart shows each value.
 
 ## How it works
 

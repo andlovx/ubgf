@@ -20,9 +20,6 @@ import { api } from '../api/ApiClient';
 import type { PlayerRow } from '../api/types';
 import { PlayerDialog } from './PlayerDialog';
 
-/** How many players the list shows at first. */
-const SHOWN = 50;
-
 type SortKey = 'name' | 'alias' | 'sbgf' | 'startRating' | 'rating' | 'lastMatch';
 
 /** The columns, with the direction a first click on the heading sorts in. */
@@ -65,8 +62,6 @@ export function Players() {
     key: 'lastMatch',
     direction: 'desc',
   });
-  /** Whether the whole list is shown, not just the first players of it. */
-  const [all, setAll] = useState(false);
   const [error, setError] = useState<string | null>(null);
   /** `'new'` while adding, a player while changing that player. */
   const [editing, setEditing] = useState<PlayerRow | 'new' | null>(null);
@@ -103,7 +98,6 @@ export function Players() {
     );
   }
 
-  const shown = all ? matching : matching.slice(0, SHOWN);
   // How the list is sorted, in words, for the line below it.
   const sorted = COLUMNS.find((column) => column.key === sort.key)!;
   const ascending = sort.direction === 'asc';
@@ -170,7 +164,7 @@ export function Players() {
             </TableRow>
           </TableHead>
           <TableBody>
-            {shown.map((player) => (
+            {matching.map((player) => (
               <TableRow key={player.name} hover>
                 <TableCell sx={{ color: player.active ? undefined : 'text.secondary' }}>
                   {player.name}
@@ -201,16 +195,14 @@ export function Players() {
         </Table>
       </TableContainer>
       <Typography variant="body2" color="text.secondary" sx={{ mt: 2 }}>
-        Visar {shown.length === matching.length ? 'alla' : `de ${shown.length} första av`}{' '}
-        {matching.length} spelare, sorterade på {sorted.label.toLowerCase()} ({order}). Klicka på en
-        rubrik för att sortera om. Rating räknas fram från startrating och alla matcher, och kan
-        inte ändras här. Den som inte har spelat på ett år är inte aktiv och visas inte i rankingen.
+        Visar{' '}
+        {matching.length === players.length
+          ? matching.length
+          : `${matching.length} av ${players.length}`}{' '}
+        spelare, sorterade på {sorted.label.toLowerCase()} ({order}). Klicka på en rubrik för att
+        sortera om. Rating räknas fram från startrating och alla matcher, och kan inte ändras här.
+        Den som inte har spelat på ett år är inte aktiv och visas inte i rankingen.
       </Typography>
-      {matching.length > SHOWN && (
-        <Button size="small" sx={{ mt: 1 }} onClick={() => setAll(!all)}>
-          {all ? `Visa bara de ${SHOWN} första` : `Visa alla ${matching.length}`}
-        </Button>
-      )}
       {editing && (
         <PlayerDialog
           player={editing === 'new' ? {} : editing}

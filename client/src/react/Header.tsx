@@ -18,13 +18,29 @@ import { Menu } from '../menu/Menu';
 import { AccountMenu } from './AccountMenu';
 import { useSession } from './session';
 import { brand } from './theme';
-import { ThemeButton } from './ThemeMenu';
-import { ThemeSwitch } from './ThemeSwitch';
 
-const NIGHT = { color: brand.onNight, bgcolor: brand.night, backgroundImage: 'none' };
+const BAND = { color: brand.ink, bgcolor: brand.band, backgroundImage: 'none' };
 /** NavLink marks the current page with the `active` class. */
-const LINK = { color: 'inherit', '&.active': { color: brand.gold } };
-const LOGIN = { color: brand.night, bgcolor: brand.gold, '&:hover': { bgcolor: brand.goldDark } };
+const LINK = {
+  color: brand.soft,
+  fontWeight: 400,
+  fontSize: '1rem',
+  '&.active': { color: brand.ink, textDecoration: 'underline', textUnderlineOffset: '6px' },
+};
+/** "Logga in" is a plain underlined link, like the other links of the site. */
+const LOGIN = {
+  color: brand.ink,
+  fontSize: '1rem',
+  textDecoration: 'underline',
+  textUnderlineOffset: '6px',
+  '&:hover': { textDecoration: 'underline' },
+};
+
+/** The club's name on two lines: its first word, then the rest. */
+function nameLines(name: string): [string, string] {
+  const space = name.indexOf(' ');
+  return space < 0 ? [name, ''] : [name.slice(0, space), name.slice(space + 1)];
+}
 
 /**
  * The site header. Wide screens show the main menu inline (the other pages are
@@ -37,6 +53,8 @@ export function Header() {
   const closeMenu = () => setMenuOpen(false);
 
   const isAdmin = Permissions.isAdmin(user);
+  const name = settings.site_tagline || settings.site_title;
+  const [first, rest] = nameLines(name);
   const menu = new Menu(pages, settings);
 
   async function logout() {
@@ -48,33 +66,47 @@ export function Header() {
 
   return (
     <AppBar
-      position="sticky"
+      position="static"
       elevation={0}
-      sx={{ ...NIGHT, borderBottom: `1px solid ${brand.nightBorder}` }}
+      sx={{
+        ...BAND,
+        borderTop: `2px solid ${brand.line}`,
+        borderBottom: `3px solid ${brand.line}`,
+      }}
     >
       <Container maxWidth="lg">
-        <Toolbar disableGutters sx={{ gap: 2 }}>
+        <Toolbar disableGutters sx={{ gap: 2, minHeight: { xs: 72, md: 120 } }}>
           <Box
             component={Link}
             to="/"
+            aria-label={`${name} – startsidan`}
             sx={{
               display: 'flex',
               alignItems: 'center',
-              gap: 1.25,
+              gap: { xs: 1.25, md: 2 },
               color: 'inherit',
               textDecoration: 'none',
-              fontWeight: 800,
-              fontSize: '1.2rem',
-              letterSpacing: '0.04em',
             }}
           >
             <Box
               component="img"
-              src="/favicon.svg"
+              src="/images/ubgf-logo.png"
               alt=""
-              sx={{ width: 28, height: 28, borderRadius: '7px' }}
+              sx={{ width: { xs: 52, md: 80 }, height: { xs: 52, md: 80 } }}
             />
-            {settings.site_title}
+            <Box
+              sx={{
+                fontFamily: (theme) => theme.typography.h1.fontFamily,
+                fontWeight: 600,
+                fontSize: { xs: '1.05rem', md: '1.3rem' },
+                lineHeight: 1.15,
+                letterSpacing: '-0.005em',
+              }}
+            >
+              {first}
+              <br />
+              {rest}
+            </Box>
           </Box>
 
           {/* Wide screens: everything inline. */}
@@ -82,7 +114,7 @@ export function Header() {
             <Box
               component="nav"
               aria-label="Sidor"
-              sx={{ display: 'flex', flex: 1, flexWrap: 'wrap' }}
+              sx={{ display: 'flex', flex: 1, flexWrap: 'wrap', justifyContent: 'flex-end' }}
             >
               {menu.main.map((link) => (
                 <Button key={link.to} component={NavLink} to={link.to} sx={LINK}>
@@ -94,12 +126,9 @@ export function Header() {
             {user ? (
               <AccountMenu onLogout={() => void logout()} />
             ) : (
-              <>
-                <ThemeButton />
-                <Button component={NavLink} to="/login" variant="contained" sx={LOGIN}>
-                  Logga in
-                </Button>
-              </>
+              <Button component={NavLink} to="/login" sx={LOGIN}>
+                Logga in
+              </Button>
             )}
           </Box>
 
@@ -121,7 +150,7 @@ export function Header() {
         anchor="right"
         open={menuOpen}
         onClose={closeMenu}
-        slotProps={{ paper: { sx: { ...NIGHT, width: 'min(20rem, 85vw)' } } }}
+        slotProps={{ paper: { sx: { ...BAND, width: 'min(20rem, 85vw)' } } }}
       >
         <List component="nav" aria-label="Sidor" onClick={closeMenu}>
           {menu.main.map((link) => (
@@ -131,7 +160,7 @@ export function Header() {
           ))}
           {/* The drawer lists every page: the main ones first, then the rest. */}
           {menu.main.length > 0 && menu.other.length > 0 && (
-            <Divider sx={{ my: 1, borderColor: brand.nightBorder }} />
+            <Divider sx={{ my: 1, borderColor: 'divider' }} />
           )}
           {menu.other.map((link) => (
             <ListItemButton key={link.to} component={NavLink} to={link.to} dense sx={LINK}>
@@ -140,7 +169,7 @@ export function Header() {
           ))}
           {isAdmin && (
             <>
-              <Divider sx={{ my: 1, borderColor: brand.nightBorder }} />
+              <Divider sx={{ my: 1, borderColor: 'divider' }} />
               <ListItemButton component={NavLink} to="/new" sx={LINK}>
                 <ListItemText primary="Ny sida" />
               </ListItemButton>
@@ -153,14 +182,13 @@ export function Header() {
           )}
         </List>
         <Box sx={{ display: 'flex', flexDirection: 'column', gap: 2, mt: 'auto', p: 2 }}>
-          <ThemeSwitch />
           {user ? (
             <>
               <Button
                 component={NavLink}
                 to="/konto"
                 onClick={closeMenu}
-                sx={{ ...LINK, color: brand.nightMuted, justifyContent: 'flex-start', px: 0 }}
+                sx={{ ...LINK, justifyContent: 'flex-start', px: 0 }}
               >
                 {user.name} – Mitt konto
               </Button>
@@ -169,13 +197,7 @@ export function Header() {
               </Button>
             </>
           ) : (
-            <Button
-              component={NavLink}
-              to="/login"
-              variant="contained"
-              sx={LOGIN}
-              onClick={closeMenu}
-            >
+            <Button component={NavLink} to="/login" variant="contained" onClick={closeMenu}>
               Logga in
             </Button>
           )}

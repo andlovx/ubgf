@@ -2,73 +2,70 @@
 title: Rankinglista
 visibility: public
 ---
-## Uppsalarankingen (per 2026-12-03)
+## Uppsalarankingen <span class="muted">per 2026-12-03</span>
 
-[Ratinghistorik](/p/ovrigt/rankinghistorik)
+[Ratinghistorik](/p/ovrigt/rankinghistorik) · [Diagram < 1600](/p/rankinglista/diagram-1599) · [Diagram ≥ 1600](/p/rankinglista/diagram-1600)
 
-[Diagram < 1600](/p/rankinglista/diagram-1599)
-
-[Diagram >= 1600](/p/rankinglista/diagram-1600)
-
-| **Placering** | **Namn** | **Rating** |
-| --- | --- | --- |
-| 1 | Dennis Nilsson | 1710 <span class="down">-6,4</span> |
-| 2 | [Johan Norberg](/p/spelarprofiler/johan) | 1706 <span class="down">-6,2</span> |
-| 3 | [Patrick Kimari](/p/spelarprofiler/patrick) | 1664 |
-| 4 | [Ali Marankoz](/p/spelarprofiler/ali) | 1636 |
-| 5 | Andreas Gidlöf | 1607 |
-| 6 | Dan Sandberg | 1597 <span class="up">+3,8</span> |
-| 7 | [Robert Karlsson](/p/spelarprofiler/robertk) | 1580 <span class="up">+1</span> |
-| 8 | Daniel Robertsson | 1571 |
-
-Gräns för deltagande i Uppsalamästerskapen.
-
-| | | |
-| --- | --- | --- |
-| 9 | Mehmet Özkan | 1569 <span class="up">+3,7</span> |
-| 10 | [Jonas Bergkvist](/p/spelarprofiler/jonas) | 1552 |
-| 11 <span class="up">➚</span> | Siavash Hooshmand | 1534 |
-| 12 <span class="down">➘</span> | Robert Ricciuti | 1534 <span class="down">-1,6</span> |
-| 13 | Mattias Roos | 1532 |
-| 14 | Mohamad Badiei | 1525 |
-| 15 | Zhina Bergström | 1523 |
-| 16 | Marcus Ekholm | 1521 |
-| 17 <span class="up">➚</span> | [Albert Baghdasarian](/p/spelarprofiler/albertb) | 1514 |
-| 18 <span class="down">➘</span> | Essi | 1513 <span class="down">-5,4</span> |
-| 19 | Lars Kjestrup | 1507 |
-| 20 | Lukas Hallberg | 1505 |
-| 21 | Sara Nygren | 1504 |
-| 22 | Nader Vosough Sharei | 1501 |
-| 23 | Bahram Khalagi | 1500 <span class="down">-0,1</span> |
-| 24 | Khatanbaatar Khandsuren | 1500 |
-| 25 | Hans Moberg | 1500 |
-| 26 <span class="up">➚</span> | [Stefan Hörbing](/p/spelarprofiler/stefanhor) | 1499 |
-| 27 <span class="up">➚</span> | David Asplund | 1498 |
-| 28 <span class="up">➚</span> | Anders Edenskär | 1495 |
-| 29 <span class="up">➚</span> | Gal Thelander | 1495 |
-| 30 <span class="up">➚</span> | Johannes Mårlöv | 1495 |
-| 31 <span class="up">➚</span> | Mattias Sundström | 1494 |
-| 32 <span class="up">➚</span> | Johan Källarsson | 1494 |
-| 33 <span class="up">➚</span> | Julia Brzezinska | 1494 |
-| 34 <span class="up">➚</span> | Mahbod Ahmadpouryazdi | 1494 |
-| 35 <span class="up">➚</span> | Tobias Risemark | 1494 |
-| 36 <span class="up">➚</span> | Jalil Kiabi | 1493 |
-| 37 <span class="up">➚</span> | Petter Ferm | 1493 |
-| 38 <span class="down">➘</span> | Jonael Jerström Brewer | 1493 <span class="down">-5,5</span> |
-| 39 | Nader Keshavarz | 1493 |
-| 40 | Elis Sadjak | 1491 |
-| 41 | Eva Castensson | 1491 |
-| 42 <span class="up">➚</span> | [Charlie Victor](/p/spelarprofiler/charlie) | 1488 <span class="up">+27,9</span> |
-| 43 <span class="down">➘</span> | Bijan Rafiee | 1482 <span class="down">-5,5</span> |
-| 44 <span class="down">➘</span> | Mika Olavi | 1477 |
-| 45 <span class="down">➘</span> | [Cilla Clark](/p/spelarprofiler/cilla) | 1474 <span class="up">+0,9</span> |
-| 46 <span class="down">➘</span> | [Mattias Rosendahl](/p/spelarprofiler/mattias) | 1472 <span class="down">-0,3</span> |
-| 47 <span class="up">➚</span> | Jacob Appelblom | 1464 |
-| 48 <span class="down">➘</span> | Ruzmik Shanazari | 1462 <span class="down">-5,8</span> |
-| 49 <span class="down">➘</span> | Jon Brewer | 1461 <span class="down">-5,2</span> |
-| 50 | Martin Wester | 1443 <span class="down">-4,3</span> |
-| 51 | Linnea Edlund | 1428 |
-| 52 <span class="up">➚</span> | Zhouhaier Jha | 1419 <span class="up">+13,6</span> |
-| 53 <span class="down">➘</span> | Anders Lövgren | 1406 <span class="down">-4,3</span> |
-| 54 | [Fredrik Ångman](/p/spelarprofiler/fredrika) | 1398 |
-| 55 | [Simon Olsson](/p/spelarprofiler/simono) | 1312 |
+<table>
+<thead>
+<tr><th>Placering</th><th>Namn</th><th>Rating</th><th>Förändring</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>Dennis Nilsson</td><td><strong>1710</strong></td><td><span class="down">−6,4</span></td></tr>
+<tr><td>2</td><td><a href="/p/spelarprofiler/johan">Johan Norberg</a></td><td><strong>1706</strong></td><td><span class="down">−6,2</span></td></tr>
+<tr><td>3</td><td><a href="/p/spelarprofiler/patrick">Patrick Kimari</a></td><td><strong>1664</strong></td><td></td></tr>
+<tr><td>4</td><td><a href="/p/spelarprofiler/ali">Ali Marankoz</a></td><td><strong>1636</strong></td><td></td></tr>
+<tr><td>5</td><td>Andreas Gidlöf</td><td><strong>1607</strong></td><td></td></tr>
+<tr><td>6</td><td>Dan Sandberg</td><td><strong>1597</strong></td><td><span class="up">+3,8</span></td></tr>
+<tr><td>7</td><td><a href="/p/spelarprofiler/robertk">Robert Karlsson</a></td><td><strong>1580</strong></td><td><span class="up">+1</span></td></tr>
+<tr><td>8</td><td>Daniel Robertsson</td><td><strong>1571</strong></td><td></td></tr>
+<tr class="limit"><td colspan="4">Gräns för deltagande i Uppsalamästerskapen</td></tr>
+<tr><td>9</td><td>Mehmet Özkan</td><td><strong>1569</strong></td><td><span class="up">+3,7</span></td></tr>
+<tr><td>10</td><td><a href="/p/spelarprofiler/jonas">Jonas Bergkvist</a></td><td><strong>1552</strong></td><td></td></tr>
+<tr><td>11 <span class="up">▲</span></td><td>Siavash Hooshmand</td><td><strong>1534</strong></td><td></td></tr>
+<tr><td>12 <span class="down">▼</span></td><td>Robert Ricciuti</td><td><strong>1534</strong></td><td><span class="down">−1,6</span></td></tr>
+<tr><td>13</td><td>Mattias Roos</td><td><strong>1532</strong></td><td></td></tr>
+<tr><td>14</td><td>Mohamad Badiei</td><td><strong>1525</strong></td><td></td></tr>
+<tr><td>15</td><td>Zhina Bergström</td><td><strong>1523</strong></td><td></td></tr>
+<tr><td>16</td><td>Marcus Ekholm</td><td><strong>1521</strong></td><td></td></tr>
+<tr><td>17 <span class="up">▲</span></td><td><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a></td><td><strong>1514</strong></td><td></td></tr>
+<tr><td>18 <span class="down">▼</span></td><td>Essi</td><td><strong>1513</strong></td><td><span class="down">−5,4</span></td></tr>
+<tr><td>19</td><td>Lars Kjestrup</td><td><strong>1507</strong></td><td></td></tr>
+<tr><td>20</td><td>Lukas Hallberg</td><td><strong>1505</strong></td><td></td></tr>
+<tr><td>21</td><td>Sara Nygren</td><td><strong>1504</strong></td><td></td></tr>
+<tr><td>22</td><td>Nader Vosough Sharei</td><td><strong>1501</strong></td><td></td></tr>
+<tr><td>23</td><td>Bahram Khalagi</td><td><strong>1500</strong></td><td><span class="down">−0,1</span></td></tr>
+<tr><td>24</td><td>Khatanbaatar Khandsuren</td><td><strong>1500</strong></td><td></td></tr>
+<tr><td>25</td><td>Hans Moberg</td><td><strong>1500</strong></td><td></td></tr>
+<tr><td>26 <span class="up">▲</span></td><td><a href="/p/spelarprofiler/stefanhor">Stefan Hörbing</a></td><td><strong>1499</strong></td><td></td></tr>
+<tr><td>27 <span class="up">▲</span></td><td>David Asplund</td><td><strong>1498</strong></td><td></td></tr>
+<tr><td>28 <span class="up">▲</span></td><td>Anders Edenskär</td><td><strong>1495</strong></td><td></td></tr>
+<tr><td>29 <span class="up">▲</span></td><td>Gal Thelander</td><td><strong>1495</strong></td><td></td></tr>
+<tr><td>30 <span class="up">▲</span></td><td>Johannes Mårlöv</td><td><strong>1495</strong></td><td></td></tr>
+<tr><td>31 <span class="up">▲</span></td><td>Mattias Sundström</td><td><strong>1494</strong></td><td></td></tr>
+<tr><td>32 <span class="up">▲</span></td><td>Johan Källarsson</td><td><strong>1494</strong></td><td></td></tr>
+<tr><td>33 <span class="up">▲</span></td><td>Julia Brzezinska</td><td><strong>1494</strong></td><td></td></tr>
+<tr><td>34 <span class="up">▲</span></td><td>Mahbod Ahmadpouryazdi</td><td><strong>1494</strong></td><td></td></tr>
+<tr><td>35 <span class="up">▲</span></td><td>Tobias Risemark</td><td><strong>1494</strong></td><td></td></tr>
+<tr><td>36 <span class="up">▲</span></td><td>Jalil Kiabi</td><td><strong>1493</strong></td><td></td></tr>
+<tr><td>37 <span class="up">▲</span></td><td>Petter Ferm</td><td><strong>1493</strong></td><td></td></tr>
+<tr><td>38 <span class="down">▼</span></td><td>Jonael Jerström Brewer</td><td><strong>1493</strong></td><td><span class="down">−5,5</span></td></tr>
+<tr><td>39</td><td>Nader Keshavarz</td><td><strong>1493</strong></td><td></td></tr>
+<tr><td>40</td><td>Elis Sadjak</td><td><strong>1491</strong></td><td></td></tr>
+<tr><td>41</td><td>Eva Castensson</td><td><strong>1491</strong></td><td></td></tr>
+<tr><td>42 <span class="up">▲</span></td><td><a href="/p/spelarprofiler/charlie">Charlie Victor</a></td><td><strong>1488</strong></td><td><span class="up">+27,9</span></td></tr>
+<tr><td>43 <span class="down">▼</span></td><td>Bijan Rafiee</td><td><strong>1482</strong></td><td><span class="down">−5,5</span></td></tr>
+<tr><td>44 <span class="down">▼</span></td><td>Mika Olavi</td><td><strong>1477</strong></td><td></td></tr>
+<tr><td>45 <span class="down">▼</span></td><td><a href="/p/spelarprofiler/cilla">Cilla Clark</a></td><td><strong>1474</strong></td><td><span class="up">+0,9</span></td></tr>
+<tr><td>46 <span class="down">▼</span></td><td><a href="/p/spelarprofiler/mattias">Mattias Rosendahl</a></td><td><strong>1472</strong></td><td><span class="down">−0,3</span></td></tr>
+<tr><td>47 <span class="up">▲</span></td><td>Jacob Appelblom</td><td><strong>1464</strong></td><td></td></tr>
+<tr><td>48 <span class="down">▼</span></td><td>Ruzmik Shanazari</td><td><strong>1462</strong></td><td><span class="down">−5,8</span></td></tr>
+<tr><td>49 <span class="down">▼</span></td><td>Jon Brewer</td><td><strong>1461</strong></td><td><span class="down">−5,2</span></td></tr>
+<tr><td>50</td><td>Martin Wester</td><td><strong>1443</strong></td><td><span class="down">−4,3</span></td></tr>
+<tr><td>51</td><td>Linnea Edlund</td><td><strong>1428</strong></td><td></td></tr>
+<tr><td>52 <span class="up">▲</span></td><td>Zhouhaier Jha</td><td><strong>1419</strong></td><td><span class="up">+13,6</span></td></tr>
+<tr><td>53 <span class="down">▼</span></td><td>Anders Lövgren</td><td><strong>1406</strong></td><td><span class="down">−4,3</span></td></tr>
+<tr><td>54</td><td><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a></td><td><strong>1398</strong></td><td></td></tr>
+<tr><td>55</td><td><a href="/p/spelarprofiler/simono">Simon Olsson</a></td><td><strong>1312</strong></td><td></td></tr>
+</tbody>
+</table>

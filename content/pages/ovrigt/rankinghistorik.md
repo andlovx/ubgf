@@ -2,7 +2,7 @@
 title: Rankinghistorik
 visibility: public
 ---
-## Rankinghistorik UBGF (per 2026-12-03)
+## Rankinghistorik UBGF <span class="muted">per 2026-12-03</span>
 
 Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+ om vinst, - om förlust) och sedan en procentsiffra som visar hur många procent av matcherna man måste vinna mot sin motståndare för att bibehålla rankingskillnaden. Om matchen har filmats följer även en länk till den streamade matchen på Youtube. Om matchen har analyserats med [eXtreme Gammon](http://www.extremegammon.com/) följer spelarnas PR (Performance Rating, lägre = bättre), vinnarens först.
 

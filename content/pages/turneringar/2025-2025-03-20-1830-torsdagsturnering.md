@@ -9,49 +9,49 @@ visibility: public
 <div class="bracket">
 <div class="bracket-round">
 <p class="bracket-heading">Omgång 1 till 7</p>
-<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br>Dan Sandberg (1021)</p>
-<p class="bracket-match">Zhouhaier Jha (2752)<br>Bye (11100)</p>
-<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
-<p class="bracket-match">Elis Sadjak (3036)<br>Bye (11100)</p>
-<p class="bracket-match">Sara Nygren (3035)<br>Bye (11100)</p>
-<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Bye (11100)</p>
-<p class="bracket-match"><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)<br>Bye (11100)</p>
-<p class="bracket-match">Mehmet Özkan (2132)<br>Bye (11100)</p>
-<p class="bracket-match">Daniel Robertsson (2688)<br>Bye (11100)</p>
-<p class="bracket-match">Robert Ricciuti (1537)<br>Bye (11100)</p>
-<p class="bracket-match"><a href="/p/spelarprofiler/mattias">Mattias Rosendahl</a> (1951)<br>Bye (11100)</p>
-<p class="bracket-match"><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)<br>Bye (11100)</p>
-<p class="bracket-match"><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)<br>Bye (11100)</p>
-<p class="bracket-match">Bijan Rafiee (2781)<br>Bye (11100)</p>
-<p class="bracket-match">Anders Lövgren (2671)<br>Bye (11100)</p>
-<p class="bracket-match"><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)<br>Bye (11100)</p>
+<p class="bracket-match"><strong><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)</strong><br>Dan Sandberg (1021)</p>
+<p class="bracket-match"><strong>Zhouhaier Jha (2752)</strong><br>Bye (11100)</p>
+<p class="bracket-match"><strong><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</strong><br>Bye (11100)</p>
+<p class="bracket-match"><strong>Elis Sadjak (3036)</strong><br>Bye (11100)</p>
+<p class="bracket-match"><strong>Sara Nygren (3035)</strong><br>Bye (11100)</p>
+<p class="bracket-match"><strong><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</strong><br>Bye (11100)</p>
+<p class="bracket-match"><strong><a href="/p/spelarprofiler/fredrika">Fredrik Ångman</a> (2553)</strong><br>Bye (11100)</p>
+<p class="bracket-match"><strong>Mehmet Özkan (2132)</strong><br>Bye (11100)</p>
+<p class="bracket-match"><strong>Daniel Robertsson (2688)</strong><br>Bye (11100)</p>
+<p class="bracket-match"><strong>Robert Ricciuti (1537)</strong><br>Bye (11100)</p>
+<p class="bracket-match"><strong><a href="/p/spelarprofiler/mattias">Mattias Rosendahl</a> (1951)</strong><br>Bye (11100)</p>
+<p class="bracket-match"><strong><a href="/p/spelarprofiler/ali">Ali Marankoz</a> (1972)</strong><br>Bye (11100)</p>
+<p class="bracket-match"><strong><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)</strong><br>Bye (11100)</p>
+<p class="bracket-match"><strong>Bijan Rafiee (2781)</strong><br>Bye (11100)</p>
+<p class="bracket-match"><strong>Anders Lövgren (2671)</strong><br>Bye (11100)</p>
+<p class="bracket-match"><strong><a href="/p/spelarprofiler/albertb">Albert Baghdasarian</a> (2554)</strong><br>Bye (11100)</p>
 </div>
 <div class="bracket-round">
 <p class="bracket-heading">Omgång 2 till 7</p>
-<p class="bracket-match">Patrick Kimari (2487)<br>Zhouhaier Jha (2752)</p>
-<p class="bracket-match">Cilla Clark (1942)<br>Elis Sadjak (3036)</p>
-<p class="bracket-match">Sara Nygren (3035)<br>Robert Karlsson (2596)</p>
-<p class="bracket-match">Fredrik Ångman (2553)<br>Mehmet Özkan (2132)</p>
-<p class="bracket-match">Robert Ricciuti (1537)<br>Daniel Robertsson (2688)</p>
-<p class="bracket-match">Ali Marankoz (1972)<br>Mattias Rosendahl (1951)</p>
-<p class="bracket-match">Johan Norberg (2486)<br>Bijan Rafiee (2781)</p>
-<p class="bracket-match">Anders Lövgren (2671)<br>Albert Baghdasarian (2554)</p>
+<p class="bracket-match"><strong>Patrick Kimari (2487)</strong><br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match"><strong>Cilla Clark (1942)</strong><br>Elis Sadjak (3036)</p>
+<p class="bracket-match"><strong>Sara Nygren (3035)</strong><br>Robert Karlsson (2596)</p>
+<p class="bracket-match"><strong>Fredrik Ångman (2553)</strong><br>Mehmet Özkan (2132)</p>
+<p class="bracket-match"><strong>Robert Ricciuti (1537)</strong><br>Daniel Robertsson (2688)</p>
+<p class="bracket-match"><strong>Ali Marankoz (1972)</strong><br>Mattias Rosendahl (1951)</p>
+<p class="bracket-match"><strong>Johan Norberg (2486)</strong><br>Bijan Rafiee (2781)</p>
+<p class="bracket-match"><strong>Anders Lövgren (2671)</strong><br>Albert Baghdasarian (2554)</p>
 </div>
 <div class="bracket-round">
 <p class="bracket-heading">Omgång 3 till 7</p>
-<p class="bracket-match">Patrick Kimari (2487)<br>Cilla Clark (1942)</p>
-<p class="bracket-match">Fredrik Ångman (2553)<br>Sara Nygren (3035)</p>
-<p class="bracket-match">Robert Ricciuti (1537)<br>Ali Marankoz (1972)</p>
-<p class="bracket-match">Johan Norberg (2486)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match"><strong>Patrick Kimari (2487)</strong><br>Cilla Clark (1942)</p>
+<p class="bracket-match"><strong>Fredrik Ångman (2553)</strong><br>Sara Nygren (3035)</p>
+<p class="bracket-match"><strong>Robert Ricciuti (1537)</strong><br>Ali Marankoz (1972)</p>
+<p class="bracket-match"><strong>Johan Norberg (2486)</strong><br>Anders Lövgren (2671)</p>
 </div>
 <div class="bracket-round">
 <p class="bracket-heading">Semifinal till 7</p>
-<p class="bracket-match">Fredrik Ångman (2553)<br>Patrick Kimari (2487)</p>
-<p class="bracket-match">Robert Ricciuti (1537)<br>Johan Norberg (2486)</p>
+<p class="bracket-match"><strong>Fredrik Ångman (2553)</strong><br>Patrick Kimari (2487)</p>
+<p class="bracket-match"><strong>Robert Ricciuti (1537)</strong><br>Johan Norberg (2486)</p>
 </div>
 <div class="bracket-round">
 <p class="bracket-heading">Final till 7</p>
-<p class="bracket-match">Robert Ricciuti (1537)<br>Fredrik Ångman (2553)</p>
+<p class="bracket-match"><strong>Robert Ricciuti (1537)</strong><br>Fredrik Ångman (2553)</p>
 </div>
 <div class="bracket-round">
 <p class="bracket-heading">Segrare</p>

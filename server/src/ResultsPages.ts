@@ -10,7 +10,7 @@ import { TournamentFile } from './TournamentFile.js';
 
 /** The heading row of a Poängjakten table. */
 const RACE_HEADINGS = [
-  'Ranking',
+  'Plats',
   'Namn',
   'Poäng',
   'T',
@@ -25,6 +25,10 @@ const RACE_HEADINGS = [
 ];
 /** The players above this rank qualify for the Uppsala championship. */
 const CHAMPIONSHIP_PLACES = 8;
+/** The players above this rank go straight to the quarter-final of the play-off. */
+const SEEDED_PLACES = 4;
+/** Empty cells that carry the rows of a player's matches on to the last column, Matcher. */
+const MATCH_FILL = '<td></td>'.repeat(5);
 /** The players above this rank reach the play-off of Poängjakten. */
 const PLAYOFF_PLACES = 12;
 
@@ -73,8 +77,12 @@ export class ResultsPages {
     const played = results.seasons.filter((standings) => standings.tournaments.length > 0);
     for (const standings of played) {
       const { season } = standings;
-      const title = `Statistik från poängjakten ${ResultsPages.seasonName(season)} - per ${standings.date}`;
-      await save(ResultsPages.statisticsSlug(season), title, this.statistics(standings, title));
+      const name = `Statistik från poängjakten ${ResultsPages.seasonName(season)}`;
+      await save(
+        ResultsPages.statisticsSlug(season),
+        `${name} - per ${standings.date}`,
+        this.statistics(standings, `${name}${ResultsPages.asOf(standings.date)}`),
+      );
       await save(
         ResultsPages.seasonIndexSlug(season),
         `Poängjakten ${ResultsPages.seasonName(season)}`,
@@ -111,51 +119,50 @@ export class ResultsPages {
   // --- the ranking --------------------------------------------------------------
 
   private ranking(results: Results): string {
-    const lines = [
-      `## Uppsalarankingen${results.lastTournamentDate ? ` (per ${results.lastTournamentDate})` : ''}`,
-      '',
-      '[Ratinghistorik](/p/ovrigt/rankinghistorik)',
-      '',
-      '[Diagram < 1600](/p/rankinglista/diagram-1599)',
-      '',
-      '[Diagram >= 1600](/p/rankinglista/diagram-1600)',
-      '',
-      '| **Placering** | **Namn** | **Rating** |',
-      '| --- | --- | --- |',
-    ];
+    const rows: string[] = [];
     for (const row of results.ranking) {
       const arrow =
         row.rankChange < 0
-          ? ' <span class="up">➚</span>'
+          ? ' <span class="up">▲</span>'
           : row.rankChange > 0
-            ? ' <span class="down">➘</span>'
+            ? ' <span class="down">▼</span>'
             : '';
       // A change too small to show with one decimal is left out.
       const amount = ResultsPages.number(Math.abs(row.change), 1);
       const change =
         amount === '0'
           ? ''
-          : ` <span class="${row.change < 0 ? 'down' : 'up'}">${row.change < 0 ? '-' : '+'}${amount}</span>`;
-      lines.push(
-        `| ${row.rank}${arrow} | ${this.playerLink(row.name, row.name)} | ${Math.floor(row.rating)}${change} |`,
+          : `<span class="${row.change < 0 ? 'down' : 'up'}">${row.change < 0 ? '−' : '+'}${amount}</span>`;
+      rows.push(
+        `<tr><td>${row.rank}${arrow}</td><td>${this.playerHtml(row.name, row.name)}</td>` +
+          `<td><strong>${Math.floor(row.rating)}</strong></td><td>${change}</td></tr>`,
       );
       if (row.rank === CHAMPIONSHIP_PLACES && results.ranking.length > CHAMPIONSHIP_PLACES) {
-        lines.push(
-          '',
-          'Gräns för deltagande i Uppsalamästerskapen.',
-          '',
-          '| | | |',
-          '| --- | --- | --- |',
+        rows.push(
+          '<tr class="limit"><td colspan="4">Gräns för deltagande i Uppsalamästerskapen</td></tr>',
         );
       }
     }
-    return lines.join('\n');
+    return [
+      `## Uppsalarankingen${ResultsPages.asOf(results.lastTournamentDate)}`,
+      '',
+      '[Ratinghistorik](/p/ovrigt/rankinghistorik) · [Diagram < 1600](/p/rankinglista/diagram-1599) · [Diagram ≥ 1600](/p/rankinglista/diagram-1600)',
+      '',
+      '<table>',
+      '<thead>',
+      '<tr><th>Placering</th><th>Namn</th><th>Rating</th><th>Förändring</th></tr>',
+      '</thead>',
+      '<tbody>',
+      ...rows,
+      '</tbody>',
+      '</table>',
+    ].join('\n');
   }
 
   /** Every rated match, the latest tournament first, and the ratings everyone started from. */
   private history(results: Results): string {
     const lines = [
-      `## Rankinghistorik UBGF${results.lastTournamentDate ? ` (per ${results.lastTournamentDate})` : ''}`,
+      `## Rankinghistorik UBGF${ResultsPages.asOf(results.lastTournamentDate)}`,
       '',
       'Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+ om vinst, - om förlust) ' +
         'och sedan en procentsiffra som visar hur många procent av matcherna man måste vinna mot sin motståndare ' +
@@ -245,15 +252,13 @@ export class ResultsPages {
 
   /** The current season, with the line that marks who reaches the play-off. */
   private pointsRace(standings: SeasonStandings): string {
-    const heading = `## Poängjakten ${ResultsPages.seasonName(standings.season)}${standings.date ? ` - per ${standings.date}` : ''}`;
+    const heading = `## Poängjakten ${ResultsPages.seasonName(standings.season)}${ResultsPages.asOf(standings.date)}`;
     return [
       heading,
       '',
-      'För detaljer kring format och krav för deltagande i torsdagsturneringarna/poängjakten, [klicka på länken Turneringar](/p/turneringar)',
-      '',
-      'För grundläggande regler om hur backgammon spelas, se avsnittet om [Grundläggande backgammonregler](/p/regler).',
-      '',
-      '[Här kan ni se resultaten från de enskilda torsdagsturneringarna.](/p/ovrigt/jaktresultat)',
+      '[Format och krav för deltagande](/p/turneringar) · [Grundläggande backgammonregler](/p/regler) · ' +
+        '[Resultat från de enskilda torsdagsturneringarna](/p/ovrigt/jaktresultat) · ' +
+        '[Statistik för tidigare säsonger](/p/pj-statistik)',
       '',
       this.raceTable(standings.rows, true),
       '',
@@ -261,9 +266,9 @@ export class ResultsPages {
     ].join('\n');
   }
 
-  private statistics(standings: SeasonStandings, title: string): string {
+  private statistics(standings: SeasonStandings, heading: string): string {
     return [
-      `## ${title}`,
+      `## ${heading}`,
       '',
       this.raceTable(standings.rows, false),
       '',
@@ -274,34 +279,35 @@ export class ResultsPages {
   /**
    * The standings as an HTML table, one `<tbody>` per player: their row, and
    * below it their matches, which the Matcher column opens. The first four are
-   * green and the rest of the play-off places yellow.
+   * marked `green` and the rest of the play-off places `yellow`; a band after
+   * the fourth place and after the last play-off place says what they mean.
    */
   private raceTable(rows: RaceRow[], withPlayoffLine: boolean): string {
-    const head = [
-      '<table>',
-      '<thead>',
-      `<tr>${RACE_HEADINGS.map((h) => `<th>${h}</th>`).join('')}</tr>`,
-      '</thead>',
-    ];
     // Players tied with the last play-off place still qualify (and play off for it).
     const tied =
       rows.length > PLAYOFF_PLACES &&
       rows[PLAYOFF_PLACES - 1]!.points === rows[PLAYOFF_PLACES]!.points;
     let limit = PLAYOFF_PLACES;
     for (let i = rows.length - 1; i >= PLAYOFF_PLACES - 1; i--) {
-      if (rows.length > PLAYOFF_PLACES && rows[i]!.points !== rows[PLAYOFF_PLACES - 1]!.points)
+      if (rows.length > PLAYOFF_PLACES && rows[i]!.points !== rows[PLAYOFF_PLACES - 1]!.points) {
         limit = i;
+      }
     }
 
-    const lines = [...head];
-    let colour: string | undefined = 'green';
+    const lines = [
+      '<table>',
+      '<thead>',
+      `<tr>${RACE_HEADINGS.map((h) => `<th>${h}</th>`).join('')}</tr>`,
+      '</thead>',
+    ];
+    let mark: string | undefined = 'green';
     let previousPoints = 0;
     rows.forEach((row, index) => {
       const rank = index + 1;
       const cells = [
         `<td>${row.points === previousPoints ? '' : rank}</td>`,
-        `<td${colour ? ` class="${colour}"` : ''}>${this.playerHtml(row.name, row.alias)}</td>`,
-        `<td>${row.points}</td>`,
+        `<td${mark ? ` class="${mark}"` : ''}>${this.playerHtml(row.name, row.alias)}</td>`,
+        `<td><strong>${row.points}</strong></td>`,
         `<td>${row.tournaments}</td>`,
         `<td>${row.played}</td>`,
         `<td>${row.wins}</td>`,
@@ -310,12 +316,12 @@ export class ResultsPages {
         `<td class="${ResultsPages.percentClass(row.winningPercent)}">${ResultsPages.number(row.winningPercent, 0)}%</td>`,
         `<td>${ResultsPages.number(row.winsPerTournament, 1)}</td>`,
         `<td>${ResultsPages.number(row.pointsPerTournament, 1)}</td>`,
-        '<td><details><summary>...</summary></details></td>',
+        '<td><details><summary>Matcher</summary></details></td>',
       ];
       previousPoints = row.points;
       lines.push('<tbody>', `<tr>${cells.join('')}</tr>`);
       lines.push(
-        '<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst?</th><th>Final?</th></tr>',
+        `<tr><td></td><th>Datum</th><th>Rond</th><th>Motståndare</th><th>Poäng</th><th>Vinst</th><th>Final</th>${MATCH_FILL}</tr>`,
       );
       let shaded = false;
       let date = '';
@@ -328,22 +334,27 @@ export class ResultsPages {
         lines.push(
           `<tr${shaded ? ' class="shaded"' : ''}><td></td><td>${match.date}</td><td>${match.round}</td>` +
             `<td>${ResultsPages.escape(match.opponent)}</td><td>${match.points}</td>` +
-            `<td${match.won ? ' class="percent60"' : ''}>${match.won ? 'Vinst' : ''}</td>` +
-            `<td${final ? ' class="percent60"' : ''}>${final ? 'Final' : ''}</td></tr>`,
+            `<td>${match.won ? '<strong>Vinst</strong>' : ''}</td>` +
+            `<td>${final ? '<span class="down">Final</span>' : ''}</td>${MATCH_FILL}</tr>`,
         );
       }
       lines.push('</tbody>');
 
-      if (rank === 4) colour = 'yellow';
-      else if (tied && rank === PLAYOFF_PLACES - 1) colour = undefined;
-      else if (rank === limit) colour = undefined;
+      if (rank === SEEDED_PLACES) mark = 'yellow';
+      else if (tied && rank === PLAYOFF_PLACES - 1) mark = undefined;
+      else if (rank === limit) mark = undefined;
+      if (withPlayoffLine && rank === SEEDED_PLACES && rows.length > SEEDED_PLACES) {
+        lines.push(
+          ResultsPages.raceLimit('Plats 1–4 går direkt till kvartsfinal i Poängjaktsslutspelet'),
+        );
+      }
       if (withPlayoffLine && rank === limit && rank < rows.length) {
         lines.push(
-          '</table>',
-          '',
-          `> Gräns för deltagande i slutspelet${tied ? ', där spelare på delad 12:e plats gör upp om sista slutspelsplatsen' : ''}.`,
-          '',
-          ...head,
+          ResultsPages.raceLimit(
+            `Gräns för deltagande i Poängjaktsslutspelet${
+              tied ? ', där spelare på delad 12:e plats gör upp om sista slutspelsplatsen' : ''
+            }`,
+          ),
         );
       }
     });
@@ -351,24 +362,40 @@ export class ResultsPages {
     return lines.join('\n');
   }
 
+  /**
+   * A line across the standings: a band from the name column to the last
+   * column of figures, with the place and the Matcher columns left free.
+   */
+  private static raceLimit(text: string): string {
+    return `<tbody>\n<tr class="limit"><td></td><td colspan="${RACE_HEADINGS.length - 2}">${text}</td><td></td></tr>\n</tbody>`;
+  }
+
+  /** What the columns mean and how the points are counted, as two panels. */
   private static raceExplanation(standings: SeasonStandings): string {
+    const row = (...cells: string[]): string =>
+      `<tr>${cells.map((cell) => `<td>${cell}</td>`).join('')}</tr>`;
+    const total = standings.tournaments.length;
     return [
-      '**Förklaring:**  ',
-      `T = Antal spelade torsdagsturneringar, av totalt ${standings.tournaments.length}.  `,
-      'M = Antal spelade matcher.  ',
-      'V = Antal vunna matcher.  ',
-      '1:a = Antal turneringsvinster.  ',
-      '2:a = Antal andraplatser.  ',
-      '% = Vinstprocent.  ',
-      'V/T = Vinster per turnering.  ',
-      'P/T = Poäng per turnering.',
-      '',
-      '**Poängberäkning:**  ',
-      'Vinnare 5 p  ',
-      'Andra plats 3 p  ',
-      'Övrig placering 1 p',
-      '',
-      'Dessutom får alla +1 p per vunnen match.',
+      '<div class="panels">',
+      '<div class="panel">',
+      '<h3>Förklaring</h3>',
+      '<table>',
+      row('T', `Spelade torsdagsturneringar, av totalt ${total}`, '2:a', 'Antal andraplatser'),
+      row('M', 'Antal spelade matcher', '%', 'Vinstprocent'),
+      row('V', 'Antal vunna matcher', 'V/T', 'Vinster per turnering'),
+      row('1:a', 'Antal turneringsvinster', 'P/T', 'Poäng per turnering'),
+      '</table>',
+      '</div>',
+      '<div class="panel">',
+      '<h3>Poängberäkning</h3>',
+      '<table>',
+      row('5 p', 'Vinnaren får 5 poäng'),
+      row('3 p', 'Tvåan får 3 poäng'),
+      row('1 p', 'Övriga placeringar får 1 poäng'),
+      '</table>',
+      '<p>Dessutom får alla +1 poäng per vunnen match</p>',
+      '</div>',
+      '</div>',
     ].join('\n');
   }
 
@@ -452,7 +479,12 @@ export class ResultsPages {
         const line = (name: string): string => {
           // Only the first round links to the profiles, as on the old site.
           const shown = round.round === 1 ? this.playerHtml(name, name) : ResultsPages.escape(name);
-          return `${shown}${name === woWinner ? ' - w.o' : ''} (${players.sbgf(name)})`;
+          const text = `${shown}${name === woWinner ? ' - w.o' : ''} (${players.sbgf(name)})`;
+          // The winner of the match in bold, when the round says who won.
+          const opponent = name === match.player1 ? match.player2 : match.player1;
+          return round.winners.has(name) && !round.winners.has(opponent)
+            ? `<strong>${text}</strong>`
+            : text;
         };
         return `<p class="bracket-match">${line(match.player1)}<br>${line(match.player2)}</p>`;
       });
@@ -517,6 +549,11 @@ export class ResultsPages {
     const slug = this.profiles.get(name);
     const escaped = ResultsPages.escape(text);
     return slug ? `<a href="/p/${slug}">${escaped}</a>` : escaped;
+  }
+
+  /** The date a page's figures are from, written small after its heading. */
+  private static asOf(date: string | undefined): string {
+    return date ? ` <span class="muted">per ${date}</span>` : '';
   }
 
   static seasonName(season: Season): string {
