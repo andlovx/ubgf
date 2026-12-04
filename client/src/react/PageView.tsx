@@ -130,7 +130,7 @@ export function PageView({ slug, home }: { slug: string; home?: boolean }) {
             {parent.title}
           </Button>
         )}
-        <MarkdownContent html={page.html} home={home} />
+        <MarkdownContent html={page.html} home={home} text={!wide} />
       </article>
     </Page>
   );
