@@ -31,8 +31,11 @@ export function Footer() {
           sx={{
             display: 'block',
             width: '100%',
-            // The artwork is cropped at its sides on narrow screens, never squeezed.
-            height: 'clamp(140px, 21vw, 300px)',
+            // The artwork keeps its proportions, so its top (the spires of the cathedral)
+            // is never cut off on wide screens. On narrow screens it keeps a least height
+            // and is cropped at its sides instead, never squeezed.
+            height: 'auto',
+            minHeight: 140,
             mt: { xs: 2, md: 6 },
             objectFit: 'cover',
             objectPosition: 'center bottom',
