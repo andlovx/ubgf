@@ -48,7 +48,7 @@ export interface SignupInput {
 export interface Settings {
   /** '1' when visitors may apply for membership, '0' when not. */
   signup_enabled: string;
-  /** '1' when snow falls over every page, '0' when not. */
+  /** '1' when snow falls over the home page ("Visa snöfall"), '0' when not. */
   snow_enabled: string;
   site_title: string;
   site_tagline: string;

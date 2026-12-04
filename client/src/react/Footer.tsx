@@ -20,7 +20,8 @@ export function Footer() {
   if (other.length === 0 && !isHome) return null;
 
   return (
-    <Box component="footer">
+    // Above the sky behind the snow (react/Snow.tsx), so comets pass behind it.
+    <Box component="footer" sx={{ position: 'relative', zIndex: 1 }}>
       {isHome && (
         <Box
           component="img"

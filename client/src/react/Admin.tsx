@@ -106,7 +106,7 @@ function SettingsForm() {
               }
             />
           }
-          label="Snöfall på alla sidor"
+          label="Visa snöfall"
         />
         {status && <Alert severity={status.ok ? 'success' : 'error'}>{status.text}</Alert>}
         <Box>

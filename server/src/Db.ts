@@ -48,7 +48,7 @@ export interface UserInput {
 export const SETTING_DEFAULTS = {
   /** '1' when visitors may apply for membership on the Bli medlem page, '0' when not. */
   signup_enabled: '1',
-  /** '1' when snow falls over every page (Snöfall under Admin), '0' when not. */
+  /** '1' when snow falls over the home page ("Visa snöfall" under Admin), '0' when not. */
   snow_enabled: '0',
   site_title: 'UBGF',
   site_tagline: 'Uppsala Backgammonförening',

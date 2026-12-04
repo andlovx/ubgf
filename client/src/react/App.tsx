@@ -1,7 +1,7 @@
 import Alert from '@mui/material/Alert';
 import Box from '@mui/material/Box';
 import type { ReactNode } from 'react';
-import { Route, Routes, useParams } from 'react-router-dom';
+import { Route, Routes, useMatch, useParams } from 'react-router-dom';
 import { Permissions } from '../auth/Permissions';
 import { Account } from './Account';
 import { Admin } from './Admin';
@@ -55,11 +55,14 @@ function NotFound() {
 
 export function App() {
   const { settings } = useSession();
+  // Snow falls on the home page only, like the silhouette it lands on.
+  const isHome = useMatch('/') !== null;
   return (
     // A column at least as tall as the window, so the footer sits at the bottom of short pages.
     <Box sx={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
       <Header />
-      <Box component="main" sx={{ flex: 1 }}>
+      {/* Above the sky behind the snow (react/Snow.tsx), so comets pass behind the text. */}
+      <Box component="main" sx={{ flex: 1, position: 'relative', zIndex: 1 }}>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/p/*" element={<PageRoute />} />
@@ -94,7 +97,7 @@ export function App() {
         </Routes>
       </Box>
       <Footer />
-      {settings.snow_enabled === '1' && <Snow />}
+      {isHome && settings.snow_enabled === '1' && <Snow />}
     </Box>
   );
 }
