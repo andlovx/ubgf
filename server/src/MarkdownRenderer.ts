@@ -15,14 +15,22 @@ export class MarkdownRenderer {
   ];
 
   private static readonly SANITIZE_OPTIONS: sanitizeHtml.IOptions = {
-    allowedTags: [...sanitizeHtml.defaults.allowedTags, 'img', 'del', 'input', 'details', 'summary'],
+    allowedTags: [
+      ...sanitizeHtml.defaults.allowedTags,
+      'img',
+      'del',
+      'input',
+      'details',
+      'summary',
+    ],
     allowedAttributes: {
       ...sanitizeHtml.defaults.allowedAttributes,
       img: ['src', 'alt', 'title', 'width', 'height'],
       input: ['type', 'checked', 'disabled'],
       code: ['class'],
       th: ['align'],
-      td: ['align', 'class'],
+      // `colspan` lets a row hold one line across the table, such as a limit in a ranking.
+      td: ['align', 'class', 'colspan'],
       tr: ['class'],
       span: ['class'],
       div: ['class'],
@@ -30,13 +38,15 @@ export class MarkdownRenderer {
     },
     // Only the classes that styles.css gives a meaning to; any other class is removed.
     allowedClasses: {
-      tr: ['shaded'],
+      // A row shaded to set a date apart, and a row that marks a limit in a ranking.
+      tr: ['shaded', 'limit'],
       td: MarkdownRenderer.CELL_CLASSES,
       // Green or red text for a rise or a fall, such as the changes on the ranking list,
       // and grey text for what counts less, such as a player with too few matches.
       span: ['up', 'down', 'muted'],
       // Tournament brackets: one column per round, each with its matches.
-      div: ['bracket', 'bracket-round'],
+      // And panels side by side, such as the explanations under Poängjakten.
+      div: ['bracket', 'bracket-round', 'panels', 'panel'],
       p: ['bracket-heading', 'bracket-match', 'bracket-champion'],
     },
   };

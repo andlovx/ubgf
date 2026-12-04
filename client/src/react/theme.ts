@@ -2,60 +2,94 @@ import { createTheme } from '@mui/material/styles';
 import { svSE } from '@mui/material/locale';
 
 /**
- * Brand colours that are the same in light and dark mode: the night-blue band
- * used by the header, the menu drawer and the home page hero.
+ * The site's own colours, for what the MUI palette has no name for: the darker
+ * band of the header and footer, the ground under the town on the home page,
+ * and the red of the logo.
  */
 export const brand = {
-  night: '#0c2347',
-  onNight: '#f4f6fb',
-  nightMuted: '#aebbd4',
-  nightBorder: 'rgb(244 246 251 / 0.18)',
-  gold: '#f2b84b',
-  goldDark: '#dfa32f',
+  /** The header, the footer and panels. */
+  band: '#222224',
+  /** The lines that close the header band above and below. */
+  line: '#161616',
+  /** The town's silhouette on the home page, and the footer below it. */
+  ground: '#151516',
+  ink: '#f6f4ef',
+  soft: '#dcd9d2',
+  /** The dark red of the avatar. */
+  deepRed: '#7d1a1e',
+  red: '#e0343c',
 };
 
-/**
- * The MUI theme: Uppsala blue and gold. Colours follow the system setting
- * unless the visitor picks a mode with ThemeSwitch; MUI then stores the choice
- * and sets `data-theme` on <html>. The storage key and the attribute are also
- * used by the inline script in index.html: keep them in step.
- */
-export const THEME_STORAGE_KEY = 'ubgf.theme';
+const SERIF = "'Source Serif 4', Georgia, 'Times New Roman', serif";
+const SANS = "'Source Sans 3', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
 
+/**
+ * The MUI theme: one look, dark grey with light text, and red only as an
+ * accent. Headings are set in a serif, everything else in a sans. The CSS
+ * variables it defines (`--mui-palette-*`) are what styles.css takes its
+ * colours from. The page background is also set in index.html, for the moment
+ * before the app has loaded: keep the two the same.
+ */
 export const theme = createTheme(
   {
-    cssVariables: { colorSchemeSelector: 'data-theme' },
-    colorSchemes: {
-      light: {
-        palette: {
-          primary: { main: '#1a4fb5' },
-          secondary: { main: '#b07a12' },
-          background: { default: '#f6f7fb', paper: '#ffffff' },
-          text: { primary: '#0f1b2d', secondary: '#5b6678' },
-          divider: '#dfe4ee',
-        },
-      },
-      dark: {
-        palette: {
-          primary: { main: brand.gold },
-          secondary: { main: '#8fb4ff' },
-          background: { default: '#0b1220', paper: '#131c2f' },
-          text: { primary: '#e8edf6', secondary: '#97a3b8' },
-          divider: '#26324b',
-        },
-      },
+    cssVariables: true,
+    palette: {
+      mode: 'dark',
+      // Light on dark: a contained button is a light button with dark text.
+      primary: { main: brand.ink, contrastText: '#2c2c2f' },
+      secondary: { main: brand.soft, contrastText: '#2c2c2f' },
+      error: { main: brand.red },
+      background: { default: '#2c2c2f', paper: brand.band },
+      text: { primary: brand.ink, secondary: '#aeaba4' },
+      divider: 'rgba(255, 255, 255, 0.14)',
     },
-    shape: { borderRadius: 10 },
+    shape: { borderRadius: 8 },
     typography: {
-      fontFamily: "Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
-      h1: { fontSize: 'clamp(1.8rem, 1.3rem + 2vw, 2.5rem)', fontWeight: 800, letterSpacing: '-0.02em' },
-      h2: { fontSize: 'clamp(1.3rem, 1.1rem + 0.8vw, 1.6rem)', fontWeight: 700, letterSpacing: '-0.02em' },
+      fontFamily: SANS,
+      fontSize: 15,
+      h1: {
+        fontFamily: SERIF,
+        fontSize: 'clamp(2rem, 1.5rem + 2vw, 2.75rem)',
+        fontWeight: 400,
+        letterSpacing: '-0.015em',
+      },
+      h2: {
+        fontFamily: SERIF,
+        fontSize: 'clamp(1.4rem, 1.2rem + 0.8vw, 1.75rem)',
+        fontWeight: 400,
+        letterSpacing: '-0.01em',
+      },
+      h3: { fontFamily: SERIF, fontSize: '1.3rem', fontWeight: 400 },
       button: { textTransform: 'none', fontWeight: 600 },
     },
     components: {
       MuiButton: { defaultProps: { disableElevation: true } },
-      MuiPaper: { defaultProps: { elevation: 0 } },
+      MuiPaper: {
+        defaultProps: { elevation: 0 },
+        styleOverrides: {
+          // No lighter overlay on raised surfaces: a panel is one flat, darker grey.
+          root: { backgroundImage: 'none' },
+          outlined: { border: 'none', borderRadius: 12 },
+        },
+      },
       MuiTextField: { defaultProps: { fullWidth: true } },
+      MuiLink: { defaultProps: { underline: 'always', color: 'inherit' } },
+      MuiTab: { styleOverrides: { root: { textTransform: 'none', fontSize: '1.05rem' } } },
+      MuiTableCell: {
+        styleOverrides: {
+          // Column headings as small grey capitals.
+          head: ({ theme: current }) => ({
+            color: current.palette.text.secondary,
+            fontSize: '0.78rem',
+            fontWeight: 600,
+            letterSpacing: '0.08em',
+            textTransform: 'uppercase',
+          }),
+        },
+      },
+      MuiTableSortLabel: {
+        styleOverrides: { root: { '&.Mui-active': { color: 'inherit' } } },
+      },
     },
   },
   svSE,

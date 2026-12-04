@@ -4,7 +4,7 @@
  * text inside the formatted editor. Everything else in the interface is styled
  * through the MUI theme (theme.ts) and `sx` props.
  *
- * Colours come from the MUI theme's CSS variables, so they follow light/dark.
+ * Colours come from the MUI theme's CSS variables (theme.ts).
  */
 
 .markdown {
@@ -16,30 +16,91 @@
   margin-top: 0;
 }
 
-/* The first paragraph of a page reads as its introduction. */
-.markdown > p:first-child {
-  color: var(--mui-palette-text-secondary);
-  font-size: 1.15rem;
+/* Running text is a shade softer than headings and names. */
+.markdown p,
+.markdown li {
+  color: #dcd9d2;
 }
 
+/* Headings are set in the serif, like the headings of the interface. */
 .markdown h1,
 .markdown h2,
 .markdown h3 {
-  line-height: 1.25;
-  letter-spacing: -0.02em;
+  font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
 }
 
-.markdown h1 {
-  font-size: clamp(1.8rem, 1.3rem + 2vw, 2.5rem);
+.markdown h1,
+.markdown > h2:first-child {
+  font-size: clamp(2rem, 1.5rem + 2vw, 2.75rem);
 }
 
 .markdown h2 {
   margin-top: 2.5rem;
-  font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.6rem);
+  font-size: clamp(1.4rem, 1.2rem + 0.8vw, 1.75rem);
+}
+
+.markdown h3 {
+  font-size: 1.3rem;
 }
 
 .markdown a {
-  color: var(--mui-palette-primary-main);
+  color: inherit;
+  text-underline-offset: 4px;
+  text-decoration-color: rgb(255 255 255 / 0.5);
+}
+
+.markdown a:hover {
+  text-decoration-color: currentColor;
+}
+
+/*
+ * The home page: the opening paragraph large and in the serif, and a picture
+ * set beside the text of its section rather than below it. Everything is in
+ * the first column of a grid, except the opening, which spans both, and the
+ * picture, which sits in the second column beside the paragraph before it.
+ */
+.markdown.home > p:first-child {
+  max-width: 62rem;
+  color: var(--mui-palette-text-primary);
+  font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.35rem, 1rem + 1.4vw, 1.9rem);
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+
+.markdown.home > :is(p, ul, ol) {
+  font-size: 1.15rem;
+}
+
+@media (min-width: 900px) {
+  .markdown.home {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    column-gap: 4rem;
+    align-items: start;
+  }
+
+  .markdown.home > * {
+    grid-column: 1;
+  }
+
+  .markdown.home > p:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .markdown.home > p:has(> img:only-child) {
+    grid-column: 2;
+    /* Beside the paragraph before it: that paragraph is in the row above in the source. */
+    grid-row: 3;
+    margin: 0;
+  }
+
+  .markdown.home > p:has(> img:only-child) > img {
+    margin: 0.4rem 0 0;
+  }
 }
 
 .markdown img {
@@ -55,8 +116,7 @@
   padding: 0.75rem 1rem;
   overflow-x: auto;
   background: var(--mui-palette-background-paper);
-  border: 1px solid var(--mui-palette-divider);
-  border-radius: 10px;
+  border-radius: 8px;
 }
 
 .markdown table {
@@ -69,9 +129,36 @@
 
 .markdown th,
 .markdown td {
-  padding: 0.5rem 0.6rem;
+  padding: 0.6rem 0.9rem 0.6rem 0;
   border-bottom: 1px solid var(--mui-palette-divider);
   text-align: left;
+}
+
+/* Column headings as small grey capitals. A heading written in bold in a cell is one too. */
+.markdown th,
+.markdown table:not(:has(th)) tr:first-child > td > strong:only-child {
+  color: var(--mui-palette-text-secondary);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* On a wide screen a table fills its column; on a narrow one it scrolls inside itself. */
+@media (min-width: 900px) {
+  .markdown > table {
+    display: table;
+    width: 100%;
+  }
+}
+
+/* The date after a heading ("per 2026-12-03"): small and grey, in the sans. */
+.markdown :is(h1, h2) > span.muted {
+  margin-left: 0.6rem;
+  font-family: 'Source Sans 3', system-ui, sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 0;
+  white-space: nowrap;
 }
 
 /*
@@ -84,13 +171,45 @@
 }
 
 /* Collapsible sections (<details>), such as each player's matches on Poängjakten. */
-/* The toggle looks like a link whether the section is open or closed. */
+/* The toggle says "Visa" or "Dölj" with a small triangle, whatever the page wrote in it. */
 .markdown summary {
   cursor: pointer;
-  color: var(--mui-palette-primary-main);
-  font-weight: 600;
-  text-decoration: underline;
+  color: #dcd9d2;
   white-space: nowrap;
+}
+
+.markdown td > details > summary {
+  list-style: none;
+  font-size: 0;
+}
+
+.markdown td > details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.markdown td > details > summary::before {
+  content: 'Visa';
+  font-size: 0.95rem;
+}
+
+.markdown td > details[open] > summary::before {
+  content: 'Dölj';
+}
+
+/* The triangle is drawn, so it is the same size pointing down and up. */
+.markdown td > details > summary::after {
+  content: '';
+  display: inline-block;
+  margin-left: 0.5rem;
+  border: 0.3rem solid transparent;
+  border-top: 0.4rem solid currentColor;
+  border-bottom: 0;
+  vertical-align: middle;
+}
+
+.markdown td > details[open] > summary::after {
+  border-top: 0;
+  border-bottom: 0.4rem solid currentColor;
 }
 
 /*
@@ -138,85 +257,140 @@
 }
 
 /*
- * Coloured cells, with the old site's class names and colours (the sanitizer in
- * MarkdownRenderer allows exactly these): on Poängjakten the players in the
- * play-off places, the win percentage on a red-to-green scale, and wins and finals.
- * These are the page's own colours, not the site theme's. In dark mode each keeps
- * its hue but is darkened to one lightness, with its saturation raised so the
- * pastels do not turn muddy, and the light text stays readable.
+ * Marked cells, with the old site's class names (the sanitizer in
+ * MarkdownRenderer allows exactly these). On Poängjakten `green` is a player in
+ * the top four, written in bold, and `yellow` one in the other play-off places,
+ * which has no look of its own: bands across the table say where the limits go.
+ * `percent0` to `percent80` is the win percentage on the old site's scale from
+ * red to green, shown as a small coloured block with dark text. These are the
+ * page's own colours, not the theme's.
  */
-.markdown td.green { --cell: #b9ff98; }
-.markdown td.yellow { --cell: #f4f4a1; }
-.markdown td.percent80 { --cell: #00e65c; }
-.markdown td.percent70 { --cell: #79ff5c; }
-.markdown td.percent60 { --cell: #b3ff5c; }
-.markdown td.percent50 { --cell: #deff73; }
-.markdown td.percent40 { --cell: #f4f4a1; }
-.markdown td.percent30 { --cell: #ffe9a3; }
-.markdown td.percent20 { --cell: #ffdda3; }
-.markdown td.percent10 { --cell: #ffcca3; }
-.markdown td.percent0 { --cell: #ffb7a3; }
-
-.markdown tr > td[class] {
-  background: var(--cell);
-  color: #1f1f1f;
+.markdown td.green {
+  font-weight: 600;
 }
 
-.markdown tr > td[class] a {
-  color: inherit;
+.markdown td.percent80 {
+  --cell: #00e65c;
+}
+.markdown td.percent70 {
+  --cell: #79ff5c;
+}
+.markdown td.percent60 {
+  --cell: #b3ff5c;
+}
+.markdown td.percent50 {
+  --cell: #deff73;
+}
+.markdown td.percent40 {
+  --cell: #f4f4a1;
+}
+.markdown td.percent30 {
+  --cell: #ffe9a3;
+}
+.markdown td.percent20 {
+  --cell: #ffdda3;
+}
+.markdown td.percent10 {
+  --cell: #ffcca3;
+}
+.markdown td.percent0 {
+  --cell: #ffb7a3;
+}
+
+.markdown td[class^='percent'] {
+  position: relative;
+  z-index: 0;
+  padding-left: 0.7rem;
+  padding-right: 0.7rem;
+  color: #1f1f1f;
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* Room between the block and the column after it. */
+.markdown td[class^='percent'] + td {
+  padding-left: 0.9rem;
+}
+
+/* The block behind the number: drawn, so it can have rounded corners. */
+.markdown td[class^='percent']::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0.3rem 0;
+  background: var(--cell);
+  border-radius: 6px;
+}
+
+/*
+ * A row that marks a limit in a ranking (class "limit"), such as the play-off
+ * places on Poängjakten: a darker band with a line of text. The band is the
+ * cell that spans columns; cells beside it are left empty and show nothing.
+ */
+.markdown tr.limit > td {
+  border-bottom: none;
+}
+
+.markdown tr.limit > td[colspan] {
+  padding-top: 0.45rem;
+  padding-bottom: 0.45rem;
+  background: var(--mui-palette-background-paper);
+  border-radius: 6px;
+  color: #dcd9d2;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+/* A band across the whole table has room before its text. */
+.markdown tr.limit > td[colspan]:first-child {
+  padding-left: 0.9rem;
+}
+
+/*
+ * A band beside an empty cell keeps the column's own indent, so its text starts
+ * where the names do; the band itself reaches a little further out to the left.
+ */
+.markdown tr.limit > td:empty + td[colspan] {
+  box-shadow: -0.9rem 0 0 var(--mui-palette-background-paper);
+}
+
+/*
+ * A player's matches on Poängjakten, opened by the toggle: a darker box from
+ * the name column to the right edge of the table, without lines between rows.
+ */
+.markdown tbody:has(> tr:first-child details) > tr:not(:first-child) > * {
+  border-bottom: none;
+}
+
+.markdown tbody:has(> tr:first-child details) > tr:not(:first-child) > :not(:first-child) {
+  background: var(--mui-palette-background-paper);
+}
+
+/* Like the bands, the box reaches a little to the left of the names. */
+.markdown tbody:has(> tr:first-child details) > tr:not(:first-child) > :nth-child(2) {
+  box-shadow: -0.9rem 0 0 var(--mui-palette-background-paper);
+}
+
+.markdown tbody:has(> tr:first-child details) > tr:nth-child(2) > :last-child {
+  border-top-right-radius: 8px;
+}
+
+.markdown tbody:has(> tr:first-child details) > tr:last-child > :last-child {
+  border-bottom-right-radius: 8px;
 }
 
 /*
  * A rise and a fall (classes "up" and "down"), such as the arrows and rating
- * changes on the ranking list: green and red text, as on the old site. The
- * theme's success and error colours are lighter in dark mode.
+ * changes on the ranking list: light for a rise and red for a fall.
  */
 .markdown span.up {
-  color: var(--mui-palette-success-main);
+  color: var(--mui-palette-text-primary);
 }
 
 .markdown span.down {
-  color: var(--mui-palette-error-main);
-}
-
-/*
- * Tournament brackets (classes "bracket", "bracket-round", "bracket-heading",
- * "bracket-match", "bracket-champion"), written by the import tool for the
- * result pages: one column per round, side by side, each match two players
- * with a line under it, as on the old site. Rounds wrap onto a new row when
- * the screen is too narrow.
- */
-.markdown .bracket {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  gap: 1rem 1.75rem;
-  margin: 1rem 0;
-  font-size: 0.9em;
-}
-
-.markdown .bracket-round {
-  min-width: 9rem;
-}
-
-.markdown p.bracket-heading {
-  margin: 0 0 0.75rem;
-  font-weight: 600;
-  color: var(--mui-palette-text-secondary);
-}
-
-.markdown p.bracket-match,
-.markdown p.bracket-champion {
-  margin: 0 0 0.5rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid var(--mui-palette-divider);
-  line-height: 1.5;
-  white-space: nowrap;
-}
-
-.markdown p.bracket-champion {
-  border-bottom: none;
-  font-weight: 600;
+  color: #ee7b80;
 }
 
 /* Grey text (class "muted") for what counts less: in the PJ statistics, players with too few matches. */
@@ -224,16 +398,121 @@
   color: var(--mui-palette-text-secondary);
 }
 
-[data-theme='dark'] .markdown tr > td[class] {
-  background: oklch(from var(--cell) 0.46 calc(c * 1.2) h);
-  color: inherit;
+/*
+ * Tournament brackets (classes "bracket", "bracket-round", "bracket-heading",
+ * "bracket-match", "bracket-champion"), on the tournament pages: one column
+ * per round, side by side, each match a box with its two players, the winner
+ * in bold where the page marks one, and the tournament's winner last in red.
+ * Rounds wrap onto a new row when the screen is too narrow.
+ */
+.markdown .bracket {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1.25rem 1.25rem;
+  margin: 1.5rem 0;
+  font-size: 0.95em;
 }
 
-.markdown blockquote {
-  margin-left: 0;
-  padding-left: 1rem;
-  border-left: 3px solid var(--mui-palette-divider);
+.markdown .bracket-round {
+  min-width: 13rem;
+}
+
+.markdown p.bracket-heading {
+  margin: 0 0 0.75rem;
   color: var(--mui-palette-text-secondary);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.markdown p.bracket-match,
+.markdown p.bracket-champion {
+  margin: 0 0 0.75rem;
+  padding: 0.6rem 0.9rem;
+  background: var(--mui-palette-background-paper);
+  border-radius: 8px;
+  color: var(--mui-palette-text-secondary);
+  line-height: 1.7;
+  white-space: nowrap;
+}
+
+.markdown p.bracket-match strong {
+  color: var(--mui-palette-text-primary);
+}
+
+.markdown p.bracket-champion {
+  background: #7d1a1e;
+  color: var(--mui-palette-text-primary);
+  font-weight: 600;
+}
+
+/* A quotation, or a note set apart: a darker panel with a red edge. */
+.markdown blockquote {
+  margin: 1.5rem 0;
+  padding: 0.75rem 1.5rem;
+  background: var(--mui-palette-background-paper);
+  border-left: 4px solid #e0343c;
+  border-radius: 0 8px 8px 0;
+}
+
+.markdown blockquote > :first-child {
+  margin-top: 0.25rem;
+}
+
+.markdown blockquote > :last-child {
+  margin-bottom: 0.25rem;
+}
+
+/*
+ * Panels side by side (classes "panels" and "panel"), such as the explanation
+ * and the points under Poängjakten: each a darker box with a heading and a
+ * small table without lines, its first column in bold.
+ */
+.markdown .panels {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  margin: 2.5rem 0 1rem;
+}
+
+/* Side by side on a wide screen, the first panel the wider. */
+@media (min-width: 900px) {
+  .markdown .panels {
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  }
+}
+
+.markdown .panel {
+  padding: 1.5rem 1.75rem;
+  background: var(--mui-palette-background-paper);
+  border-radius: 12px;
+}
+
+.markdown .panel > :first-child {
+  margin-top: 0;
+}
+
+.markdown .panel > :last-child {
+  margin-bottom: 0;
+}
+
+.markdown .panel :is(th, td) {
+  padding: 0.3rem 1.25rem 0.3rem 0;
+  border-bottom: none;
+  color: #dcd9d2;
+}
+
+.markdown .panel td:nth-child(odd) {
+  color: var(--mui-palette-text-primary);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.markdown .panel p {
+  color: var(--mui-palette-text-secondary);
+  font-size: 0.95rem;
 }
 
 /*

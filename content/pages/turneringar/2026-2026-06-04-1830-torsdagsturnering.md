@@ -9,30 +9,30 @@ visibility: public
 <div class="bracket">
 <div class="bracket-round">
 <p class="bracket-heading">Omgång 1 till 7</p>
-<p class="bracket-match">Zhouhaier Jha (2752)<br>Bye (11100)</p>
-<p class="bracket-match"><a href="/p/spelarprofiler/mattias">Mattias Rosendahl</a> (1951)<br>Bye (11100)</p>
-<p class="bracket-match"><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)<br>Bye (11100)</p>
-<p class="bracket-match">Lars Kjestrup (780)<br>Dan Sandberg (1021)</p>
-<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br>Ruzmik Shanazari (3211)</p>
-<p class="bracket-match"><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)<br>Anders Lövgren (2671)</p>
-<p class="bracket-match">Andreas Gidlöf (755)<br><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)</p>
-<p class="bracket-match">Mehmet Özkan (2132)<br>Bijan Rafiee (2781)</p>
+<p class="bracket-match"><strong>Zhouhaier Jha (2752)</strong><br>Bye (11100)</p>
+<p class="bracket-match"><strong><a href="/p/spelarprofiler/mattias">Mattias Rosendahl</a> (1951)</strong><br>Bye (11100)</p>
+<p class="bracket-match"><strong><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</strong><br>Bye (11100)</p>
+<p class="bracket-match"><strong>Lars Kjestrup (780)</strong><br>Dan Sandberg (1021)</p>
+<p class="bracket-match"><strong><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</strong><br>Ruzmik Shanazari (3211)</p>
+<p class="bracket-match"><strong><a href="/p/spelarprofiler/patrick">Patrick Kimari</a> (2487)</strong><br>Anders Lövgren (2671)</p>
+<p class="bracket-match"><strong>Andreas Gidlöf (755)</strong><br><a href="/p/spelarprofiler/johan">Johan Norberg</a> (2486)</p>
+<p class="bracket-match"><strong>Mehmet Özkan (2132)</strong><br>Bijan Rafiee (2781)</p>
 </div>
 <div class="bracket-round">
 <p class="bracket-heading">Omgång 2 till 7</p>
-<p class="bracket-match">Zhouhaier Jha (2752)<br>Mattias Rosendahl (1951)</p>
-<p class="bracket-match">Lars Kjestrup (780)<br>Cilla Clark (1942)</p>
-<p class="bracket-match">Patrick Kimari (2487)<br>Robert Karlsson (2596)</p>
-<p class="bracket-match">Andreas Gidlöf (755)<br>Mehmet Özkan (2132)</p>
+<p class="bracket-match"><strong>Zhouhaier Jha (2752)</strong><br>Mattias Rosendahl (1951)</p>
+<p class="bracket-match"><strong>Lars Kjestrup (780)</strong><br>Cilla Clark (1942)</p>
+<p class="bracket-match"><strong>Patrick Kimari (2487)</strong><br>Robert Karlsson (2596)</p>
+<p class="bracket-match"><strong>Andreas Gidlöf (755)</strong><br>Mehmet Özkan (2132)</p>
 </div>
 <div class="bracket-round">
 <p class="bracket-heading">Semifinal till 7</p>
-<p class="bracket-match">Lars Kjestrup (780)<br>Zhouhaier Jha (2752)</p>
-<p class="bracket-match">Andreas Gidlöf (755)<br>Patrick Kimari (2487)</p>
+<p class="bracket-match"><strong>Lars Kjestrup (780)</strong><br>Zhouhaier Jha (2752)</p>
+<p class="bracket-match"><strong>Andreas Gidlöf (755)</strong><br>Patrick Kimari (2487)</p>
 </div>
 <div class="bracket-round">
 <p class="bracket-heading">Final till 7</p>
-<p class="bracket-match">Lars Kjestrup (780)<br>Andreas Gidlöf (755)</p>
+<p class="bracket-match"><strong>Lars Kjestrup (780)</strong><br>Andreas Gidlöf (755)</p>
 </div>
 <div class="bracket-round">
 <p class="bracket-heading">Segrare</p>

@@ -11,12 +11,23 @@ describe('PageStore.isValidSlug', () => {
     expect(PageStore.isValidSlug(slug)).toBe(true);
   });
 
-  it.each(['', '..', '../etc', 'a/b/c', 'a/', '/a', 'a//b', 'a/..', 'a.b', 'Upper', '-a', 'a--b', 'a-'])(
-    'rejects %j',
-    (slug) => {
-      expect(PageStore.isValidSlug(slug)).toBe(false);
-    },
-  );
+  it.each([
+    '',
+    '..',
+    '../etc',
+    'a/b/c',
+    'a/',
+    '/a',
+    'a//b',
+    'a/..',
+    'a.b',
+    'Upper',
+    '-a',
+    'a--b',
+    'a-',
+  ])('rejects %j', (slug) => {
+    expect(PageStore.isValidSlug(slug)).toBe(false);
+  });
 });
 
 describe('PageFile.parse', () => {
@@ -35,19 +46,24 @@ describe('PageFile.parse', () => {
   });
 
   it('reads a redirect to a web address and writes it back', () => {
-    const text = '---\ntitle: Youtube\nvisibility: public\nredirect: https://www.youtube.com/@ubgf\n---\nText\n';
+    const text =
+      '---\ntitle: Youtube\nvisibility: public\nredirect: https://www.youtube.com/@ubgf\n---\nText\n';
     const source = PageFile.parse(text, 'youtube');
     expect(source.redirect).toBe('https://www.youtube.com/@ubgf');
     expect(PageFile.serialize(source)).toBe(text);
   });
 
-  it.each(['javascript:alert(1)', '/p/regler', '//evil.example', 'ftp://x.example', ' https://x.example', 42])(
-    'ignores the redirect %j',
-    (redirect) => {
-      const text = `---\ntitle: X\nvisibility: public\nredirect: ${JSON.stringify(redirect)}\n---\n`;
-      expect(PageFile.parse(text, 'x').redirect).toBeUndefined();
-    },
-  );
+  it.each([
+    'javascript:alert(1)',
+    '/p/regler',
+    '//evil.example',
+    'ftp://x.example',
+    ' https://x.example',
+    42,
+  ])('ignores the redirect %j', (redirect) => {
+    const text = `---\ntitle: X\nvisibility: public\nredirect: ${JSON.stringify(redirect)}\n---\n`;
+    expect(PageFile.parse(text, 'x').redirect).toBeUndefined();
+  });
 });
 
 describe('MarkdownRenderer', () => {
@@ -58,14 +74,18 @@ describe('MarkdownRenderer', () => {
   });
 
   it('strips scripts and event handlers', () => {
-    const html = renderer.render('<script>alert(1)</script><a href="javascript:x" onclick="y">l</a>');
+    const html = renderer.render(
+      '<script>alert(1)</script><a href="javascript:x" onclick="y">l</a>',
+    );
     expect(html).not.toContain('script');
     expect(html).not.toContain('onclick');
     expect(html).not.toContain('javascript:');
   });
 
   it('keeps collapsible sections without their event handlers', () => {
-    const html = renderer.render('<details ontoggle="x"><summary onclick="y">More</summary>Text</details>');
+    const html = renderer.render(
+      '<details ontoggle="x"><summary onclick="y">More</summary>Text</details>',
+    );
     expect(html).toContain('<details><summary>More</summary>Text</details>');
     expect(html).not.toContain('ontoggle');
     expect(html).not.toContain('onclick');
@@ -78,10 +98,23 @@ describe('MarkdownRenderer', () => {
   });
 
   it('keeps only the known table row classes', () => {
-    const html = renderer.render('<table><tr class="shaded other"><td>a</td></tr><tr class="x"><td>b</td></tr></table>');
+    const html = renderer.render(
+      '<table><tr class="shaded other"><td>a</td></tr><tr class="x"><td>b</td></tr></table>',
+    );
     expect(html).toContain('<tr class="shaded">');
     expect(html).not.toContain('other');
     expect(html).not.toContain('class="x"');
+  });
+
+  it('keeps a limit row across the table, and panels', () => {
+    const html = renderer.render(
+      '<table><tr class="limit"><td colspan="3" onclick="x()">Gräns</td></tr></table>' +
+        '<div class="panels"><div class="panel wide"><h3>Förklaring</h3></div></div>',
+    );
+    expect(html).toContain('<tr class="limit"><td colspan="3">Gräns</td></tr>');
+    expect(html).toContain(
+      '<div class="panels"><div class="panel"><h3>Förklaring</h3></div></div>',
+    );
   });
 
   it('keeps only the known table cell classes', () => {

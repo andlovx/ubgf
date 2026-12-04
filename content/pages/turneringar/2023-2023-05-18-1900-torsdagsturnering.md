@@ -9,12 +9,12 @@ visibility: public
 <div class="bracket">
 <div class="bracket-round">
 <p class="bracket-heading">Semifinal till 7</p>
-<p class="bracket-match"><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)<br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
-<p class="bracket-match">Anders Lövgren (2671)<br>Bye (11100)</p>
+<p class="bracket-match"><strong><a href="/p/spelarprofiler/robertk">Robert Karlsson</a> (2596)</strong><br><a href="/p/spelarprofiler/cilla">Cilla Clark</a> (1942)</p>
+<p class="bracket-match"><strong>Anders Lövgren (2671)</strong><br>Bye (11100)</p>
 </div>
 <div class="bracket-round">
 <p class="bracket-heading">Final till 7</p>
-<p class="bracket-match">Robert Karlsson (2596)<br>Anders Lövgren (2671)</p>
+<p class="bracket-match">Robert Karlsson (2596)<br><strong>Anders Lövgren (2671)</strong></p>
 </div>
 <div class="bracket-round">
 <p class="bracket-heading">Segrare</p>

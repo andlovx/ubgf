@@ -16,7 +16,7 @@ interface Chart {
  * the language `chart` is shown as a chart: the block is hidden and the chart
  * is drawn in an element placed after it.
  */
-export function MarkdownContent({ html }: { html: string }) {
+export function MarkdownContent({ html, home }: { html: string; home?: boolean }) {
   const container = useRef<HTMLDivElement>(null);
   const [charts, setCharts] = useState<Chart[]>([]);
 
@@ -41,7 +41,12 @@ export function MarkdownContent({ html }: { html: string }) {
   return (
     <>
       {/* The server sanitizes rendered markdown (server/src/MarkdownRenderer.ts). */}
-      <div ref={container} className="markdown" dangerouslySetInnerHTML={{ __html: html }} />
+      <div
+        ref={container}
+        // The home page sets its opening paragraph large and its picture beside the text.
+        className={home ? 'markdown home' : 'markdown'}
+        dangerouslySetInnerHTML={{ __html: html }}
+      />
       {charts.map((chart, index) =>
         createPortal(
           <Suspense fallback={null}>

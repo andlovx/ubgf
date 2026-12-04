@@ -1,14 +1,13 @@
 import Alert from '@mui/material/Alert';
 import Box from '@mui/material/Box';
 import type { ReactNode } from 'react';
-import { Route, Routes, useMatch, useParams } from 'react-router-dom';
+import { Route, Routes, useParams } from 'react-router-dom';
 import { Permissions } from '../auth/Permissions';
 import { Account } from './Account';
 import { Admin } from './Admin';
 import { Signup } from './Signup';
 import { Footer } from './Footer';
 import { Header } from './Header';
-import { Hero } from './Hero';
 import { Login } from './Login';
 import { Page } from './Page';
 import { PageEditor } from './PageEditor';
@@ -29,7 +28,7 @@ function AdminOnly({ children }: { children: ReactNode }) {
 }
 
 function Home() {
-  return <PageView slug={useSession().settings.home_page} />;
+  return <PageView slug={useSession().settings.home_page} home />;
 }
 
 // A slug may contain a slash (a page in a sub directory), so these routes
@@ -54,12 +53,10 @@ function NotFound() {
 }
 
 export function App() {
-  const isHome = useMatch('/') !== null;
   return (
     // A column at least as tall as the window, so the footer sits at the bottom of short pages.
     <Box sx={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
       <Header />
-      {isHome && <Hero />}
       <Box component="main" sx={{ flex: 1 }}>
         <Routes>
           <Route path="/" element={<Home />} />

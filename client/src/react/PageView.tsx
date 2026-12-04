@@ -24,7 +24,7 @@ type State =
   | { status: 'ready'; page: RenderedPage }
   | { status: 'error'; code: number; message: string };
 
-export function PageView({ slug }: { slug: string }) {
+export function PageView({ slug, home }: { slug: string; home?: boolean }) {
   const { user, pages } = useSession();
   const [state, setState] = useState<State>({ status: 'loading' });
   const isAdmin = Permissions.isAdmin(user);
@@ -57,8 +57,8 @@ export function PageView({ slug }: { slug: string }) {
 
   // Pages with wide tables get the wide column.
   const wide = useMemo(
-    () => state.status === 'ready' && MarkdownLayout.wantsWideColumn(state.page.html),
-    [state],
+    () => home || (state.status === 'ready' && MarkdownLayout.wantsWideColumn(state.page.html)),
+    [state, home],
   );
 
   if (state.status === 'loading' || redirect) return <Loading />;
@@ -130,7 +130,7 @@ export function PageView({ slug }: { slug: string }) {
             {parent.title}
           </Button>
         )}
-        <MarkdownContent html={page.html} />
+        <MarkdownContent html={page.html} home={home} />
       </article>
     </Page>
   );
