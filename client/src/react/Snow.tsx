@@ -22,7 +22,7 @@ function surfaces() {
 }
 
 /**
- * Snow falling over the whole site, turned on with the setting "Snöfall" under
+ * Snow falling over the home page, turned on with the setting "Visa snöfall" under
  * Admin. It lies over the page below the header, and lets clicks through. It
  * does not show through pictures or the footer, and lands on them (see
  * `snow/Snowfall.ts`). For visitors who have asked their device for less motion
@@ -30,12 +30,13 @@ function surfaces() {
  */
 export function Snow() {
   const canvas = useRef<HTMLCanvasElement>(null);
+  const sky = useRef<HTMLCanvasElement>(null);
   const theme = useTheme();
 
   useEffect(() => {
     const element = canvas.current;
-    if (!element) return;
-    const snow = new Snowfall(element, theme.palette.text.primary);
+    if (!element || !sky.current) return;
+    const snow = new Snowfall(element, sky.current, theme.palette.text.primary);
     const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     // Snow that stands still is drawn again when the page moves under it; a frame of
     // no time moves no flakes.
@@ -73,19 +74,20 @@ export function Snow() {
     };
   }, [theme]);
 
+  const layer = {
+    position: 'fixed',
+    inset: 0,
+    width: '100%',
+    height: '100%',
+    pointerEvents: 'none',
+  } as const;
   return (
-    <canvas
-      ref={canvas}
-      aria-hidden
-      style={{
-        position: 'fixed',
-        inset: 0,
-        width: '100%',
-        height: '100%',
-        pointerEvents: 'none',
-        // Below the header (appBar), so no snow falls over it, and below menus and dialogs.
-        zIndex: theme.zIndex.appBar - 1,
-      }}
-    />
+    <>
+      {/* The sky with the comets, behind the page's content (which App lifts above it). */}
+      <canvas ref={sky} aria-hidden style={{ ...layer, zIndex: 0 }} />
+      {/* The snow: below the header (appBar), so no snow falls over it, and below menus
+          and dialogs. */}
+      <canvas ref={canvas} aria-hidden style={{ ...layer, zIndex: theme.zIndex.appBar - 1 }} />
+    </>
   );
 }
