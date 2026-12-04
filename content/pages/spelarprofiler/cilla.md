@@ -1,19 +1,11 @@
 ---
-title: Cilla
+title: Cilla Clark
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/spelarprofiler-spelarbilder-cilla.jpg) | Namn | Cilla Clark |
-| Födelseår |  | |
-| Civilstånd |  | |
-| Yrke |  | |
-| Spelat backgammon sedan |  | |
-| Medlemsnummer hos SBGF | 1942 | |
-| Högsta ranking hos SBGF |  | |
-| Backgammonmeriter |  | |
-| Spelar på internet? |  | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Cilla Clark
+Bild: /media/spelarprofiler-spelarbilder-cilla.jpg
+SBGF-nummer: 1942
+```
 
-Uppdaterad 12 August, 2004 20:39
+Uppdaterad 12 augusti 2004

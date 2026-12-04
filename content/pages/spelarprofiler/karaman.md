@@ -1,20 +1,15 @@
 ---
-title: Karaman
+title: Ali Teymur Kahraman
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/bilder-karaman.jpg) | Namn | Ali Teymur Kahraman |
-| Födelseår |  | |
-| Civilstånd |  | |
-| Yrke |  | |
-| Spelat backgammon sedan |  | |
-| Medlemsnummer hos SBGF | 2429 | |
-| Högsta ranking hos SBGF |  | |
-| Backgammonmeriter | Vinnare Klubbmästerskapet Consolation 2015 | |
-| Kallas vid brädet |  | |
-| Spelar på internet? |  | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Ali Teymur Kahraman
+Bild: /media/bilder-karaman.jpg
+SBGF-nummer: 2429
+```
 
-Uppdaterad 16 November, 2007 19:42
+## Meriter
+
+- Vinnare Klubbmästerskapet Consolation 2015
+
+Uppdaterad 16 november 2007

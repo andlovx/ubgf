@@ -1,20 +1,21 @@
 ---
-title: Nicolas
+title: Nicolas Lysandrides
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/bilder-nicolas3.jpg) | Namn | Nicolas Lysandrides |
-| Födelseår | 1979 | |
-| Civilstånd | Gift | |
-| Yrke | Egen företagare | |
-| Spelat backgammon sedan |  | |
-| Medlemsnummer hos SBGF | 2029 | |
-| Högsta ranking hos SBGF |  | |
-| Backgammonmeriter | 1:a Swedish Open 2007, Advanced Consolation Vann poängjakten hösten 2005. | |
-| Kallas vid brädet | Greken | |
-| Spelar på internet? | Ja | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Nicolas Lysandrides
+Bild: /media/bilder-nicolas3.jpg
+Kallas vid brädet: Greken
+Född: 1979
+SBGF-nummer: 2029
+Civilstånd: Gift
+Yrke: Egen företagare
+Spelar på internet: Ja
+```
 
-Uppdaterad 5 November, 2007 19:43
+## Meriter
+
+- 1:a Swedish Open 2007, Advanced Consolation
+- Vann Poängjakten hösten 2005
+
+Uppdaterad 5 november 2007

@@ -1,20 +1,14 @@
 ---
-title: Mattias
+title: Mattias Rosendahl
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/bilder-mattias.jpg) | Namn | Mattias Rosendahl |
-| Födelseår |  | |
-| Civilstånd |  | |
-| Yrke |  | |
-| Spelat backgammon sedan |  | |
-| Medlemsnummer hos SBGF |  | |
-| Högsta ranking hos SBGF |  | |
-| Backgammonmeriter | Vinnare Poängjaktslutspelet Hösten 2015 | |
-| Kallas vid brädet | Bankomaten | |
-| Spelar på internet? | Som Smedsmatrosen på Dailygammon. | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Mattias Rosendahl
+Bild: /media/bilder-mattias.jpg
+Kallas vid brädet: Bankomaten
+Spelar på internet: Som Smedsmatrosen på Dailygammon.
+```
 
-Uppdaterad
+## Meriter
+
+- Vinnare Poängjaktslutspelet hösten 2015

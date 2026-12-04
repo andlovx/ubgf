@@ -1,19 +1,11 @@
 ---
-title: Azamk
+title: Azam Kabire
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/spelarprofiler-spelarbilder-azam.png) | Namn | Azam Kabire |
-| Födelseår |  | |
-| Civilstånd |  | |
-| Yrke |  | |
-| Spelat backgammon sedan |  | |
-| Medlemsnummer hos SBGF | 2320 | |
-| Högsta ranking hos SBGF |  | |
-| Backgammonmeriter |  | |
-| Spelar på internet? |  | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Azam Kabire
+Bild: /media/spelarprofiler-spelarbilder-azam.png
+SBGF-nummer: 2320
+```
 
-Uppdaterad 12 August, 2004 20:39
+Uppdaterad 12 augusti 2004

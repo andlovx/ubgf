@@ -1,19 +1,11 @@
 ---
-title: Grishan
+title: Gregor "Grishan" Wiklund
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/spelarprofiler-spelarbilder-grishan.png) | Namn | Gregor "Grishan" Wiklund |
-| Födelseår |  | |
-| Civilstånd |  | |
-| Yrke |  | |
-| Spelat backgammon sedan |  | |
-| Medlemsnummer hos SBGF | 2652 | |
-| Högsta ranking hos SBGF |  | |
-| Backgammonmeriter |  | |
-| Spelar på internet? |  | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Gregor "Grishan" Wiklund
+Bild: /media/spelarprofiler-spelarbilder-grishan.png
+SBGF-nummer: 2652
+```
 
-Uppdaterad 12 August, 2004 20:39
+Uppdaterad 12 augusti 2004

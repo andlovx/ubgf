@@ -1,19 +1,10 @@
 ---
-title: Sture
+title: Sture Lifh
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/spelarprofiler-spelarbilder-sture.jpg) | Namn | Sture Lifh |
-| Födelseår |  | |
-| Civilstånd |  | |
-| Yrke |  | |
-| Spelat backgammon sedan |  | |
-| Medlemsnummer hos SBGF |  | |
-| Högsta ranking hos SBGF |  | |
-| Backgammonmeriter |  | |
-| Spelar på internet? |  | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Sture Lifh
+Bild: /media/spelarprofiler-spelarbilder-sture.jpg
+```
 
-Uppdaterad 12 August, 2004 20:42
+Uppdaterad 12 augusti 2004

@@ -1,19 +1,11 @@
 ---
-title: Stefanhog
+title: Stefan hogeborn
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/spelarprofiler-spelarbilder-stefan-ho.png) | Namn | Stefan hogeborn |
-| Födelseår |  | |
-| Civilstånd |  | |
-| Yrke |  | |
-| Spelat backgammon sedan |  | |
-| Medlemsnummer hos SBGF | 2536 | |
-| Högsta ranking hos SBGF |  | |
-| Backgammonmeriter |  | |
-| Spelar på internet? |  | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Stefan hogeborn
+Bild: /media/spelarprofiler-spelarbilder-stefan-ho.png
+SBGF-nummer: 2536
+```
 
-Uppdaterad 12 August, 2004 20:39
+Uppdaterad 12 augusti 2004

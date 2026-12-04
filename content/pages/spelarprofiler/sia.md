@@ -1,17 +1,13 @@
 ---
-title: Sia
+title: Siavash Hooshmand
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/pj-slutspel-pjslutspelhost22-slutspelsvinnare-ht22.jpg) | Namn | Siavash Hooshmand |
-| Födelseår |  | |
-| Civilstånd |  | |
-| Yrke |  | |
-| Spelat backgammon sedan |  | |
-| Medlemsnummer hos SBGF | 2432 | |
-| Högsta ranking hos SBGF |  | |
-| Backgammonmeriter | Vinnare av Poängjaktslutspelet Hösten 2022 | |
-| Spelar på internet? |  | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Siavash Hooshmand
+Bild: /media/pj-slutspel-pjslutspelhost22-slutspelsvinnare-ht22.jpg
+SBGF-nummer: 2432
+```
+
+## Meriter
+
+- Vinnare av Poängjaktslutspelet hösten 2022

@@ -2,18 +2,9 @@
 title: Josef
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/bilder-josef.jpg) | Namn | Josef |
-| Födelseår |  | |
-| Civilstånd |  | |
-| Yrke |  | |
-| Spelat backgammon sedan |  | |
-| Medlemsnummer hos SBGF |  | |
-| Högsta ranking hos SBGF |  | |
-| Backgammonmeriter |  | |
-| Spelar på internet? |  | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Josef
+Bild: /media/bilder-josef.jpg
+```
 
-Uppdaterad 12 August, 2004 20:39
+Uppdaterad 12 augusti 2004

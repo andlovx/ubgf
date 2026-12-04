@@ -1,20 +1,21 @@
 ---
-title: Jocke
+title: Joakim Nordlindh
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/bilder-jocke.jpg) | Namn | Joakim Nordlindh |
-| Födelseår | 1979 | |
-| Civilstånd | Singel | |
-| Yrke | Student | |
-| Spelat backgammon sedan | 2006 | |
-| Medlemsnummer hos SBGF | 2011 | |
-| Högsta ranking hos SBGF | ? | |
-| Främsta Backgammonmeriter | Har vunnit matcher | |
-| Kallas vid brädet |  | |
-| Spelar på internet? | poker | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Joakim Nordlindh
+Bild: /media/bilder-jocke.jpg
+Född: 1979
+Spelar sedan: 2006
+SBGF-nummer: 2011
+Högsta ranking: ?
+Civilstånd: Singel
+Yrke: Student
+Spelar på internet: poker
+```
 
-Uppdaterad 10 December, 2007 19:02
+## Meriter
+
+- Har vunnit matcher
+
+Uppdaterad 10 december 2007

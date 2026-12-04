@@ -1,5 +1,6 @@
 import { Marked, marked, type Tokens } from 'marked';
 import sanitizeHtml from 'sanitize-html';
+import { PlayerProfile } from './PlayerProfile.js';
 
 /** Renders Markdown to sanitized HTML. */
 export class MarkdownRenderer {
@@ -44,11 +45,30 @@ export class MarkdownRenderer {
       // Green or red text for a rise or a fall, such as the changes on the ranking list,
       // and grey text for what counts less, such as a player with too few matches.
       // And a picture with its caption (see `figure`).
-      span: ['up', 'down', 'muted', 'figure', 'caption'],
+      // And the label and value of a fact in a player profile (PlayerProfile).
+      span: ['up', 'down', 'muted', 'figure', 'caption', 'profile-label', 'profile-value'],
       // Tournament brackets: one column per round, each with its matches.
       // And panels side by side, such as the explanations under Poängjakten.
-      div: ['bracket', 'bracket-round', 'panels', 'panel'],
-      p: ['bracket-heading', 'bracket-match', 'bracket-champion'],
+      // And the parts of a player profile.
+      div: [
+        'bracket',
+        'bracket-round',
+        'panels',
+        'panel',
+        'profile',
+        'profile-photo',
+        'profile-head',
+        'profile-facts',
+        'profile-fact',
+      ],
+      p: [
+        'bracket-heading',
+        'bracket-match',
+        'bracket-champion',
+        'profile-kicker',
+        'profile-nickname',
+        'profile-caption',
+      ],
     },
   };
 
@@ -69,6 +89,11 @@ export class MarkdownRenderer {
     );
   }
 
+  /** A `spelarprofil` block becomes the facts of a player profile (PlayerProfile). */
+  private static profile({ lang, text }: Tokens.Code): string | false {
+    return lang?.trim() === PlayerProfile.LANGUAGE ? PlayerProfile.parse(text).html() : false;
+  }
+
   private static escape(text: string): string {
     return text
       .replace(/&/g, '&amp;')
@@ -80,7 +105,7 @@ export class MarkdownRenderer {
   private readonly marked = new Marked({
     async: false,
     gfm: true,
-    renderer: { image: MarkdownRenderer.figure },
+    renderer: { image: MarkdownRenderer.figure, code: MarkdownRenderer.profile },
   });
 
   /** Markdown to HTML. Output is sanitized, so it is safe to inject into the client. */

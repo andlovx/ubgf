@@ -1,19 +1,10 @@
 ---
-title: Lars
+title: Lars Larsson
 visibility: public
 ---
-| | | |
-| --- | --- | --- |
-| ![](/media/bilder-lars.jpg) | Namn | Lars Larsson |
-| Födelseår |  | |
-| Civilstånd |  | |
-| Yrke |  | |
-| Spelat backgammon sedan |  | |
-| Medlemsnummer hos SBGF |  | |
-| Högsta ranking hos SBGF |  | |
-| Backgammonmeriter |  | |
-| Spelar på internet? |  | |
-| E-mail |  | |
-| MSN Messenger/ICQ |  | |
+```spelarprofil
+Namn: Lars Larsson
+Bild: /media/bilder-lars.jpg
+```
 
-Uppdaterad 12 August, 2004 20:29
+Uppdaterad 12 augusti 2004
