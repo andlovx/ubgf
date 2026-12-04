@@ -270,13 +270,69 @@
 }
 
 .markdown table:has(> tbody > tr:first-child details) :is(th, td) {
-  padding-left: 0.35rem;
-  padding-right: 0.35rem;
+  padding: 0.25rem 0.6rem;
+}
+
+/*
+ * Dense, like the old site: the table is only as wide as its columns, even on a
+ * wide screen where other tables fill the column, and the rows are low.
+ */
+.markdown > table:has(> tbody > tr:first-child details) {
+  width: max-content;
+}
+
+/* The numbers, Plats and Poäng to P/T, and their headings, are centred in their columns. */
+.markdown table:has(> tbody > tr:first-child details) thead th:is(:first-child, :nth-child(n + 3):nth-child(-n + 11)),
+.markdown tbody:has(> tr:first-child details) > tr:first-child > td:is(:first-child, :nth-child(n + 3):nth-child(-n + 11)) {
+  text-align: center;
+}
+
+/* 1:a and 2:a are headed as they are written, not in capitals. */
+.markdown table:has(> tbody > tr:first-child details) thead th:is(:nth-child(7), :nth-child(8)) {
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+/* 2:a a little to the left, closer to 1:a. */
+.markdown table:has(> tbody > tr:first-child details) tr:not(.limit) > :nth-child(8) {
+  padding-left: 0.2rem;
+  padding-right: 1rem;
+}
+
+/* Room on both sides of the pill (%, after P/T), in the heading as well as the rows. */
+.markdown table:has(> tbody > tr:first-child details) tr:not(.limit) > :nth-child(10) {
+  padding-right: 1rem;
+}
+
+.markdown table:has(> tbody > tr:first-child details) tr:not(.limit) > :nth-child(12) {
+  padding-left: 1.1rem;
+}
+
+/* The win percentage as a pill, close around its number. */
+.markdown table:has(> tbody > tr:first-child details) td[class^='percent'] {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+.markdown table:has(> tbody > tr:first-child details) td[class^='percent']::before {
+  inset: 50% 0 auto;
+  height: 1.3rem;
+  transform: translateY(-50%);
+  border-radius: 999px;
 }
 
 .markdown tbody:has(> tr:first-child details) > tr:not(:first-child) > * {
   padding-top: 0.25rem;
   padding-bottom: 0.25rem;
+}
+
+/*
+ * The names keep a column of their own width instead of taking most of the table's
+ * spare width, so that Poäng stands close to them; a very long name wraps.
+ */
+.markdown table:has(> tbody > tr:first-child details) tr > :nth-child(2) {
+  width: 8rem;
 }
 
 /* The dates in the opened rows stay on one line. */
@@ -407,6 +463,22 @@
 
 .markdown tbody:has(> tr:first-child details) > tr:last-child > :last-child {
   border-bottom-right-radius: 8px;
+}
+
+/*
+ * Every other date is a lighter band from Datum to Final, as the old site's grey
+ * rows: each row its own band, with a thin line of the box's colour between rows.
+ */
+/* Only while open: a collapsed row would still draw its border. */
+.markdown tbody:has(> tr:first-child details[open]) > tr:not(:first-child) > :not(:first-child) {
+  border-bottom: 2px solid var(--mui-palette-background-paper);
+}
+
+.markdown
+  tbody:has(> tr:first-child details)
+  > tr.shaded
+  > td:nth-child(n + 2):nth-child(-n + 7) {
+  background: #38383c;
 }
 
 /*
