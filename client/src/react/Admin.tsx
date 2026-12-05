@@ -18,6 +18,7 @@ import { api } from '../api/ApiClient';
 import type { Settings } from '../api/types';
 import { Menu } from '../menu/Menu';
 import { Applications } from './Applications';
+import { DiagramAdmin } from './DiagramAdmin';
 import { LibraryAdmin } from './LibraryAdmin';
 import { Page } from './Page';
 import { Players } from './Players';
@@ -125,13 +126,14 @@ const TABS = [
   { slug: 'ansokningar', label: 'Ansökningar' },
   { slug: 'turneringar', label: 'Turneringar' },
   { slug: 'spelare', label: 'Spelare' },
+  { slug: 'diagram', label: 'Diagram' },
   { slug: 'bibliotek', label: 'Bibliotek' },
   { slug: 'installningar', label: 'Inställningar' },
 ] as const;
 
 /**
  * The Admin page: users, applications for membership, tournaments, players, the
- * club's library and settings, each on a tab of its own. Below the tournaments tab is the editor
+ * rating diagrams, the club's library and settings, each on a tab of its own. Below the tournaments tab is the editor
  * of one tournament, `/admin/turneringar/<id>`, or `ny` for a new one. `/admin` opens the applications when some are waiting, so
  * the count in the header leads straight to them, and the users otherwise.
  */
@@ -190,6 +192,7 @@ export function Admin() {
       {tab.slug === 'turneringar' &&
         (item ? <TournamentEditor id={item === 'ny' ? undefined : item} /> : <Tournaments />)}
       {tab.slug === 'spelare' && <Players />}
+      {tab.slug === 'diagram' && <DiagramAdmin />}
       {tab.slug === 'bibliotek' && <LibraryAdmin />}
       {tab.slug === 'installningar' && (
         <Stack spacing={3}>

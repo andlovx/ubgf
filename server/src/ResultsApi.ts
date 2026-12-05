@@ -17,7 +17,7 @@ const MAX_SBGF_DAYS = 60;
 /**
  * The routes of the results administration, mounted under `/api/results`:
  * the tournaments, the players, the seasons of Poängjakten, fetching a
- * tournament from SBGF, and "Räkna om allt". All of them are for
+ * tournament from SBGF, the rating diagrams, and "Räkna om allt". All of them are for
  * administrators. Every change is checked by computing the results with it
  * before it is stored, and followed by a rebuild of the pages.
  */
@@ -50,6 +50,10 @@ export class ResultsApi {
 
     router.get('/seasons', this.getSeasons);
     router.put('/seasons', this.putSeasons);
+
+    router.get('/diagram', this.getDiagram);
+    router.put('/diagram', this.putDiagram);
+    router.post('/diagram/preview', this.previewDiagram);
 
     router.get('/status', this.getStatus);
     router.post('/rebuild', this.rebuild);
@@ -399,6 +403,55 @@ export class ResultsApi {
     }
     await this.store.saveSeasons(seasons);
     res.json({ seasons, status: await this.builder.rebuild() });
+  };
+
+  // --- the rating diagrams -------------------------------------------------------
+
+  private readonly getDiagram: RequestHandler = async (_req, res) => {
+    res.json(await this.store.diagram());
+  };
+
+  /** Checks the settings sent and that every player in them exists. */
+  private async parseDiagram(body: unknown, res: Parameters<RequestHandler>[1]) {
+    const settings = ResultsStore.parseDiagram(body);
+    if (typeof settings === 'string') {
+      res.status(400).json({ error: settings });
+      return undefined;
+    }
+    const names = new Set((await this.store.players()).map((player) => player.name));
+    const unknown = [...settings.under1600, ...settings.over1600].find(
+      (player) => !names.has(player.name),
+    );
+    if (unknown) {
+      res.status(400).json({ error: `${unknown.name} finns inte bland spelarna` });
+      return undefined;
+    }
+    return settings;
+  }
+
+  private readonly putDiagram: RequestHandler = async (req, res) => {
+    const settings = await this.parseDiagram(req.body, res);
+    if (!settings) return;
+    await this.store.saveDiagram(settings);
+    res.json({ settings, status: await this.builder.rebuild() });
+  };
+
+  /**
+   * The two diagrams as they would be with the settings sent, without storing
+   * them: what the administration shows while they are being changed.
+   */
+  private readonly previewDiagram: RequestHandler = async (req, res) => {
+    const settings = await this.parseDiagram(req.body, res);
+    if (!settings) return;
+    const input = await this.store.input();
+    input.diagram = settings;
+    try {
+      const results = await this.builder.compute(input);
+      res.json({ under1600: results.diagramUnder1600, over1600: results.diagramOver1600 });
+    } catch (err) {
+      if (!(err instanceof ResultsError)) throw err;
+      res.status(400).json({ error: err.message });
+    }
   };
 
   // --- räkna om allt --------------------------------------------------------------

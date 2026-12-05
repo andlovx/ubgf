@@ -170,6 +170,28 @@ export interface Season {
   end: string;
 }
 
+/** A player in a rating diagram, with the colour of their line. */
+export interface DiagramPlayer {
+  name: string;
+  /** Red, green and blue, 0 to 255. */
+  color: [number, number, number];
+}
+
+/** What the two rating diagrams show: from which year, and which players in which colours. */
+export interface DiagramSettings {
+  startYear: number;
+  under1600: DiagramPlayer[];
+  over1600: DiagramPlayer[];
+}
+
+/** A rating diagram as the server computes it. */
+export interface RatingDiagram {
+  /** One label per week with a tournament, written `year-week`. */
+  periods: string[];
+  /** In the order sent; `name` is the player's short name. */
+  players: { name: string; color: [number, number, number]; ratings: (number | null)[] }[];
+}
+
 /** What the last "Räkna om allt" did. */
 export interface RebuildStatus {
   at: string;
