@@ -142,7 +142,7 @@ export class ResultsPages {
     return [
       `## Uppsalarankingen${ResultsPages.asOf(results.lastTournamentDate)}`,
       '',
-      '[Ratinghistorik](/p/ovrigt/rankinghistorik) · [Diagram](/p/rankinglista/diagram)',
+      '[Diagram](/p/rankinglista/diagram) · [Ratinghistorik](/p/ovrigt/rankinghistorik)',
       '',
       '<table>',
       '<thead>',
