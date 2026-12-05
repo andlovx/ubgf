@@ -183,6 +183,11 @@
   text-align: left;
 }
 
+/* A cell written with align="center", such as the numbers on the ranking list. */
+.markdown :is(th, td)[align='center'] {
+  text-align: center;
+}
+
 /* Column headings as small grey capitals. A heading written in bold in a cell is one too. */
 .markdown th,
 .markdown table:not(:has(th)) tr:first-child > td > strong:only-child {
@@ -495,15 +500,27 @@
 }
 
 /*
- * A rise and a fall (classes "up" and "down"), such as the arrows and rating
- * changes on the ranking list: light for a rise and red for a fall.
+ * A rise and a fall (classes "up" and "down"), such as the rating changes on the
+ * ranking list: green for a rise and red for a fall, as on the old site, lighter
+ * to show on the dark background.
  */
-.markdown span.up {
-  color: var(--mui-palette-text-primary);
+.markdown :is(span.up, span.rise) {
+  color: #6cc070;
 }
 
-.markdown span.down {
+.markdown :is(span.down, span.fall) {
   color: #ee7b80;
+}
+
+/*
+ * The arrow after a rank on the ranking list (classes "rise" and "fall"), the old
+ * site's ➚ and ➘. Taken out of the flow, so the number stays centred in its column.
+ */
+.markdown :is(span.rise, span.fall) {
+  position: absolute;
+  margin-left: 0.4em;
+  font-size: 0.85em;
+  transform: translateY(0.1em);
 }
 
 /* Grey text (class "muted") for what counts less: in the PJ statistics, players with too few matches. */

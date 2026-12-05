@@ -125,11 +125,12 @@ export class ResultsPages {
   private ranking(results: Results): string {
     const rows: string[] = [];
     for (const row of results.ranking) {
+      // The old site's arrows, after the rank: up for a better place, down for a worse.
       const arrow =
         row.rankChange < 0
-          ? ' <span class="up">▲</span>'
+          ? '<span class="rise">➚</span>'
           : row.rankChange > 0
-            ? ' <span class="down">▼</span>'
+            ? '<span class="fall">➘</span>'
             : '';
       // A change too small to show with one decimal is left out.
       const amount = ResultsPages.number(Math.abs(row.change), 1);
@@ -138,8 +139,8 @@ export class ResultsPages {
           ? ''
           : `<span class="${row.change < 0 ? 'down' : 'up'}">${row.change < 0 ? '−' : '+'}${amount}</span>`;
       rows.push(
-        `<tr><td>${row.rank}${arrow}</td><td>${this.playerHtml(row.name, row.name)}</td>` +
-          `<td><strong>${Math.floor(row.rating)}</strong></td><td>${change}</td></tr>`,
+        `<tr><td align="center">${row.rank}${arrow}</td><td>${this.playerHtml(row.name, row.name)}</td>` +
+          `<td align="center"><strong>${Math.floor(row.rating)}</strong></td><td align="center">${change}</td></tr>`,
       );
       if (row.rank === CHAMPIONSHIP_PLACES && results.ranking.length > CHAMPIONSHIP_PLACES) {
         rows.push(
@@ -154,7 +155,7 @@ export class ResultsPages {
       '',
       '<table>',
       '<thead>',
-      '<tr><th>Placering</th><th>Namn</th><th>Rating</th><th>Förändring</th></tr>',
+      '<tr><th align="center">Placering</th><th>Namn</th><th align="center">Rating</th><th align="center">Förändring</th></tr>',
       '</thead>',
       '<tbody>',
       ...rows,

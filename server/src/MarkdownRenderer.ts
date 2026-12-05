@@ -44,9 +44,16 @@ export class MarkdownRenderer {
       td: MarkdownRenderer.CELL_CLASSES,
       // Green or red text for a rise or a fall, such as the changes on the ranking list,
       // and grey text for what counts less, such as a player with too few matches.
+      // And the arrows after a rank on the ranking list, for a better or worse place.
       // And a picture with its caption (see `figure`).
       // And the label and value of a fact in a player profile (PlayerProfile).
-      span: ['up', 'down', 'muted', 'figure', 'caption', 'profile-label', 'profile-value'],
+      span: [
+        'up',
+        'down',
+        'rise',
+        'fall',
+        'muted',
+        'figure', 'caption', 'profile-label', 'profile-value'],
       // Tournament brackets: one column per round, each with its matches.
       // And panels side by side, such as the explanations under Poängjakten.
       // And the parts of a player profile.
