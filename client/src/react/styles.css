@@ -739,3 +739,38 @@
 .markdown .profile ~ :is(ul, ol) > li {
   margin: 0.3rem 0;
 }
+
+/*
+ * A list of news (class "news", as on the page Arkiv), as a time line: a thin
+ * line down the left, a grey point on it before each piece of news, level with
+ * its first line, as the old site's pins, and the years as headings above their
+ * news. Pictures, which stand in paragraphs of their own, get no point.
+ */
+.markdown .news {
+  position: relative;
+}
+
+.markdown .news::before {
+  content: '';
+  position: absolute;
+  left: calc(-1.5rem + 4.5px);
+  top: 0.75rem;
+  bottom: 0.75rem;
+  width: 2px;
+  background: var(--mui-palette-divider);
+}
+
+.markdown .news > p:not(:has(> :is(img, .figure)), :has(> a > img)) {
+  position: relative;
+}
+
+.markdown .news > p:not(:has(> :is(img, .figure)), :has(> a > img))::before {
+  content: '';
+  position: absolute;
+  left: -1.5rem;
+  top: calc(0.5lh - 5.5px);
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--mui-palette-text-secondary);
+}

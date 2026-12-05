@@ -53,15 +53,21 @@ export class MarkdownRenderer {
         'rise',
         'fall',
         'muted',
-        'figure', 'caption', 'profile-label', 'profile-value'],
+        'figure',
+        'caption',
+        'profile-label',
+        'profile-value',
+      ],
       // Tournament brackets: one column per round, each with its matches.
       // And panels side by side, such as the explanations under Poängjakten.
       // And the parts of a player profile.
+      // And a list of news, each paragraph marked with a red point (the page Arkiv).
       div: [
         'bracket',
         'bracket-round',
         'panels',
         'panel',
+        'news',
         'profile',
         'profile-photo',
         'profile-head',
