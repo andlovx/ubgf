@@ -6,6 +6,7 @@ import type {
   BookWishInput,
   BookWithLoan,
   CatalogueBook,
+  DiagramSettings,
   LoanInput,
   SignupInput,
   Me,
@@ -14,6 +15,7 @@ import type {
   PageSummary,
   Player,
   PlayerRow,
+  RatingDiagram,
   RebuildStatus,
   RenderedPage,
   SbgfDraft,
@@ -202,6 +204,23 @@ export class ApiClient {
 
   saveSeasons(seasons: Season[]): Promise<{ seasons: Season[]; status: RebuildStatus }> {
     return this.call('PUT', '/api/results/seasons', seasons);
+  }
+
+  diagram(): Promise<DiagramSettings> {
+    return this.call('GET', '/api/results/diagram');
+  }
+
+  saveDiagram(
+    settings: DiagramSettings,
+  ): Promise<{ settings: DiagramSettings; status: RebuildStatus }> {
+    return this.call('PUT', '/api/results/diagram', settings);
+  }
+
+  /** The two diagrams as they would be with `settings`, without storing anything. */
+  previewDiagram(
+    settings: DiagramSettings,
+  ): Promise<{ under1600: RatingDiagram; over1600: RatingDiagram }> {
+    return this.call('POST', '/api/results/diagram/preview', settings);
   }
 
   /** The last "Räkna om allt", or null when none has run. */

@@ -4,57 +4,57 @@
     {
       "name": "Albert Baghdasarian",
       "color": [
-        123,
-        148,
-        192
+        121,
+        134,
+        203
       ]
     },
     {
       "name": "Ani Vardanyan",
       "color": [
-        130,
-        0,
-        130
+        149,
+        117,
+        205
       ]
     },
     {
       "name": "Dan Sandberg",
       "color": [
-        180,
-        180,
-        50
+        212,
+        225,
+        87
       ]
     },
     {
       "name": "Cilla Clark",
       "color": [
-        255,
-        0,
-        255
+        224,
+        64,
+        251
       ]
     },
     {
       "name": "Razmik Mehrabi",
       "color": [
-        253,
-        148,
-        124
+        255,
+        138,
+        101
       ]
     },
     {
       "name": "Siavash Hooshmand",
       "color": [
-        200,
-        120,
-        50
+        255,
+        167,
+        38
       ]
     },
     {
       "name": "Simon Olsson",
       "color": [
-        150,
-        150,
-        150
+        189,
+        189,
+        189
       ]
     }
   ],
@@ -62,49 +62,49 @@
     {
       "name": "Dennis Nilsson",
       "color": [
-        210,
-        105,
-        30
+        215,
+        168,
+        110
       ]
     },
     {
       "name": "Ali Marankoz",
       "color": [
-        255,
-        88,
-        93
+        239,
+        83,
+        80
       ]
     },
     {
       "name": "Patrick Kimari",
       "color": [
-        0,
-        100,
-        200
+        30,
+        136,
+        229
       ]
     },
     {
       "name": "Johan Norberg",
       "color": [
-        0,
-        220,
-        0
+        67,
+        160,
+        71
       ]
     },
     {
       "name": "Robert Karlsson",
       "color": [
-        120,
-        190,
-        235
+        79,
+        195,
+        247
       ]
     },
     {
       "name": "Dan Sandberg",
       "color": [
-        255,
-        155,
-        255
+        212,
+        225,
+        87
       ]
     }
   ]

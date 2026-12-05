@@ -11,6 +11,9 @@ import type {
 } from './resultsTypes.js';
 import { TournamentFile } from './TournamentFile.js';
 
+/** The most players one rating diagram shows; more lines could not be told apart. */
+const MAX_DIAGRAM_PLAYERS = 20;
+
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 
 /**
@@ -188,6 +191,54 @@ export class ResultsStore {
 
   async saveDiagram(settings: DiagramSettings): Promise<void> {
     await this.write(path.join('settings', 'diagram.json'), settings);
+  }
+
+  /**
+   * Checks what the two rating diagrams show, as the administration sends it.
+   * Returns it, or a message in Swedish. The names are checked against the
+   * players by the caller.
+   */
+  static parseDiagram(value: unknown): DiagramSettings | string {
+    if (typeof value !== 'object' || value === null) return 'Diagrammens inställningar saknas';
+    const record = value as Record<string, unknown>;
+    const startYear = record.startYear;
+    if (
+      !Number.isInteger(startYear) ||
+      (startYear as number) < 2000 ||
+      (startYear as number) > 2100
+    ) {
+      return 'Startåret måste vara ett år, till exempel 2022';
+    }
+    const list = (item: unknown, title: string): DiagramPlayer[] | string => {
+      if (!Array.isArray(item)) return `Spelarna i ${title} saknas`;
+      if (item.length > MAX_DIAGRAM_PLAYERS) {
+        return `${title} kan visa högst ${MAX_DIAGRAM_PLAYERS} spelare`;
+      }
+      const players: DiagramPlayer[] = [];
+      for (const entry of item as { name?: unknown; color?: unknown }[]) {
+        const color = entry?.color;
+        if (typeof entry?.name !== 'string' || entry.name.trim() === '') {
+          return `En spelare i ${title} saknar namn`;
+        }
+        if (
+          !Array.isArray(color) ||
+          color.length !== 3 ||
+          !color.every((c) => Number.isInteger(c) && c >= 0 && c <= 255)
+        ) {
+          return `${entry.name} har ingen giltig färg i ${title}`;
+        }
+        if (players.some((player) => player.name === entry.name)) {
+          return `${entry.name} finns två gånger i ${title}`;
+        }
+        players.push({ name: entry.name, color: color as [number, number, number] });
+      }
+      return players;
+    };
+    const under1600 = list(record.under1600, 'diagrammet Under 1600');
+    if (typeof under1600 === 'string') return under1600;
+    const over1600 = list(record.over1600, 'diagrammet Över 1600');
+    if (typeof over1600 === 'string') return over1600;
+    return { startYear: startYear as number, under1600, over1600 };
   }
 
   private static diagramPlayers(value: unknown): DiagramPlayer[] {
