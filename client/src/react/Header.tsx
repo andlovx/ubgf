@@ -28,6 +28,18 @@ const LINK = {
   fontSize: '1rem',
   '&.active': { color: brand.ink, textDecoration: 'underline', textUnderlineOffset: '6px' },
 };
+/** The other pages, under the main menu: smaller, greyer and closer together. */
+const SECONDARY = {
+  ...LINK,
+  color: 'text.secondary',
+  fontSize: '0.875rem',
+  minWidth: 0,
+  py: 0,
+  lineHeight: 1.75,
+  '&.active': { ...LINK['&.active'], color: brand.soft },
+};
+/** How many of the other pages stand in each row under the main menu. */
+const SECONDARY_ROW = 7;
 /** "Logga in" is a plain underlined link, like the other links of the site. */
 const LOGIN = {
   color: brand.ink,
@@ -44,8 +56,9 @@ function nameLines(name: string): [string, string] {
 }
 
 /**
- * The site header. Wide screens show the main menu inline (the other pages are
- * in the footer); narrow screens show every page in a drawer.
+ * The site header, which stays at the top as the page scrolls. Wide screens show
+ * the main menu inline, with the other pages in rows under it; narrow screens
+ * show every page in a drawer.
  */
 export function Header() {
   const { user, settings, pages, applications, refresh } = useSession();
@@ -65,14 +78,21 @@ export function Header() {
     navigate('/');
   }
 
+  // The other pages, in rows under the main menu. Not the home page: the logo leads there.
+  const secondary = menu.other.filter((link) => link.to !== '/');
+  const rows = Array.from({ length: Math.ceil(secondary.length / SECONDARY_ROW) }, (_, row) =>
+    secondary.slice(row * SECONDARY_ROW, (row + 1) * SECONDARY_ROW),
+  );
+
   return (
-    // Positioned and given the app bar's z-index, so that it lies above the falling
-    // snow (react/Snow.tsx) and no snow falls over the header.
+    // Stays at the top while the page scrolls. Positioned and given the app bar's z-index,
+    // so that it lies above the falling snow (react/Snow.tsx) and no snow falls over it.
     <AppBar
-      position="relative"
+      position="sticky"
       elevation={0}
       sx={{
         ...BAND,
+        top: 0,
         zIndex: 'appBar',
         borderTop: `2px solid ${brand.line}`,
         borderBottom: `3px solid ${brand.line}`,
@@ -116,17 +136,31 @@ export function Header() {
           {/* Wide screens: everything inline. */}
           <Box sx={{ display: { xs: 'none', md: 'flex' }, flex: 1, alignItems: 'center', gap: 1 }}>
             {/* Centred in the space left over, so that half of it is between the name and the
-                menu and half between the menu and the account. */}
-            <Box
-              component="nav"
-              aria-label="Sidor"
-              sx={{ display: 'flex', flex: 1, flexWrap: 'wrap', justifyContent: 'center' }}
-            >
-              {menu.main.map((link) => (
-                <Button key={link.to} {...menuLinkProps(link)} sx={LINK}>
-                  {link.label}
-                </Button>
-              ))}
+                menus and half between the menus and the account. The other pages stand in
+                rows under the main menu, beginning under its first link. */}
+            <Box sx={{ display: 'flex', flex: 1, justifyContent: 'center' }}>
+              <Box sx={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start' }}>
+                <Box component="nav" aria-label="Sidor" sx={{ display: 'flex', flexWrap: 'wrap' }}>
+                  {menu.main.map((link) => (
+                    <Button key={link.to} {...menuLinkProps(link)} sx={LINK}>
+                      {link.label}
+                    </Button>
+                  ))}
+                </Box>
+                {rows.length > 0 && (
+                  <Box component="nav" aria-label="Fler sidor">
+                    {rows.map((row, index) => (
+                      <Box key={index} sx={{ display: 'flex' }}>
+                        {row.map((link) => (
+                          <Button key={link.to} {...menuLinkProps(link)} sx={SECONDARY}>
+                            {link.label}
+                          </Button>
+                        ))}
+                      </Box>
+                    ))}
+                  </Box>
+                )}
+              </Box>
             </Box>
             {/* Everything about the visitor in one place: a menu when logged in. */}
             {user ? (

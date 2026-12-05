@@ -3,9 +3,9 @@ import { Menu } from '../menu/Menu';
 import { useSession } from './session';
 
 /**
- * Whether the page shown stands in the town: the home page, and the pages the
- * footer links to. They have the silhouette of Uppsala above the footer, with
- * the links in its castle, and the snow when it is turned on.
+ * Whether the page shown stands in the town: the home page, and the other pages
+ * (those under the header's main menu, Menu.other). They end with the
+ * silhouette of Uppsala, and have the snow when it is turned on.
  */
 export function useTown(): boolean {
   const { pages, settings } = useSession();
