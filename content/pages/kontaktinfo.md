@@ -4,8 +4,6 @@ visibility: public
 ---
 #### Om du har några frågor gällande Uppsala Backgammonförening kan du kontakta någon av följande:
 
-![](/media/bilder-3demail.gif)
-
 [Johan Norberg](mailto:johan.norberg@lfv.se), Ordförande, styrelseledamot, tävlingsansvarig och webbfixare  
 [Mikael Nilsson](mailto:micke@ubgf.se?subject=Uppsala%20Backgammonf%C3%B6rening), kassör, bollplank och webbfixare  
 [Robert Karlsson](mailto:uforobban@hotmail.com?subject=Backgammonb%C3%B6cker), Styrelseledamot  

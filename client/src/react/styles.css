@@ -70,24 +70,15 @@
 }
 
 /*
- * The home page: the opening paragraph large and in the serif, spanning the
- * page, and the rest in a readable column. Pictures stay in the flow of the
- * text, below the paragraph they belong to, aligned with it on the left.
+ * The home page: its text in a readable column, as large as the text pages'.
+ * Pictures stay in the flow of the text, below the paragraph they belong to,
+ * aligned with it on the left.
  */
-.markdown.home > p:first-child {
-  max-width: 62rem;
-  color: var(--mui-palette-text-primary);
-  font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
-  font-size: clamp(1.35rem, 1rem + 1.4vw, 1.9rem);
-  line-height: 1.4;
-  letter-spacing: -0.01em;
-}
-
 .markdown.home > :is(p, ul, ol) {
   font-size: 1.4rem;
 }
 
-.markdown.home > :not(:first-child) {
+.markdown.home > * {
   max-width: 36rem;
 }
 
