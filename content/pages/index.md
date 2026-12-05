@@ -4,15 +4,11 @@ visibility: public
 ---
 **Grattis till vinnaren av [den totala Poängjakten Våren 2026](/p/pj-statistik/statistik-varen-26) [Robert Karlsson](/p/spelarprofiler/robertk) samt vinnaren av [Poängjaktens slutspel våren 2026](/p/turneringar/2026-2026-06-11-1830-torsdagsturnering), [Albert Baghdasarian](/p/spelarprofiler/albertb), som i slutspelets final besegrade [Johan Norberg](/p/spelarprofiler/johan). Hur Poängjaktslutspelet spelades ser ni [här](/p/turneringar/2026-2026-06-11-1830-torsdagsturnering).**
 
-![](/media/pj-pj2026-pj-vinnare-vt26.jpg "Vinnaren av vårens poängjakt 2026, [Robert Karlsson](/p/spelarprofiler/robertk)")
-
-![](/media/pj-pj2026-pj-slutspelsvinnare-vt26.jpg "Vinnaren av vårens Poängjaktsslutspel 2026, [Albert Baghdasarian](/p/spelarprofiler/albertb)")
+![](/media/pj-pj2026-pj-vinnare-vt26.jpg "Vinnaren av vårens poängjakt 2026, [Robert Karlsson](/p/spelarprofiler/robertk)") ![](/media/pj-pj2026-pj-slutspelsvinnare-vt26.jpg "Vinnaren av vårens Poängjaktsslutspel 2026, [Albert Baghdasarian](/p/spelarprofiler/albertb)")
 
 **Grattis till vinnarna av Nyårsrullen 2026,  Mohamad Omid Badiei som vann Main (finalmotståndaren var Daniel Robertsson) och Sara som vann Consolation (Finalmotståndare Zhina Bergström) [Här ser ni hur Main spelades](/p/nr/nr2026-nr-2026-main) och [här ser ni hur Consolation spelades.](/p/nr/nr2026-nr-2026-consolation)**
 
-![](/media/nr-nr2026-nr-vinnare-2026.jpg "Vinnaren av Nyårsrullen 2026, Mohamad Omid Badiei")
-
-![](/media/nr-nr2026-nr-consolationvinnare-2026.jpg "Vinnaren av Nyårsrullen 2026 Consolation, Sara")
+![](/media/nr-nr2026-nr-vinnare-2026.jpg "Vinnaren av Nyårsrullen 2026, Mohamad Omid Badiei") ![](/media/nr-nr2026-nr-consolationvinnare-2026.jpg "Vinnaren av Nyårsrullen 2026 Consolation, Sara")
 
 **KM 2025. Grattis till vinnaren av 2025 års Klubbmästerskap, [Micke Nilsson](/p/spelarprofiler/micke), som i finalen besegrade [Daniel Robertsson](/p/spelarprofiler/robertk) . Hur KM spelades ser ni [här](/p/turneringar/2025-2025-10-18-1230-ubgf-klubbmasterskap).**
 
@@ -48,9 +44,7 @@ visibility: public
 
 **Grattis till vinnaren av den totala [Poängjakten hösten 2023](/p/pj-historik/jakten-hosten-23), [Patrick Kimari](/p/spelarprofiler/patrick) samt vinnaren av Poängjaktens slutspel hösten 2023, [Johan Norberg](/p/spelarprofiler/johan), som i slutspelets final besegrade [Robert Karlsson](/p/spelarprofiler/robertk)**. **Hur Poängjaktslutspelet spelades ser ni här.**
 
-![](/media/pj-pj2023-pj-vinnare-ht23.jpg "Vinnaren av höstens poängjakt 2023, [Patrick Kimari](/p/spelarprofiler/joakim)")
-
-![](/media/pj-slutspel-pjslutspelhost23-slutspelsvinnare-ht23.jpg "Vinnaren av höstens Poängjaktsslutspel 2023, [Johan Norberg](/p/spelarprofiler/johan)")
+![](/media/pj-pj2023-pj-vinnare-ht23.jpg "Vinnaren av höstens poängjakt 2023, [Patrick Kimari](/p/spelarprofiler/joakim)") ![](/media/pj-slutspel-pjslutspelhost23-slutspelsvinnare-ht23.jpg "Vinnaren av höstens Poängjaktsslutspel 2023, [Johan Norberg](/p/spelarprofiler/johan)")
 
 **[Uppsalamästerskapet 2023](/p/um/um2023-um2023)** spelades 231119. Stort grattis till **[Johan Norberg](/p/spelarprofiler/johan)**, som i finalen vann mot **[Dennis Nilsson](/p/spelarprofiler/dennis)**! Klicka på länken eller bilden för att se hur turneringen spelades. Johan vann därmed också sitt andra raka Uppsalamästerskap.
 
@@ -107,9 +101,7 @@ Vi har numera även en Youtube-kanal där vi livestreamar matcher från våra tu
 
 **Grattis till vinnaren av den totala [Poängjakten hösten 2022](/p/pj-historik/jakten-hosten-22), [Micke Nilsson](/p/spelarprofiler/micke) samt vinnaren av [Poängjaktens slutspel hösten 2022](/p/pj-slutspel/pjslutspelhost22-poangjaktsslutspeletht22), [Siavash Hooshmand](/p/spelarprofiler/sia), som i slutspelets final besegrade [Razmik Mehrabi](/p/spelarprofiler/razmik)**. **Hur Poängjaktslutspelet spelades ser ni [här](/p/pj-slutspel/pjslutspelhost22-poangjaktsslutspeletht22).**
 
-![](/media/pj-pj2022-pj-vinnare-ht22.jpg "Vinnaren av höstens poängjakt 2022, [Micke Nilsson](/p/spelarprofiler/micke)")
-
-![](/media/pj-slutspel-pjslutspelhost22-slutspelsvinnare-ht22.jpg "Vinnaren av höstens Poängjaktsslutspel 2022, [Siavash Hooshmand](/p/spelarprofiler/sia)")
+![](/media/pj-pj2022-pj-vinnare-ht22.jpg "Vinnaren av höstens poängjakt 2022, [Micke Nilsson](/p/spelarprofiler/micke)") ![](/media/pj-slutspel-pjslutspelhost22-slutspelsvinnare-ht22.jpg "Vinnaren av höstens Poängjaktsslutspel 2022, [Siavash Hooshmand](/p/spelarprofiler/sia)")
 
 **KM 2022 . Grattis till vinnaren av 2022 års Klubbmästerskap,  [Ali Marankoz](/p/spelarprofiler/ali), som i finalen besegrade [Robert Karlsson](/p/spelarprofiler/robertk) i main. Consolationfinalen vanns av  [Dan Sandberg](/p/spelarprofiler/dan) , som besegrade Anders Lövgren i den finalen. Hur KM spelades ser ni [här](/p/km/km2022-km2022).**
 
@@ -121,9 +113,7 @@ Vi har numera även en Youtube-kanal där vi livestreamar matcher från våra tu
 
 **Grattis till vinnarna av Nyårsrullen, Thomas Rönn som vann Main (finalmotståndaren var Pelle Stenberg) och Annelie Skoglund, som vann Consolation (Finalmotståndare [Johan Norberg](/p/spelarprofiler/johan)) [Här ser ni hur Main spelades](/p/turneringar/2022-w01-2022-01-08-1200-nyarsrullen-2022-main) och [här ser ni hur Consolation spelades.](/p/turneringar/2022-w01-2022-01-08-1400-nyarsrullen-2022-consolation)**
 
-![](/media/nr-nr2022-nr-main-vinnare.jpg "Vinnaren Nyårsrullen Main 2022, Thomas Rönn")
-
-![](/media/nr-nr2022-nr-consolation-vinnare.jpg "Vinnaren Nyårsrullen Consolation 2022, Annelie Skoglund")
+![](/media/nr-nr2022-nr-main-vinnare.jpg "Vinnaren Nyårsrullen Main 2022, Thomas Rönn") ![](/media/nr-nr2022-nr-consolation-vinnare.jpg "Vinnaren Nyårsrullen Consolation 2022, Annelie Skoglund")
 
 **Årsmöte och Nyårsrullen 2022! OBS! Allt detta är tills vidare preliminärt då nya rekommendationer/restriktioner kring Covid kan komma att innebära ändringar!  
 **  

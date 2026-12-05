@@ -70,26 +70,22 @@
 }
 
 /*
- * The home page: its text in a readable column, as large as the text pages'.
- * Pictures stay in the flow of the text, below the paragraph they belong to,
- * aligned with it on the left.
+ * The home page: its text as large as the text pages', in a column wider than
+ * theirs, so that the pictures of a piece of news can stand side by side under
+ * it. Pictures stay in the flow of the text, aligned with it on the left.
  */
 .markdown.home > :is(p, ul, ol) {
   font-size: 1.4rem;
 }
 
 .markdown.home > * {
-  max-width: 36rem;
+  max-width: 62rem;
 }
 
 .markdown.home :is(img, .figure) {
   margin-left: 0;
 }
 
-/* Pictures side by side may use the whole width. */
-.markdown.home > p:has(> :is(img, .figure) ~ :is(img, .figure)) {
-  max-width: none;
-}
 
 .markdown img {
   display: block;
