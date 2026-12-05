@@ -99,7 +99,7 @@ describe('the results administration', () => {
 
     const ranking = await pages.get('rankinglista');
     expect(ranking?.markdown).toContain(`per ${TODAY}`);
-    expect(ranking?.markdown).toContain('<tr><td>1</td><td>Bo</td>');
+    expect(ranking?.markdown).toContain('<tr><td align="center">1</td><td>Bo</td>');
     const page = await pages.get(`turneringar/${TODAY.slice(0, 4)}-${id}`);
     expect(page?.html).toContain('bracket-champion');
     expect((await pages.get('poangjakten'))?.markdown).toContain(
