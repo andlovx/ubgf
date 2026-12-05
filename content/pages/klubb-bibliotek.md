@@ -2,6 +2,8 @@
 title: Bibliotek
 visibility: public
 ---
+# Bibliotek
+
 Klubben har ett bibliotek med böcker om backgammon, som alla aktiva medlemmar kan låna utan kostnad. Här ser du vilka böcker som finns och vilka som är lediga just nu.
 
 Tanken är att böckerna återlämnas vid kalenderårets slut så att inte någon bok finns hemma hos någon alltför länge och då riskerar att försvinna.
