@@ -1,11 +1,10 @@
 import Box from '@mui/material/Box';
 import { useTown } from './useTown';
-import { brand } from './theme';
 
 /**
  * The silhouette of Uppsala at the bottom of the pages where the town stands
  * (useTown): the home page and the pages the header links to.
- * The town stands on a strip of ground in the same colour. Other pages end
+ * The page ends with the artwork's own ground below the hill. Other pages end
  * without it. The links to the pages are all in the header.
  */
 export function Footer() {
@@ -32,12 +31,6 @@ export function Footer() {
           objectFit: 'cover',
           objectPosition: 'center bottom',
         }}
-      />
-      <Box
-        // The ground: snow does not fall through it (react/Snow.tsx). It continues the
-        // silhouette's ground without a seam.
-        data-snow="ground"
-        sx={{ bgcolor: brand.ground, mt: '-1px', height: 48 }}
       />
     </Box>
   );
