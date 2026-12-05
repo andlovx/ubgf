@@ -56,7 +56,7 @@ export const SETTING_DEFAULTS = {
   /** Slugs of the pages in the header's main menu, in order, comma-separated. */
   main_menu: 'turneringar,poangjakten,rankinglista,klubb-bibliotek,youtube,facebook',
   /**
-   * Slugs of the pages the footer lists first, in order, comma-separated; the
+   * Slugs of the pages listed first under the main menu, in order, comma-separated; the
    * other pages follow in alphabetical order. The home page's slug makes a link
    * to the site's root.
    */

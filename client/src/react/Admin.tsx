@@ -83,7 +83,7 @@ function SettingsForm() {
             <TextField
               {...params}
               label="Huvudmeny"
-              helperText="Visas överst på sidan, i den här ordningen. Övriga sidor visas i sidfoten."
+              helperText="Visas överst på sidan, i den här ordningen. Övriga sidor visas på raderna under den."
             />
           )}
         />
@@ -103,8 +103,8 @@ function SettingsForm() {
           renderInput={(params) => (
             <TextField
               {...params}
-              label="Sidfot"
-              helperText="Visas först i sidfoten, i den här ordningen. Övriga sidor följer i bokstavsordning."
+              label="Övriga sidor"
+              helperText="Visas först på raderna under huvudmenyn, i den här ordningen. Övriga följer i bokstavsordning."
             />
           )}
         />
