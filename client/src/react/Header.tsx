@@ -39,7 +39,7 @@ const SECONDARY = {
   '&.active': { ...LINK['&.active'], color: brand.soft },
 };
 /** How many of the other pages stand in each row under the main menu. */
-const SECONDARY_ROW = 7;
+const SECONDARY_ROW = 8;
 /** "Logga in" is a plain underlined link, like the other links of the site. */
 const LOGIN = {
   color: brand.ink,
