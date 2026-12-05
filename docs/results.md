@@ -42,7 +42,7 @@ The arithmetic follows the earlier program step by step, including where it roun
 
 | page                                                 | content                                                                |
 | ---------------------------------------------------- | ---------------------------------------------------------------------- |
-| `rankinglista`, `rankinglista/diagram-1599`, `-1600` | The ranking and the two diagrams.                                      |
+| `rankinglista`, `rankinglista/diagram`               | The ranking, and the two diagrams on one page (it replaces the pages `diagram-1599` and `-1600`, which a rebuild removes). |
 | `ovrigt/rankinghistorik`                             | Every rated match, and the start ratings.                              |
 | `poangjakten`                                        | The current season, with the play-off line.                            |
 | `pj-statistik/statistik-<varen                       | hosten>-<yy>`                                                          | Each season's standings.   |

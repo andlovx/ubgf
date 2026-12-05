@@ -37,7 +37,7 @@ Scans all Markdown pages for links to the old site, imports what they point to, 
 - Linked pages become pages in sub directories named after their old folder: `spelarprofiler/johan.md`, `km/kmbilder2006.md`. Pages from `Statistikhistorik` go to `pj-statistik/`, and pages without a folder to `ovrigt/`.
 - Linked documents (PDF, Word, Excel) are copied to `content/images/files/` and served from `/media/files/`.
 - Linked images are copied to `content/images/`.
-- The two rating diagrams become pages with a chart block: `rankinglista/diagram-1599` and `rankinglista/diagram-1600`.
+- The two rating diagrams become pages with a chart block: `rankinglista/diagram-1599` and `rankinglista/diagram-1600`. "Räkna om allt" replaces them with one page, `rankinglista/diagram`.
 - Links to pages and images the old site no longer has become plain text (images are removed), and so do links into `XGMatches`, whose match replays cannot be converted.
 
 Each run follows the links of the pages that exist when it starts, so it reaches one level further into the old site every time; `--all` repeats until a run imports nothing new. Whatever still cannot be imported is listed as a warning, and `--unlink-rest` then removes those links, keeping their text.

@@ -6,9 +6,7 @@ visibility: public
 
 [Ratinghistorik](/p/ovrigt/rankinghistorik)
 
-[Diagram < 1600](/p/rankinglista/diagram-1599)
-
-[Diagram >= 1600](/p/rankinglista/diagram-1600)
+[Diagram](/p/rankinglista/diagram)
 
 | **Placering** | **Namn** | **Rating** |
 | --- | --- | --- |
