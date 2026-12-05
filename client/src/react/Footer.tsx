@@ -4,7 +4,7 @@ import { brand } from './theme';
 
 /**
  * The silhouette of Uppsala at the bottom of the pages where the town stands
- * (useTown): the home page and the pages linked under the header's main menu.
+ * (useTown): the home page and the pages the header links to.
  * The town stands on a strip of ground in the same colour. Other pages end
  * without it. The links to the pages are all in the header.
  */
