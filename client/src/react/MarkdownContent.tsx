@@ -64,7 +64,7 @@ export function MarkdownContent({
       {/* The server sanitizes rendered markdown (server/src/MarkdownRenderer.ts). */}
       <div
         ref={container}
-        // The home page sets its opening paragraph large and the rest in a narrower column;
+        // The home page sets its text in a readable column, pictures side by side wider;
         // text pages set their text as large as the home page's.
         className={home ? 'markdown home' : text ? 'markdown text' : 'markdown'}
         dangerouslySetInnerHTML={{ __html: html }}
