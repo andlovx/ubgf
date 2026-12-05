@@ -92,7 +92,7 @@ describe('the results administration', () => {
       .expect(403);
   });
 
-  it('previews and saves the rating diagrams', async () => {
+  it('previews and saves the rating diagram', async () => {
     const admin = await agentFor(ADMIN);
     await admin
       .post('/api/results/tournaments')
@@ -100,15 +100,18 @@ describe('the results administration', () => {
       .expect(201);
     const settings = {
       startYear: Number(TODAY.slice(0, 4)),
-      under1600: [{ name: 'Anna Andersson', color: [239, 83, 80] }],
-      over1600: [{ name: 'Bo', color: [30, 136, 229] }],
+      players: [
+        { name: 'Anna Andersson', color: [239, 83, 80] },
+        { name: 'Bo', color: [30, 136, 229] },
+      ],
     };
 
     const preview = await admin.post('/api/results/diagram/preview').send(settings).expect(200);
-    expect(preview.body.under1600.players[0]).toMatchObject({ name: 'Anna', color: [239, 83, 80] });
-    expect(preview.body.under1600.periods.length).toBe(1);
+    expect(preview.body.diagram.players[0]).toMatchObject({ name: 'Anna', color: [239, 83, 80] });
+    expect(preview.body.diagram.players[1]).toMatchObject({ name: 'Bo' });
+    expect(preview.body.diagram.periods.length).toBe(1);
     // A preview stores nothing.
-    expect((await admin.get('/api/results/diagram').expect(200)).body.under1600).toEqual([]);
+    expect((await admin.get('/api/results/diagram').expect(200)).body.players).toEqual([]);
 
     const saved = await admin.put('/api/results/diagram').send(settings).expect(200);
     expect(saved.body.status.ok).toBe(true);
@@ -118,15 +121,15 @@ describe('the results administration', () => {
 
   it('refuses diagram settings with an unknown player or a bad colour', async () => {
     const admin = await agentFor(ADMIN);
-    const base = { startYear: 2022, under1600: [], over1600: [] };
+    const base = { startYear: 2022, players: [] };
     const unknown = await admin
       .put('/api/results/diagram')
-      .send({ ...base, over1600: [{ name: 'Okänd', color: [1, 2, 3] }] })
+      .send({ ...base, players: [{ name: 'Okänd', color: [1, 2, 3] }] })
       .expect(400);
     expect(unknown.body.error).toBe('Okänd finns inte bland spelarna');
     await admin
       .put('/api/results/diagram')
-      .send({ ...base, under1600: [{ name: 'Bo', color: [300, 0, 0] }] })
+      .send({ ...base, players: [{ name: 'Bo', color: [300, 0, 0] }] })
       .expect(400);
     await admin
       .post('/api/results/diagram/preview')

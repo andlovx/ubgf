@@ -8,7 +8,8 @@ export class MarkdownLayout {
   /**
    * Whether a page needs the wide column: when it has a table of five columns
    * or more, such as the rating history, or a tournament bracket of four rounds
-   * or more, or a player profile, whose facts stand beside its picture. Text
+   * or more, or a player profile, whose facts stand beside its picture, or a
+   * chart, such as the rating diagram, whose lines need the width. Text
    * reads best in the narrow column, so other pages keep it.
    *
    * The HTML is the server's sanitized output, which writes each row as
@@ -18,6 +19,7 @@ export class MarkdownLayout {
   static wantsWideColumn(html: string): boolean {
     if ((html.match(/class="bracket-round"/g) ?? []).length >= WIDE_BRACKET_ROUNDS) return true;
     if (html.includes('<div class="profile">')) return true;
+    if (html.includes('class="language-chart"')) return true;
     for (const [, row] of html.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)) {
       if ((row!.match(/<t[dh][\s>]/g) ?? []).length >= WIDE_TABLE_COLUMNS) return true;
     }

@@ -1,6 +1,6 @@
 {
   "startYear": 2022,
-  "under1600": [
+  "players": [
     {
       "name": "Albert Baghdasarian",
       "color": [
@@ -52,13 +52,11 @@
     {
       "name": "Simon Olsson",
       "color": [
-        189,
-        189,
-        189
+        158,
+        157,
+        36
       ]
-    }
-  ],
-  "over1600": [
+    },
     {
       "name": "Dennis Nilsson",
       "color": [
@@ -97,14 +95,6 @@
         79,
         195,
         247
-      ]
-    },
-    {
-      "name": "Dan Sandberg",
-      "color": [
-        212,
-        225,
-        87
       ]
     }
   ]

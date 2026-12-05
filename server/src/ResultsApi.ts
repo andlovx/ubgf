@@ -17,7 +17,7 @@ const MAX_SBGF_DAYS = 60;
 /**
  * The routes of the results administration, mounted under `/api/results`:
  * the tournaments, the players, the seasons of Poängjakten, fetching a
- * tournament from SBGF, the rating diagrams, and "Räkna om allt". All of them are for
+ * tournament from SBGF, the rating diagram, and "Räkna om allt". All of them are for
  * administrators. Every change is checked by computing the results with it
  * before it is stored, and followed by a rebuild of the pages.
  */
@@ -405,7 +405,7 @@ export class ResultsApi {
     res.json({ seasons, status: await this.builder.rebuild() });
   };
 
-  // --- the rating diagrams -------------------------------------------------------
+  // --- the rating diagram --------------------------------------------------------
 
   private readonly getDiagram: RequestHandler = async (_req, res) => {
     res.json(await this.store.diagram());
@@ -419,9 +419,7 @@ export class ResultsApi {
       return undefined;
     }
     const names = new Set((await this.store.players()).map((player) => player.name));
-    const unknown = [...settings.under1600, ...settings.over1600].find(
-      (player) => !names.has(player.name),
-    );
+    const unknown = settings.players.find((player) => !names.has(player.name));
     if (unknown) {
       res.status(400).json({ error: `${unknown.name} finns inte bland spelarna` });
       return undefined;
@@ -437,7 +435,7 @@ export class ResultsApi {
   };
 
   /**
-   * The two diagrams as they would be with the settings sent, without storing
+   * The diagram as it would be with the settings sent, without storing
    * them: what the administration shows while they are being changed.
    */
   private readonly previewDiagram: RequestHandler = async (req, res) => {
@@ -447,7 +445,7 @@ export class ResultsApi {
     input.diagram = settings;
     try {
       const results = await this.builder.compute(input);
-      res.json({ under1600: results.diagramUnder1600, over1600: results.diagramOver1600 });
+      res.json({ diagram: results.diagram });
     } catch (err) {
       if (!(err instanceof ResultsError)) throw err;
       res.status(400).json({ error: err.message });

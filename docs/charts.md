@@ -29,6 +29,8 @@ Edit the page in the Markdown mode and add a block like this:
 | `series[].label` | yes | The series' name, shown in the legend and the tooltip. |
 | `series[].data` | yes | One number per label, in the same order. `null` leaves a gap; a line joins the points on either side. |
 | `series[].color` | no | `#rrggbb` or `#rgb`. Without it the theme picks a colour. |
+| `height` | no | The chart's height in pixels, 200 to 1000. Without it, 380. |
+| `yStep` | no | The distance between the values on the y-axis, such as `100`. Without it the chart chooses. |
 
 The content must be valid JSON: double quotes, no trailing commas, no comments. Texts are at most 200 characters.
 
@@ -36,7 +38,7 @@ The preview in the editor shows the chart, or a message saying what is wrong wit
 
 A page with a chart opens in the Markdown mode, because the formatted editor cannot show a chart. It says so in a notice.
 
-The charts follow the site's colours and fit the width of the screen. On a chart with many labels, such as one point per week, the x-axis shows only some of them, spaced evenly; pointing at the chart shows each value.
+The charts follow the site's colours and fit the width of the screen. A page with a chart is shown in the wide column. On a chart with many labels, such as one point per week, the x-axis shows only some of them, spaced evenly. Pointing at a line chart shows the values of the lines near the pointer, or of the nearest line, not of every line (`react/NearestTooltip.tsx`): with many lines, such as the rating diagram, a list of them all would cover the chart. A bar chart shows every value.
 
 ## How it works
 

@@ -93,10 +93,14 @@ export class ResultsImporter {
         name: ResultsImporter.name(player.name),
         color: (player.color as number[]).slice(0, 3) as [number, number, number],
       }));
+    // The old program drew two diagrams; here they are one, each player once.
+    const seen = new Set<string>();
     const diagram = {
       startYear: Number(start['start-year']),
-      under1600: await players('diagram-1599.edn'),
-      over1600: await players('diagram-1600.edn'),
+      players: [
+        ...(await players('diagram-1599.edn')),
+        ...(await players('diagram-1600.edn')),
+      ].filter((player) => !seen.has(player.name) && seen.add(player.name)),
     };
     await this.write(path.join('settings', 'diagram.json'), 'the diagram settings', () =>
       this.store.saveDiagram(diagram),

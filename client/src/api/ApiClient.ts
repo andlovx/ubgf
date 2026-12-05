@@ -216,10 +216,8 @@ export class ApiClient {
     return this.call('PUT', '/api/results/diagram', settings);
   }
 
-  /** The two diagrams as they would be with `settings`, without storing anything. */
-  previewDiagram(
-    settings: DiagramSettings,
-  ): Promise<{ under1600: RatingDiagram; over1600: RatingDiagram }> {
+  /** The diagram as it would be with `settings`, without storing anything. */
+  previewDiagram(settings: DiagramSettings): Promise<{ diagram: RatingDiagram }> {
     return this.call('POST', '/api/results/diagram/preview', settings);
   }
 

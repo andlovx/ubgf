@@ -12,6 +12,9 @@ const TYPES: readonly ChartType[] = ['line', 'bar'];
 const MAX_SERIES = 30;
 const MAX_POINTS = 5000;
 const MAX_TEXT = 200;
+/** The height a chart may ask for, in pixels; without one it is 380. */
+const MIN_HEIGHT = 200;
+const MAX_HEIGHT = 1000;
 const COLOR = /^#(?:[0-9a-f]{3}|[0-9a-f]{6})$/i;
 
 /**
@@ -31,6 +34,10 @@ export class ChartSpec {
     readonly title: string | undefined,
     readonly labels: string[],
     readonly series: ChartSeries[],
+    /** In pixels; undefined for the default. */
+    readonly height: number | undefined,
+    /** The distance between the values on the y-axis; undefined lets the chart choose. */
+    readonly yStep: number | undefined,
   ) {}
 
   /** Returns the chart, or throws an Error saying what is wrong with the text. */
@@ -52,6 +59,26 @@ export class ChartSpec {
       throw new Error(`"title" måste vara en text på högst ${MAX_TEXT} tecken.`);
     }
 
+    const height = value.height;
+    if (
+      height !== undefined &&
+      !(
+        Number.isInteger(height) &&
+        (height as number) >= MIN_HEIGHT &&
+        (height as number) <= MAX_HEIGHT
+      )
+    ) {
+      throw new Error(`"height" måste vara ett heltal mellan ${MIN_HEIGHT} och ${MAX_HEIGHT}.`);
+    }
+
+    const yStep = value.yStep;
+    if (
+      yStep !== undefined &&
+      !(typeof yStep === 'number' && Number.isFinite(yStep) && yStep > 0)
+    ) {
+      throw new Error('"yStep" måste vara ett tal större än noll.');
+    }
+
     const labels = value.labels;
     if (!Array.isArray(labels) || labels.length === 0 || labels.length > MAX_POINTS) {
       throw new Error(`"labels" måste vara en lista med 1–${MAX_POINTS} etiketter.`);
@@ -69,6 +96,8 @@ export class ChartSpec {
       title as string | undefined,
       labels.map(String),
       series.map((entry, index) => ChartSpec.parseSeries(entry, index, labels.length)),
+      height as number | undefined,
+      yStep as number | undefined,
     );
   }
 

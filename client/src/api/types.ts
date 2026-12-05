@@ -177,11 +177,10 @@ export interface DiagramPlayer {
   color: [number, number, number];
 }
 
-/** What the two rating diagrams show: from which year, and which players in which colours. */
+/** What the rating diagram shows: from which year, and which players in which colours. */
 export interface DiagramSettings {
   startYear: number;
-  under1600: DiagramPlayer[];
-  over1600: DiagramPlayer[];
+  players: DiagramPlayer[];
 }
 
 /** A rating diagram as the server computes it. */
