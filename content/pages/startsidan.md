@@ -1,5 +1,5 @@
 ---
-title: Startsidan
+title: Hem
 visibility: public
 ---
 ***Uppsala Backgammonförening grundades 1988 och verksamheten har varierat i intensitet över åren. Förutom de regelbundna turneringarna på torsdagar hålls även några ytterligare turneringar. Mer info om turneringarna kan du läsa [här](/p/turneringar).*** ***Om inte annat anges är det [World Backgammon Federations tävlingsregler](http://eubgf.eu/eubgf-tournament-rules/) och klockregeln preferens som gäller vid tävlingar arrangerade av Uppsala Backgammonförening.***

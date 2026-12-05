@@ -55,6 +55,8 @@ export interface Settings {
   home_page: string;
   /** Slugs of the pages in the header's main menu, in order, comma-separated. */
   main_menu: string;
+  /** Slugs of the pages the footer lists first, in order, comma-separated. */
+  footer_menu: string;
 }
 
 export interface PageSummary {

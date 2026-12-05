@@ -87,6 +87,27 @@ function SettingsForm() {
             />
           )}
         />
+        <Autocomplete
+          multiple
+          options={pages
+            .filter(
+              (page) =>
+                page.slug !== values.home_page &&
+                !page.slug.includes('/') &&
+                !Menu.slugs(values.main_menu).includes(page.slug),
+            )
+            .map((page) => page.slug)}
+          getOptionLabel={(slug) => pages.find((page) => page.slug === slug)?.title ?? slug}
+          value={Menu.slugs(values.footer_menu)}
+          onChange={(_event, slugs) => setValues({ ...values, footer_menu: slugs.join(',') })}
+          renderInput={(params) => (
+            <TextField
+              {...params}
+              label="Sidfot"
+              helperText="Visas först i sidfoten, i den här ordningen. Övriga sidor följer i bokstavsordning."
+            />
+          )}
+        />
         <FormControlLabel
           control={
             <Switch

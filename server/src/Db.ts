@@ -55,6 +55,11 @@ export const SETTING_DEFAULTS = {
   home_page: 'index',
   /** Slugs of the pages in the header's main menu, in order, comma-separated. */
   main_menu: 'turneringar,poangjakten,rankinglista,klubb-bibliotek,youtube,facebook',
+  /**
+   * Slugs of the pages the footer lists first, in order, comma-separated; the
+   * other pages follow in alphabetical order.
+   */
+  footer_menu: 'startsidan,about-us,kontaktinfo,kalender,lankar',
 } as const;
 
 export type SettingKey = keyof typeof SETTING_DEFAULTS;
