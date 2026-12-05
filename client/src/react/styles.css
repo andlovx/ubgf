@@ -188,6 +188,16 @@
   text-align: center;
 }
 
+/*
+ * The ranking list (its first column, the rank, is centred) is only as wide as
+ * its columns, so the name is not far from the rating.
+ */
+@media (min-width: 900px) {
+  .markdown > table:has(> thead > tr > th:first-child[align='center']) {
+    width: max-content;
+  }
+}
+
 /* Column headings as small grey capitals. A heading written in bold in a cell is one too. */
 .markdown th,
 .markdown table:not(:has(th)) tr:first-child > td > strong:only-child {

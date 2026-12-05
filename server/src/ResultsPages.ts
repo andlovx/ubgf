@@ -61,19 +61,10 @@ export class ResultsPages {
 
     await save('rankinglista', 'Rankinglista', this.ranking(results));
     await save('ovrigt/rankinghistorik', 'Rankinghistorik', this.history(results));
-    for (const [slug, title, diagram] of [
-      [
-        'rankinglista/diagram-1599',
-        'Spelare under 1600 i ranking (Uppsala)',
-        results.diagramUnder1600,
-      ],
-      [
-        'rankinglista/diagram-1600',
-        'Spelare över 1600 i ranking (Uppsala)',
-        results.diagramOver1600,
-      ],
-    ] as const) {
-      await save(slug, title, ResultsPages.diagram(title, diagram));
+    await save('rankinglista/diagram', 'Ratingdiagram', ResultsPages.diagrams(results));
+    // The two diagrams once had a page each; the page above replaces them.
+    for (const slug of ['rankinglista/diagram-1599', 'rankinglista/diagram-1600']) {
+      if (await this.pages.delete(slug)) written.push(slug);
     }
 
     const current = results.seasons[0];
@@ -151,7 +142,7 @@ export class ResultsPages {
     return [
       `## Uppsalarankingen${ResultsPages.asOf(results.lastTournamentDate)}`,
       '',
-      '[Ratinghistorik](/p/ovrigt/rankinghistorik) · [Diagram < 1600](/p/rankinglista/diagram-1599) · [Diagram ≥ 1600](/p/rankinglista/diagram-1600)',
+      '[Ratinghistorik](/p/ovrigt/rankinghistorik) · [Diagram](/p/rankinglista/diagram)',
       '',
       '<table>',
       '<thead>',
@@ -223,7 +214,24 @@ export class ResultsPages {
     return parts.join(' ');
   }
 
-  private static diagram(title: string, diagram: RatingDiagram): string {
+  /** Both rating diagrams on one page: the players under 1600 first, then those over 1600. */
+  private static diagrams(results: Results): string {
+    return [
+      '## Ratingdiagram',
+      '',
+      'Rankingutveckling (peka på diagrammet för att se värdena)',
+      '',
+      '### Under 1600',
+      '',
+      ResultsPages.diagram(results.diagramUnder1600),
+      '',
+      '### Över 1600',
+      '',
+      ResultsPages.diagram(results.diagramOver1600),
+    ].join('\n');
+  }
+
+  private static diagram(diagram: RatingDiagram): string {
     const hex = (color: number[]): string =>
       `#${color.map((c) => c.toString(16).padStart(2, '0')).join('')}`;
     const series = diagram.players.map(
@@ -237,10 +245,6 @@ export class ResultsPages {
         })}`,
     );
     return [
-      `## ${title}`,
-      '',
-      'Rating per vecka (år-vecka). Peka på diagrammet för att se värdena.',
-      '',
       '```chart',
       '{',
       '  "type": "line",',
