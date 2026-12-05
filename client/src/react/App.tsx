@@ -1,7 +1,7 @@
 import Alert from '@mui/material/Alert';
 import Box from '@mui/material/Box';
 import type { ReactNode } from 'react';
-import { Route, Routes, useMatch, useParams } from 'react-router-dom';
+import { Route, Routes, useParams } from 'react-router-dom';
 import { Permissions } from '../auth/Permissions';
 import { Account } from './Account';
 import { Admin } from './Admin';
@@ -13,6 +13,7 @@ import { Page } from './Page';
 import { PageEditor } from './PageEditor';
 import { PageView } from './PageView';
 import { Snow } from './Snow';
+import { useTown } from './useTown';
 import { useSession } from './session';
 
 function AdminOnly({ children }: { children: ReactNode }) {
@@ -55,8 +56,9 @@ function NotFound() {
 
 export function App() {
   const { settings } = useSession();
-  // Snow falls on the home page only, like the silhouette it lands on.
-  const isHome = useMatch('/') !== null;
+  // Snow falls where the town stands (the home page and the footer's pages), like the
+  // silhouette it lands on.
+  const town = useTown();
   return (
     // A column at least as tall as the window, so the footer sits at the bottom of short pages.
     <Box sx={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
@@ -97,7 +99,7 @@ export function App() {
         </Routes>
       </Box>
       <Footer />
-      {isHome && settings.snow_enabled === '1' && <Snow />}
+      {town && settings.snow_enabled === '1' && <Snow />}
     </Box>
   );
 }

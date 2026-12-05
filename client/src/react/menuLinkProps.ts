@@ -11,5 +11,6 @@ import type { MenuLink } from '../menu/Menu';
 export function menuLinkProps(link: MenuLink) {
   return link.external
     ? { component: 'a', href: link.to, target: '_blank', rel: 'noopener noreferrer' }
-    : { component: NavLink, to: link.to };
+    : // The home page is marked only on itself, not on every page below it.
+      { component: NavLink, to: link.to, end: link.to === '/' };
 }
