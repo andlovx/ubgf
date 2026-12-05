@@ -1,5 +1,5 @@
 ---
-title: Kontaktinfo
+title: Kontakt
 visibility: public
 ---
 #### Om du har några frågor gällande Uppsala Backgammonförening kan du kontakta någon av följande:
