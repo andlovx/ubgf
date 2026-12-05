@@ -4,7 +4,7 @@ visibility: public
 ---
 ## Uppsalarankingen <span class="muted">per 2026-12-03</span>
 
-[Ratinghistorik](/p/ovrigt/rankinghistorik) · [Diagram](/p/rankinglista/diagram)
+[Diagram](/p/rankinglista/diagram) · [Ratinghistorik](/p/ovrigt/rankinghistorik)
 
 <table>
 <thead>
