@@ -14,7 +14,8 @@ export interface MenuLink {
  * the `main_menu` setting, in that order; they sit in the header. All other
  * pages are secondary: in the footer on wide screens, and below a separator in
  * the menu drawer on narrow ones. They begin with those the `footer_menu`
- * setting names, in that order, and the rest follow in alphabetical order.
+ * setting names, in that order (the home page among them, if it is named,
+ * leading to the site's root), and the rest follow in alphabetical order.
  * Pages in sub directories are in neither.
  */
 export class Menu {
@@ -35,10 +36,14 @@ export class Menu {
 
     this.main = main.map(Menu.link);
     const rest = listed.filter((page) => !main.includes(page));
+    // The footer may also name the home page, which leads to the site's root.
+    const home = pages.find((page) => page.slug === settings.home_page);
     const first = Menu.slugs(settings.footer_menu)
-      .map((slug) => rest.find((page) => page.slug === slug))
+      .map((slug) => (slug === settings.home_page ? home : rest.find((page) => page.slug === slug)))
       .filter((page) => page !== undefined);
-    this.other = [...first, ...rest.filter((page) => !first.includes(page))].map(Menu.link);
+    this.other = [...first, ...rest.filter((page) => !first.includes(page))].map((page) =>
+      page === home ? { ...Menu.link(page), to: '/', external: false } : Menu.link(page),
+    );
   }
 
   /** The `main_menu` and `footer_menu` settings are comma-separated lists of page slugs. */

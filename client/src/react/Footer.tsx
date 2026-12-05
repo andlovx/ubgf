@@ -1,23 +1,24 @@
 import Box from '@mui/material/Box';
 import Container from '@mui/material/Container';
 import Link from '@mui/material/Link';
-import { useMatch } from 'react-router-dom';
 import { Menu } from '../menu/Menu';
 import { menuLinkProps } from './menuLinkProps';
 import { useSession } from './session';
+import { useTown } from './useTown';
 import { brand } from './theme';
 
 /**
  * The site footer: the pages that are not in the header's main menu, on a
- * darker band. On the home page the band is the ground under the town: the
+ * darker band. Where the town stands (useTown) the band is the ground under it: the
  * silhouette of Uppsala stands on it, in the same colour. The links are for
  * wide screens only; on narrow screens the menu drawer lists every page.
  */
 export function Footer() {
   const { pages, settings } = useSession();
   const { other } = new Menu(pages, settings);
-  const isHome = useMatch('/') !== null;
-  if (other.length === 0 && !isHome) return null;
+  // The home page and the footer's own pages stand in the town (useTown).
+  const town = useTown();
+  if (other.length === 0 && !town) return null;
 
   const links = other.map((link) => (
     <Link
@@ -33,7 +34,7 @@ export function Footer() {
   return (
     // Above the sky behind the snow (react/Snow.tsx), so comets pass behind it.
     <Box component="footer" sx={{ position: 'relative', zIndex: 1 }}>
-      {isHome && (
+      {town && (
         <Box
           sx={{
             position: 'relative',
@@ -98,26 +99,26 @@ export function Footer() {
         // The ground: snow does not fall through it (react/Snow.tsx).
         data-snow="ground"
         sx={{
-          display: { xs: other.length > 0 && !isHome ? 'none' : 'block', md: 'block' },
+          display: { xs: other.length > 0 && !town ? 'none' : 'block', md: 'block' },
           color: brand.soft,
-          bgcolor: isHome ? brand.ground : brand.band,
-          borderTop: isHome ? 'none' : `3px solid ${brand.line}`,
+          bgcolor: town ? brand.ground : brand.band,
+          borderTop: town ? 'none' : `3px solid ${brand.line}`,
           // The silhouette's ground continues into the band without a seam. On the home page,
           // where the links stand in the ground, the band is drawn up over half of the ground
           // below the lowest point of the hill, so they stand nearer the town. That ground is
           // 54 of the artwork's 300 units, and the artwork is as wide as the window: 3.75 %
           // of its width. Where they stand in the castle, the band is a strip of ground.
-          mt: isHome ? { xs: 'calc(-1px - 1.875vw)', lg: '-1px' } : 0,
-          height: isHome ? { lg: 48 } : undefined,
+          mt: town ? { xs: 'calc(-1px - 1.875vw)', lg: '-1px' } : 0,
+          height: town ? { lg: 48 } : undefined,
         }}
       >
         <Container
           maxWidth="lg"
           // Under the town the links start near the ground and have more of it below them.
           sx={{
-            display: isHome ? { lg: 'none' } : undefined,
-            pt: { xs: 2, md: isHome ? 2.5 : 5 },
-            pb: { xs: 2, md: isHome ? 8 : 5 },
+            display: town ? { lg: 'none' } : undefined,
+            pt: { xs: 2, md: town ? 2.5 : 5 },
+            pb: { xs: 2, md: town ? 8 : 5 },
           }}
         >
           <Box
