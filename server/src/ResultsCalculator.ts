@@ -36,8 +36,8 @@ export interface Results {
   /** The full names of those who have played a match in the last year. */
   activePlayers: Set<string>;
   ranking: RankingRow[];
-  diagramUnder1600: RatingDiagram;
-  diagramOver1600: RatingDiagram;
+  /** The players chosen for the rating diagram, week by week. */
+  diagram: RatingDiagram;
   /** The latest season first; it is the current one. */
   seasons: SeasonStandings[];
   warnings: string[];
@@ -94,8 +94,7 @@ export class ResultsCalculator {
       ratings: rated.ratings,
       activePlayers,
       ranking: ResultsCalculator.ranking(snapshots, activePlayers, input.players),
-      diagramUnder1600: ResultsCalculator.diagram(input.diagram.under1600, snapshots, players),
-      diagramOver1600: ResultsCalculator.diagram(input.diagram.over1600, snapshots, players),
+      diagram: ResultsCalculator.diagram(input.diagram.players, snapshots, players),
       seasons: new PointsRace(players).standings(seasons, prepared, candidates),
       warnings: rated.warnings,
     };

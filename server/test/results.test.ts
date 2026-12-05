@@ -175,12 +175,13 @@ describe('the real tournaments 2020-2025', () => {
     ]);
   });
 
-  it('follows the chosen players week by week in the diagrams', () => {
-    const under = results.diagramUnder1600;
-    expect(under.periods).toHaveLength(146);
-    expect(under.periods[0]).toBe('2022-1');
-    expect(under.periods.at(-1)).toBe('2025-50');
-    expect(under.players.map((player) => player.name)).toEqual([
+  it('follows the chosen players week by week in the diagram', () => {
+    // The fixture holds the two lists of the old program: read as one, each player once.
+    const { diagram } = results;
+    expect(diagram.periods).toHaveLength(146);
+    expect(diagram.periods[0]).toBe('2022-1');
+    expect(diagram.periods.at(-1)).toBe('2025-50');
+    expect(diagram.players.map((player) => player.name)).toEqual([
       'Albert',
       'Ani',
       'Dan',
@@ -188,18 +189,14 @@ describe('the real tournaments 2020-2025', () => {
       'Razmik',
       'Sia',
       'Simon',
-    ]);
-    expect(under.players[0]!.ratings).toHaveLength(146);
-    expect(under.players[0]!.color).toEqual([123, 148, 192]);
-    expect(results.diagramOver1600.periods).toEqual(under.periods);
-    expect(results.diagramOver1600.players.map((player) => player.name)).toEqual([
       'Dennis',
       'Ali',
       'Patrick',
       'Johan',
       'Robert',
-      'Dan',
     ]);
+    expect(diagram.players[0]!.ratings).toHaveLength(146);
+    expect(diagram.players[0]!.color).toEqual([123, 148, 192]);
   });
 });
 
@@ -217,7 +214,7 @@ describe('a small tournament', () => {
     players,
     tournaments: [{ id, tournament }],
     seasons: [{ year: 2026, term: 'host', start: '2026-07-01', end: '2026-12-31' }],
-    diagram: { startYear: 2022, under1600: [], over1600: [] },
+    diagram: { startYear: 2022, players: [] },
   });
   const cup = (wo: boolean): Tournament => ({
     name: 'Test',

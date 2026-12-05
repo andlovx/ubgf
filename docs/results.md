@@ -1,6 +1,6 @@
 # Results: ranking, Poängjakten and tournaments
 
-The ranking list, Poängjakten, its statistics, the rating diagrams and the tournament pages are computed by the server from the club's tournaments. This replaces the club's earlier results program (Clojure, `uppsalabg`), which read the same data from a Dropbox folder, wrote HTML and uploaded it to the old site.
+The ranking list, Poängjakten, its statistics, the rating diagram and the tournament pages are computed by the server from the club's tournaments. This replaces the club's earlier results program (Clojure, `uppsalabg`), which read the same data from a Dropbox folder, wrote HTML and uploaded it to the old site.
 
 ## The principle: everything is computed from the beginning
 
@@ -19,7 +19,7 @@ If the files hold an error (a match with a player who is not in the list, a matc
 | `players.json`                 | The players: `name`, `alias`, `startRating`, `sbgf`, `profile`.                    |
 | `tournaments/<year>/<id>.json` | One tournament: `name`, `poangjakt`, the rounds with their matches.                |
 | `settings/seasons.json`        | The seasons of Poängjakten: year, term and the first and last date.                |
-| `settings/diagram.json`        | Which players the two rating diagrams show, in which colours, and from which year. Edited under Admin → Diagram. |
+| `settings/diagram.json`        | Which players the rating diagram shows, in which colours, and from which year. Edited under Admin → Diagram. |
 | `status.json`                  | What the last rebuild did. The only file that is not a source.                     |
 
 A tournament's id is its file name, `yyyy-mm-dd-hhmm-name`. It carries the date and time, and the tournaments are rated in the order of their ids, so the time matters when two are played on one day. The types are in `server/src/resultsTypes.ts`.
@@ -42,7 +42,7 @@ The arithmetic follows the earlier program step by step, including where it roun
 
 | page                                                 | content                                                                |
 | ---------------------------------------------------- | ---------------------------------------------------------------------- |
-| `rankinglista`, `rankinglista/diagram`               | The ranking, and the two diagrams on one page (it replaces the pages `diagram-1599` and `-1600`, which a rebuild removes). |
+| `rankinglista`, `rankinglista/diagram`               | The ranking, and the rating diagram (it replaces the pages `diagram-1599` and `-1600`, which a rebuild removes). |
 | `ovrigt/rankinghistorik`                             | Every rated match, and the start ratings.                              |
 | `poangjakten`                                        | The current season, with the play-off line.                            |
 | `pj-statistik/statistik-<varen                       | hosten>-<yy>`                                                          | Each season's standings.   |
@@ -52,11 +52,13 @@ The arithmetic follows the earlier program step by step, including where it roun
 
 A page whose text has not changed is not written. Pages for the years before 2020 came from the old site and are never touched. These pages must not be edited by hand, since a rebuild overwrites them.
 
-## The rating diagrams
+## The rating diagram
 
-The page Diagram (`rankinglista/diagram`) shows two diagrams, the players under 1600 and those over 1600, each player's rating week by week from the start year. Which players, in which order and in which colours is chosen by hand under Admin → Diagram (`react/DiagramAdmin.tsx`); a player is not moved between the diagrams by their rating, so one can be in both. The tab shows each diagram as it would be, computed by the server (`POST /api/results/diagram/preview`) from the settings not yet saved; "Spara och räkna om" stores `settings/diagram.json` and rebuilds the pages.
+The page Diagram (`rankinglista/diagram`) shows one diagram: each chosen player's rating week by week from the start year, in the wide column and taller than a chart's default, with a value on the y-axis every hundred points. Which players, in which order (the order of the legend) and in which colours is chosen by hand under Admin → Diagram (`react/DiagramAdmin.tsx`). The tab shows the diagram as it would be, computed by the server (`POST /api/results/diagram/preview`) from the settings not yet saved; "Spara och räkna om" stores `settings/diagram.json` and rebuilds the pages.
 
-The colours are chosen from a palette of twenty that show on the dark background (`client/src/diagram/DiagramPalette.ts`). The two diagrams share it: each player has a colour of their own, the same in both diagrams, and a player added gets the first colour nobody has. The file stores the colour as red, green and blue, so a colour outside the palette, written by hand, still works.
+The colours are chosen from a palette of twenty that show on the dark background (`client/src/diagram/DiagramPalette.ts`), one per player; a player added gets the first colour nobody has. The file stores the colour as red, green and blue, so a colour outside the palette, written by hand, still works.
+
+The earlier program drew two diagrams, under and over 1600, and a file from then holds two lists, `under1600` and `over1600`. `ResultsStore` reads such a file as one list, in that order, each player once, and saving writes the new form, `players`.
 
 ## SBGF
 

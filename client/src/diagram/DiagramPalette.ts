@@ -7,10 +7,9 @@ export interface PaletteColor {
 }
 
 /**
- * The colours the lines of the rating diagrams are chosen from: twenty that
- * are told apart from each other and show on the site's dark background. The
- * two diagrams share them: each player has a colour of their own, the same in
- * both diagrams, so a player is recognised from one diagram to the other.
+ * The colours the lines of the rating diagram are chosen from: twenty that are
+ * told apart from each other and show on the site's dark background. Each
+ * player has a colour of their own.
  */
 export class DiagramPalette {
   static readonly COLORS: readonly PaletteColor[] = [
@@ -32,8 +31,8 @@ export class DiagramPalette {
     { name: 'Rosa', hex: '#f06292' },
     { name: 'Sand', hex: '#d7a86e' },
     { name: 'Brun', hex: '#a1887f' },
-    { name: 'Grå', hex: '#bdbdbd' },
-    { name: 'Vit', hex: '#eeeeee' },
+    { name: 'Oliv', hex: '#9e9d24' },
+    { name: 'Hallon', hex: '#c2185b' },
   ];
 
   static hex([r, g, b]: [number, number, number]): string {
@@ -50,24 +49,17 @@ export class DiagramPalette {
     return DiagramPalette.COLORS.find((color) => color.hex === hex)?.name ?? hex;
   }
 
-  /** The colours other players than `name` have, in either diagram. */
+  /** The colours other players than `name` have. */
   static usedByOthers(settings: DiagramSettings, name: string): Set<string> {
     return new Set(
-      [...settings.under1600, ...settings.over1600]
+      settings.players
         .filter((player) => player.name !== name)
         .map((player) => DiagramPalette.hex(player.color)),
     );
   }
 
-  /**
-   * The colour for a player added to a diagram: the one they already have in
-   * the other diagram, or else the first that nobody has.
-   */
+  /** The colour for a player added to the diagram: the first that nobody has. */
   static colorFor(settings: DiagramSettings, name: string): DiagramPlayer['color'] {
-    const existing = [...settings.under1600, ...settings.over1600].find(
-      (player) => player.name === name,
-    );
-    if (existing) return existing.color;
     const used = DiagramPalette.usedByOthers(settings, name);
     const free = DiagramPalette.COLORS.find((color) => !used.has(color.hex));
     return DiagramPalette.rgb((free ?? DiagramPalette.COLORS[0]!).hex);

@@ -25,6 +25,10 @@ const RACE_HEADINGS = [
 ];
 /** The players above this rank qualify for the Uppsala championship. */
 const CHAMPIONSHIP_PLACES = 8;
+/** The rating diagram is taller than a chart's default, for its many lines. */
+const DIAGRAM_HEIGHT = 600;
+/** The values on its y-axis: every hundred rating points. */
+const DIAGRAM_STEP = 100;
 /** The players above this rank go straight to the quarter-final of the play-off. */
 const SEEDED_PLACES = 4;
 /**
@@ -214,20 +218,14 @@ export class ResultsPages {
     return parts.join(' ');
   }
 
-  /** Both rating diagrams on one page: the players under 1600 first, then those over 1600. */
+  /** The rating diagram: every chosen player in one chart. */
   private static diagrams(results: Results): string {
     return [
       '## Ratingdiagram',
       '',
       'Rankingutveckling (peka på diagrammet för att se värdena)',
       '',
-      '### Under 1600',
-      '',
-      ResultsPages.diagram(results.diagramUnder1600),
-      '',
-      '### Över 1600',
-      '',
-      ResultsPages.diagram(results.diagramOver1600),
+      ResultsPages.diagram(results.diagram),
     ].join('\n');
   }
 
@@ -248,6 +246,8 @@ export class ResultsPages {
       '```chart',
       '{',
       '  "type": "line",',
+      `  "height": ${DIAGRAM_HEIGHT},`,
+      `  "yStep": ${DIAGRAM_STEP},`,
       `  "labels": ${JSON.stringify(diagram.periods)},`,
       '  "series": [',
       series.join(',\n'),

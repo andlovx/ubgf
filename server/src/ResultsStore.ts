@@ -11,7 +11,7 @@ import type {
 } from './resultsTypes.js';
 import { TournamentFile } from './TournamentFile.js';
 
-/** The most players one rating diagram shows; more lines could not be told apart. */
+/** The most players the rating diagram shows: one per colour of the palette the administration offers. */
 const MAX_DIAGRAM_PLAYERS = 20;
 
 const DATE_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
@@ -178,14 +178,26 @@ export class ResultsStore {
     return seasons;
   }
 
+  /**
+   * The settings of the rating diagram. A file from before the diagram was one
+   * holds two lists, `under1600` and `over1600`; they are read as one, in that
+   * order, each player once.
+   */
   async diagram(): Promise<DiagramSettings> {
     const value = await this.read(path.join('settings', 'diagram.json'));
-    if (value === undefined) return { startYear: 2022, under1600: [], over1600: [] };
+    if (value === undefined) return { startYear: 2022, players: [] };
     const record = value as Record<string, unknown>;
+    const listed =
+      record.players !== undefined
+        ? ResultsStore.diagramPlayers(record.players)
+        : [
+            ...ResultsStore.diagramPlayers(record.under1600),
+            ...ResultsStore.diagramPlayers(record.over1600),
+          ];
+    const seen = new Set<string>();
     return {
       startYear: Number.isInteger(record.startYear) ? (record.startYear as number) : 2022,
-      under1600: ResultsStore.diagramPlayers(record.under1600),
-      over1600: ResultsStore.diagramPlayers(record.over1600),
+      players: listed.filter((player) => !seen.has(player.name) && seen.add(player.name)),
     };
   }
 
@@ -194,12 +206,12 @@ export class ResultsStore {
   }
 
   /**
-   * Checks what the two rating diagrams show, as the administration sends it.
+   * Checks what the rating diagram shows, as the administration sends it.
    * Returns it, or a message in Swedish. The names are checked against the
    * players by the caller.
    */
   static parseDiagram(value: unknown): DiagramSettings | string {
-    if (typeof value !== 'object' || value === null) return 'Diagrammens inställningar saknas';
+    if (typeof value !== 'object' || value === null) return 'Diagrammets inställningar saknas';
     const record = value as Record<string, unknown>;
     const startYear = record.startYear;
     if (
@@ -209,36 +221,29 @@ export class ResultsStore {
     ) {
       return 'Startåret måste vara ett år, till exempel 2022';
     }
-    const list = (item: unknown, title: string): DiagramPlayer[] | string => {
-      if (!Array.isArray(item)) return `Spelarna i ${title} saknas`;
-      if (item.length > MAX_DIAGRAM_PLAYERS) {
-        return `${title} kan visa högst ${MAX_DIAGRAM_PLAYERS} spelare`;
+    if (!Array.isArray(record.players)) return 'Diagrammets spelare saknas';
+    if (record.players.length > MAX_DIAGRAM_PLAYERS) {
+      return `Diagrammet kan visa högst ${MAX_DIAGRAM_PLAYERS} spelare`;
+    }
+    const players: DiagramPlayer[] = [];
+    for (const entry of record.players as { name?: unknown; color?: unknown }[]) {
+      const color = entry?.color;
+      if (typeof entry?.name !== 'string' || entry.name.trim() === '') {
+        return 'En spelare i diagrammet saknar namn';
       }
-      const players: DiagramPlayer[] = [];
-      for (const entry of item as { name?: unknown; color?: unknown }[]) {
-        const color = entry?.color;
-        if (typeof entry?.name !== 'string' || entry.name.trim() === '') {
-          return `En spelare i ${title} saknar namn`;
-        }
-        if (
-          !Array.isArray(color) ||
-          color.length !== 3 ||
-          !color.every((c) => Number.isInteger(c) && c >= 0 && c <= 255)
-        ) {
-          return `${entry.name} har ingen giltig färg i ${title}`;
-        }
-        if (players.some((player) => player.name === entry.name)) {
-          return `${entry.name} finns två gånger i ${title}`;
-        }
-        players.push({ name: entry.name, color: color as [number, number, number] });
+      if (
+        !Array.isArray(color) ||
+        color.length !== 3 ||
+        !color.every((c) => Number.isInteger(c) && c >= 0 && c <= 255)
+      ) {
+        return `${entry.name} har ingen giltig färg`;
       }
-      return players;
-    };
-    const under1600 = list(record.under1600, 'diagrammet Under 1600');
-    if (typeof under1600 === 'string') return under1600;
-    const over1600 = list(record.over1600, 'diagrammet Över 1600');
-    if (typeof over1600 === 'string') return over1600;
-    return { startYear: startYear as number, under1600, over1600 };
+      if (players.some((player) => player.name === entry.name)) {
+        return `${entry.name} finns två gånger i diagrammet`;
+      }
+      players.push({ name: entry.name, color: color as [number, number, number] });
+    }
+    return { startYear: startYear as number, players };
   }
 
   private static diagramPlayers(value: unknown): DiagramPlayer[] {
