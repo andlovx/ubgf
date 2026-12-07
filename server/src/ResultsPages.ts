@@ -240,7 +240,7 @@ export class ResultsPages {
       .sort((a, b) => (a.short < b.short ? -1 : a.short > b.short ? 1 : 0));
     for (const { player, short } of players) {
       lines.push(
-        `| ${ResultsPages.escapeMarkdown(short)} | ${this.playerLink(player.name, player.name)} | ${Math.trunc(player.startRating)} | ${player.sbgf ?? '\\-'} |`,
+        `| ${ResultsPages.escapeMarkdown(short)} | ${this.playerLink(player.name, player.name)} | ${Math.trunc(player.startRating)} | ${player.sbgf === undefined ? '\\-' : ResultsPages.sbgfPlayer(player.sbgf)} |`,
       );
     }
     return lines.join('\n');
@@ -632,6 +632,11 @@ export class ResultsPages {
   /** A link to SBGF's results for a date, opening in a new tab, with `html` as its text. */
   private static sbgfLink(date: string, html: string): string {
     return `<a href="${ResultsPages.sbgfResults(date)}" target="_blank" rel="noopener noreferrer">${html}</a>`;
+  }
+
+  /** The player's number, a link to their page at SBGF (its `pid` is the number), opening in a new tab. */
+  private static sbgfPlayer(sbgf: number): string {
+    return `<a href="https://sbgf.se/indexSbgf.php?func=player&pid=${sbgf}" target="_blank" rel="noopener noreferrer">${sbgf}</a>`;
   }
 
   private static seasonIndexSlug(season: Season): string {
