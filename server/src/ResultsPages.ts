@@ -197,24 +197,34 @@ export class ResultsPages {
     ];
     let month: string | undefined;
     for (const tournament of results.tournaments) {
-      const name = `[${ResultsPages.escapeMarkdown(tournament.name)}](/p/${TournamentFile.slug(tournament.id)})`;
+      const name = `<a href="/p/${TournamentFile.slug(tournament.id)}">${ResultsPages.escape(tournament.name)}</a>`;
+      // The first match of a tournament after another in the same month has a little space above it.
+      let first = true;
       for (const match of tournament.matches) {
         if (!match.rated) continue;
+        const next = first && tournament.date.slice(0, 7) === month;
+        first = false;
         if (tournament.date.slice(0, 7) !== month) {
+          if (month) lines.push('</tbody>', '</table>');
           month = tournament.date.slice(0, 7);
           lines.push(
             '',
             `### ${ResultsPages.monthName(month)}`,
             '',
-            '| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |',
-            '| --- | --- | --- | --- | --- | --- |',
+            '<table>',
+            '<thead>',
+            '<tr><th>Datum</th><th>Turnering</th><th>Omgång</th><th>Längd</th><th>Vinnare</th><th>Förlorare</th></tr>',
+            '</thead>',
+            '<tbody>',
           );
         }
         lines.push(
-          `| ${tournament.date} | ${name} | ${match.round} | ${match.length} | ${this.historyCell(match, true)} | ${this.historyCell(match, false)} |`,
+          `<tr${next ? ' class="next"' : ''}><td>${tournament.date}</td><td>${name}</td><td>${match.round}</td>` +
+            `<td>${match.length}</td><td>${this.historyCell(match, true)}</td><td>${this.historyCell(match, false)}</td></tr>`,
         );
       }
     }
+    if (month) lines.push('</tbody>', '</table>');
     lines.push('', '</div>');
     return lines.join('\n');
   }
@@ -250,7 +260,7 @@ export class ResultsPages {
     const player = winner ? match.winner : match.loser;
     const percent = winner ? match.winningPercent : 100 - match.winningPercent;
     const parts = [
-      `${this.playerLink(player.name, player.alias)} ${ResultsPages.number(player.newRating ?? 0, 2)}`,
+      `${this.playerHtml(player.name, player.alias)} ${ResultsPages.number(player.newRating ?? 0, 2)}`,
       `<span class="${winner ? 'up' : 'down'}">${winner ? '+' : '-'}${ResultsPages.number(match.adjustment, 2)}</span>`,
       `(${ResultsPages.number(percent, 0)}%)`,
     ];
@@ -260,7 +270,9 @@ export class ResultsPages {
       );
     }
     if (!winner && match.stream)
-      parts.push(`[Stream](${match.stream.replace(/[()\s]/g, encodeURIComponent)})`);
+      parts.push(
+        `<a href="${ResultsPages.escape(match.stream.replace(/\s/g, encodeURIComponent))}">Stream</a>`,
+      );
     return parts.join(' ');
   }
 

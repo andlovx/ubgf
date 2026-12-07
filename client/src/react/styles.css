@@ -371,6 +371,30 @@
 }
 
 /*
+ * Ranking's Historik (its tables stand in sections): no lines between the matches,
+ * only under the headings, the matches of a tournament close together and a space
+ * above the first row of the next one (class "next"), setting the tournaments apart.
+ */
+.markdown .sections td {
+  padding-top: 0.3rem;
+  padding-bottom: 0.3rem;
+  border-bottom: none;
+}
+
+/* A date or a tournament's name never wraps, so the number stays beside the name. */
+.markdown .sections td:is(:nth-child(1), :nth-child(2)) {
+  white-space: nowrap;
+}
+
+.markdown .sections tbody > tr:first-child > td {
+  padding-top: 0.8rem;
+}
+
+.markdown .sections tr.next > td {
+  padding-top: 2.25rem;
+}
+
+/*
  * Shaded rows (class "shaded"), used on Poängjakten to set every other date apart.
  * :where keeps this weaker than the coloured cells below, which win inside a shaded row.
  */
