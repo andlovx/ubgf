@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Torsdagsturnering VT\#7, 2023-03-02
 
-14 spelare
+14 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2023-03-02" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

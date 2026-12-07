@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Torsdagsturnering VT\#4, 2020-01-30
 
-13 spelare
+13 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2020-01-30" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

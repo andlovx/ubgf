@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Poängjaktsslutspel HT 2021, 2021-12-16
 
-12 spelare
+12 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2021-12-16" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

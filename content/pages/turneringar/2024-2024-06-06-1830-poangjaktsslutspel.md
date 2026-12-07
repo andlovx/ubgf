@@ -4,7 +4,7 @@ visibility: public
 ---
 ## Poängjaktsslutspel VT 2024, 2024-06-06
 
-12 spelare
+12 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2024-06-06" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

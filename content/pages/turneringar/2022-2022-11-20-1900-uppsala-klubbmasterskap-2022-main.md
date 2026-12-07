@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Uppsala klubbmästerskap 2022 - main, 2022-11-20
 
-9 spelare
+9 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2022-11-20" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Torsdagsturnering HT\#6, 2022-10-06
 
-13 spelare
+13 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2022-10-06" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

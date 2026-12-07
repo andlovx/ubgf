@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Torsdagsturnering VT\#10, 2020-03-12
 
-11 spelare
+11 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2020-03-12" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

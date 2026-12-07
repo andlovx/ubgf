@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Torsdagsturnering VT\#1, 2025-01-16
 
-19 spelare
+19 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2025-01-16" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

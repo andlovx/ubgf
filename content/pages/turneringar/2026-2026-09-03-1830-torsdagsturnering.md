@@ -4,7 +4,7 @@ visibility: public
 ---
 ## Torsdagsturnering 03 sep 2026, 2026-09-03
 
-16 spelare
+16 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2026-09-03" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

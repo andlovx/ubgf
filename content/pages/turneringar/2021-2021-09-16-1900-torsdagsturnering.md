@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Torsdagsturnering HT\#02, 2021-09-16
 
-10 spelare
+10 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2021-09-16" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

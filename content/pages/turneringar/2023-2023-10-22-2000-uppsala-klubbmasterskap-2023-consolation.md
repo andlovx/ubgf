@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Uppsala klubbmästerskap 2023 - consolation, 2023-10-22
 
-6 spelare
+6 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2023-10-22" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Torsdagsturnering HT\#12, 2024-11-15
 
-16 spelare
+16 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2024-11-15" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

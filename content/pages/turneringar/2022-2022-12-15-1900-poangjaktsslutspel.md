@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Poängjaktsslutspel HT 2022, 2022-12-15
 
-11 spelare
+11 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2022-12-15" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

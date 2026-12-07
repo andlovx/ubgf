@@ -6,13 +6,13 @@ visibility: public
 
 | Datum | Turnering | Spelare | Segrare |
 | --- | --- | :---: | --- |
-| [2010-01-21](/p/pj/pj2010-pj100121) | UBGF Torsdagsturnering v. 3 (Monrad) |  | Mikael Nilsson |
-| [2010-01-28](/p/pj/pj2010-pj100128) | Torsdagsturnering | 8 | Rizgar |
-| [2010-02-04](/p/pj/pj2010-pj100204) | Torsdagsturnering | 6 | Göran |
-| [2010-02-18](/p/pj/pj2010-pj100218) | UBGF Torsdagsturnering v. 7 (Monrad) |  | Göran Karlsson |
-| [2010-02-25](/p/pj/pj2010-pj100225) | UBGF Torsdagsturnering v.8 (Monrad) |  | Göran Karlsson |
-| [2010-03-11](/p/pj/pj2010-pj100311) | Torsdagsturnering | 6 | Micke |
-| [2010-03-18](/p/pj/pj2010-pj100318) | Torsdagsturnering | 6 | Dennis |
-| [2010-03-25](/p/pj/pj2010-pj100325) | UBGF Torsdagsturnering v. 12 (Monrad) |  | Ali Marankoz |
-| [2010-04-22](/p/pj/pj2010-pj100422) | UBGF Torsdagsturnering v. 16 (Monrad) |  | Mikael Nilsson |
-| [2010-05-20](/p/pj/pj2010-pj100520) | UBGF Torsdagsturnering v. 20 (Monrad) | 4 | Ali Marankoz |
+| 2010-01-21 | [UBGF Torsdagsturnering v. 3 (Monrad)](/p/pj/pj2010-pj100121) |  | Mikael Nilsson |
+| 2010-01-28 | [Torsdagsturnering](/p/pj/pj2010-pj100128) | 8 | Rizgar |
+| 2010-02-04 | [Torsdagsturnering](/p/pj/pj2010-pj100204) | 6 | Göran |
+| 2010-02-18 | [UBGF Torsdagsturnering v. 7 (Monrad)](/p/pj/pj2010-pj100218) |  | Göran Karlsson |
+| 2010-02-25 | [UBGF Torsdagsturnering v.8 (Monrad)](/p/pj/pj2010-pj100225) |  | Göran Karlsson |
+| 2010-03-11 | [Torsdagsturnering](/p/pj/pj2010-pj100311) | 6 | Micke |
+| 2010-03-18 | [Torsdagsturnering](/p/pj/pj2010-pj100318) | 6 | Dennis |
+| 2010-03-25 | [UBGF Torsdagsturnering v. 12 (Monrad)](/p/pj/pj2010-pj100325) |  | Ali Marankoz |
+| 2010-04-22 | [UBGF Torsdagsturnering v. 16 (Monrad)](/p/pj/pj2010-pj100422) |  | Mikael Nilsson |
+| 2010-05-20 | [UBGF Torsdagsturnering v. 20 (Monrad)](/p/pj/pj2010-pj100520) | 4 | Ali Marankoz |

@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Nyårsrullen 2022 - Consolation, 2022-01-08
 
-11 spelare
+11 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2022-01-08" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

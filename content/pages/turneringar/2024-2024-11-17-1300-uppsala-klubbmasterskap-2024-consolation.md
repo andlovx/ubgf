@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Uppsala klubbmästerskap 2024 - consolation, 2024-11-17
 
-10 spelare
+10 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2024-11-17" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

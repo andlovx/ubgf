@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Uppsalamästerskapet 2024, 2024-01-28
 
-8 spelare
+8 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2024-01-28" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

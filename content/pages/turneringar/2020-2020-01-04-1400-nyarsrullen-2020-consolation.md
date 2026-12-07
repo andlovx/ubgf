@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Nyårsrullen - Consolation, 2020-01-04
 
-6 spelare
+6 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2020-01-04" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">
