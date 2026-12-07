@@ -54,8 +54,8 @@ export class Snowfall {
   /** The speed every flake falls at, give or take `SPEED_VARIATION`. */
   static readonly SPEED = 36;
   static readonly SPEED_VARIATION = 0.12;
-  static readonly MIN_SIZE = 5;
-  static readonly MAX_SIZE = 10;
+  static readonly MIN_SIZE = 3.5;
+  static readonly MAX_SIZE = 7;
   /** One flake per this many square CSS pixels of window, up to `MAX_FLAKES`. */
   static readonly AREA_PER_FLAKE = 3000;
   static readonly MAX_FLAKES = 480;
