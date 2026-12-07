@@ -213,14 +213,14 @@ export class ResultsPages {
             '',
             '<table>',
             '<thead>',
-            '<tr><th>Datum</th><th>Turnering</th><th>Omgång</th><th>Längd</th><th>Vinnare</th><th>Förlorare</th></tr>',
+            '<tr><th>Datum</th><th>Turnering</th><th align="center">Omgång</th><th align="center">Längd</th><th>Vinnare</th><th>Förlorare</th></tr>',
             '</thead>',
             '<tbody>',
           );
         }
         lines.push(
-          `<tr${next ? ' class="next"' : ''}><td>${tournament.date}</td><td>${name}</td><td>${match.round}</td>` +
-            `<td>${match.length}</td><td>${this.historyCell(match, true)}</td><td>${this.historyCell(match, false)}</td></tr>`,
+          `<tr${next ? ' class="next"' : ''}><td>${tournament.date}</td><td>${name}</td><td align="center">${match.round}</td>` +
+            `<td align="center">${match.length}</td><td>${this.historyCell(match, true)}</td><td>${this.historyCell(match, false)}</td></tr>`,
         );
       }
     }
