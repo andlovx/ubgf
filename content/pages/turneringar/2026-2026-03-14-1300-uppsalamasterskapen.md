@@ -4,7 +4,7 @@ visibility: public
 ---
 ## Uppsalamästerskapen 2026, 2026-03-14
 
-8 spelare
+8 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2026-03-14" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Klubbmästerskap, 2025-10-18
 
-11 spelare
+11 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2025-10-18" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

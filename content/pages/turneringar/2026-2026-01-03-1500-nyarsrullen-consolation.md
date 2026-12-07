@@ -4,7 +4,7 @@ visibility: public
 ---
 ## Nyårsrullen Consolation, 2026-01-03
 
-10 spelare
+10 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2026-01-03" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF torsdagsturnering VT \#6, 2026-02-12
 
-15 spelare
+15 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2026-02-12" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

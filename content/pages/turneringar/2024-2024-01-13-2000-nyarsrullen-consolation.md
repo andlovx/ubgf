@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Nyårsrullen 2024 - Consolation, 2024-01-13
 
-16 spelare
+16 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2024-01-13" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

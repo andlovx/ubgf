@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Torsdagsturnering VT\#6, 2024-02-22
 
-17 spelare
+17 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2024-02-22" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

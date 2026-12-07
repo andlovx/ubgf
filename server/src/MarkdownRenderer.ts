@@ -26,6 +26,8 @@ export class MarkdownRenderer {
     ],
     allowedAttributes: {
       ...sanitizeHtml.defaults.allowedAttributes,
+      // A link may open in a new tab, as the links to SBGF's results do.
+      a: ['href', 'name', 'target', 'rel'],
       img: ['src', 'alt', 'title', 'width', 'height'],
       input: ['type', 'checked', 'disabled'],
       code: ['class'],

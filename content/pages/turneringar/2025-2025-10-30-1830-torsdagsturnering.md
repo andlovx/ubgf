@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF torsdagsturnering HT \#10, 2025-10-30
 
-14 spelare
+14 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2025-10-30" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Torsdagsturnering VT\#16, 2022-04-21
 
-8 spelare
+8 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2022-04-21" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

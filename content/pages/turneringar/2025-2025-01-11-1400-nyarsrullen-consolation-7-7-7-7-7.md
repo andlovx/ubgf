@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Nyårsrullen 2025 - Consolation, 2025-01-11
 
-22 spelare
+22 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2025-01-11" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

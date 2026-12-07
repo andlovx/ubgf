@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Poängjaktsslutspel VT 2022, 2022-06-02
 
-11 spelare
+11 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2022-06-02" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

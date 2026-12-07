@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF torsdagsturnering HT \#15, 2026-12-03
 
-18 spelare
+18 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2026-12-03" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

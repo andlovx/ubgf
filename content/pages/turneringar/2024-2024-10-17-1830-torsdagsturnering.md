@@ -4,7 +4,7 @@ visibility: public
 ---
 ## UBGF Torsdagsturnering HT\#8, 2024-10-17
 
-18 spelare
+18 spelare · <a href="https://sbgf.se/indexSbgf.php?func=results&date=2024-10-17" target="_blank" rel="noopener noreferrer">Resultat hos SBGF</a>
 
 <div class="bracket">
 <div class="bracket-round">

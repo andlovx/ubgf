@@ -420,7 +420,8 @@ export class ResultsPages {
       const count = tournament.participants.filter((p) => p.name !== PlayerList.BYE).length;
       const winner = tournament.rounds.at(-1)?.winner;
       lines.push(
-        `| [${tournament.date}](/p/${TournamentFile.slug(tournament.id)}) | ${ResultsPages.escapeMarkdown(tournament.name)} | ${count} | ${
+        // The name leads to the tournament's page, which links to SBGF's results for the day.
+        `| ${tournament.date} | [${ResultsPages.escapeMarkdown(tournament.name)}](/p/${TournamentFile.slug(tournament.id)}) | ${count} | ${
           winner ? `${ResultsPages.escapeMarkdown(winner)} (${players.sbgf(winner)})` : '–'
         } |`,
       );
@@ -507,7 +508,7 @@ export class ResultsPages {
     return [
       `## ${ResultsPages.escapeHeading(`${tournament.name}, ${tournament.date}`)}`,
       '',
-      `${count} spelare`,
+      `${count} spelare · ${ResultsPages.sbgfLink(tournament.date, 'Resultat hos SBGF')}`,
       '',
       '<div class="bracket">',
       ...rounds.flat(),
@@ -574,6 +575,20 @@ export class ResultsPages {
 
   private static statisticsSlug(season: Season): string {
     return `pj-statistik/statistik-${season.term === 'var' ? 'varen' : 'hosten'}-${String(season.year).slice(2)}`;
+  }
+
+  /**
+   * SBGF's results for a date (`yyyy-mm-dd`): their calendar opened on that day,
+   * where the day is clicked to show its matches. SBGF has no page of its own for
+   * one tournament, only the data its service gives.
+   */
+  private static sbgfResults(date: string): string {
+    return `https://sbgf.se/indexSbgf.php?func=results&date=${date}`;
+  }
+
+  /** A link to SBGF's results for a date, opening in a new tab, with `html` as its text. */
+  private static sbgfLink(date: string, html: string): string {
+    return `<a href="${ResultsPages.sbgfResults(date)}" target="_blank" rel="noopener noreferrer">${html}</a>`;
   }
 
   private static seasonIndexSlug(season: Season): string {
