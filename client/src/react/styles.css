@@ -741,25 +741,11 @@
 }
 
 /*
- * A list of news (class "news", as on the page Arkiv), as a time line: a thin
- * line down the left, a grey point on it before each piece of news, level with
- * its first line, as the old site's pins, and the years as headings above their
- * news. Pictures, which stand in paragraphs of their own, get no point.
+ * A list of news (class "news", as on the page Arkiv): a grey point before each
+ * piece of news, level with its first line, as the old site's pins. Pictures,
+ * which stand in paragraphs of their own, get none. Its headings (the years)
+ * divide it into sections, shown one at a time (NewsSections).
  */
-.markdown .news {
-  position: relative;
-}
-
-.markdown .news::before {
-  content: '';
-  position: absolute;
-  left: calc(-1.5rem + 4.5px);
-  top: 0.75rem;
-  bottom: 0.75rem;
-  width: 2px;
-  background: var(--mui-palette-divider);
-}
-
 .markdown .news > p:not(:has(> :is(img, .figure)), :has(> a > img)) {
   position: relative;
 }
@@ -773,4 +759,12 @@
   height: 11px;
   border-radius: 50%;
   background: var(--mui-palette-text-secondary);
+}
+
+/*
+ * The sections of a news list not shown (NewsSections hides them). Stronger than
+ * the rules that set pictures side by side, which would otherwise show them.
+ */
+.markdown .news > [hidden] {
+  display: none !important;
 }

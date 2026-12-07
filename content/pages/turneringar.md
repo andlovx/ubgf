@@ -58,4 +58,8 @@ På [SBGF:s hemsida](http://www.sbgf.se/frameset.htm) finns en tävlingskalender
 
 Hos Chicaco Point finns [denna kalender](http://www.chicagopoint.com/calendar.html#anchor631942) där alla internationella tävlingar finns listade.
 
+**[Information om tidigare UBGF-turneringar inklusive foton mm hittar ni under respektive länk på sidan Hall of Fame](/p/hall-of-fame)**
+
+**Klicka [här](/media/files/scorecard.xls) för att ladda ner matchprotokoll i Excelformat...**
+
 Uppdaterad 28 November, 2014 19:19

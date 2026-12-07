@@ -17,16 +17,32 @@ import { Permissions } from '../auth/Permissions';
 import { Menu } from '../menu/Menu';
 import { AccountMenu } from './AccountMenu';
 import { menuLinkProps } from './menuLinkProps';
+import { SECTION_PARAM, useSections } from './sections';
 import { useSession } from './session';
 import { brand } from './theme';
 
 const BAND = { color: brand.ink, bgcolor: brand.band, backgroundImage: 'none' };
-/** NavLink marks the current page with the `active` class. */
+/**
+ * NavLink marks the current page with the `active` class: a slightly lighter
+ * background and bold text, in the main menu and in the rows under it.
+ */
+const ACTIVE = {
+  color: brand.ink,
+  fontWeight: 600,
+  bgcolor: 'rgba(255, 255, 255, 0.08)',
+  '&:hover': { bgcolor: 'rgba(255, 255, 255, 0.12)' },
+};
 const LINK = {
   color: brand.soft,
   fontWeight: 400,
   fontSize: '1rem',
-  '&.active': { color: brand.ink, textDecoration: 'underline', textUnderlineOffset: '6px' },
+  // Low, so the background of the current page is a band close around its name.
+  py: '3px',
+  px: 1.25,
+  minWidth: 0,
+  lineHeight: 1.5,
+  borderRadius: '6px',
+  '&.active': ACTIVE,
 };
 /** The other pages, under the main menu: smaller, greyer and closer together. */
 const SECONDARY = {
@@ -36,8 +52,9 @@ const SECONDARY = {
   minWidth: 0,
   py: 0,
   lineHeight: 1.75,
-  '&.active': { ...LINK['&.active'], color: brand.soft },
 };
+/** The height of a row of other pages under the main menu, in rem: its line height times its size. */
+const SECONDARY_LINE = 1.75 * 0.875;
 /** How many of the other pages stand in each row under the main menu. */
 const SECONDARY_ROW = 8;
 /** "Logga in" is a plain underlined link, like the other links of the site. */
@@ -57,8 +74,8 @@ function nameLines(name: string): [string, string] {
 
 /**
  * The site header, which stays at the top as the page scrolls. Wide screens show
- * the main menu inline, with the other pages in rows under it; narrow screens
- * show every page in a drawer.
+ * the main menu inline, with the other pages in rows under it, or, on a page in
+ * sections such as Arkiv, its sections; narrow screens show every page in a drawer.
  */
 export function Header() {
   const { user, settings, pages, applications, refresh } = useSession();
@@ -70,6 +87,13 @@ export function Header() {
   const name = settings.site_tagline || settings.site_title;
   const [first, rest] = nameLines(name);
   const menu = new Menu(pages, settings);
+  // A page in sections (such as Arkiv's years) puts them under the main menu instead.
+  const { sections, selected } = useSections();
+  const sectionLink = (section: string) => ({
+    component: Link,
+    to: { search: `?${SECTION_PARAM}=${encodeURIComponent(section)}` },
+    className: section === selected ? 'active' : undefined,
+  });
 
   async function logout() {
     closeMenu();
@@ -147,18 +171,38 @@ export function Header() {
                     </Button>
                   ))}
                 </Box>
-                {rows.length > 0 && (
-                  <Box component="nav" aria-label="Fler sidor">
-                    {rows.map((row, index) => (
-                      <Box key={index} sx={{ display: 'flex' }}>
-                        {row.map((link) => (
-                          <Button key={link.to} {...menuLinkProps(link)} sx={SECONDARY}>
-                            {link.label}
-                          </Button>
-                        ))}
-                      </Box>
+                {sections.length > 0 ? (
+                  <Box
+                    component="nav"
+                    aria-label="Delar av sidan"
+                    // As tall as the rows of other pages it stands in place of, so the main
+                    // menu above keeps its place when the page is chosen.
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'flex-start',
+                      minHeight: `${rows.length * SECONDARY_LINE}rem`,
+                    }}
+                  >
+                    {sections.map((section) => (
+                      <Button key={section} {...sectionLink(section)} sx={SECONDARY}>
+                        {section}
+                      </Button>
                     ))}
                   </Box>
+                ) : (
+                  rows.length > 0 && (
+                    <Box component="nav" aria-label="Fler sidor">
+                      {rows.map((row, index) => (
+                        <Box key={index} sx={{ display: 'flex' }}>
+                          {row.map((link) => (
+                            <Button key={link.to} {...menuLinkProps(link)} sx={SECONDARY}>
+                              {link.label}
+                            </Button>
+                          ))}
+                        </Box>
+                      ))}
+                    </Box>
+                  )
                 )}
               </Box>
             </Box>
@@ -196,6 +240,13 @@ export function Header() {
           {menu.main.map((link) => (
             <ListItemButton key={link.to} {...menuLinkProps(link)} sx={LINK}>
               <ListItemText primary={link.label} />
+            </ListItemButton>
+          ))}
+          {/* The sections of the page shown (such as Arkiv's years), then the other pages. */}
+          {sections.length > 0 && <Divider sx={{ my: 1, borderColor: 'divider' }} />}
+          {sections.map((section) => (
+            <ListItemButton key={section} {...sectionLink(section)} dense sx={LINK}>
+              <ListItemText primary={section} />
             </ListItemButton>
           ))}
           {/* The drawer lists every page: the main ones first, then the rest. */}

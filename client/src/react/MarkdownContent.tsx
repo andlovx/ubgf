@@ -1,5 +1,6 @@
 import { lazy, Suspense, useLayoutEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
+import { NewsSections } from '../markdown/NewsSections';
 import { PictureRow } from '../markdown/PictureRow';
 import { LibraryCatalogue } from './LibraryCatalogue';
 
@@ -25,9 +26,12 @@ export function MarkdownContent({
   html,
   home,
   text,
+  section,
 }: {
   html: string;
   home?: boolean;
+  /** The section of a news list to show (NewsSections); undefined shows all. */
+  section?: string;
   /** A text page, in the narrow column: its text is as large as the home page's. */
   text?: boolean;
 }) {
@@ -37,7 +41,10 @@ export function MarkdownContent({
   // Runs whenever React has put new HTML in place. It leaves the hosts it adds
   // in the document, so running twice (as in development) finds them again.
   useLayoutEffect(() => {
-    if (container.current) PictureRow.fit(container.current);
+    if (container.current) {
+      PictureRow.fit(container.current);
+      NewsSections.show(container.current, section);
+    }
     const found: Block[] = [];
     container.current
       ?.querySelectorAll('pre > code:is(.language-chart, .language-bibliotek)')
@@ -57,7 +64,7 @@ export function MarkdownContent({
         });
       });
     setBlocks(found);
-  }, [html]);
+  }, [html, section]);
 
   return (
     <>

@@ -6,17 +6,19 @@ import Chip from '@mui/material/Chip';
 import MuiLink from '@mui/material/Link';
 import Stack from '@mui/material/Stack';
 import { useEffect, useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { api } from '../api/ApiClient';
 import { ApiError } from '../api/ApiError';
 import type { RenderedPage } from '../api/types';
 import { Permissions } from '../auth/Permissions';
 import { MarkdownLayout } from '../markdown/MarkdownLayout';
+import { NewsSections } from '../markdown/NewsSections';
 import { VISIBILITY_NAMES } from '../text/labels';
 import { Loading } from './Loading';
 import { Login } from './Login';
 import { MarkdownContent } from './MarkdownContent';
 import { Page } from './Page';
+import { SECTION_PARAM, useSections } from './sections';
 import { useSession } from './session';
 
 type State =
@@ -54,6 +56,29 @@ export function PageView({ slug, home }: { slug: string; home?: boolean }) {
   useEffect(() => {
     if (redirect) window.location.replace(redirect);
   }, [redirect]);
+
+  // A page with a news list in sections (such as Arkiv) shows one section at a time;
+  // the header lists them, so they are told to it while the page is shown.
+  const sections = useMemo(
+    () => (state.status === 'ready' ? NewsSections.names(state.page.html) : []),
+    [state],
+  );
+  const { setSections } = useSections();
+  const [params] = useSearchParams();
+  const sectionKey = sections.join('\n');
+  useEffect(() => {
+    setSections(sections);
+    return () => setSections([]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- `sectionKey` stands for `sections`.
+  }, [sectionKey, setSections]);
+  // The section the address names (`?ar=2024`), or else the first.
+  const named = params.get(SECTION_PARAM);
+  const section =
+    sections.length === 0
+      ? undefined
+      : named !== null && sections.includes(named)
+        ? named
+        : sections[0];
 
   // Pages with wide tables get the wide column.
   const wide = useMemo(
@@ -130,7 +155,7 @@ export function PageView({ slug, home }: { slug: string; home?: boolean }) {
             {parent.title}
           </Button>
         )}
-        <MarkdownContent html={page.html} home={home} text={!wide} />
+        <MarkdownContent html={page.html} home={home} text={!wide} section={section} />
       </article>
     </Page>
   );

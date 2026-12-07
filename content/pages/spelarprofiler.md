@@ -107,3 +107,5 @@ Olle Bäckgren](/p/spelarprofiler/olle)**
 Nu finns det några flera spelarprofiler upplagda med bilder i vänstra kolumnen. Det saknas mycket information om spelarna, men de flesta backgammonmeriterna och dessutom bild på spelaren ska finnas på de nyligen tillagda. Jag tar tacksamt information så att jag kan komplettera spelarprofilerna. Har ni ytterligare information, kommentarer, korrigeringar eller andra bilder är ni välkomna att maila detta till **[ubgf@sbgf.se](mailto:ubgf@sbgf.se) .**
 
 /Micke
+
+Från [rankinglistan](/p/rankinglista) och [poängjakten](/p/poangjakten) kommer det att finnas länkar till diverse info om spelarna. Maila vilken info du vill ha på just din presentation till [micke@ubgf.se](mailto:micke@ubgf.se?subject=UBGF%20Spelarprofil). Det går även bra att lämna info vid någon turnering. Kom gärna med förslag på vilken info som bör vara med i spelarpresentationerna. Ett exempel finns här.

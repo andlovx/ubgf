@@ -1,0 +1,30 @@
+/**
+ * A list of news (`<div class="news">`, as on the page Arkiv) divided into
+ * sections by its headings (`###`, such as the years). The header lists the
+ * sections and the page shows one of them at a time.
+ */
+export class NewsSections {
+  /** The names of the sections of the news list in a page's HTML, in order; none without one. */
+  static names(html: string): string[] {
+    const start = html.indexOf('<div class="news">');
+    if (start < 0) return [];
+    const parser = new DOMParser();
+    return [...html.slice(start).matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>/g)]
+      .map((match) => parser.parseFromString(match[1]!, 'text/html').body.textContent?.trim() ?? '')
+      .filter(Boolean);
+  }
+
+  /**
+   * Shows only the section `name` of each news list in `container`: its heading
+   * and what follows it up to the next heading. Undefined shows them all.
+   */
+  static show(container: HTMLElement, name: string | undefined): void {
+    container.querySelectorAll('.news').forEach((news) => {
+      let current: string | undefined;
+      for (const element of Array.from(news.children)) {
+        if (element.tagName === 'H3') current = element.textContent?.trim();
+        (element as HTMLElement).hidden = name !== undefined && current !== name;
+      }
+    });
+  }
+}
