@@ -43,7 +43,8 @@ The arithmetic follows the earlier program step by step, including where it roun
 | page                                                 | content                                                                |
 | ---------------------------------------------------- | ---------------------------------------------------------------------- |
 | `rankinglista`, `rankinglista/diagram`               | The ranking, and the rating diagram (it replaces the pages `diagram-1599` and `-1600`, which a rebuild removes). |
-| `rankinglista/ratinghistorik`                        | Every rated match, and the start ratings (it replaces `ovrigt/rankinghistorik`, which a rebuild removes).                              |
+| `rankinglista/ratinghistorik`                        | Every rated match, a section per month, chosen by year and month, (it replaces `ovrigt/rankinghistorik`, which a rebuild removes).            |
+| `rankinglista/spelare`                               | The players' start ratings and SBGF numbers.                           |
 | `poangjakten`                                        | The current season, with the play-off line.                            |
 | `pj-statistik/statistik-<varen                       | hosten>-<yy>`                                                          | Each season's standings.   |
 | `turneringar/<year>-jaktindex-<var                   | host>`                                                                 | Each season's tournaments. |

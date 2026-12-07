@@ -18,7 +18,7 @@ export const CHOICE = {
 
 /**
  * A row of choices at the top of a page, each a link, such as Arkiv's years:
- * the one chosen marked, the row wrapping onto more lines when it does not fit.
+ * the one chosen marked, one that cannot be chosen greyed, the row wrapping onto more lines when it does not fit.
  */
 export function ChoiceRow({
   label,
@@ -26,7 +26,7 @@ export function ChoiceRow({
   sx,
 }: {
   label: string;
-  choices: { key: string; label: string; to: To; active: boolean }[];
+  choices: { key: string; label: string; to: To; active: boolean; disabled?: boolean }[];
   sx?: SxProps<Theme>;
 }) {
   return (
@@ -41,6 +41,7 @@ export function ChoiceRow({
           component={Link}
           to={choice.to}
           className={choice.active ? 'active' : undefined}
+          disabled={choice.disabled}
           sx={CHOICE}
         >
           {choice.label}

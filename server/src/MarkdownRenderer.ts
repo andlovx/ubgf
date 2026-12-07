@@ -65,6 +65,7 @@ export class MarkdownRenderer {
       // And the parts of a player profile.
       // And a list of news, each paragraph marked with a point (the page Arkiv).
       // And a table of seasons, shown as a choice of year and term (Poängjakten's Historik).
+      // And a page in sections shown one at a time, as Ranking's Historik by year.
       div: [
         'bracket',
         'bracket-round',
@@ -72,6 +73,7 @@ export class MarkdownRenderer {
         'panel',
         'seasons',
         'news',
+        'sections',
         'profile',
         'profile-photo',
         'profile-head',

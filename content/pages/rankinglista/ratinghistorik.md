@@ -6,6 +6,10 @@ visibility: public
 
 Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+ om vinst, - om förlust) och sedan en procentsiffra som visar hur många procent av matcherna man måste vinna mot sin motståndare för att bibehålla rankingskillnaden. Om matchen har filmats följer även en länk till den streamade matchen på Youtube. Om matchen har analyserats med [eXtreme Gammon](http://www.extremegammon.com/) följer spelarnas PR (Performance Rating, lägre = bättre), vinnarens först.
 
+<div class="sections">
+
+### December 2026
+
 | **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-03 | [UBGF torsdagsturnering HT #15](/p/turneringar/2026-2026-12-03-1830-torsdagsturnering) | 1 | 7 | Dan 1600,35 <span class="up">+6,24</span> (42%) | [Johan](/p/spelarprofiler/johan) 1706,31 <span class="down">-6,24</span> (58%) |
@@ -25,6 +29,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2026-12-03 | [UBGF torsdagsturnering HT #15](/p/turneringar/2026-2026-12-03-1830-torsdagsturnering) | 4 | 7 | Zou 1424,3 <span class="up">+6,76</span> (37%) | Dan 1597,91 <span class="down">-6,76</span> (63%) |
 | 2026-12-03 | [UBGF torsdagsturnering HT #15](/p/turneringar/2026-2026-12-03-1830-torsdagsturnering) | 4 | 7 | [Charlie](/p/spelarprofiler/charlie) 1483,29 <span class="up">+6,08</span> (44%) | Mehmet 1569,29 <span class="down">-6,08</span> (56%) |
 | 2026-12-03 | [UBGF torsdagsturnering HT #15](/p/turneringar/2026-2026-12-03-1830-torsdagsturnering) | 5 | 7 | [Charlie](/p/spelarprofiler/charlie) 1488,11 <span class="up">+4,82</span> (55%) | Zou 1419,48 <span class="down">-4,82</span> (45%) |
+
+### November 2026
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2026-11-26 | [UBGF torsdagsturnering HT #14](/p/turneringar/2026-2026-11-26-1830-torsdagsturnering) | 1 | 7 | Anders 1398,14 <span class="up">+7,03</span> (35%) | Andreas 1607,76 <span class="down">-7,03</span> (65%) |
 | 2026-11-26 | [UBGF torsdagsturnering HT #14](/p/turneringar/2026-2026-11-26-1830-torsdagsturnering) | 1 | 7 | Zou 1411,32 <span class="up">+5,88</span> (45%) | [Cilla](/p/spelarprofiler/cilla) 1473,29 <span class="down">-5,88</span> (55%) |
 | 2026-11-26 | [UBGF torsdagsturnering HT #14](/p/turneringar/2026-2026-11-26-1830-torsdagsturnering) | 1 | 7 | Ruzmik 1473,02 <span class="up">+5,5</span> (49%) | Bijan 1488,05 <span class="down">-5,5</span> (51%) |
@@ -73,6 +82,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2026-11-05 | [UBGF torsdagsturnering HT #11](/p/turneringar/2026-2026-11-05-1830-torsdagsturnering) | 3 | 7 | Ruzmik 1443,07 <span class="up">+5,53</span> (49%) | [Cilla](/p/spelarprofiler/cilla) 1461,63 <span class="down">-5,53</span> (51%) |
 | 2026-11-05 | [UBGF torsdagsturnering HT #11](/p/turneringar/2026-2026-11-05-1830-torsdagsturnering) | 3 | 7 | Bijan 1504,69 <span class="up">+6</span> (44%) | [Robert](/p/spelarprofiler/robertk) 1581,51 <span class="down">-6</span> (56%) |
 | 2026-11-05 | [UBGF torsdagsturnering HT #11](/p/turneringar/2026-2026-11-05-1830-torsdagsturnering) | 4 | 7 | Ruzmik 1448,86 <span class="up">+5,79</span> (46%) | Bijan 1498,9 <span class="down">-5,79</span> (54%) |
+
+### Oktober 2026
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2026-10-29 | [UBGF torsdagsturnering HT #10](/p/turneringar/2026-2026-10-29-1830-torsdagsturnering) | 1 | 7 | [Cilla](/p/spelarprofiler/cilla) 1455,44 <span class="up">+5,14</span> (52%) | Ruzmik 1426,32 <span class="down">-5,14</span> (48%) |
 | 2026-10-29 | [UBGF torsdagsturnering HT #10](/p/turneringar/2026-2026-10-29-1830-torsdagsturnering) | 1 | 7 | Anders 1398,2 <span class="up">+6,54</span> (39%) | Robert R 1543,65 <span class="down">-6,54</span> (61%) |
 | 2026-10-29 | [UBGF torsdagsturnering HT #10](/p/turneringar/2026-2026-10-29-1830-torsdagsturnering) | 1 | 7 | Jonael 1514,66 <span class="up">+5,06</span> (53%) | Jon Brewer 1475,68 <span class="down">-5,06</span> (47%) |
@@ -148,6 +162,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2026-10-01 | [UBGF torsdagsturnering HT #6](/p/turneringar/2026-2026-10-01-1830-torsdagsturnering) | 3 | 7 | [Robert](/p/spelarprofiler/robertk) 1571,4 <span class="up">+5,59</span> (48%) | Mehmet 1597,14 <span class="down">-5,59</span> (52%) |
 | 2026-10-01 | [UBGF torsdagsturnering HT #6](/p/turneringar/2026-2026-10-01-1830-torsdagsturnering) | 3 | 7 | Zou 1415,54 <span class="up">+6,65</span> (38%) | Dan 1574,39 <span class="down">-6,65</span> (62%) |
 | 2026-10-01 | [UBGF torsdagsturnering HT #6](/p/turneringar/2026-2026-10-01-1830-torsdagsturnering) | 4 | 7 | [Robert](/p/spelarprofiler/robertk) 1575,46 <span class="up">+4,06</span> (62%) | Zou 1411,48 <span class="down">-4,06</span> (38%) |
+
+### September 2026
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2026-09-24 | [UBGF torsdagsturnering HT #5](/p/turneringar/2026-2026-09-24-1830-torsdagsturnering) | 1 | 7 | Dan 1571,09 <span class="up">+4,73</span> (56%) | Elis 1491,65 <span class="down">-4,73</span> (44%) |
 | 2026-09-24 | [UBGF torsdagsturnering HT #5](/p/turneringar/2026-2026-09-24-1830-torsdagsturnering) | 1 | 7 | Jon Brewer 1502,14 <span class="up">+5,35</span> (50%) | [Stefan Hö](/p/spelarprofiler/stefanhor) 1499,08 <span class="down">-5,35</span> (50%) |
 | 2026-09-24 | [UBGF torsdagsturnering HT #5](/p/turneringar/2026-2026-09-24-1830-torsdagsturnering) | 1 | 7 | [Patrick](/p/spelarprofiler/patrick) 1687,09 <span class="up">+4,12</span> (62%) | [Albert](/p/spelarprofiler/albertb) 1531,07 <span class="down">-4,12</span> (38%) |
@@ -215,6 +234,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2026-09-03 | [Torsdagsturnering 03 sep 2026](/p/turneringar/2026-2026-09-03-1830-torsdagsturnering) | 3 | 7 | Andreas 1619,42 <span class="up">+4,42</span> (59%) | Jon Brewer 1501,69 <span class="down">-4,42</span> (41%) |
 | 2026-09-03 | [Torsdagsturnering 03 sep 2026](/p/turneringar/2026-2026-09-03-1830-torsdagsturnering) | 3 | 7 | Jonael 1532,01 <span class="up">+5,16</span> (52%) | Lukas 1505,96 <span class="down">-5,16</span> (48%) |
 | 2026-09-03 | [Torsdagsturnering 03 sep 2026](/p/turneringar/2026-2026-09-03-1830-torsdagsturnering) | 4 | 7 | Andreas 1624,01 <span class="up">+4,59</span> (57%) | Jonael 1527,42 <span class="down">-4,59</span> (43%) |
+
+### Augusti 2026
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2026-08-27 | [UBGF torsdagsturnering HT #1](/p/turneringar/2026-2026-08-27-1830-torsdagsturnering) | 1 | 7 | Linnea 1427,88 <span class="up">+4,45</span> (58%) | [Simon](/p/spelarprofiler/simono) 1313,92 <span class="down">-4,45</span> (42%) |
 | 2026-08-27 | [UBGF torsdagsturnering HT #1](/p/turneringar/2026-2026-08-27-1830-torsdagsturnering) | 1 | 7 | Jon Brewer 1501,97 <span class="up">+5,97</span> (44%) | Dan 1574,1 <span class="down">-5,97</span> (56%) |
 | 2026-08-27 | [UBGF torsdagsturnering HT #1](/p/turneringar/2026-2026-08-27-1830-torsdagsturnering) | 1 | 7 | Andreas 1610,78 <span class="up">+5,45</span> (49%) | Mehmet 1619,5 <span class="down">-5,45</span> (51%) |
@@ -228,6 +252,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2026-08-27 | [UBGF torsdagsturnering HT #1](/p/turneringar/2026-2026-08-27-1830-torsdagsturnering) | 3 | 7 | Linnea 1439,59 <span class="up">+5,82</span> (46%) | Sara 1494,15 <span class="down">-5,82</span> (54%) |
 | 2026-08-27 | [UBGF torsdagsturnering HT #1](/p/turneringar/2026-2026-08-27-1830-torsdagsturnering) | 3 | 7 | Jonael 1511,83 <span class="up">+6,79</span> (37%) | [Patrick](/p/spelarprofiler/patrick) 1689,8 <span class="down">-6,79</span> (63%) |
 | 2026-08-27 | [UBGF torsdagsturnering HT #1](/p/turneringar/2026-2026-08-27-1830-torsdagsturnering) | 4 | 7 | Jonael 1516,54 <span class="up">+4,71</span> (56%) | Linnea 1434,88 <span class="down">-4,71</span> (44%) |
+
+### Juni 2026
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2026-06-11 | [UBGF poängjaktsslutspel](/p/turneringar/2026-2026-06-11-1830-torsdagsturnering) | 1 | 7 | Ruzmik 1431,87 <span class="up">+6,06</span> (44%) | Lars K 1516,3 <span class="down">-6,06</span> (56%) |
 | 2026-06-11 | [UBGF poängjaktsslutspel](/p/turneringar/2026-2026-06-11-1830-torsdagsturnering) | 1 | 7 | Mehmet 1630,66 <span class="up">+3,78</span> (65%) | [Cilla](/p/spelarprofiler/cilla) 1430,21 <span class="down">-3,78</span> (35%) |
 | 2026-06-11 | [UBGF poängjaktsslutspel](/p/turneringar/2026-2026-06-11-1830-torsdagsturnering) | 1 | 7 | Bijan 1482,03 <span class="up">+4,48</span> (58%) | Anders 1372,03 <span class="down">-4,48</span> (42%) |
@@ -251,6 +280,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2026-06-04 | [UBGF torsdagsturnering VT #22](/p/turneringar/2026-2026-06-04-1830-torsdagsturnering) | 3 | 7 | Lars K 1516,31 <span class="up">+4,47</span> (58%) | Zou 1404,23 <span class="down">-4,47</span> (42%) |
 | 2026-06-04 | [UBGF torsdagsturnering VT #22](/p/turneringar/2026-2026-06-04-1830-torsdagsturnering) | 3 | 7 | Andreas 1611,38 <span class="up">+6,02</span> (44%) | [Patrick](/p/spelarprofiler/patrick) 1690,19 <span class="down">-6,02</span> (56%) |
 | 2026-06-04 | [UBGF torsdagsturnering VT #22](/p/turneringar/2026-2026-06-04-1830-torsdagsturnering) | 4 | 7 | Lars K 1522,36 <span class="up">+6,05</span> (44%) | Andreas 1605,33 <span class="down">-6,05</span> (56%) |
+
+### Maj 2026
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2026-05-28 | [UBGF torsdagsturnering VT #21](/p/turneringar/2026-2026-05-28-1830-torsdagsturnering) | 1 | 7 | Mehmet 1629,37 <span class="up">+4,98</span> (54%) | [Robert](/p/spelarprofiler/robertk) 1580,51 <span class="down">-4,98</span> (46%) |
 | 2026-05-28 | [UBGF torsdagsturnering VT #21](/p/turneringar/2026-2026-05-28-1830-torsdagsturnering) | 1 | 7 | Ruzmik 1433,67 <span class="up">+5,13</span> (52%) | Zou 1402,81 <span class="down">-5,13</span> (48%) |
 | 2026-05-28 | [UBGF torsdagsturnering VT #21](/p/turneringar/2026-2026-05-28-1830-torsdagsturnering) | 1 | 7 | Hans 1499 <span class="up">+5,24</span> (51%) | Bijan 1481,68 <span class="down">-5,24</span> (49%) |
@@ -292,6 +326,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2026-05-07 | [UBGF torsdagsturnering VT #18](/p/turneringar/2026-2026-05-07-1830-torsdagsturnering) | 3 | 7 | [Albert](/p/spelarprofiler/albertb) 1489,7 <span class="up">+4,99</span> (54%) | [Cilla](/p/spelarprofiler/cilla) 1442,1 <span class="down">-4,99</span> (46%) |
 | 2026-05-07 | [UBGF torsdagsturnering VT #18](/p/turneringar/2026-2026-05-07-1830-torsdagsturnering) | 3 | 7 | [Robert](/p/spelarprofiler/robertk) 1578,31 <span class="up">+5,37</span> (50%) | Dan 1577,33 <span class="down">-5,37</span> (50%) |
 | 2026-05-07 | [UBGF torsdagsturnering VT #18](/p/turneringar/2026-2026-05-07-1830-torsdagsturnering) | 4 | 7 | [Albert](/p/spelarprofiler/albertb) 1495,7 <span class="up">+6</span> (44%) | [Robert](/p/spelarprofiler/robertk) 1572,31 <span class="down">-6</span> (56%) |
+
+### April 2026
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2026-04-30 | [UBGF torsdagsturnering VT #17](/p/turneringar/2026-2026-04-30-1830-torsdagsturnering) | 1 | 7 | [Cilla](/p/spelarprofiler/cilla) 1447,42 <span class="up">+5</span> (54%) | [Fredrik](/p/spelarprofiler/fredrika) 1400,85 <span class="down">-5</span> (46%) |
 | 2026-04-30 | [UBGF torsdagsturnering VT #17](/p/turneringar/2026-2026-04-30-1830-torsdagsturnering) | 1 | 7 | Zou 1411,52 <span class="up">+6,63</span> (38%) | [Robert](/p/spelarprofiler/robertk) 1568,27 <span class="down">-6,63</span> (62%) |
 | 2026-04-30 | [UBGF torsdagsturnering VT #17](/p/turneringar/2026-2026-04-30-1830-torsdagsturnering) | 2 | 7 | Anders 1391,67 <span class="up">+5,74</span> (47%) | Ruzmik 1436,18 <span class="down">-5,74</span> (53%) |
@@ -343,6 +382,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2026-04-02 | [UBGF torsdagsturnering VT #13](/p/turneringar/2026-2026-04-02-1830-torsdagsturnering) | 3 | 7 | [Mattias](/p/spelarprofiler/mattias) 1476,16 <span class="up">+4,76</span> (56%) | Zou 1399,92 <span class="down">-4,76</span> (44%) |
 | 2026-04-02 | [UBGF torsdagsturnering VT #13](/p/turneringar/2026-2026-04-02-1830-torsdagsturnering) | 3 | 7 | Andreas 1600,85 <span class="up">+4,38</span> (59%) | Mika 1477,82 <span class="down">-4,38</span> (41%) |
 | 2026-04-02 | [UBGF torsdagsturnering VT #13](/p/turneringar/2026-2026-04-02-1830-torsdagsturnering) | 4 | 7 | [Mattias](/p/spelarprofiler/mattias) 1482,44 <span class="up">+6,28</span> (42%) | Andreas 1594,57 <span class="down">-6,28</span> (58%) |
+
+### Mars 2026
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2026-03-26 | [UBGF torsdagsturnering VT #12](/p/turneringar/2026-2026-03-26-1830-torsdagsturnering) | 1 | 7 | Zou 1401,81 <span class="up">+6,1</span> (43%) | [Albert](/p/spelarprofiler/albertb) 1490,22 <span class="down">-6,1</span> (57%) |
 | 2026-03-26 | [UBGF torsdagsturnering VT #12](/p/turneringar/2026-2026-03-26-1830-torsdagsturnering) | 1 | 7 | [Robert](/p/spelarprofiler/robertk) 1577,73 <span class="up">+3,92</span> (63%) | [Cilla](/p/spelarprofiler/cilla) 1396,08 <span class="down">-3,92</span> (37%) |
 | 2026-03-26 | [UBGF torsdagsturnering VT #12](/p/turneringar/2026-2026-03-26-1830-torsdagsturnering) | 1 | 7 | Dan 1595,88 <span class="up">+3,69</span> (66%) | Anders 1383,25 <span class="down">-3,69</span> (34%) |
@@ -391,6 +435,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2026-03-05 | [UBGF torsdagsturnering VT #9](/p/turneringar/2026-2026-03-05-1830-torsdagsturnering) | 3 | 7 | [Robert](/p/spelarprofiler/robertk) 1558,25 <span class="up">+4,69</span> (56%) | [Albert](/p/spelarprofiler/albertb) 1473,43 <span class="down">-4,69</span> (44%) |
 | 2026-03-05 | [UBGF torsdagsturnering VT #9](/p/turneringar/2026-2026-03-05-1830-torsdagsturnering) | 3 | 7 | [Johan](/p/spelarprofiler/johan) 1762,72 <span class="up">+3,14</span> (71%) | Jacob A 1472,51 <span class="down">-3,14</span> (29%) |
 | 2026-03-05 | [UBGF torsdagsturnering VT #9](/p/turneringar/2026-2026-03-05-1830-torsdagsturnering) | 4 | 7 | [Robert](/p/spelarprofiler/robertk) 1565,14 <span class="up">+6,89</span> (36%) | [Johan](/p/spelarprofiler/johan) 1755,83 <span class="down">-6,89</span> (64%) |
+
+### Februari 2026
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2026-02-26 | [UBGF torsdagsturnering VT #8](/p/turneringar/2026-2026-02-26-1830-torsdagsturnering) | 1 | 7 | Johan Källarsson 1505,41 <span class="up">+5,41</span> (50%) | Bijan 1509,54 <span class="down">-5,41</span> (50%) |
 | 2026-02-26 | [UBGF torsdagsturnering VT #8](/p/turneringar/2026-2026-02-26-1830-torsdagsturnering) | 1 | 7 | Robert R 1517,61 <span class="up">+4,37</span> (59%) | [Cilla](/p/spelarprofiler/cilla) 1393,16 <span class="down">-4,37</span> (41%) |
 | 2026-02-26 | [UBGF torsdagsturnering VT #8](/p/turneringar/2026-2026-02-26-1830-torsdagsturnering) | 1 | 7 | Hans 1503,56 <span class="up">+5,07</span> (53%) | Jacob A 1465,82 <span class="down">-5,07</span> (47%) |
@@ -442,6 +491,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2026-02-05 | [UBGF torsdagsturnering VT #5](/p/turneringar/2026-2026-02-05-1830-torsdagsturnering) | 3 | 7 | [Patrick](/p/spelarprofiler/patrick) 1721,43 <span class="up">+4,36</span> (59%) | Andreas 1596,52 <span class="down">-4,36</span> (41%) |
 | 2026-02-05 | [UBGF torsdagsturnering VT #5](/p/turneringar/2026-2026-02-05-1830-torsdagsturnering) | 3 | 7 | [Johan](/p/spelarprofiler/johan) 1752,41 <span class="up">+3,36</span> (69%) | Robert R 1494,95 <span class="down">-3,36</span> (31%) |
 | 2026-02-05 | [UBGF torsdagsturnering VT #5](/p/turneringar/2026-2026-02-05-1830-torsdagsturnering) | 4 | 7 | [Johan](/p/spelarprofiler/johan) 1757,45 <span class="up">+5,04</span> (53%) | [Patrick](/p/spelarprofiler/patrick) 1716,39 <span class="down">-5,04</span> (47%) |
+
+### Januari 2026
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2026-01-29 | [UBGF torsdagsturnering VT #4](/p/turneringar/2026-2026-01-29-1830-torsdagsturnering) | 1 | 7 | Robert R 1489,38 <span class="up">+7,1</span> (34%) | [Patrick](/p/spelarprofiler/patrick) 1709,31 <span class="down">-7,1</span> (66%) |
 | 2026-01-29 | [UBGF torsdagsturnering VT #4](/p/turneringar/2026-2026-01-29-1830-torsdagsturnering) | 1 | 7 | Jacob A 1469,55 <span class="up">+5,4</span> (50%) | Ruzmik 1472,39 <span class="down">-5,4</span> (50%) |
 | 2026-01-29 | [UBGF torsdagsturnering VT #4](/p/turneringar/2026-2026-01-29-1830-torsdagsturnering) | 1 | 7 | [Fredrik](/p/spelarprofiler/fredrika) 1417,29 <span class="up">+6,36</span> (41%) | [Robert](/p/spelarprofiler/robertk) 1539,63 <span class="down">-6,36</span> (59%) |
@@ -524,6 +578,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2026-01-03 | [Nyårsrullen Main](/p/turneringar/2026-2026-01-03-1330-nyarsrullen-main) | 4 | 9 | Omid 1519,15 <span class="up">+6,87</span> (44%) | Andreas 1589,89 <span class="down">-6,87</span> (56%) |
 | 2026-01-03 | [Nyårsrullen Main](/p/turneringar/2026-2026-01-03-1330-nyarsrullen-main) | 4 | 9 | Daniel 1596,46 <span class="up">+7,62</span> (38%) | [Johan](/p/spelarprofiler/johan) 1741,15 <span class="down">-7,62</span> (62%) |
 | 2026-01-03 | [Nyårsrullen Main](/p/turneringar/2026-2026-01-03-1330-nyarsrullen-main) | 5 | 9 | Omid 1525,95 <span class="up">+6,8</span> (45%) | Daniel 1589,66 <span class="down">-6,8</span> (55%) |
+
+### December 2025
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2025-12-11 | [UBGF poängjaktsslutspel](/p/turneringar/2025-2025-12-11-1830-poangjaktslutspel) | 1 | 7 | Ruzmik 1485,65 <span class="up">+6,17</span> (43%) | Dan 1583,89 <span class="down">-6,17</span> (57%) |
 | 2025-12-11 | [UBGF poängjaktsslutspel](/p/turneringar/2025-2025-12-11-1830-poangjaktslutspel) | 1 | 7 | Martin W 1468,89 <span class="up">+5,62</span> (48%) | Hans 1498,82 <span class="down">-5,62</span> (52%) |
 | 2025-12-11 | [UBGF poängjaktsslutspel](/p/turneringar/2025-2025-12-11-1830-poangjaktslutspel) | 1 | 7 | [Ali](/p/spelarprofiler/ali) 1653,75 <span class="up">+3,9</span> (64%) | Jacob A 1469,73 <span class="down">-3,9</span> (36%) |
@@ -546,6 +605,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2025-12-04 | [UBGF torsdagsturnering HT #15](/p/turneringar/2025-2025-12-04-1830-torsdagsturnering) | 3 | 7 | Sara 1476,66 <span class="up">+4,6</span> (57%) | Anders 1381,12 <span class="down">-4,6</span> (43%) |
 | 2025-12-04 | [UBGF torsdagsturnering HT #15](/p/turneringar/2025-2025-12-04-1830-torsdagsturnering) | 3 | 7 | [Patrick](/p/spelarprofiler/patrick) 1735,74 <span class="up">+3,26</span> (70%) | [Albert](/p/spelarprofiler/albertb) 1463,7 <span class="down">-3,26</span> (30%) |
 | 2025-12-04 | [UBGF torsdagsturnering HT #15](/p/turneringar/2025-2025-12-04-1830-torsdagsturnering) | 4 | 7 | Sara 1483,94 <span class="up">+7,28</span> (32%) | [Patrick](/p/spelarprofiler/patrick) 1728,46 <span class="down">-7,28</span> (68%) |
+
+### November 2025
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2025-11-27 | [UBGF torsdagsturnering HT #14](/p/turneringar/2025-2025-11-27-1830-torsdagsturnering) | 1 | 7 | [Cilla](/p/spelarprofiler/cilla) 1415,96 <span class="up">+6,31</span> (41%) | [Robert](/p/spelarprofiler/robertk) 1531,32 <span class="down">-6,31</span> (59%) |
 | 2025-11-27 | [UBGF torsdagsturnering HT #14](/p/turneringar/2025-2025-11-27-1830-torsdagsturnering) | 1 | 7 | Sara 1470,41 <span class="up">+4,84</span> (55%) | Zou 1404,43 <span class="down">-4,84</span> (45%) |
 | 2025-11-27 | [UBGF torsdagsturnering HT #14](/p/turneringar/2025-2025-11-27-1830-torsdagsturnering) | 1 | 7 | [Ali](/p/spelarprofiler/ali) 1655,49 <span class="up">+6,08</span> (44%) | [Johan](/p/spelarprofiler/johan) 1742,39 <span class="down">-6,08</span> (56%) |
@@ -590,6 +654,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2025-11-06 | [UBGF torsdagsturnering HT #11](/p/turneringar/2025-2025-11-06-1830-torsdagsturnering) | 3 | 7 | [Cilla](/p/spelarprofiler/cilla) 1411,97 <span class="up">+5,87</span> (45%) | Jacob A 1472,49 <span class="down">-5,87</span> (55%) |
 | 2025-11-06 | [UBGF torsdagsturnering HT #11](/p/turneringar/2025-2025-11-06-1830-torsdagsturnering) | 3 | 7 | Andreas 1586,35 <span class="up">+4,33</span> (60%) | [Albert](/p/spelarprofiler/albertb) 1457,03 <span class="down">-4,33</span> (40%) |
 | 2025-11-06 | [UBGF torsdagsturnering HT #11](/p/turneringar/2025-2025-11-06-1830-torsdagsturnering) | 4 | 7 | [Cilla](/p/spelarprofiler/cilla) 1418,63 <span class="up">+6,66</span> (38%) | Andreas 1579,69 <span class="down">-6,66</span> (62%) |
+
+### Oktober 2025
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2025-10-30 | [UBGF torsdagsturnering HT #10](/p/turneringar/2025-2025-10-30-1830-torsdagsturnering) | 1 | 7 | [Albert](/p/spelarprofiler/albertb) 1456,52 <span class="up">+4,26</span> (60%) | [Simon](/p/spelarprofiler/simono) 1318,37 <span class="down">-4,26</span> (40%) |
 | 2025-10-30 | [UBGF torsdagsturnering HT #10](/p/turneringar/2025-2025-10-30-1830-torsdagsturnering) | 1 | 7 | [Fredrik](/p/spelarprofiler/fredrika) 1421,64 <span class="up">+5,8</span> (46%) | Jacob A 1472,78 <span class="down">-5,8</span> (54%) |
 | 2025-10-30 | [UBGF torsdagsturnering HT #10](/p/turneringar/2025-2025-10-30-1830-torsdagsturnering) | 1 | 7 | Mehmet 1612,99 <span class="up">+3,68</span> (66%) | [Cilla](/p/spelarprofiler/cilla) 1399,63 <span class="down">-3,68</span> (34%) |
@@ -662,6 +731,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2025-10-02 | [UBGF torsdagsturnering HT #6](/p/turneringar/2025-2025-10-02-1830-torsdagsturnering) | 3 | 7 | Dennis 1750,15 <span class="up">+2,74</span> (74%) | Zou 1399,72 <span class="down">-2,74</span> (26%) |
 | 2025-10-02 | [UBGF torsdagsturnering HT #6](/p/turneringar/2025-2025-10-02-1830-torsdagsturnering) | 3 | 7 | [Johan](/p/spelarprofiler/johan) 1765,72 <span class="up">+4,46</span> (58%) | [Ali](/p/spelarprofiler/ali) 1652,36 <span class="down">-4,46</span> (42%) |
 | 2025-10-02 | [UBGF torsdagsturnering HT #6](/p/turneringar/2025-2025-10-02-1830-torsdagsturnering) | 4 | 7 | [Johan](/p/spelarprofiler/johan) 1770,89 <span class="up">+5,17</span> (52%) | Dennis 1744,98 <span class="down">-5,17</span> (48%) |
+
+### September 2025
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2025-09-25 | [UBGF torsdagsturnering HT #5](/p/turneringar/2025-2025-09-25-1830-torsdagsturnering) | 1 | 7 | [Ali](/p/spelarprofiler/ali) 1651,86 <span class="up">+3,94</span> (63%) | Martin W 1473,07 <span class="down">-3,94</span> (37%) |
 | 2025-09-25 | [UBGF torsdagsturnering HT #5](/p/turneringar/2025-2025-09-25-1830-torsdagsturnering) | 1 | 7 | Zou 1393,21 <span class="up">+6,05</span> (44%) | Sara 1476,24 <span class="down">-6,05</span> (56%) |
 | 2025-09-25 | [UBGF torsdagsturnering HT #5](/p/turneringar/2025-2025-09-25-1830-torsdagsturnering) | 1 | 7 | [Robert](/p/spelarprofiler/robertk) 1573,11 <span class="up">+5,63</span> (48%) | Mehmet 1603,85 <span class="down">-5,63</span> (52%) |
@@ -715,6 +789,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2025-09-04 | [UBGF torsdagsturnering HT #2](/p/turneringar/2025-2025-09-04-1830-torsdagsturnering) | 4 | 7 | Andreas 1558,16 <span class="up">+4,3</span> (60%) | Linnea 1424,88 <span class="down">-4,3</span> (40%) |
 | 2025-09-04 | [UBGF torsdagsturnering HT #2](/p/turneringar/2025-2025-09-04-1830-torsdagsturnering) | 4 | 7 | Dennis 1736,37 <span class="up">+3,45</span> (68%) | Sara 1491,13 <span class="down">-3,45</span> (32%) |
 | 2025-09-04 | [UBGF torsdagsturnering HT #2](/p/turneringar/2025-2025-09-04-1830-torsdagsturnering) | 5 | 7 | Dennis 1740,26 <span class="up">+3,89</span> (64%) | Andreas 1554,27 <span class="down">-3,89</span> (36%) |
+
+### Augusti 2025
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2025-08-28 | [UBGF torsdagsturnering HT #1](/p/turneringar/2025-2025-08-28-1830-torsdagsturnering) | 1 | 7 | [Albert](/p/spelarprofiler/albertb) 1435,07 <span class="up">+7,1</span> (34%) | [Ali](/p/spelarprofiler/ali) 1654,79 <span class="down">-7,1</span> (66%) |
 | 2025-08-28 | [UBGF torsdagsturnering HT #1](/p/turneringar/2025-2025-08-28-1830-torsdagsturnering) | 1 | 7 | Bijan 1520,2 <span class="up">+4,22</span> (61%) | Anders 1376,4 <span class="down">-4,22</span> (39%) |
 | 2025-08-28 | [UBGF torsdagsturnering HT #1](/p/turneringar/2025-2025-08-28-1830-torsdagsturnering) | 1 | 7 | Mehmet 1597,82 <span class="up">+6,57</span> (39%) | [Johan](/p/spelarprofiler/johan) 1746,28 <span class="down">-6,57</span> (61%) |
@@ -729,6 +808,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2025-08-28 | [UBGF torsdagsturnering HT #1](/p/turneringar/2025-2025-08-28-1830-torsdagsturnering) | 3 | 7 | Andreas 1550,2 <span class="up">+5,13</span> (52%) | Bijan 1519,68 <span class="down">-5,13</span> (48%) |
 | 2025-08-28 | [UBGF torsdagsturnering HT #1](/p/turneringar/2025-2025-08-28-1830-torsdagsturnering) | 3 | 7 | [Cilla](/p/spelarprofiler/cilla) 1408,72 <span class="up">+5,24</span> (51%) | Zou 1391,99 <span class="down">-5,24</span> (49%) |
 | 2025-08-28 | [UBGF torsdagsturnering HT #1](/p/turneringar/2025-2025-08-28-1830-torsdagsturnering) | 4 | 7 | [Cilla](/p/spelarprofiler/cilla) 1415,13 <span class="up">+6,41</span> (40%) | Andreas 1543,79 <span class="down">-6,41</span> (60%) |
+
+### Juni 2025
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2025-06-05 | [UBGF Poängjaktsslutspel](/p/turneringar/2025-2025-06-05-1830-poangjaktslutspel) | 1 | 7 | [Robert](/p/spelarprofiler/robertk) 1558,32 <span class="up">+3,95</span> (63%) | Anders 1380,62 <span class="down">-3,95</span> (37%) |
 | 2025-06-05 | [UBGF Poängjaktsslutspel](/p/turneringar/2025-2025-06-05-1830-poangjaktslutspel) | 1 | 7 | [Albert](/p/spelarprofiler/albertb) 1424,32 <span class="up">+6,25</span> (42%) | Andreas 1532,39 <span class="down">-6,25</span> (58%) |
 | 2025-06-05 | [UBGF Poängjaktsslutspel](/p/turneringar/2025-2025-06-05-1830-poangjaktslutspel) | 1 | 7 | Dennis 1735,23 <span class="up">+3,7</span> (66%) | [Razmik](/p/spelarprofiler/razmik) 1524,43 <span class="down">-3,7</span> (34%) |
@@ -740,6 +824,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2025-06-05 | [UBGF Poängjaktsslutspel](/p/turneringar/2025-2025-06-05-1830-poangjaktslutspel) | 3 | 7 | [Patrick](/p/spelarprofiler/patrick) 1736,77 <span class="up">+3,01</span> (72%) | [Albert](/p/spelarprofiler/albertb) 1427,97 <span class="down">-3,01</span> (28%) |
 | 2025-06-05 | [UBGF Poängjaktsslutspel](/p/turneringar/2025-2025-06-05-1830-poangjaktslutspel) | 3 | 7 | [Ali](/p/spelarprofiler/ali) 1666,62 <span class="up">+5,92</span> (45%) | Dennis 1732,92 <span class="down">-5,92</span> (55%) |
 | 2025-06-05 | [UBGF Poängjaktsslutspel](/p/turneringar/2025-2025-06-05-1830-poangjaktslutspel) | 4 | 7 | [Patrick](/p/spelarprofiler/patrick) 1741,5 <span class="up">+4,73</span> (56%) | [Ali](/p/spelarprofiler/ali) 1661,89 <span class="down">-4,73</span> (44%) |
+
+### Maj 2025
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2025-05-29 | [UBGF torsdagsturnering VT #19](/p/turneringar/2025-2025-05-29-1830-torsdagsturnering) | 1 | 7 | Mehmet 1599,41 <span class="up">+3,72</span> (65%) | Zou 1390,61 <span class="down">-3,72</span> (35%) |
 | 2025-05-29 | [UBGF torsdagsturnering VT #19](/p/turneringar/2025-2025-05-29-1830-torsdagsturnering) | 1 | 7 | [Robert](/p/spelarprofiler/robertk) 1559,34 <span class="up">+4,21</span> (61%) | Linnea 1414,38 <span class="down">-4,21</span> (39%) |
 | 2025-05-29 | [UBGF torsdagsturnering VT #19](/p/turneringar/2025-2025-05-29-1830-torsdagsturnering) | 1 | 7 | [Cilla](/p/spelarprofiler/cilla) 1394,66 <span class="up">+7,88</span> (26%) | [Patrick](/p/spelarprofiler/patrick) 1729,82 <span class="down">-7,88</span> (74%) |
@@ -791,6 +880,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2025-05-08 | [UBGF torsdagsturnering VT #16](/p/turneringar/2025-2025-05-08-1830-torsdagsturnering) | 3 | 7 | Andreas 1545,15 <span class="up">+4,36</span> (59%) | [Albert](/p/spelarprofiler/albertb) 1420,2 <span class="down">-4,36</span> (41%) |
 | 2025-05-08 | [UBGF torsdagsturnering VT #16](/p/turneringar/2025-2025-05-08-1830-torsdagsturnering) | 3 | 7 | Dan 1611,89 <span class="up">+4,36</span> (60%) | Sara 1485,76 <span class="down">-4,36</span> (40%) |
 | 2025-05-08 | [UBGF torsdagsturnering VT #16](/p/turneringar/2025-2025-05-08-1830-torsdagsturnering) | 4 | 7 | Andreas 1550,98 <span class="up">+5,83</span> (46%) | Dan 1606,06 <span class="down">-5,83</span> (54%) |
+
+### April 2025
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2025-04-24 | [UBGF torsdagsturnering VT #15](/p/turneringar/2025-2025-04-24-1830-torsdagsturnering) | 1 | 7 | Daniel 1576,82 <span class="up">+4,62</span> (57%) | Jacob A 1484,11 <span class="down">-4,62</span> (43%) |
 | 2025-04-24 | [UBGF torsdagsturnering VT #15](/p/turneringar/2025-2025-04-24-1830-torsdagsturnering) | 1 | 7 | [Cilla](/p/spelarprofiler/cilla) 1395,24 <span class="up">+5,49</span> (49%) | Zou 1408,52 <span class="down">-5,49</span> (51%) |
 | 2025-04-24 | [UBGF torsdagsturnering VT #15](/p/turneringar/2025-2025-04-24-1830-torsdagsturnering) | 1 | 7 | Mehmet 1584,6 <span class="up">+5,18</span> (52%) | [Robert](/p/spelarprofiler/robertk) 1560,78 <span class="down">-5,18</span> (48%) |
@@ -856,6 +950,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2025-04-03 | [UBGF torsdagsturnering VT #12](/p/turneringar/2025-2025-04-03-1830-torsdagsturnering) | 3 | 7 | Bijan 1503,7 <span class="up">+7,37</span> (31%) | [Johan](/p/spelarprofiler/johan) 1761,9 <span class="down">-7,37</span> (69%) |
 | 2025-04-03 | [UBGF torsdagsturnering VT #12](/p/turneringar/2025-2025-04-03-1830-torsdagsturnering) | 3 | 7 | Dan 1617,46 <span class="up">+3,8</span> (65%) | [Albert](/p/spelarprofiler/albertb) 1418,97 <span class="down">-3,8</span> (35%) |
 | 2025-04-03 | [UBGF torsdagsturnering VT #12](/p/turneringar/2025-2025-04-03-1830-torsdagsturnering) | 4 | 7 | Bijan 1509,9 <span class="up">+6,2</span> (42%) | Dan 1611,26 <span class="down">-6,2</span> (58%) |
+
+### Mars 2025
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2025-03-27 | [UBGF Torsdagsturnering VT#11](/p/turneringar/2025-2025-03-27-1830-torsdagsturnering) | 1 | 7 | Bijan 1490,63 <span class="up">+7,41</span> (31%) | [Patrick](/p/spelarprofiler/patrick) 1753,56 <span class="down">-7,41</span> (69%) |
 | 2025-03-27 | [UBGF Torsdagsturnering VT#11](/p/turneringar/2025-2025-03-27-1830-torsdagsturnering) | 1 | 7 | Hans 1512,89 <span class="up">+5,49</span> (49%) | Andreas 1526,09 <span class="down">-5,49</span> (51%) |
 | 2025-03-27 | [UBGF Torsdagsturnering VT#11](/p/turneringar/2025-2025-03-27-1830-torsdagsturnering) | 2 | 7 | Hans 1518 <span class="up">+5,11</span> (52%) | Bijan 1485,52 <span class="down">-5,11</span> (48%) |
@@ -919,6 +1018,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2025-03-06 | [UBGF Torsdagsturnering VT#8](/p/turneringar/2025-2025-03-06-1830-torsdagsturnering) | 4 | 7 | [Patrick](/p/spelarprofiler/patrick) 1755,85 <span class="up">+2,7</span> (75%) | [Cilla](/p/spelarprofiler/cilla) 1399,2 <span class="down">-2,7</span> (25%) |
 | 2025-03-06 | [UBGF Torsdagsturnering VT#8](/p/turneringar/2025-2025-03-06-1830-torsdagsturnering) | 4 | 7 | Anders 1399,91 <span class="up">+6,06</span> (44%) | Bijan 1484,2 <span class="down">-6,06</span> (56%) |
 | 2025-03-06 | [UBGF Torsdagsturnering VT#8](/p/turneringar/2025-2025-03-06-1830-torsdagsturnering) | 5 | 7 | [Patrick](/p/spelarprofiler/patrick) 1758,52 <span class="up">+2,67</span> (75%) | Anders 1397,24 <span class="down">-2,67</span> (25%) |
+
+### Februari 2025
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2025-02-27 | [UBGF Torsdagsturnering VT#7](/p/turneringar/2025-2025-02-27-1830-torsdagsturnering) | 1 | 7 | Zou 1436,15 <span class="up">+5,85</span> (46%) | Jacob A 1494,15 <span class="down">-5,85</span> (54%) |
 | 2025-02-27 | [UBGF Torsdagsturnering VT#7](/p/turneringar/2025-2025-02-27-1830-torsdagsturnering) | 1 | 7 | [Johan](/p/spelarprofiler/johan) 1754,78 <span class="up">+3,84</span> (64%) | Daniel 1562,66 <span class="down">-3,84</span> (36%) |
 | 2025-02-27 | [UBGF Torsdagsturnering VT#7](/p/turneringar/2025-2025-02-27-1830-torsdagsturnering) | 1 | 7 | Robert R 1488,22 <span class="up">+4,9</span> (54%) | [Albert](/p/spelarprofiler/albertb) 1429,31 <span class="down">-4,9</span> (46%) |
@@ -985,6 +1089,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2025-02-06 | [UBGF Torsdagsturnering VT#4](/p/turneringar/2025-2025-02-06-1830-torsdagsturnering) | 2 | 9 | Zou 1435,73 <span class="up">+7,85</span> (36%) | Dan 1604,56 <span class="down">-7,85</span> (64%) |
 | 2025-02-06 | [UBGF Torsdagsturnering VT#4](/p/turneringar/2025-2025-02-06-1830-torsdagsturnering) | 2 | 9 | [Robert](/p/spelarprofiler/robertk) 1613,85 <span class="up">+6,9</span> (44%) | [Ali](/p/spelarprofiler/ali) 1687,29 <span class="down">-6,9</span> (56%) |
 | 2025-02-06 | [UBGF Torsdagsturnering VT#4](/p/turneringar/2025-2025-02-06-1830-torsdagsturnering) | 2 | 9 | Bijan 1477,53 <span class="up">+6,42</span> (48%) | Andreas 1505,44 <span class="down">-6,42</span> (52%) |
+
+### Januari 2025
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2025-01-30 | [UBGF Torsdagsturnering VT#3](/p/turneringar/2025-2025-01-30-1830-torsdagsturnering) | 1 | 9 | Penny 1493,6 <span class="up">+6,33</span> (48%) | Andreas 1512,42 <span class="down">-6,33</span> (52%) |
 | 2025-01-30 | [UBGF Torsdagsturnering VT#3](/p/turneringar/2025-2025-01-30-1830-torsdagsturnering) | 1 | 9 | Sia 1542,1 <span class="up">+4,88</span> (60%) | [Fredrik](/p/spelarprofiler/fredrika) 1422,73 <span class="down">-4,88</span> (40%) |
 | 2025-01-30 | [UBGF Torsdagsturnering VT#3](/p/turneringar/2025-2025-01-30-1830-torsdagsturnering) | 1 | 9 | [Ali](/p/spelarprofiler/ali) 1709,49 <span class="up">+3</span> (75%) | [Cilla](/p/spelarprofiler/cilla) 1385,87 <span class="down">-3</span> (25%) |
@@ -1102,6 +1211,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2025-01-11 | [UBGF Nyårsrullen 2025 - Main](/p/turneringar/2025-2025-01-11-1300-nyarsrullen-main-9-9-9-9-9-9) | 5 | 9 | [Patrick](/p/spelarprofiler/patrick) 1730,3 <span class="up">+4,68</span> (62%) | Roland 1591,24 <span class="down">-4,68</span> (38%) |
 | 2025-01-11 | [UBGF Nyårsrullen 2025 - Main](/p/turneringar/2025-2025-01-11-1300-nyarsrullen-main-9-9-9-9-9-9) | 5 | 9 | [Robert](/p/spelarprofiler/robertk) 1614,29 <span class="up">+7,14</span> (42%) | [Ali](/p/spelarprofiler/ali) 1710,99 <span class="down">-7,14</span> (58%) |
 | 2025-01-11 | [UBGF Nyårsrullen 2025 - Main](/p/turneringar/2025-2025-01-11-1300-nyarsrullen-main-9-9-9-9-9-9) | 6 | 9 | [Patrick](/p/spelarprofiler/patrick) 1735,11 <span class="up">+4,81</span> (61%) | [Robert](/p/spelarprofiler/robertk) 1609,48 <span class="down">-4,81</span> (39%) |
+
+### December 2024
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2024-12-12 | [UBGF Poängjaktslutspel](/p/turneringar/2024-2024-12-12-1830-poangjaktsslutspel) | 1 | 7 | [Johan](/p/spelarprofiler/johan) 1739,58 <span class="up">+2,95</span> (72%) | Zou 1421,62 <span class="down">-2,95</span> (28%) |
 | 2024-12-12 | [UBGF Poängjaktslutspel](/p/turneringar/2024-2024-12-12-1830-poangjaktsslutspel) | 1 | 7 | Mehmet 1555,69 <span class="up">+4,4</span> (59%) | [Fredrik](/p/spelarprofiler/fredrika) 1435,46 <span class="down">-4,4</span> (41%) |
 | 2024-12-12 | [UBGF Poängjaktslutspel](/p/turneringar/2024-2024-12-12-1830-poangjaktsslutspel) | 1 | 7 | Sia 1527,63 <span class="up">+5,9</span> (45%) | [Robert](/p/spelarprofiler/robertk) 1591,99 <span class="down">-5,9</span> (55%) |
@@ -1129,6 +1243,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2024-12-06 | [UBGF Torsdagsturnering HT#15](/p/turneringar/2024-2024-12-06-1830-torsdagsturnering) | 4 | 7 | Dennis 1723,71 <span class="up">+3,38</span> (68%) | Bijan 1469,08 <span class="down">-3,38</span> (32%) |
 | 2024-12-06 | [UBGF Torsdagsturnering HT#15](/p/turneringar/2024-2024-12-06-1830-torsdagsturnering) | 4 | 7 | Mehmet 1544,59 <span class="up">+5,56</span> (48%) | Daniel 1566,59 <span class="down">-5,56</span> (52%) |
 | 2024-12-06 | [UBGF Torsdagsturnering HT#15](/p/turneringar/2024-2024-12-06-1830-torsdagsturnering) | 5 | 7 | Mehmet 1551,29 <span class="up">+6,7</span> (38%) | Dennis 1717,01 <span class="down">-6,7</span> (62%) |
+
+### November 2024
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2024-11-28 | [UBGF Torsdagsturnering HT#14](/p/turneringar/2024-2024-11-28-1830-torsdagsturnering) | 1 | 7 | [Patrick](/p/spelarprofiler/patrick) 1724,3 <span class="up">+3,69</span> (66%) | [Razmik](/p/spelarprofiler/razmik) 1511,83 <span class="down">-3,69</span> (34%) |
 | 2024-11-28 | [UBGF Torsdagsturnering HT#14](/p/turneringar/2024-2024-11-28-1830-torsdagsturnering) | 2 | 7 | [Cilla](/p/spelarprofiler/cilla) 1387,4 <span class="up">+7,84</span> (27%) | [Patrick](/p/spelarprofiler/patrick) 1716,46 <span class="down">-7,84</span> (73%) |
 | 2024-11-28 | [UBGF Torsdagsturnering HT#14](/p/turneringar/2024-2024-11-28-1830-torsdagsturnering) | 2 | 7 | Andreas 1493,98 <span class="up">+5,32</span> (50%) | Penny 1487,27 <span class="down">-5,32</span> (50%) |
@@ -1222,6 +1341,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2024-11-07 | [UBGF Torsdagsturnering HT#11](/p/turneringar/2024-2024-11-07-1830-torsdagsturnering) | 4 | 7 | Ani 1506,97 <span class="up">+5,64</span> (48%) | Mehmet 1539,06 <span class="down">-5,64</span> (52%) |
 | 2024-11-07 | [UBGF Torsdagsturnering HT#11](/p/turneringar/2024-2024-11-07-1830-torsdagsturnering) | 4 | 7 | [Ali](/p/spelarprofiler/ali) 1716,5 <span class="up">+4,15</span> (61%) | [Jonas](/p/spelarprofiler/jonas) 1564,52 <span class="down">-4,15</span> (39%) |
 | 2024-11-07 | [UBGF Torsdagsturnering HT#11](/p/turneringar/2024-2024-11-07-1830-torsdagsturnering) | 5 | 7 | Ani 1513,9 <span class="up">+6,93</span> (36%) | [Ali](/p/spelarprofiler/ali) 1709,57 <span class="down">-6,93</span> (64%) |
+
+### Oktober 2024
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2024-10-31 | [UBGF Torsdagsturnering HT#10](/p/turneringar/2024-2024-10-31-1830-torsdagsturnering) | 1 | 7 | Sia 1510,24 <span class="up">+4,38</span> (59%) | Anders 1387,34 <span class="down">-4,38</span> (41%) |
 | 2024-10-31 | [UBGF Torsdagsturnering HT#10](/p/turneringar/2024-2024-10-31-1830-torsdagsturnering) | 1 | 7 | [Cilla](/p/spelarprofiler/cilla) 1400,2 <span class="up">+8,02</span> (25%) | [Johan](/p/spelarprofiler/johan) 1758,13 <span class="down">-8,02</span> (75%) |
 | 2024-10-31 | [UBGF Torsdagsturnering HT#10](/p/turneringar/2024-2024-10-31-1830-torsdagsturnering) | 1 | 7 | Dan 1592,71 <span class="up">+4,17</span> (61%) | Zou 1442,65 <span class="down">-4,17</span> (39%) |
@@ -1296,6 +1420,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2024-10-03 | [UBGF Torsdagsturnering HT#6](/p/turneringar/2024-2024-10-03-1830-torsdagsturnering) | 3 | 7 | [Razmik](/p/spelarprofiler/razmik) 1530,87 <span class="up">+4,35</span> (60%) | [Cilla](/p/spelarprofiler/cilla) 1404,23 <span class="down">-4,35</span> (40%) |
 | 2024-10-03 | [UBGF Torsdagsturnering HT#6](/p/turneringar/2024-2024-10-03-1830-torsdagsturnering) | 3 | 7 | [Ali](/p/spelarprofiler/ali) 1717,28 <span class="up">+3,84</span> (64%) | Mehmet 1525,14 <span class="down">-3,84</span> (36%) |
 | 2024-10-03 | [UBGF Torsdagsturnering HT#6](/p/turneringar/2024-2024-10-03-1830-torsdagsturnering) | 4 | 7 | [Razmik](/p/spelarprofiler/razmik) 1537,62 <span class="up">+6,75</span> (37%) | [Ali](/p/spelarprofiler/ali) 1710,53 <span class="down">-6,75</span> (63%) |
+
+### September 2024
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2024-09-26 | [UBGF Torsdagsturnering HT#5](/p/turneringar/2024-2024-09-26-1830-torsdagsturnering) | 1 | 7 | [Ali](/p/spelarprofiler/ali) 1712,4 <span class="up">+3,84</span> (64%) | [Razmik](/p/spelarprofiler/razmik) 1520,35 <span class="down">-3,84</span> (36%) |
 | 2024-09-26 | [UBGF Torsdagsturnering HT#5](/p/turneringar/2024-2024-09-26-1830-torsdagsturnering) | 1 | 7 | [Patrick](/p/spelarprofiler/patrick) 1726,09 <span class="up">+4,34</span> (60%) | Dan 1598,47 <span class="down">-4,34</span> (40%) |
 | 2024-09-26 | [UBGF Torsdagsturnering HT#5](/p/turneringar/2024-2024-09-26-1830-torsdagsturnering) | 1 | 7 | [Cilla](/p/spelarprofiler/cilla) 1380,89 <span class="up">+6,05</span> (44%) | Mahmoud Kh 1463,66 <span class="down">-6,05</span> (56%) |
@@ -1349,6 +1478,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2024-09-05 | [UBGF Torsdagsturnering HT#2](/p/turneringar/2024-2024-09-05-1830-torsdagsturnering) | 3 | 7 | Dan 1607,56 <span class="up">+4,52</span> (58%) | [Mattias](/p/spelarprofiler/mattias) 1502,29 <span class="down">-4,52</span> (42%) |
 | 2024-09-05 | [UBGF Torsdagsturnering HT#2](/p/turneringar/2024-2024-09-05-1830-torsdagsturnering) | 3 | 7 | [Albert](/p/spelarprofiler/albertb) 1454,25 <span class="up">+6,92</span> (36%) | [Robert](/p/spelarprofiler/robertk) 1649,84 <span class="down">-6,92</span> (64%) |
 | 2024-09-05 | [UBGF Torsdagsturnering HT#2](/p/turneringar/2024-2024-09-05-1830-torsdagsturnering) | 4 | 7 | Dan 1611,64 <span class="up">+4,08</span> (62%) | [Albert](/p/spelarprofiler/albertb) 1450,17 <span class="down">-4,08</span> (38%) |
+
+### Augusti 2024
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2024-08-29 | [UBGF Torsdagsturnering HT#1](/p/turneringar/2024-2024-08-29-1830-torsdagsturnering) | 1 | 7 | Penny 1501,93 <span class="up">+5,39</span> (50%) | [Lars J](/p/spelarprofiler/larsj) 1502,78 <span class="down">-5,39</span> (50%) |
 | 2024-08-29 | [UBGF Torsdagsturnering HT#1](/p/turneringar/2024-2024-08-29-1830-torsdagsturnering) | 1 | 7 | [Patrick](/p/spelarprofiler/patrick) 1720,7 <span class="up">+3,25</span> (70%) | Linnea 1447,41 <span class="down">-3,25</span> (30%) |
 | 2024-08-29 | [UBGF Torsdagsturnering HT#1](/p/turneringar/2024-2024-08-29-1830-torsdagsturnering) | 1 | 7 | [Albert](/p/spelarprofiler/albertb) 1446,78 <span class="up">+4,63</span> (57%) | [Cilla](/p/spelarprofiler/cilla) 1354,83 <span class="down">-4,63</span> (43%) |
@@ -1368,6 +1502,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2024-08-29 | [UBGF Torsdagsturnering HT#1](/p/turneringar/2024-2024-08-29-1830-torsdagsturnering) | 4 | 7 | [Patrick](/p/spelarprofiler/patrick) 1732,26 <span class="up">+4,68</span> (56%) | [Robert](/p/spelarprofiler/robertk) 1646,41 <span class="down">-4,68</span> (44%) |
 | 2024-08-29 | [UBGF Torsdagsturnering HT#1](/p/turneringar/2024-2024-08-29-1830-torsdagsturnering) | 4 | 7 | [Ali](/p/spelarprofiler/ali) 1720,93 <span class="up">+5,57</span> (48%) | [Johan](/p/spelarprofiler/johan) 1744,41 <span class="down">-5,57</span> (52%) |
 | 2024-08-29 | [UBGF Torsdagsturnering HT#1](/p/turneringar/2024-2024-08-29-1830-torsdagsturnering) | 5 | 7 | [Patrick](/p/spelarprofiler/patrick) 1737,46 <span class="up">+5,2</span> (52%) | [Ali](/p/spelarprofiler/ali) 1715,73 <span class="down">-5,2</span> (48%) |
+
+### Juni 2024
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2024-06-06 | [Poängjaktsslutspel VT 2024](/p/turneringar/2024-2024-06-06-1830-poangjaktsslutspel) | 1 | 7 | [Razmik](/p/spelarprofiler/razmik) 1521,07 <span class="up">+6,46</span> (40%) | [Jocke](/p/spelarprofiler/joakim) 1656,08 <span class="down">-6,46</span> (60%) |
 | 2024-06-06 | [Poängjaktsslutspel VT 2024](/p/turneringar/2024-2024-06-06-1830-poangjaktsslutspel) | 1 | 7 | Mehmet 1523,3 <span class="up">+6,37</span> (41%) | [Micke](/p/spelarprofiler/micke) 1646,68 <span class="down">-6,37</span> (59%) |
 | 2024-06-06 | [Poängjaktsslutspel VT 2024](/p/turneringar/2024-2024-06-06-1830-poangjaktsslutspel) | 1 | 7 | [Patrick](/p/spelarprofiler/patrick) 1722,58 <span class="up">+2,85</span> (73%) | Anders 1388,73 <span class="down">-2,85</span> (27%) |
@@ -1379,6 +1518,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2024-06-06 | [Poängjaktsslutspel VT 2024](/p/turneringar/2024-2024-06-06-1830-poangjaktsslutspel) | 3 | 7 | [Razmik](/p/spelarprofiler/razmik) 1534,15 <span class="up">+6,77</span> (37%) | [Ali](/p/spelarprofiler/ali) 1708,93 <span class="down">-6,77</span> (63%) |
 | 2024-06-06 | [Poängjaktsslutspel VT 2024](/p/turneringar/2024-2024-06-06-1830-poangjaktsslutspel) | 3 | 7 | [Albert](/p/spelarprofiler/albertb) 1436,07 <span class="up">+7,68</span> (28%) | [Johan](/p/spelarprofiler/johan) 1740,69 <span class="down">-7,68</span> (72%) |
 | 2024-06-06 | [Poängjaktsslutspel VT 2024](/p/turneringar/2024-2024-06-06-1830-poangjaktsslutspel) | 4 | 7 | [Albert](/p/spelarprofiler/albertb) 1442,15 <span class="up">+6,08</span> (44%) | [Razmik](/p/spelarprofiler/razmik) 1528,07 <span class="down">-6,08</span> (56%) |
+
+### Maj 2024
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2024-05-30 | [UBGF Torsdagsturnering VT#20](/p/turneringar/2024-2024-05-30-1830-torsdagsturnering) | 1 | 7 | [Ali](/p/spelarprofiler/ali) 1717,08 <span class="up">+2,52</span> (76%) | [Simon](/p/spelarprofiler/simono) 1329,78 <span class="down">-2,52</span> (24%) |
 | 2024-05-30 | [UBGF Torsdagsturnering VT#20](/p/turneringar/2024-2024-05-30-1830-torsdagsturnering) | 1 | 7 | [Johan](/p/spelarprofiler/johan) 1730,24 <span class="up">+2,98</span> (72%) | [Albert](/p/spelarprofiler/albertb) 1416,5 <span class="down">-2,98</span> (28%) |
 | 2024-05-30 | [UBGF Torsdagsturnering VT#20](/p/turneringar/2024-2024-05-30-1830-torsdagsturnering) | 1 | 7 | Dan 1596,67 <span class="up">+4,21</span> (61%) | Bijan 1452,73 <span class="down">-4,21</span> (39%) |
@@ -1461,6 +1605,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2024-05-02 | [UBGF Torsdagsturnering VT#16](/p/turneringar/2024-2024-05-02-1830-torsdagsturnering) | 4 | 7 | Dennis 1739,04 <span class="up">+3,52</span> (67%) | [Razmik](/p/spelarprofiler/razmik) 1502,82 <span class="down">-3,52</span> (33%) |
 | 2024-05-02 | [UBGF Torsdagsturnering VT#16](/p/turneringar/2024-2024-05-02-1830-torsdagsturnering) | 4 | 7 | [Robert](/p/spelarprofiler/robertk) 1629,23 <span class="up">+4,17</span> (61%) | Ani 1480,22 <span class="down">-4,17</span> (39%) |
 | 2024-05-02 | [UBGF Torsdagsturnering VT#16](/p/turneringar/2024-2024-05-02-1830-torsdagsturnering) | 5 | 7 | [Robert](/p/spelarprofiler/robertk) 1635,4 <span class="up">+6,17</span> (43%) | Dennis 1732,87 <span class="down">-6,17</span> (57%) |
+
+### April 2024
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2024-04-25 | [UBGF Torsdagsturnering VT#15](/p/turneringar/2024-2024-04-25-1830-torsdagsturnering) | 1 | 7 | [Mattias](/p/spelarprofiler/mattias) 1505,78 <span class="up">+5,15</span> (52%) | [Karaman](/p/spelarprofiler/karaman) 1478,53 <span class="down">-5,15</span> (48%) |
 | 2024-04-25 | [UBGF Torsdagsturnering VT#15](/p/turneringar/2024-2024-04-25-1830-torsdagsturnering) | 1 | 7 | [Johan](/p/spelarprofiler/johan) 1738,6 <span class="up">+3,05</span> (72%) | [Albert](/p/spelarprofiler/albertb) 1435 <span class="down">-3,05</span> (28%) |
 | 2024-04-25 | [UBGF Torsdagsturnering VT#15](/p/turneringar/2024-2024-04-25-1830-torsdagsturnering) | 1 | 7 | [Robert](/p/spelarprofiler/robertk) 1592,47 <span class="up">+6,01</span> (44%) | [Jocke](/p/spelarprofiler/joakim) 1669,88 <span class="down">-6,01</span> (56%) |
@@ -1523,6 +1672,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2024-04-04 | [UBGF Torsdagsturnering VT#12](/p/turneringar/2024-2024-04-04-1830-torsdagsturnering) | 3 | 7 | [Johan](/p/spelarprofiler/johan) 1736,03 <span class="up">+2,97</span> (72%) | [Fredrik](/p/spelarprofiler/fredrika) 1421,12 <span class="down">-2,97</span> (28%) |
 | 2024-04-04 | [UBGF Torsdagsturnering VT#12](/p/turneringar/2024-2024-04-04-1830-torsdagsturnering) | 3 | 7 | [Jocke](/p/spelarprofiler/joakim) 1684,76 <span class="up">+3,93</span> (63%) | [Razmik](/p/spelarprofiler/razmik) 1503,76 <span class="down">-3,93</span> (37%) |
 | 2024-04-04 | [UBGF Torsdagsturnering VT#12](/p/turneringar/2024-2024-04-04-1830-torsdagsturnering) | 4 | 7 | [Johan](/p/spelarprofiler/johan) 1740,91 <span class="up">+4,88</span> (55%) | [Jocke](/p/spelarprofiler/joakim) 1679,88 <span class="down">-4,88</span> (45%) |
+
+### Mars 2024
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2024-03-28 | [UBGF Torsdagsturnering VT#11](/p/turneringar/2024-2024-03-28-1830-torsdagsturnering) | 1 | 7 | [Johan](/p/spelarprofiler/johan) 1729,14 <span class="up">+3,22</span> (70%) | [Albert](/p/spelarprofiler/albertb) 1451,04 <span class="down">-3,22</span> (30%) |
 | 2024-03-28 | [UBGF Torsdagsturnering VT#11](/p/turneringar/2024-2024-03-28-1830-torsdagsturnering) | 2 | 7 | Dennis 1737,99 <span class="up">+5,19</span> (52%) | [Ali](/p/spelarprofiler/ali) 1714,84 <span class="down">-5,19</span> (48%) |
 | 2024-03-28 | [UBGF Torsdagsturnering VT#11](/p/turneringar/2024-2024-03-28-1830-torsdagsturnering) | 2 | 7 | Anders 1382,49 <span class="up">+6,35</span> (41%) | Mehmet 1502,62 <span class="down">-6,35</span> (59%) |
@@ -1592,6 +1746,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2024-03-07 | [UBGF Torsdagsturnering VT#8](/p/turneringar/2024-2024-03-07-1830-torsdagsturnering) | 4 | 7 | [Johan](/p/spelarprofiler/johan) 1739,98 <span class="up">+5,21</span> (52%) | [Ali](/p/spelarprofiler/ali) 1719,43 <span class="down">-5,21</span> (48%) |
 | 2024-03-07 | [UBGF Torsdagsturnering VT#8](/p/turneringar/2024-2024-03-07-1830-torsdagsturnering) | 4 | 7 | [Cilla](/p/spelarprofiler/cilla) 1353,57 <span class="up">+7,74</span> (28%) | [Jocke](/p/spelarprofiler/joakim) 1666,53 <span class="down">-7,74</span> (72%) |
 | 2024-03-07 | [UBGF Torsdagsturnering VT#8](/p/turneringar/2024-2024-03-07-1830-torsdagsturnering) | 5 | 7 | [Cilla](/p/spelarprofiler/cilla) 1361,66 <span class="up">+8,09</span> (24%) | [Johan](/p/spelarprofiler/johan) 1731,89 <span class="down">-8,09</span> (76%) |
+
+### Februari 2024
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2024-02-29 | [UBGF Torsdagsturnering VT#7](/p/turneringar/2024-2024-02-29-1830-torsdagsturnering) | 1 | 7 | Mattias Roos 1505,29 <span class="up">+5,29</span> (51%) | Andreas 1494,71 <span class="down">-5,29</span> (49%) |
 | 2024-02-29 | [UBGF Torsdagsturnering VT#7](/p/turneringar/2024-2024-02-29-1830-torsdagsturnering) | 1 | 7 | Hans 1503,78 <span class="up">+5,98</span> (44%) | Dan 1577,67 <span class="down">-5,98</span> (56%) |
 | 2024-02-29 | [UBGF Torsdagsturnering VT#7](/p/turneringar/2024-2024-02-29-1830-torsdagsturnering) | 1 | 7 | [Robert](/p/spelarprofiler/robertk) 1592,18 <span class="up">+4,45</span> (59%) | [Karaman](/p/spelarprofiler/karaman) 1477,91 <span class="down">-4,45</span> (41%) |
@@ -1663,6 +1822,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2024-02-01 | [UBGF Torsdagsturnering VT#3](/p/turneringar/2024-2024-02-01-1830-torsdagsturnering) | 3 | 7 | Mehmet 1531,89 <span class="up">+5,06</span> (53%) | Zou 1493,36 <span class="down">-5,06</span> (47%) |
 | 2024-02-01 | [UBGF Torsdagsturnering VT#3](/p/turneringar/2024-2024-02-01-1830-torsdagsturnering) | 3 | 7 | Sia 1488,48 <span class="up">+6,11</span> (43%) | Dan 1578,98 <span class="down">-6,11</span> (57%) |
 | 2024-02-01 | [UBGF Torsdagsturnering VT#3](/p/turneringar/2024-2024-02-01-1830-torsdagsturnering) | 4 | 7 | Mehmet 1536,83 <span class="up">+4,94</span> (54%) | Sia 1483,54 <span class="down">-4,94</span> (46%) |
+
+### Januari 2024
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2024-01-28 | [UBGF Uppsalamästerskapet 2024](/p/turneringar/2024-2024-01-28-1200-uppsalamasterskapet) | 1 | 15 | Dan 1550,78 <span class="up">+11,2</span> (30%) | Dennis 1743,52 <span class="down">-11,2</span> (70%) |
 | 2024-01-28 | [UBGF Uppsalamästerskapet 2024](/p/turneringar/2024-2024-01-28-1200-uppsalamasterskapet) | 1 | 15 | [Jocke](/p/spelarprofiler/joakim) 1701,67 <span class="up">+8,45</span> (47%) | [Patrick](/p/spelarprofiler/patrick) 1725,84 <span class="down">-8,45</span> (53%) |
 | 2024-01-28 | [UBGF Uppsalamästerskapet 2024](/p/turneringar/2024-2024-01-28-1200-uppsalamasterskapet) | 1 | 15 | [Ali](/p/spelarprofiler/ali) 1739,32 <span class="up">+4,98</span> (69%) | [Robert](/p/spelarprofiler/robertk) 1561,6 <span class="down">-4,98</span> (31%) |
@@ -1742,6 +1906,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2024-01-13 | [UBGF Nyårsrullen 2024 - Main](/p/turneringar/2024-2024-01-13-1900-nyarsrullen-main) | 4 | 9 | Ola H 1523,91 <span class="up">+5,94</span> (52%) | Henri V 1506,12 <span class="down">-5,94</span> (48%) |
 | 2024-01-13 | [UBGF Nyårsrullen 2024 - Main](/p/turneringar/2024-2024-01-13-1900-nyarsrullen-main) | 4 | 9 | Essi 1525,98 <span class="up">+5,89</span> (52%) | Jokern 1503,24 <span class="down">-5,89</span> (48%) |
 | 2024-01-13 | [UBGF Nyårsrullen 2024 - Main](/p/turneringar/2024-2024-01-13-1900-nyarsrullen-main) | 5 | 9 | Ola H 1529,93 <span class="up">+6,02</span> (51%) | Essi 1519,96 <span class="down">-6,02</span> (49%) |
+
+### December 2023
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2023-12-14 | [UBGF Poängjaktsslutspel](/p/turneringar/2023-2023-12-14-1900-poangjaktsslutspel) | 1 | 5 | [Micke](/p/spelarprofiler/micke) 1658,9 <span class="up">+3,27</span> (64%) | [Albert](/p/spelarprofiler/albertb) 1438,89 <span class="down">-3,27</span> (36%) |
 | 2023-12-14 | [UBGF Poängjaktsslutspel](/p/turneringar/2023-2023-12-14-1900-poangjaktsslutspel) | 1 | 5 | [Cilla](/p/spelarprofiler/cilla) 1355,79 <span class="up">+5,58</span> (38%) | Dan 1541,84 <span class="down">-5,58</span> (62%) |
 | 2023-12-14 | [UBGF Poängjaktsslutspel](/p/turneringar/2023-2023-12-14-1900-poangjaktsslutspel) | 1 | 5 | [Razmik](/p/spelarprofiler/razmik) 1511,96 <span class="up">+4,13</span> (54%) | [Fredrik](/p/spelarprofiler/fredrika) 1444,28 <span class="down">-4,13</span> (46%) |
@@ -1767,6 +1936,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2023-12-07 | [UBGF Torsdagsturnering HT#15](/p/turneringar/2023-2023-12-07-1900-torsdagsturnering) | 3 | 7 | [Robert](/p/spelarprofiler/robertk) 1573,01 <span class="up">+6,05</span> (44%) | [Micke](/p/spelarprofiler/micke) 1655,63 <span class="down">-6,05</span> (56%) |
 | 2023-12-07 | [UBGF Torsdagsturnering HT#15](/p/turneringar/2023-2023-12-07-1900-torsdagsturnering) | 3 | 7 | [Johan](/p/spelarprofiler/johan) 1718,34 <span class="up">+5,56</span> (48%) | [Ali](/p/spelarprofiler/ali) 1741,16 <span class="down">-5,56</span> (52%) |
 | 2023-12-07 | [UBGF Torsdagsturnering HT#15](/p/turneringar/2023-2023-12-07-1900-torsdagsturnering) | 4 | 7 | [Johan](/p/spelarprofiler/johan) 1722,48 <span class="up">+4,14</span> (61%) | [Robert](/p/spelarprofiler/robertk) 1568,87 <span class="down">-4,14</span> (39%) |
+
+### November 2023
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2023-11-30 | [UBGF Torsdagsturnering HT#14](/p/turneringar/2023-2023-11-30-1900-torsdagsturnering) | 1 | 5 | [Ali](/p/spelarprofiler/ali) 1745,08 <span class="up">+3,42</span> (62%) | Dan 1551,3 <span class="down">-3,42</span> (38%) |
 | 2023-11-30 | [UBGF Torsdagsturnering HT#14](/p/turneringar/2023-2023-11-30-1900-torsdagsturnering) | 2 | 5 | [Robert](/p/spelarprofiler/robertk) 1548,86 <span class="up">+5,61</span> (38%) | [Ali](/p/spelarprofiler/ali) 1739,47 <span class="down">-5,61</span> (62%) |
 | 2023-11-30 | [UBGF Torsdagsturnering HT#14](/p/turneringar/2023-2023-11-30-1900-torsdagsturnering) | 2 | 5 | [Jocke](/p/spelarprofiler/joakim) 1705,56 <span class="up">+3,1</span> (66%) | [Fredrik](/p/spelarprofiler/fredrika) 1452,27 <span class="down">-3,1</span> (34%) |
@@ -1828,6 +2002,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2023-11-02 | [UBGF Torsdagsturnering HT#10](/p/turneringar/2023-2023-11-02-1900-torsdagsturnering) | 3 | 7 | [Patrick](/p/spelarprofiler/patrick) 1716,15 <span class="up">+3,87</span> (64%) | Mehmet 1527,63 <span class="down">-3,87</span> (36%) |
 | 2023-11-02 | [UBGF Torsdagsturnering HT#10](/p/turneringar/2023-2023-11-02-1900-torsdagsturnering) | 3 | 7 | Dennis 1773,31 <span class="up">+3,65</span> (66%) | [Robert](/p/spelarprofiler/robertk) 1555,36 <span class="down">-3,65</span> (34%) |
 | 2023-11-02 | [UBGF Torsdagsturnering HT#10](/p/turneringar/2023-2023-11-02-1900-torsdagsturnering) | 4 | 7 | [Patrick](/p/spelarprofiler/patrick) 1721,9 <span class="up">+5,75</span> (47%) | Dennis 1767,56 <span class="down">-5,75</span> (53%) |
+
+### Oktober 2023
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2023-10-26 | [UBGF Torsdagsturnering HT#9](/p/turneringar/2023-2023-10-26-1900-torsdagsturnering) | 1 | 5 | [Jocke](/p/spelarprofiler/joakim) 1726,83 <span class="up">+3,36</span> (63%) | Mehmet 1521,91 <span class="down">-3,36</span> (37%) |
 | 2023-10-26 | [UBGF Torsdagsturnering HT#9](/p/turneringar/2023-2023-10-26-1900-torsdagsturnering) | 1 | 5 | [Karaman](/p/spelarprofiler/karaman) 1487,59 <span class="up">+5,54</span> (39%) | [Micke](/p/spelarprofiler/micke) 1665,12 <span class="down">-5,54</span> (61%) |
 | 2023-10-26 | [UBGF Torsdagsturnering HT#9](/p/turneringar/2023-2023-10-26-1900-torsdagsturnering) | 1 | 5 | Sia 1485,1 <span class="up">+4,69</span> (48%) | [Razmik](/p/spelarprofiler/razmik) 1513,35 <span class="down">-4,69</span> (52%) |
@@ -1892,6 +2071,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2023-10-05 | [UBGF Torsdagsturnering HT#6](/p/turneringar/2023-2023-10-05-1900-torsdagsturnering) | 3 | 7 | [Razmik](/p/spelarprofiler/razmik) 1529,5 <span class="up">+6,72</span> (38%) | [Patrick](/p/spelarprofiler/patrick) 1697,26 <span class="down">-6,72</span> (62%) |
 | 2023-10-05 | [UBGF Torsdagsturnering HT#6](/p/turneringar/2023-2023-10-05-1900-torsdagsturnering) | 3 | 7 | Sia 1466,56 <span class="up">+7,37</span> (31%) | [Jocke](/p/spelarprofiler/joakim) 1723,95 <span class="down">-7,37</span> (69%) |
 | 2023-10-05 | [UBGF Torsdagsturnering HT#6](/p/turneringar/2023-2023-10-05-1900-torsdagsturnering) | 4 | 7 | Sia 1472,36 <span class="up">+5,8</span> (46%) | [Razmik](/p/spelarprofiler/razmik) 1523,7 <span class="down">-5,8</span> (54%) |
+
+### September 2023
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2023-09-28 | [UBGF Torsdagsturnering HT#5](/p/turneringar/2023-2023-09-28-1900-torsdagsturnering) | 1 | 5 | Sia 1450,33 <span class="up">+3,96</span> (56%) | [Cilla](/p/spelarprofiler/cilla) 1353,18 <span class="down">-3,96</span> (44%) |
 | 2023-09-28 | [UBGF Torsdagsturnering HT#5](/p/turneringar/2023-2023-09-28-1900-torsdagsturnering) | 1 | 5 | [Robert](/p/spelarprofiler/robertk) 1539,39 <span class="up">+5,44</span> (40%) | [Johan](/p/spelarprofiler/johan) 1698,65 <span class="down">-5,44</span> (60%) |
 | 2023-09-28 | [UBGF Torsdagsturnering HT#5](/p/turneringar/2023-2023-09-28-1900-torsdagsturnering) | 1 | 5 | Dan 1535,74 <span class="up">+4,21</span> (54%) | Linnea 1481,31 <span class="down">-4,21</span> (46%) |
@@ -1938,6 +2122,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2023-09-07 | [UBGF Torsdagsturnering HT#2](/p/turneringar/2023-2023-09-07-1900-torsdagsturnering) | 3 | 7 | [Jocke](/p/spelarprofiler/joakim) 1743,94 <span class="up">+4,91</span> (54%) | [Johan](/p/spelarprofiler/johan) 1686,3 <span class="down">-4,91</span> (46%) |
 | 2023-09-07 | [UBGF Torsdagsturnering HT#2](/p/turneringar/2023-2023-09-07-1900-torsdagsturnering) | 3 | 7 | Dennis 1762,21 <span class="up">+4,7</span> (56%) | [Patrick](/p/spelarprofiler/patrick) 1679,18 <span class="down">-4,7</span> (44%) |
 | 2023-09-07 | [UBGF Torsdagsturnering HT#2](/p/turneringar/2023-2023-09-07-1900-torsdagsturnering) | 4 | 7 | Dennis 1767,35 <span class="up">+5,14</span> (52%) | [Jocke](/p/spelarprofiler/joakim) 1738,8 <span class="down">-5,14</span> (48%) |
+
+### Augusti 2023
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2023-08-31 | [UBGF Torsdagsturnering HT#1](/p/turneringar/2023-2023-08-31-1900-torsdagsturnering) | 1 | 5 | Mehmet 1508,51 <span class="up">+4,45</span> (51%) | Zou 1495,55 <span class="down">-4,45</span> (49%) |
 | 2023-08-31 | [UBGF Torsdagsturnering HT#1](/p/turneringar/2023-2023-08-31-1900-torsdagsturnering) | 1 | 5 | [Razmik](/p/spelarprofiler/razmik) 1517,12 <span class="up">+4,57</span> (50%) | Dan 1524,43 <span class="down">-4,57</span> (50%) |
 | 2023-08-31 | [UBGF Torsdagsturnering HT#1](/p/turneringar/2023-2023-08-31-1900-torsdagsturnering) | 1 | 5 | Dennis 1752,86 <span class="up">+2,47</span> (73%) | Anders 1373,91 <span class="down">-2,47</span> (27%) |
@@ -1953,6 +2142,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2023-08-31 | [UBGF Torsdagsturnering HT#1](/p/turneringar/2023-2023-08-31-1900-torsdagsturnering) | 3 | 7 | Dennis 1760,64 <span class="up">+3,41</span> (68%) | Mehmet 1509,62 <span class="down">-3,41</span> (32%) |
 | 2023-08-31 | [UBGF Torsdagsturnering HT#1](/p/turneringar/2023-2023-08-31-1900-torsdagsturnering) | 3 | 7 | [Johan](/p/spelarprofiler/johan) 1679,22 <span class="up">+4,26</span> (60%) | [Robert](/p/spelarprofiler/robertk) 1541,55 <span class="down">-4,26</span> (40%) |
 | 2023-08-31 | [UBGF Torsdagsturnering HT#1](/p/turneringar/2023-2023-08-31-1900-torsdagsturnering) | 4 | 7 | [Johan](/p/spelarprofiler/johan) 1685,16 <span class="up">+5,94</span> (45%) | Dennis 1754,7 <span class="down">-5,94</span> (55%) |
+
+### Juni 2023
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2023-06-01 | [UBGF Poängjaktsslutspel våren 2023](/p/turneringar/2023-2023-06-01-1830-poangjaktsslutspel) | 1 | 5 | Dan 1532,41 <span class="up">+3,63</span> (60%) | Anders 1376,38 <span class="down">-3,63</span> (40%) [Stream](https://www.youtube.com/watch?v=-JRK185U-xU&list=PLWO5vijiDbcTySDYupNgL7FMrwSfiDMZN&index=2&pp=gAQBiAQB) |
 | 2023-06-01 | [UBGF Poängjaktsslutspel våren 2023](/p/turneringar/2023-2023-06-01-1830-poangjaktsslutspel) | 1 | 5 | [Fredrik](/p/spelarprofiler/fredrika) 1478,41 <span class="up">+3,89</span> (57%) | [Cilla](/p/spelarprofiler/cilla) 1368,45 <span class="down">-3,89</span> (43%) |
 | 2023-06-01 | [UBGF Poängjaktsslutspel våren 2023](/p/turneringar/2023-2023-06-01-1830-poangjaktsslutspel) | 1 | 5 | Dennis 1755,24 <span class="up">+2,86</span> (68%) | Sia 1455,3 <span class="down">-2,86</span> (32%) [Stream](https://www.youtube.com/watch?v=6zLkgQyue3M&list=PLWO5vijiDbcTySDYupNgL7FMrwSfiDMZN&index=1&pp=gAQBiAQB) |
@@ -1964,6 +2158,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2023-06-01 | [UBGF Poängjaktsslutspel våren 2023](/p/turneringar/2023-2023-06-01-1830-poangjaktsslutspel) | 3 | 7 | [Jocke](/p/spelarprofiler/joakim) 1728,49 <span class="up">+3,66</span> (66%) | [Razmik](/p/spelarprofiler/razmik) 1512,55 <span class="down">-3,66</span> (34%) [Stream](https://www.youtube.com/watch?v=ZO8OGVErAnE&list=PLWO5vijiDbcTySDYupNgL7FMrwSfiDMZN&index=5&pp=gAQBiAQB) |
 | 2023-06-01 | [UBGF Poängjaktsslutspel våren 2023](/p/turneringar/2023-2023-06-01-1830-poangjaktsslutspel) | 3 | 7 | [Micke](/p/spelarprofiler/micke) 1700,04 <span class="up">+5,11</span> (52%) | [Johan](/p/spelarprofiler/johan) 1667,13 <span class="down">-5,11</span> (48%) [Stream](https://www.youtube.com/watch?v=r1g0w5eShjE&list=PLWO5vijiDbcTySDYupNgL7FMrwSfiDMZN&index=6&pp=gAQBiAQB) |
 | 2023-06-01 | [UBGF Poängjaktsslutspel våren 2023](/p/turneringar/2023-2023-06-01-1830-poangjaktsslutspel) | 4 | 7 | [Jocke](/p/spelarprofiler/joakim) 1733,55 <span class="up">+5,06</span> (53%) | [Micke](/p/spelarprofiler/micke) 1694,98 <span class="down">-5,06</span> (47%) [Stream](https://www.youtube.com/watch?v=A2tvDHUcPi0&list=PLWO5vijiDbcTySDYupNgL7FMrwSfiDMZN&index=7&pp=gAQBiAQB) |
+
+### Maj 2023
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2023-05-25 | [UBGF Torsdagsturnering VT#20](/p/turneringar/2023-2023-05-25-1900-torsdagsturnering) | 1 | 5 | [Robert](/p/spelarprofiler/robertk) 1540,06 <span class="up">+3,9</span> (57%) | [Albert](/p/spelarprofiler/albertb) 1432,33 <span class="down">-3,9</span> (43%) |
 | 2023-05-25 | [UBGF Torsdagsturnering VT#20](/p/turneringar/2023-2023-05-25-1900-torsdagsturnering) | 1 | 5 | Dan 1534,02 <span class="up">+4,4</span> (51%) | [Razmik](/p/spelarprofiler/razmik) 1511,93 <span class="down">-4,4</span> (49%) |
 | 2023-05-25 | [UBGF Torsdagsturnering VT#20](/p/turneringar/2023-2023-05-25-1900-torsdagsturnering) | 1 | 5 | [Cilla](/p/spelarprofiler/cilla) 1375,32 <span class="up">+4,55</span> (50%) | Anders 1380,01 <span class="down">-4,55</span> (50%) [Stream](https://www.youtube.com/watch?v=iZ8kEHSou6Y&list=PLWO5vijiDbcQ7d6cNYZ9s5eeD6nAX3FyJ&index=1&pp=gAQBiAQB) |
@@ -1988,6 +2187,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2023-05-04 | [UBGF Torsdagsturnering VT#17](/p/turneringar/2023-2023-05-04-1900-torsdagsturnering) | 2 | 7 | [Robert](/p/spelarprofiler/robertk) 1546,71 <span class="up">+6,78</span> (37%) | [Jocke](/p/spelarprofiler/joakim) 1722,75 <span class="down">-6,78</span> (63%) [Stream](https://www.youtube.com/watch?v=cU3iRDM-yrQ&list=PLWO5vijiDbcRLGM2hSJIxcrl0M-yaCU7G&index=4&pp=iAQB) |
 | 2023-05-04 | [UBGF Torsdagsturnering VT#17](/p/turneringar/2023-2023-05-04-1900-torsdagsturnering) | 2 | 7 | [Micke](/p/spelarprofiler/micke) 1682,98 <span class="up">+3,42</span> (68%) | [Albert](/p/spelarprofiler/albertb) 1434,06 <span class="down">-3,42</span> (32%) [Stream](https://www.youtube.com/watch?v=NUv406FNJ3M&list=PLWO5vijiDbcRLGM2hSJIxcrl0M-yaCU7G&index=3&pp=iAQB) |
 | 2023-05-04 | [UBGF Torsdagsturnering VT#17](/p/turneringar/2023-2023-05-04-1900-torsdagsturnering) | 3 | 7 | [Micke](/p/spelarprofiler/micke) 1687,19 <span class="up">+4,21</span> (61%) | [Robert](/p/spelarprofiler/robertk) 1542,5 <span class="down">-4,21</span> (39%) [Stream](https://www.youtube.com/watch?v=ZV3nOo58WSA&list=PLWO5vijiDbcRLGM2hSJIxcrl0M-yaCU7G&index=5&pp=iAQB) |
+
+### April 2023
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2023-04-27 | [UBGF Torsdagsturnering VT#16](/p/turneringar/2023-2023-04-27-1900-torsdagsturnering) | 1 | 5 | [Johan](/p/spelarprofiler/johan) 1656,28 <span class="up">+3,74</span> (58%) | [Razmik](/p/spelarprofiler/razmik) 1521,3 <span class="down">-3,74</span> (42%) |
 | 2023-04-27 | [UBGF Torsdagsturnering VT#16](/p/turneringar/2023-2023-04-27-1900-torsdagsturnering) | 1 | 5 | [Fredrik](/p/spelarprofiler/fredrika) 1477,98 <span class="up">+4,86</span> (46%) | [Robert](/p/spelarprofiler/robertk) 1536,34 <span class="down">-4,86</span> (54%) |
 | 2023-04-27 | [UBGF Torsdagsturnering VT#16](/p/turneringar/2023-2023-04-27-1900-torsdagsturnering) | 1 | 5 | [Albert](/p/spelarprofiler/albertb) 1431,81 <span class="up">+4,68</span> (48%) | Sia 1458,16 <span class="down">-4,68</span> (52%) |
@@ -2028,6 +2232,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2023-04-06 | [UBGF Torsdagsturnering VT#12](/p/turneringar/2023-2023-04-06-1900-torsdagsturnering) | 3 | 7 | Harry 1517,16 <span class="up">+7,05</span> (34%) | [Jocke](/p/spelarprofiler/joakim) 1729,81 <span class="down">-7,05</span> (66%) [Stream](https://www.youtube.com/watch?v=bcAg5BX96XM&list=PLWO5vijiDbcQQEpYamJOyM66i71AeOg2K&index=4&pp=gAQBiAQB) |
 | 2023-04-06 | [UBGF Torsdagsturnering VT#12](/p/turneringar/2023-2023-04-06-1900-torsdagsturnering) | 3 | 7 | [Robert](/p/spelarprofiler/robertk) 1529,81 <span class="up">+4,47</span> (58%) | [Albert](/p/spelarprofiler/albertb) 1417,65 <span class="down">-4,47</span> (42%) |
 | 2023-04-06 | [UBGF Torsdagsturnering VT#12](/p/turneringar/2023-2023-04-06-1900-torsdagsturnering) | 4 | 7 | [Robert](/p/spelarprofiler/robertk) 1535 <span class="up">+5,19</span> (52%) | Harry 1511,97 <span class="down">-5,19</span> (48%) [Stream](https://www.youtube.com/watch?v=TksCsy05NPM&list=PLWO5vijiDbcQQEpYamJOyM66i71AeOg2K&index=6) |
+
+### Mars 2023
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2023-03-30 | [UBGF Torsdagsturnering VT#11](/p/turneringar/2023-2023-03-30-1900-torsdagsturnering) | 1 | 5 | [Jocke](/p/spelarprofiler/joakim) 1717,52 <span class="up">+3,27</span> (64%) PR 11,31 vs 8,19 | Johannes 1496,73 <span class="down">-3,27</span> (36%) [Stream](https://www.youtube.com/watch?v=b83u2Lljlk0&list=PLWO5vijiDbcRN-0F1o4mcln63pfSNktZK&index=2) |
 | 2023-03-30 | [UBGF Torsdagsturnering VT#11](/p/turneringar/2023-2023-03-30-1900-torsdagsturnering) | 1 | 5 | Sia 1465,91 <span class="up">+4,57</span> (50%) | [Fredrik](/p/spelarprofiler/fredrika) 1474,26 <span class="down">-4,57</span> (50%) |
 | 2023-03-30 | [UBGF Torsdagsturnering VT#11](/p/turneringar/2023-2023-03-30-1900-torsdagsturnering) | 1 | 5 | [Cilla](/p/spelarprofiler/cilla) 1375,21 <span class="up">+5,21</span> (42%) | Linnea 1494,71 <span class="down">-5,21</span> (58%) |
@@ -2087,6 +2296,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2023-03-02 | [UBGF Torsdagsturnering VT#7](/p/turneringar/2023-2023-03-02-1900-torsdagsturnering) | 3 | 7 | [Jocke](/p/spelarprofiler/joakim) 1683,25 <span class="up">+5,94</span> (45%) PR 7,64 vs 12,17 | [Ali](/p/spelarprofiler/ali) 1751,65 <span class="down">-5,94</span> (55%) [Stream](https://www.youtube.com/watch?v=Bb2piQmn7ck&list=PLWO5vijiDbcQz-23iUQsacsUQHuECwDO4&index=4) |
 | 2023-03-02 | [UBGF Torsdagsturnering VT#7](/p/turneringar/2023-2023-03-02-1900-torsdagsturnering) | 3 | 7 | Dan 1543,68 <span class="up">+6,54</span> (39%) | [Patrick](/p/spelarprofiler/patrick) 1687,87 <span class="down">-6,54</span> (61%) |
 | 2023-03-02 | [UBGF Torsdagsturnering VT#7](/p/turneringar/2023-2023-03-02-1900-torsdagsturnering) | 4 | 7 | [Jocke](/p/spelarprofiler/joakim) 1687,43 <span class="up">+4,18</span> (61%) PR 9,87 vs 15,96 | Dan 1539,5 <span class="down">-4,18</span> (39%) [Stream](https://www.youtube.com/watch?v=r67K3xElDI0&list=PLWO5vijiDbcQz-23iUQsacsUQHuECwDO4&index=5) |
+
+### Februari 2023
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2023-02-23 | [UBGF Torsdagsturnering VT#6](/p/turneringar/2023-2023-02-23-1900-torsdagsturnering) | 1 | 5 | [Robert](/p/spelarprofiler/robertk) 1524,61 <span class="up">+4,17</span> (54%) | Sia 1464,43 <span class="down">-4,17</span> (46%) |
 | 2023-02-23 | [UBGF Torsdagsturnering VT#6](/p/turneringar/2023-2023-02-23-1900-torsdagsturnering) | 1 | 5 | Dennis 1768,04 <span class="up">+3,19</span> (65%) | Dan 1532,63 <span class="down">-3,19</span> (35%) |
 | 2023-02-23 | [UBGF Torsdagsturnering VT#6](/p/turneringar/2023-2023-02-23-1900-torsdagsturnering) | 2 | 5 | [Micke](/p/spelarprofiler/micke) 1671,08 <span class="up">+3,02</span> (66%) | Anders 1404,15 <span class="down">-3,02</span> (34%) |
@@ -2130,6 +2344,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2023-02-02 | [UBGF Torsdagsturnering VT#3](/p/turneringar/2023-2023-02-02-1900-torsdagsturnering) | 3 | 7 | [Robert](/p/spelarprofiler/robertk) 1516,23 <span class="up">+5,42</span> (50%) | Mehmet 1521,78 <span class="down">-5,42</span> (50%) |
 | 2023-02-02 | [UBGF Torsdagsturnering VT#3](/p/turneringar/2023-2023-02-02-1900-torsdagsturnering) | 3 | 7 | Dan 1534,81 <span class="up">+7,2</span> (33%) | Dennis 1768,23 <span class="down">-7,2</span> (67%) |
 | 2023-02-02 | [UBGF Torsdagsturnering VT#3](/p/turneringar/2023-2023-02-02-1900-torsdagsturnering) | 4 | 7 | [Robert](/p/spelarprofiler/robertk) 1521,67 <span class="up">+5,44</span> (50%) | Dan 1529,37 <span class="down">-5,44</span> (50%) |
+
+### Januari 2023
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2023-01-26 | [UBGF Torsdagsturnering VT#2](/p/turneringar/2023-2023-01-26-1900-torsdagsturnering) | 1 | 5 | [Cilla](/p/spelarprofiler/cilla) 1388,09 <span class="up">+5,1</span> (44%) | Mattias T 1488,53 <span class="down">-5,1</span> (56%) |
 | 2023-01-26 | [UBGF Torsdagsturnering VT#2](/p/turneringar/2023-2023-01-26-1900-torsdagsturnering) | 2 | 5 | Anders 1419,12 <span class="up">+4,32</span> (52%) | [Cilla](/p/spelarprofiler/cilla) 1383,77 <span class="down">-4,32</span> (48%) |
 | 2023-01-26 | [UBGF Torsdagsturnering VT#2](/p/turneringar/2023-2023-01-26-1900-torsdagsturnering) | 2 | 5 | Sia 1452,61 <span class="up">+5,61</span> (38%) | [Johan](/p/spelarprofiler/johan) 1643,34 <span class="down">-5,61</span> (62%) |
@@ -2209,6 +2428,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2023-01-14 | [Nyårsrullen 2023 - main](/p/turneringar/2023-2023-01-14-1900-nyarsrullen-main) | 4 | 11 | Dennis 1764,43 <span class="up">+3,8</span> (72%) | Tobias S 1517,63 <span class="down">-3,8</span> (28%) |
 | 2023-01-14 | [Nyårsrullen 2023 - main](/p/turneringar/2023-2023-01-14-1900-nyarsrullen-main) | 4 | 11 | [Jocke](/p/spelarprofiler/joakim) 1678,01 <span class="up">+4,92</span> (64%) PR 6,08 vs 10,24 | Zhina 1530,17 <span class="down">-4,92</span> (36%) [Stream](https://www.youtube.com/watch?v=k87af2MpXyU&list=PLWO5vijiDbcTrXw9s8nONlkBG9wDXdN9D&index=4) |
 | 2023-01-14 | [Nyårsrullen 2023 - main](/p/turneringar/2023-2023-01-14-1900-nyarsrullen-main) | 5 | 11 | Dennis 1769,98 <span class="up">+5,55</span> (59%) PR 4,83 vs 11,49 | [Jocke](/p/spelarprofiler/joakim) 1672,46 <span class="down">-5,55</span> (41%) [Stream](https://www.youtube.com/watch?v=Bwoxwr_o3UI&list=PLWO5vijiDbcTrXw9s8nONlkBG9wDXdN9D&index=5) |
+
+### December 2022
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2022-12-15 | [UBGF Poängjaktsslutspel HT 2022](/p/turneringar/2022-2022-12-15-1900-poangjaktsslutspel) | 1 | 5 | [Fredrik](/p/spelarprofiler/fredrika) 1489,7 <span class="up">+4,7</span> (48%) | Mehmet 1519,63 <span class="down">-4,7</span> (52%) |
 | 2022-12-15 | [UBGF Poängjaktsslutspel HT 2022](/p/turneringar/2022-2022-12-15-1900-poangjaktsslutspel) | 1 | 5 | Dennis 1751,45 <span class="up">+4,01</span> (56%) | [Johan](/p/spelarprofiler/johan) 1662,16 <span class="down">-4,01</span> (44%) |
 | 2022-12-15 | [UBGF Poängjaktsslutspel HT 2022](/p/turneringar/2022-2022-12-15-1900-poangjaktsslutspel) | 1 | 5 | [Einar](/p/spelarprofiler/einar) 1548,37 <span class="up">+3,61</span> (60%) | [Cilla](/p/spelarprofiler/cilla) 1389,2 <span class="down">-3,61</span> (40%) |
@@ -2238,6 +2462,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2022-12-01 | [UBGF Torsdagsturnering HT#14](/p/turneringar/2022-2022-12-01-1900-torsdagsturnering) | 3 | 5 | Dan 1537,8 <span class="up">+5,22</span> (42%) | [Micke](/p/spelarprofiler/micke) 1659,36 <span class="down">-5,22</span> (58%) [Stream](https://www.youtube.com/watch?v=aMM2qIbR_bw&list=PLWO5vijiDbcQCOzF67rSq1h1Pa-o9oHIm&index=3) |
 | 2022-12-01 | [UBGF Torsdagsturnering HT#14](/p/turneringar/2022-2022-12-01-1900-torsdagsturnering) | 3 | 5 | [Patrick](/p/spelarprofiler/patrick) 1699,47 <span class="up">+3,3</span> (63%) | [Fredrik](/p/spelarprofiler/fredrika) 1485 <span class="down">-3,3</span> (37%) |
 | 2022-12-01 | [UBGF Torsdagsturnering HT#14](/p/turneringar/2022-2022-12-01-1900-torsdagsturnering) | 4 | 7 | [Patrick](/p/spelarprofiler/patrick) 1703,48 <span class="up">+4,01</span> (63%) PR 4,13 vs 5,09 | Dan 1533,79 <span class="down">-4,01</span> (37%) [Stream](https://www.youtube.com/watch?v=8lo5tt4XA20&list=PLWO5vijiDbcQCOzF67rSq1h1Pa-o9oHIm&index=4) |
+
+### November 2022
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2022-11-24 | [UBGF Torsdagsturnering HT#13](/p/turneringar/2022-2022-11-24-1900-torsdagsturnering) | 1 | 5 | [Micke](/p/spelarprofiler/micke) 1666,68 <span class="up">+3,7</span> (59%) | Dan 1524,16 <span class="down">-3,7</span> (41%) |
 | 2022-11-24 | [UBGF Torsdagsturnering HT#13](/p/turneringar/2022-2022-11-24-1900-torsdagsturnering) | 1 | 5 | Mehmet 1522,56 <span class="up">+5,39</span> (40%) | [Jocke](/p/spelarprofiler/joakim) 1673,97 <span class="down">-5,39</span> (60%) |
 | 2022-11-24 | [UBGF Torsdagsturnering HT#13](/p/turneringar/2022-2022-11-24-1900-torsdagsturnering) | 1 | 5 | Sia 1456,02 <span class="up">+4,69</span> (48%) | [Fredrik](/p/spelarprofiler/fredrika) 1484,34 <span class="down">-4,69</span> (52%) |
@@ -2290,6 +2519,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2022-11-03 | [UBGF Torsdagsturnering HT#10](/p/turneringar/2022-2022-11-03-1900-torsdagsturnering) | 3 | 5 | [Jocke](/p/spelarprofiler/joakim) 1707,27 <span class="up">+3,42</span> (62%) | [Razmik](/p/spelarprofiler/razmik) 1514,18 <span class="down">-3,42</span> (38%) |
 | 2022-11-03 | [UBGF Torsdagsturnering HT#10](/p/turneringar/2022-2022-11-03-1900-torsdagsturnering) | 3 | 5 | [Micke](/p/spelarprofiler/micke) 1632,54 <span class="up">+4,14</span> (54%) | [Jonas](/p/spelarprofiler/jonas) 1565,9 <span class="down">-4,14</span> (46%) |
 | 2022-11-03 | [UBGF Torsdagsturnering HT#10](/p/turneringar/2022-2022-11-03-1900-torsdagsturnering) | 4 | 7 | [Micke](/p/spelarprofiler/micke) 1638,43 <span class="up">+5,89</span> (45%) PR 6,03 vs 5,19 | [Jocke](/p/spelarprofiler/joakim) 1701,38 <span class="down">-5,89</span> (55%) |
+
+### Oktober 2022
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2022-10-27 | [UBGF Torsdagsturnering HT#9](/p/turneringar/2022-2022-10-27-1900-torsdagsturnering) | 1 | 5 | [Jocke](/p/spelarprofiler/joakim) 1702,62 <span class="up">+3,19</span> (65%) | [Robert](/p/spelarprofiler/robertk) 1467,07 <span class="down">-3,19</span> (35%) |
 | 2022-10-27 | [UBGF Torsdagsturnering HT#9](/p/turneringar/2022-2022-10-27-1900-torsdagsturnering) | 1 | 5 | [Einar](/p/spelarprofiler/einar) 1533,36 <span class="up">+4,01</span> (56%) | Anders 1444,56 <span class="down">-4,01</span> (44%) |
 | 2022-10-27 | [UBGF Torsdagsturnering HT#9](/p/turneringar/2022-2022-10-27-1900-torsdagsturnering) | 1 | 5 | Sia 1454,09 <span class="up">+4,76</span> (47%) | Agnes 1495,24 <span class="down">-4,76</span> (53%) |
@@ -2338,6 +2572,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2022-10-06 | [UBGF Torsdagsturnering HT#6](/p/turneringar/2022-2022-10-06-1900-torsdagsturnering) | 3 | 5 | Dan 1536,82 <span class="up">+4,7</span> (48%) | [Jonas](/p/spelarprofiler/jonas) 1566,89 <span class="down">-4,7</span> (52%) |
 | 2022-10-06 | [UBGF Torsdagsturnering HT#6](/p/turneringar/2022-2022-10-06-1900-torsdagsturnering) | 3 | 5 | [Robert](/p/spelarprofiler/robertk) 1473,67 <span class="up">+6,06</span> (33%) | Dennis 1749,26 <span class="down">-6,06</span> (67%) |
 | 2022-10-06 | [UBGF Torsdagsturnering HT#6](/p/turneringar/2022-2022-10-06-1900-torsdagsturnering) | 4 | 7 | Dan 1541,6 <span class="up">+4,78</span> (56%) | [Robert](/p/spelarprofiler/robertk) 1468,89 <span class="down">-4,78</span> (44%) |
+
+### September 2022
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2022-09-29 | [UBGF Torsdagsturnering HT#5](/p/turneringar/2022-2022-09-29-1900-torsdagsturnering) | 1 | 5 | [Micke](/p/spelarprofiler/micke) 1637,23 <span class="up">+3,77</span> (58%) | Ani 1505,88 <span class="down">-3,77</span> (42%) |
 | 2022-09-29 | [UBGF Torsdagsturnering HT#5](/p/turneringar/2022-2022-09-29-1900-torsdagsturnering) | 1 | 5 | Dan 1505,71 <span class="up">+5,66</span> (37%) PR 5,84 vs 4,97 | [Jocke](/p/spelarprofiler/joakim) 1706,69 <span class="down">-5,66</span> (63%) [Stream](https://www.youtube.com/watch?v=2N59IpOH99E&list=PLWO5vijiDbcS-lTWAn-acaAAjjmwAaDMz&index=1) |
 | 2022-09-29 | [UBGF Torsdagsturnering HT#5](/p/turneringar/2022-2022-09-29-1900-torsdagsturnering) | 1 | 5 | [Einar](/p/spelarprofiler/einar) 1522,34 <span class="up">+4,15</span> (54%) | Anders 1457,57 <span class="down">-4,15</span> (46%) |
@@ -2388,6 +2627,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2022-09-01 | [UBGF Torsdagsturnering HT#1](/p/turneringar/2022-2022-09-01-1900-torsdagsturnering) | 3 | 5 | [Jocke](/p/spelarprofiler/joakim) 1727,3 <span class="up">+3,29</span> (64%) PR 4,14 vs 21,42 | [Razmik](/p/spelarprofiler/razmik) 1510,37 <span class="down">-3,29</span> (36%) |
 | 2022-09-01 | [UBGF Torsdagsturnering HT#1](/p/turneringar/2022-2022-09-01-1900-torsdagsturnering) | 3 | 5 | Sia 1446,5 <span class="up">+4,62</span> (49%) | [Robert](/p/spelarprofiler/robertk) 1463,47 <span class="down">-4,62</span> (51%) |
 | 2022-09-01 | [UBGF Torsdagsturnering HT#1](/p/turneringar/2022-2022-09-01-1900-torsdagsturnering) | 4 | 7 | Sia 1453,93 <span class="up">+7,43</span> (31%) PR 9,29 vs 6,11 | [Jocke](/p/spelarprofiler/joakim) 1719,87 <span class="down">-7,43</span> (69%) |
+
+### Juni 2022
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2022-06-02 | [UBGF Poängjaktsslutspel VT 2022](/p/turneringar/2022-2022-06-02-1900-poangjaktsslutspel) | 1 | 5 | Sia 1440,17 <span class="up">+3,85</span> (57%) | [Simon](/p/spelarprofiler/simono) 1323,83 <span class="down">-3,85</span> (43%) |
 | 2022-06-02 | [UBGF Poängjaktsslutspel VT 2022](/p/turneringar/2022-2022-06-02-1900-poangjaktsslutspel) | 1 | 5 | [Cilla](/p/spelarprofiler/cilla) 1432,02 <span class="up">+4,46</span> (51%) | [Albert](/p/spelarprofiler/albertb) 1421,25 <span class="down">-4,46</span> (49%) |
 | 2022-06-02 | [UBGF Poängjaktsslutspel VT 2022](/p/turneringar/2022-2022-06-02-1900-poangjaktsslutspel) | 1 | 5 | [Micke](/p/spelarprofiler/micke) 1612,11 <span class="up">+5,23</span> (42%) PR 7 vs 7,48 | [Ali](/p/spelarprofiler/ali) 1734,66 <span class="down">-5,23</span> (58%) [Stream](https://www.youtube.com/watch?v=wqXh6g9gmWI&list=PLWO5vijiDbcQ9dHnH9RU9YG19v8o3QVzT&index=1) |
@@ -2398,6 +2642,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2022-06-02 | [UBGF Poängjaktsslutspel VT 2022](/p/turneringar/2022-2022-06-02-1900-poangjaktsslutspel) | 3 | 5 | [Jocke](/p/spelarprofiler/joakim) 1718 <span class="up">+3,09</span> (66%) PR 6,06 vs 10,2 | [Robert](/p/spelarprofiler/robertk) 1463,83 <span class="down">-3,09</span> (34%) |
 | 2022-06-02 | [UBGF Poängjaktsslutspel VT 2022](/p/turneringar/2022-2022-06-02-1900-poangjaktsslutspel) | 3 | 5 | [Razmik](/p/spelarprofiler/razmik) 1507,44 <span class="up">+5,13</span> (43%) PR 26,91 vs 5,23 | [Micke](/p/spelarprofiler/micke) 1612,14 <span class="down">-5,13</span> (57%) [Stream](https://www.youtube.com/watch?v=0C0cF1y3gmQ&list=PLWO5vijiDbcQ9dHnH9RU9YG19v8o3QVzT&index=3) |
 | 2022-06-02 | [UBGF Poängjaktsslutspel VT 2022](/p/turneringar/2022-2022-06-02-1900-poangjaktsslutspel) | 4 | 7 | [Jocke](/p/spelarprofiler/joakim) 1721,65 <span class="up">+3,65</span> (66%) PR 7,72 vs 12,65 | [Razmik](/p/spelarprofiler/razmik) 1503,79 <span class="down">-3,65</span> (34%) [Stream](https://www.youtube.com/watch?v=0C0cF1y3gmQ&list=PLWO5vijiDbcQ9dHnH9RU9YG19v8o3QVzT&index=3) |
+
+### Maj 2022
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2022-05-26 | [UBGF Torsdagsturnering VT#21](/p/turneringar/2022-2022-05-26-1900-torsdagsturnering) | 1 | 5 | [Jocke](/p/spelarprofiler/joakim) 1717,99 <span class="up">+3,27</span> (64%) PR 8,7 vs 36,41 | Connie 1496,73 <span class="down">-3,27</span> (36%) |
 | 2022-05-26 | [UBGF Torsdagsturnering VT#21](/p/turneringar/2022-2022-05-26-1900-torsdagsturnering) | 1 | 5 | Sia 1430,88 <span class="up">+4,71</span> (48%) | [Robert](/p/spelarprofiler/robertk) 1462,62 <span class="down">-4,71</span> (52%) [Stream](https://www.youtube.com/watch?v=s9hsPcbxy20&list=PLWO5vijiDbcRKCtc-B7E4yUjse_zTQ_1u&index=1) |
 | 2022-05-26 | [UBGF Torsdagsturnering VT#21](/p/turneringar/2022-2022-05-26-1900-torsdagsturnering) | 2 | 5 | Sia 1436,93 <span class="up">+6,05</span> (33%) PR 6,51 vs 9,33 | [Jocke](/p/spelarprofiler/joakim) 1711,94 <span class="down">-6,05</span> (67%) |
@@ -2433,6 +2682,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2022-05-05 | [UBGF Torsdagsturnering VT#18](/p/turneringar/2022-2022-05-05-1900-torsdagsturnering) | 3 | 5 | [Micke](/p/spelarprofiler/micke) 1607,68 <span class="up">+3,92</span> (57%) | Mehmet 1503,81 <span class="down">-3,92</span> (43%) [Stream](https://www.youtube.com/watch?v=vUjH-FXCKis&list=PLWO5vijiDbcQsz7rOagvAbLwVk-8FM-dM&index=3) |
 | 2022-05-05 | [UBGF Torsdagsturnering VT#18](/p/turneringar/2022-2022-05-05-1900-torsdagsturnering) | 3 | 5 | [Razmik](/p/spelarprofiler/razmik) 1494,23 <span class="up">+5,64</span> (38%) | [Johan](/p/spelarprofiler/johan) 1689,96 <span class="down">-5,64</span> (62%) |
 | 2022-05-05 | [UBGF Torsdagsturnering VT#18](/p/turneringar/2022-2022-05-05-1900-torsdagsturnering) | 4 | 7 | [Razmik](/p/spelarprofiler/razmik) 1500,43 <span class="up">+6,2</span> (42%) PR 11,39 vs 5,86 | [Micke](/p/spelarprofiler/micke) 1601,48 <span class="down">-6,2</span> (58%) [Stream](https://www.youtube.com/watch?v=snX661bvyzE&list=PLWO5vijiDbcQsz7rOagvAbLwVk-8FM-dM&index=4) |
+
+### April 2022
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2022-04-28 | [UBGF Torsdagsturnering VT#17](/p/turneringar/2022-2022-04-28-1900-torsdagsturnering) | 1 | 5 | [Patrick](/p/spelarprofiler/patrick) 1721,88 <span class="up">+2,9</span> (68%) | [Cilla](/p/spelarprofiler/cilla) 1431,76 <span class="down">-2,9</span> (32%) |
 | 2022-04-28 | [UBGF Torsdagsturnering VT#17](/p/turneringar/2022-2022-04-28-1900-torsdagsturnering) | 1 | 5 | Sia 1428,95 <span class="up">+4,45</span> (51%) | [Albert](/p/spelarprofiler/albertb) 1416,86 <span class="down">-4,45</span> (49%) |
 | 2022-04-28 | [UBGF Torsdagsturnering VT#17](/p/turneringar/2022-2022-04-28-1900-torsdagsturnering) | 1 | 5 | [Jocke](/p/spelarprofiler/joakim) 1715,23 <span class="up">+3,29</span> (64%) PR 9,48 vs 7,94 | Ani 1498,85 <span class="down">-3,29</span> (36%) |
@@ -2465,6 +2719,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2022-04-07 | [UBGF Torsdagsturnering VT#14](/p/turneringar/2022-2022-04-07-1900-torsdagsturnering) | 3 | 5 | [Cilla](/p/spelarprofiler/cilla) 1434,86 <span class="up">+6,23</span> (31%) PR 16,71 vs 5,36 | [Ali](/p/spelarprofiler/ali) 1744,76 <span class="down">-6,23</span> (69%) [Stream](https://www.youtube.com/watch?v=w_CxpoUv0n4&list=PLWO5vijiDbcQYhXwsA2l99SzuI7AIu8ab&index=2) |
 | 2022-04-07 | [UBGF Torsdagsturnering VT#14](/p/turneringar/2022-2022-04-07-1900-torsdagsturnering) | 3 | 5 | [Jocke](/p/spelarprofiler/joakim) 1696,66 <span class="up">+3,28</span> (64%) PR 2,26 vs 5,79 | [Robert](/p/spelarprofiler/robertk) 1478,18 <span class="down">-3,28</span> (36%) [Stream](https://www.youtube.com/watch?v=83EEIgJXqEo&list=PLWO5vijiDbcQYhXwsA2l99SzuI7AIu8ab&index=3) |
 | 2022-04-07 | [UBGF Torsdagsturnering VT#14](/p/turneringar/2022-2022-04-07-1900-torsdagsturnering) | 4 | 7 | [Jocke](/p/spelarprofiler/joakim) 1699,95 <span class="up">+3,29</span> (69%) PR 3,79 vs 18,6 | [Cilla](/p/spelarprofiler/cilla) 1431,57 <span class="down">-3,29</span> (31%) [Stream](https://www.youtube.com/watch?v=3tbcUcgrxjE&list=PLWO5vijiDbcQYhXwsA2l99SzuI7AIu8ab&index=4) |
+
+### Mars 2022
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2022-03-31 | [UBGF Torsdagsturnering VT#13](/p/turneringar/2022-2022-03-31-1900-torsdagsturnering) | 1 | 5 | [Ali](/p/spelarprofiler/ali) 1753,81 <span class="up">+2,74</span> (70%) | [Albert](/p/spelarprofiler/albertb) 1429,95 <span class="down">-2,74</span> (30%) |
 | 2022-03-31 | [UBGF Torsdagsturnering VT#13](/p/turneringar/2022-2022-03-31-1900-torsdagsturnering) | 1 | 5 | [Fredrik](/p/spelarprofiler/fredrika) 1505,49 <span class="up">+4,42</span> (51%) | [Razmik](/p/spelarprofiler/razmik) 1487,83 <span class="down">-4,42</span> (49%) [Stream](https://www.youtube.com/watch?v=Yds7wYAU_I8&list=PLWO5vijiDbcTZgp-aq1yTLxSwvLjwkBkx&index=1) |
 | 2022-03-31 | [UBGF Torsdagsturnering VT#13](/p/turneringar/2022-2022-03-31-1900-torsdagsturnering) | 2 | 5 | [Fredrik](/p/spelarprofiler/fredrika) 1511,34 <span class="up">+5,85</span> (35%) | [Ali](/p/spelarprofiler/ali) 1747,96 <span class="down">-5,85</span> (65%) |
@@ -2510,6 +2769,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2022-03-03 | [UBGF Torsdagsturnering VT#09](/p/turneringar/2022-2022-03-03-1900-torsdagsturnering) | 2 | 5 | [Jocke](/p/spelarprofiler/joakim) 1692,27 <span class="up">+3,43</span> (62%) | Niko 1500,67 <span class="down">-3,43</span> (38%) |
 | 2022-03-03 | [UBGF Torsdagsturnering VT#09](/p/turneringar/2022-2022-03-03-1900-torsdagsturnering) | 2 | 5 | [Johan](/p/spelarprofiler/johan) 1685,28 <span class="up">+4,87</span> (46%) | [Ali](/p/spelarprofiler/ali) 1745,06 <span class="down">-4,87</span> (54%) |
 | 2022-03-03 | [UBGF Torsdagsturnering VT#09](/p/turneringar/2022-2022-03-03-1900-torsdagsturnering) | 3 | 7 | [Johan](/p/spelarprofiler/johan) 1690,63 <span class="up">+5,35</span> (50%) PR 2,91 vs 6,96 | [Jocke](/p/spelarprofiler/joakim) 1686,92 <span class="down">-5,35</span> (50%) |
+
+### Februari 2022
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2022-02-24 | [UBGF Torsdagsturnering VT#08](/p/turneringar/2022-2022-02-24-1900-torsdagsturnering) | 1 | 5 | [Johan](/p/spelarprofiler/johan) 1669,16 <span class="up">+3,26</span> (64%) PR 3,42 vs 17,44 | [Albert](/p/spelarprofiler/albertb) 1447,17 <span class="down">-3,26</span> (36%) |
 | 2022-02-24 | [UBGF Torsdagsturnering VT#08](/p/turneringar/2022-2022-02-24-1900-torsdagsturnering) | 1 | 5 | [Jocke](/p/spelarprofiler/joakim) 1690,18 <span class="up">+3,14</span> (65%) | Sia 1445,83 <span class="down">-3,14</span> (35%) |
 | 2022-02-24 | [UBGF Torsdagsturnering VT#08](/p/turneringar/2022-2022-02-24-1900-torsdagsturnering) | 1 | 5 | [Cilla](/p/spelarprofiler/cilla) 1434,43 <span class="up">+4,72</span> (48%) | [Robert](/p/spelarprofiler/robertk) 1468,49 <span class="down">-4,72</span> (52%) |
@@ -2537,6 +2801,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2022-02-10 | [UBGF Torsdagsturnering VT#06](/p/turneringar/2022-2022-02-10-1900-torsdagsturnering) | 3 | 5 | Roland 1547,64 <span class="up">+4,12</span> (54%) | [Robert](/p/spelarprofiler/robertk) 1477,55 <span class="down">-4,12</span> (46%) |
 | 2022-02-10 | [UBGF Torsdagsturnering VT#06](/p/turneringar/2022-2022-02-10-1900-torsdagsturnering) | 3 | 5 | [Albert](/p/spelarprofiler/albertb) 1453,01 <span class="up">+5,84</span> (35%) | [Jocke](/p/spelarprofiler/joakim) 1687,39 <span class="down">-5,84</span> (65%) |
 | 2022-02-10 | [UBGF Torsdagsturnering VT#06](/p/turneringar/2022-2022-02-10-1900-torsdagsturnering) | 4 | 7 | Roland 1552,17 <span class="up">+4,53</span> (58%) | [Albert](/p/spelarprofiler/albertb) 1448,48 <span class="down">-4,53</span> (42%) |
+
+### Januari 2022
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2022-01-08 | [UBGF Nyårsrullen 2022 - Consolation](/p/turneringar/2022-2022-01-08-1400-nyarsrullen-2022-consolation) | 1 | 13 | [Cilla](/p/spelarprofiler/cilla) 1444,41 <span class="up">+8,02</span> (46%) | Åsa S 1482,67 <span class="down">-8,02</span> (54%) |
 | 2022-01-08 | [UBGF Nyårsrullen 2022 - Consolation](/p/turneringar/2022-2022-01-08-1400-nyarsrullen-2022-consolation) | 1 | 13 | [Ali](/p/spelarprofiler/ali) 1766,81 <span class="up">+3,76</span> (74%) | [Lars J](/p/spelarprofiler/larsj) 1508,17 <span class="down">-3,76</span> (26%) |
 | 2022-01-08 | [UBGF Nyårsrullen 2022 - Consolation](/p/turneringar/2022-2022-01-08-1400-nyarsrullen-2022-consolation) | 1 | 13 | Jalil 1500,22 <span class="up">+7,2</span> (52%) | David A 1485,38 <span class="down">-7,2</span> (48%) |
@@ -2567,6 +2836,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2022-01-08 | [UBGF Nyårsrullen 2022 - Main](/p/turneringar/2022-2022-01-08-1200-nyarsrullen-2022-main) | 4 | 11 | Rönn 1528,9 <span class="up">+8,97</span> (34%) PR 2,57 vs 3,6 | [Patrick](/p/spelarprofiler/patrick) 1703,99 <span class="down">-8,97</span> (66%) [Stream](https://www.youtube.com/watch?v=8-JhAFXmNQs&list=PLWO5vijiDbcRyXg1NvrR8XLJYf1Dw6POW&index=7) |
 | 2022-01-08 | [UBGF Nyårsrullen 2022 - Main](/p/turneringar/2022-2022-01-08-1200-nyarsrullen-2022-main) | 4 | 11 | Per S 1519,57 <span class="up">+6,68</span> (51%) | Cy 1509,72 <span class="down">-6,68</span> (49%) [Stream](https://www.youtube.com/watch?v=6-_y2eCai_I&list=PLWO5vijiDbcRyXg1NvrR8XLJYf1Dw6POW&index=6) |
 | 2022-01-08 | [UBGF Nyårsrullen 2022 - Main](/p/turneringar/2022-2022-01-08-1200-nyarsrullen-2022-main) | 5 | 11 | Rönn 1535,42 <span class="up">+6,52</span> (52%) PR 3,94 vs 6,51 | Per S 1513,05 <span class="down">-6,52</span> (48%) [Stream](https://www.youtube.com/watch?v=U3uN1N2HfvQ&list=PLWO5vijiDbcRyXg1NvrR8XLJYf1Dw6POW&index=9) |
+
+### December 2021
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2021-12-16 | [UBGF Poängjaktsslutspel HT 2021](/p/turneringar/2021-2021-12-16-1900-poangjaktsslutspel) | 1 | 5 | Ani 1484,1 <span class="up">+4,25</span> (53%) | [Albert](/p/spelarprofiler/albertb) 1437,53 <span class="down">-4,25</span> (47%) |
 | 2021-12-16 | [UBGF Poängjaktsslutspel HT 2021](/p/turneringar/2021-2021-12-16-1900-poangjaktsslutspel) | 1 | 5 | [Micke](/p/spelarprofiler/micke) 1619,81 <span class="up">+3,83</span> (58%) PR 6,83 vs 15,74 | Uffe 1499,93 <span class="down">-3,83</span> (42%) [Stream](https://www.youtube.com/watch?v=Hp-QK4WQgkI&list=PLWO5vijiDbcQWp4kMUl_MppoQORH1qjol&index=1) |
 | 2021-12-16 | [UBGF Poängjaktsslutspel HT 2021](/p/turneringar/2021-2021-12-16-1900-poangjaktsslutspel) | 1 | 5 | [Stefan Ho](/p/spelarprofiler/stefanhog) 1483,03 <span class="up">+4,61</span> (49%) | Åsa S 1497,29 <span class="down">-4,61</span> (51%) |
@@ -2599,6 +2873,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2021-12-02 | [UBGF Torsdagsturnering HT#13](/p/turneringar/2021-2021-12-02-1900-torsdagsturnering) | 3 | 5 | [Cilla](/p/spelarprofiler/cilla) 1435,77 <span class="up">+4,97</span> (45%) | Mehmet 1512,04 <span class="down">-4,97</span> (55%) |
 | 2021-12-02 | [UBGF Torsdagsturnering HT#13](/p/turneringar/2021-2021-12-02-1900-torsdagsturnering) | 3 | 5 | [Charlie](/p/spelarprofiler/charlie) 1476,33 <span class="up">+4,62</span> (49%) PR 10,41 vs 14,86 | Mika 1492,61 <span class="down">-4,62</span> (51%) [Stream](https://www.youtube.com/watch?v=hEpOjBR_Jcw&list=PLWO5vijiDbcTYC7uTq4o44xSf8PgRaAwj&index=3) |
 | 2021-12-02 | [UBGF Torsdagsturnering HT#13](/p/turneringar/2021-2021-12-02-1900-torsdagsturnering) | 4 | 7 | [Cilla](/p/spelarprofiler/cilla) 1441,39 <span class="up">+5,62</span> (48%) PR 16,46 vs 6,37 | [Charlie](/p/spelarprofiler/charlie) 1470,71 <span class="down">-5,62</span> (52%) [Stream](https://www.youtube.com/watch?v=uZcaWdn5sxU&list=PLWO5vijiDbcTYC7uTq4o44xSf8PgRaAwj&index=4) |
+
+### November 2021
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2021-11-25 | [UBGF Torsdagsturnering HT#12](/p/turneringar/2021-2021-11-25-1900-torsdagsturnering) | 1 | 5 | [Razmik](/p/spelarprofiler/razmik) 1497,4 <span class="up">+6,01</span> (34%) | [Ali](/p/spelarprofiler/ali) 1764,12 <span class="down">-6,01</span> (66%) |
 | 2021-11-25 | [UBGF Torsdagsturnering HT#12](/p/turneringar/2021-2021-11-25-1900-torsdagsturnering) | 1 | 5 | [Jocke](/p/spelarprofiler/joakim) 1701,15 <span class="up">+2,95</span> (67%) PR 7,21 vs 18,83 | [Cilla](/p/spelarprofiler/cilla) 1420,11 <span class="down">-2,95</span> (33%) |
 | 2021-11-25 | [UBGF Torsdagsturnering HT#12](/p/turneringar/2021-2021-11-25-1900-torsdagsturnering) | 1 | 5 | [Robert](/p/spelarprofiler/robertk) 1484,9 <span class="up">+4,31</span> (52%) | Sia 1448,95 <span class="down">-4,31</span> (48%) |
@@ -2633,6 +2912,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2021-11-04 | [UBGF Torsdagsturnering HT#09](/p/turneringar/2021-2021-11-04-1900-torsdagsturnering) | 2 | 5 | [Robert](/p/spelarprofiler/robertk) 1469,13 <span class="up">+5,44</span> (40%) | [Micke](/p/spelarprofiler/micke) 1628,47 <span class="down">-5,44</span> (60%) |
 | 2021-11-04 | [UBGF Torsdagsturnering HT#09](/p/turneringar/2021-2021-11-04-1900-torsdagsturnering) | 2 | 5 | Sia 1466,06 <span class="up">+4,35</span> (52%) | [Albert](/p/spelarprofiler/albertb) 1436,83 <span class="down">-4,35</span> (48%) |
 | 2021-11-04 | [UBGF Torsdagsturnering HT#09](/p/turneringar/2021-2021-11-04-1900-torsdagsturnering) | 3 | 7 | [Robert](/p/spelarprofiler/robertk) 1474,4 <span class="up">+5,27</span> (51%) | Sia 1460,79 <span class="down">-5,27</span> (49%) |
+
+### Oktober 2021
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2021-10-28 | [UBGF Torsdagsturnering HT#08](/p/turneringar/2021-2021-10-28-1900-torsdagsturnering) | 1 | 5 | [Micke](/p/spelarprofiler/micke) 1636,03 <span class="up">+3,6</span> (60%) | [Stefan Ho](/p/spelarprofiler/stefanhog) 1474,57 <span class="down">-3,6</span> (40%) |
 | 2021-10-28 | [UBGF Torsdagsturnering HT#08](/p/turneringar/2021-2021-10-28-1900-torsdagsturnering) | 1 | 5 | [Robert](/p/spelarprofiler/robertk) 1456,68 <span class="up">+4,4</span> (51%) | [Cilla](/p/spelarprofiler/cilla) 1434,72 <span class="down">-4,4</span> (49%) |
 | 2021-10-28 | [UBGF Torsdagsturnering HT#08](/p/turneringar/2021-2021-10-28-1900-torsdagsturnering) | 2 | 5 | [Robert](/p/spelarprofiler/robertk) 1462,17 <span class="up">+5,49</span> (39%) PR 12,21 vs 3,36 | [Micke](/p/spelarprofiler/micke) 1630,54 <span class="down">-5,49</span> (61%) |
@@ -2675,6 +2959,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2021-10-07 | [UBGF Torsdagsturnering HT#05](/p/turneringar/2021-2021-10-07-1900-torsdagsturnering) | 3 | 5 | [Fredrik](/p/spelarprofiler/fredrika) 1512,22 <span class="up">+5,56</span> (39%) | [Jocke](/p/spelarprofiler/joakim) 1693,67 <span class="down">-5,56</span> (61%) |
 | 2021-10-07 | [UBGF Torsdagsturnering HT#05](/p/turneringar/2021-2021-10-07-1900-torsdagsturnering) | 3 | 5 | [Cilla](/p/spelarprofiler/cilla) 1440,37 <span class="up">+4,87</span> (46%) | Benjamin 1499,6 <span class="down">-4,87</span> (54%) |
 | 2021-10-07 | [UBGF Torsdagsturnering HT#05](/p/turneringar/2021-2021-10-07-1900-torsdagsturnering) | 4 | 7 | [Cilla](/p/spelarprofiler/cilla) 1446,24 <span class="up">+5,87</span> (45%) | [Fredrik](/p/spelarprofiler/fredrika) 1506,35 <span class="down">-5,87</span> (55%) |
+
+### September 2021
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2021-09-30 | [UBGF Torsdagsturnering HT#04](/p/turneringar/2021-2021-09-30-1900-torsdagsturnering) | 1 | 5 | [Ali](/p/spelarprofiler/ali) 1772,36 <span class="up">+2,84</span> (68%) | Björn F 1469,37 <span class="down">-2,84</span> (32%) |
 | 2021-09-30 | [UBGF Torsdagsturnering HT#04](/p/turneringar/2021-2021-09-30-1900-torsdagsturnering) | 1 | 5 | [Fredrik](/p/spelarprofiler/fredrika) 1499,56 <span class="up">+4,18</span> (54%) | [Robert](/p/spelarprofiler/robertk) 1439,52 <span class="down">-4,18</span> (46%) |
 | 2021-09-30 | [UBGF Torsdagsturnering HT#04](/p/turneringar/2021-2021-09-30-1900-torsdagsturnering) | 1 | 5 | Åsa S 1495,53 <span class="up">+4,53</span> (50%) | Omar 1497 <span class="down">-4,53</span> (50%) |
@@ -2716,6 +3005,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2021-09-09 | [UBGF Torsdagsturnering HT#01](/p/turneringar/2021-2021-09-09-1900-torsdagsturnering) | 2 | 7 | [Ali](/p/spelarprofiler/ali) 1782,34 <span class="up">+3,2</span> (70%) | Omar 1501,53 <span class="down">-3,2</span> (30%) |
 | 2021-09-09 | [UBGF Torsdagsturnering HT#01](/p/turneringar/2021-2021-09-09-1900-torsdagsturnering) | 2 | 7 | [Jonas](/p/spelarprofiler/jonas) 1552,22 <span class="up">+4,54</span> (58%) | [Robert](/p/spelarprofiler/robertk) 1449,7 <span class="down">-4,54</span> (42%) |
 | 2021-09-09 | [UBGF Torsdagsturnering HT#01](/p/turneringar/2021-2021-09-09-1900-torsdagsturnering) | 3 | 9 | [Jonas](/p/spelarprofiler/jonas) 1560,49 <span class="up">+8,27</span> (32%) | [Ali](/p/spelarprofiler/ali) 1774,07 <span class="down">-8,27</span> (68%) |
+
+### Mars 2020
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2020-03-19 | [UBGF Torsdagsturnering VT#11](/p/turneringar/2020-2020-03-19-1900-torsdagsturnering) | 1 | 7 | [Ali](/p/spelarprofiler/ali) 1778,42 <span class="up">+3,12</span> (71%) | [Razmik](/p/spelarprofiler/razmik) 1486,2 <span class="down">-3,12</span> (29%) |
 | 2020-03-19 | [UBGF Torsdagsturnering VT#11](/p/turneringar/2020-2020-03-19-1900-torsdagsturnering) | 1 | 7 | [Jocke](/p/spelarprofiler/joakim) 1693,41 <span class="up">+3,5</span> (67%) PR 4,29 vs 11,76 | [Alex](/p/spelarprofiler/alexy) 1454,65 <span class="down">-3,5</span> (33%) |
 | 2020-03-19 | [UBGF Torsdagsturnering VT#11](/p/turneringar/2020-2020-03-19-1900-torsdagsturnering) | 1 | 7 | [Johan](/p/spelarprofiler/johan) 1673,72 <span class="up">+3,88</span> (64%) | Anders 1485,96 <span class="down">-3,88</span> (36%) [Stream](https://www.youtube.com/watch?v=2orVMPODaCk) |
@@ -2744,6 +3038,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2020-03-05 | [UBGF Torsdagsturnering VT#9](/p/turneringar/2020-2020-03-05-1900-torsdagsturnering) | 3 | 7 | [Ali](/p/spelarprofiler/ali) 1772,91 <span class="up">+2,99</span> (72%) PR 5,4 vs 11,34 | [Alex](/p/spelarprofiler/alexy) 1461,55 <span class="down">-2,99</span> (28%) [Stream](https://www.youtube.com/watch?v=HStL16DbtLI) |
 | 2020-03-05 | [UBGF Torsdagsturnering VT#9](/p/turneringar/2020-2020-03-05-1900-torsdagsturnering) | 3 | 7 | [Robert](/p/spelarprofiler/robertk) 1441,91 <span class="up">+5,85</span> (46%) | [Fredrik](/p/spelarprofiler/fredrika) 1499,18 <span class="down">-5,85</span> (54%) |
 | 2020-03-05 | [UBGF Torsdagsturnering VT#9](/p/turneringar/2020-2020-03-05-1900-torsdagsturnering) | 4 | 9 | [Robert](/p/spelarprofiler/robertk) 1451,01 <span class="up">+9,1</span> (25%) PR 12,1 vs 10,94 | [Ali](/p/spelarprofiler/ali) 1763,81 <span class="down">-9,1</span> (75%) [Stream](https://www.youtube.com/watch?v=O9FHoo5MZRw) |
+
+### Februari 2020
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2020-02-27 | [UBGF Torsdagsturnering VT#8](/p/turneringar/2020-2020-02-27-1900-torsdagsturnering) | 1 | 7 | [Johan](/p/spelarprofiler/johan) 1674,54 <span class="up">+3,66</span> (66%) PR 5,81 vs 10,33 | [Charlie](/p/spelarprofiler/charlie) 1458,28 <span class="down">-3,66</span> (34%) [Stream](https://www.youtube.com/watch?v=5tiaUV6__n8) |
 | 2020-02-27 | [UBGF Torsdagsturnering VT#8](/p/turneringar/2020-2020-02-27-1900-torsdagsturnering) | 1 | 7 | [Ali](/p/spelarprofiler/ali) 1747,95 <span class="up">+2,95</span> (72%) | [Cilla](/p/spelarprofiler/cilla) 1430,44 <span class="down">-2,95</span> (28%) |
 | 2020-02-27 | [UBGF Torsdagsturnering VT#8](/p/turneringar/2020-2020-02-27-1900-torsdagsturnering) | 1 | 7 | [Jocke](/p/spelarprofiler/joakim) 1697,6 <span class="up">+3,29</span> (69%) PR 3,48 vs 15 | [Robert](/p/spelarprofiler/robertk) 1429,82 <span class="down">-3,29</span> (31%) |
@@ -2792,6 +3091,11 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2020-02-06 | [UBGF Torsdagsturnering VT#5](/p/turneringar/2020-2020-02-06-1900-torsdagsturnering) | 3 | 7 | [Jocke](/p/spelarprofiler/joakim) 1692,33 <span class="up">+4,21</span> (61%) PR 11,2 vs 6,22 | [Mahmoud](/p/spelarprofiler/mahmoud) 1547,8 <span class="down">-4,21</span> (39%) [Stream](https://www.youtube.com/watch?v=LdMXMBtECUI) |
 | 2020-02-06 | [UBGF Torsdagsturnering VT#5](/p/turneringar/2020-2020-02-06-1900-torsdagsturnering) | 3 | 7 | [Garnik S](/p/spelarprofiler/garniks) 1492,49 <span class="up">+6,53</span> (39%) PR 14,03 vs 6,75 | [Micke](/p/spelarprofiler/micke) 1635,61 <span class="down">-6,53</span> (61%) [Stream](https://www.youtube.com/watch?v=OpV-Be8HtzU) |
 | 2020-02-06 | [UBGF Torsdagsturnering VT#5](/p/turneringar/2020-2020-02-06-1900-torsdagsturnering) | 4 | 9 | [Garnik S](/p/spelarprofiler/garniks) 1500,48 <span class="up">+7,99</span> (35%) PR 15,91 vs 9,35 | [Jocke](/p/spelarprofiler/joakim) 1684,34 <span class="down">-7,99</span> (65%) [Stream](https://www.youtube.com/watch?v=yAJRXz9CI2E) |
+
+### Januari 2020
+
+| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |
+| --- | --- | --- | --- | --- | --- |
 | 2020-01-30 | [UBGF Torsdagsturnering VT#4](/p/turneringar/2020-2020-01-30-1900-torsdagsturnering) | 1 | 7 | [Johan](/p/spelarprofiler/johan) 1679,23 <span class="up">+3,91</span> (64%) PR 4,59 vs 31,49 | [Razmik](/p/spelarprofiler/razmik) 1496,09 <span class="down">-3,91</span> (36%) |
 | 2020-01-30 | [UBGF Torsdagsturnering VT#4](/p/turneringar/2020-2020-01-30-1900-torsdagsturnering) | 1 | 7 | [Micke](/p/spelarprofiler/micke) 1632,38 <span class="up">+6,2</span> (42%) PR 2,61 vs 5,87 | [Ali](/p/spelarprofiler/ali) 1734,32 <span class="down">-6,2</span> (58%) [Stream](https://www.youtube.com/watch?v=IGTf_u_T8qU&fbclid=IwAR2988Qm5C69ypV2nt7B1SOE0272ZHJR6-i7WE05UvDb3Widy05fSk8CfPE) |
 | 2020-01-30 | [UBGF Torsdagsturnering VT#4](/p/turneringar/2020-2020-01-30-1900-torsdagsturnering) | 1 | 7 | [Robert](/p/spelarprofiler/robertk) 1435,82 <span class="up">+5,55</span> (48%) | [Albert](/p/spelarprofiler/albertb) 1456,92 <span class="down">-5,55</span> (52%) |
@@ -2872,302 +3176,4 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 | 2020-01-04 | [UBGF Nyårsrullen - Main](/p/turneringar/2020-2020-01-04-1300-nyarsrullen-2020-main) | 3 | 13 | Roland 1523,96 <span class="up">+6,54</span> (56%) PR 5,31 vs 14,19 | [Albert](/p/spelarprofiler/albertb) 1465,9 <span class="down">-6,54</span> (44%) [Stream](https://www.youtube.com/watch?v=BM_Hcfkiqzk) |
 | 2020-01-04 | [UBGF Nyårsrullen - Main](/p/turneringar/2020-2020-01-04-1300-nyarsrullen-2020-main) | 4 | 13 | Roland 1533,58 <span class="up">+9,62</span> (35%) PR 4,53 vs 5,51 | [Jocke](/p/spelarprofiler/joakim) 1681,53 <span class="down">-9,62</span> (65%) [Stream](https://www.youtube.com/watch?v=gO07_6evnFM) |
 
-Spelarnas ranking per 2019-12-31, eller 1500 om de tillkommit senare:
-
-| **Kortnamn** | **Namn** | **Ranking** | **SBGF** |
-| --- | --- | --- | --- |
-| AC Feldt | AC Feldt | 1500 | \- |
-| Acef | Acef Kia Kajouri | 1500 | 2244 |
-| Adam Frydman | Adam Frydman | 1476 | \- |
-| Adam Sandberg Lööf | Adam Sandberg Lööf | 1492 | \- |
-| Agnes | Agnes Sandin | 1500 | \- |
-| Aida | Aida | 1495 | \- |
-| Aidin Geranmayeh | Aidin Geranmayeh | 1495 | \- |
-| Albert | [Albert Baghdasarian](/p/spelarprofiler/albertb) | 1464 | 2554 |
-| Alex | [Alex Yazdani](/p/spelarprofiler/alexy) | 1448 | 2604 |
-| Alex Bäckgren | Alex Bäckgren | 1500 | \- |
-| Alex G | Alex Gholila | 1500 | 2785 |
-| Ali | [Ali Marankoz](/p/spelarprofiler/ali) | 1718 | 1972 |
-| Ali Azarbad | Ali Azarbad | 1500 | \- |
-| Ali Cicek | Ali Cicek | 1464 | \- |
-| Ali Kiruk | Ali Kiruk | 1486 | \- |
-| Anders | Anders Lövgren | 1500 | 2671 |
-| Anders Blixt | Anders Blixt | 1495 | \- |
-| Anders E | Anders Edenskär | 1500 | 3363 |
-| Anders N | Anders N | 1500 | \- |
-| Anders Uselius | Anders Uselius | 1500 | \- |
-| Andreas | Andreas Gidlöf | 1500 | 755 |
-| Andreas Engström | Andreas Engström | 1493 | \- |
-| Andreas W | Andreas Widerlöv | 1500 | 3222 |
-| Ani | Ani Vardanyan | 1500 | 2695 |
-| Anna Jändel | Anna Jändel | 1496 | \- |
-| Anna K | Anna K | 1500 | \- |
-| Anna-Maj | Anna-Maj | 1496 | \- |
-| Annelie S | Annelie Skoglund | 1500 | 1957 |
-| Annica B | Annica Beil | 1495 | 2597 |
-| Anton Lagerbäck | Anton Lagerbäck | 1494 | \- |
-| Ara Matevoorian | Ara Matevoorian | 1500 | \- |
-| Ardeshir | Ardeshir | 1500 | 2778 |
-| Armik Aghakhan | Armik Aghakhan | 1481 | \- |
-| Atilla Karan | Atilla Karan | 1496 | \- |
-| Axel | Axel | 1494 | \- |
-| Azad | Azad Kabodi | 1500 | 2719 |
-| Azam | [Azam Kabire](/p/spelarprofiler/azamk) | 1309 | 2320 |
-| Bahram | Bahram Khalagi | 1500 | 1837 |
-| Basel Aiesh | Basel Aiesh | 1500 | \- |
-| Behyad | Behyad Haji Shah | 1500 | 2913 |
-| Benjamin | Benjamin Spörndly | 1500 | \- |
-| Bertil Söderberg | Bertil Söderberg | 1496 | \- |
-| Bijan | Bijan Rafiee | 1500 | 2781 |
-| Björn E | Björn Ekström | 1498 | \- |
-| Björn F | Björn Fröding | 1481 | 2539 |
-| Björn Malmström | Björn Malmström | 1500 | \- |
-| Bulent Balikci | Bulent Balikci | 1500 | \- |
-| Carin | Carin | 1496 | \- |
-| Casper | Casper | 1500 | \- |
-| Charlie | [Charlie Victor](/p/spelarprofiler/charlie) | 1452 | 2485 |
-| Charlott | Charlott | 1496 | \- |
-| Christofer Ricciuti | Christofer Ricciuti | 1500 | \- |
-| Cilla | [Cilla Clark](/p/spelarprofiler/cilla) | 1444 | 1942 |
-| Connie | Connie | 1500 | \- |
-| Cy | Cy Vafa | 1500 | 401 |
-| Dan | Dan Sandberg | 1503 | 1021 |
-| Dan B | Dan B | 1500 | 2753 |
-| Daniel | Daniel Robertsson | 1500 | 2688 |
-| Daniel Haffo | Daniel Haffo | 1493 | \- |
-| David | David | 1495 | \- |
-| David A | David Asplund | 1500 | 891 |
-| David L | David Llerena | 1500 | \- |
-| Denho Haffo | Denho Haffo | 1500 | \- |
-| Dennis | Dennis Nilsson | 1748 | 1409 |
-| Einar | [Einar Tryggvason](/p/spelarprofiler/einar) | 1526 | 1023 |
-| Elias Håkansson | Elias Håkansson | 1474 | \- |
-| Elis | Elis Sadjak | 1500 | 3036 |
-| Emil | Emil Lennartsson | 1526 | 2769 |
-| Enny | Enny | 1484 | \- |
-| Ercan Kirik | Ercan Kirik | 1494 | \- |
-| Erik Z | Erik Zetterman | 1500 | \- |
-| Ersan Tume | Ersan Tume | 1500 | \- |
-| Ersin | Ersin | 1486 | \- |
-| Essi | Essi | 1500 | 1717 |
-| Eva Castensson | Eva Castensson | 1500 | 1639 |
-| Falken | Björn Alenfalk | 1500 | \- |
-| Fredrik | [Fredrik Ångman](/p/spelarprofiler/fredrika) | 1497 | 2553 |
-| Fredrik Hoff | Fredrik Hoff | 1500 | \- |
-| Fredrik L | [Fredrik Lindström](/p/spelarprofiler/fredrikl) | 1527 | 2208 |
-| Fritiof Sinclair | Fritiof Sinclair | 1500 | \- |
-| Gal | Gal Thelander | 1500 | 3352 |
-| Garnik B | [Garnik Babakhanlou](/p/spelarprofiler/garnikb) | 1501 | \- |
-| Garnik S | [Garnik Shahbandari](/p/spelarprofiler/garniks) | 1491 | 2659 |
-| Georg | Georg Wallin | 1500 | 848 |
-| Gerhard | Gerhard | 1500 | \- |
-| Grishan | [Grigore Wiklund](/p/spelarprofiler/grishan) | 1480 | 2652 |
-| Gustav Hannerz | Gustav Hannerz | 1482 | \- |
-| Göran Heldersten | Göran Heldersten | 1492 | \- |
-| Göran Karlsson | Göran Karlsson | 1620 | \- |
-| Hamid Shahbaz | Hamid Shahbaz | 1433 | \- |
-| Hanna Pettersson | Hanna Pettersson | 1496 | \- |
-| Hanne Konradsen | Hanne Konradsen | 1489 | \- |
-| Hannes Hällgren | Hannes Hällgren | 1497 | \- |
-| Hans | Hans Moberg | 1497 | 677 |
-| Harald | Harald Schneilinger | 1500 | 12 |
-| Harry | Harry Schüssler | 1500 | \- |
-| Hassan Aram | Hassan Aram | 1500 | \- |
-| Henri V | Henri Virta | 1500 | 2046 |
-| Henrik Karlsson | Henrik Karlsson | 1495 | \- |
-| Hesam | Hesam | 1488 | \- |
-| Håkan Åkerstrand | Håkan Åkerstrand | 1500 | \- |
-| Ibrahim | [Gabriel Bodair](/p/spelarprofiler/garnikb) | 1500 | 2783 |
-| Igor Pilz | Igor Pilz | 1495 | \- |
-| Isa Solmus | Isa Solmus | 1492 | \- |
-| Isak | Isak Moberg | 1500 | 3223 |
-| Ismail Al-Afifi | Ismail Al-Afifi | 1484 | \- |
-| Jacob | Jacob | 1495 | \- |
-| Jacob A | Jacob Appelblom | 1500 | 3056 |
-| Jakob J | Jakob Johansson | 1500 | 3207 |
-| Jalil | Jalil Kiabi | 1500 | 769 |
-| Jamil | Jamil Mammadzsde | 1500 | 2663 |
-| Jamshid | Jamshid Arani | 1500 | 1991 |
-| Jan-Erik Skoglund | Jan-Erik Skoglund | 1492 | \- |
-| Jan-Olov Jansson | Jan-Olov Jansson | 1496 | \- |
-| Jens B | Jens Berger | 1496 | \- |
-| Joakim Nordlindh | Joakim Nordlindh | 1507 | \- |
-| Joakim Roggetin | Joakim Roggetin | 1496 | \- |
-| Jocke | [Joakim Tengstrand](/p/spelarprofiler/joakim) | 1677 | 2421 |
-| Joel Forssell | Joel Forssell | 1496 | \- |
-| Joel Sjelin | Joel Sjelin | 1476 | \- |
-| Johan | [Johan Norberg](/p/spelarprofiler/johan) | 1618 | 2486 |
-| Johan E | Johan Eriksson | 1504 | 1783 |
-| Johan K | Johan K | 1484 | \- |
-| Johan Källarsson | Johan Källarsson | 1500 | 3244 |
-| Johan Mistell | Johan Mistell | 1500 | \- |
-| Johan Uggla | Johan Uggla | 1500 | 3125 |
-| Johan Uselius | Johan Uselius | 1500 | \- |
-| Johan Utternäs | Johan Utternäs | 1496 | \- |
-| Johan Walkey | Johan Walkey | 1496 | \- |
-| Johannes | Johannes Mårlöv | 1500 | 803 |
-| John D | John Dahlberg | 1500 | 738 |
-| Jokern | Jörgen Granstedt | 1500 | 45 |
-| Jon Brewer | Jon Brewer | 1496 | 3346 |
-| Jonael | Jonael Jerström Brewer | 1500 | 3347 |
-| Jonas | [Jonas Bergkvist](/p/spelarprofiler/jonas) | 1546 | 2530 |
-| Jonas Boväng | Jonas Boväng | 1500 | 2790 |
-| Jonny | Jonny | 1496 | \- |
-| Josef M | Josef Moazzami | 1500 | 94 |
-| Josef S | Josef Solymani | 1495 | \- |
-| Jukka | Jukka | 1496 | \- |
-| Julia Brzezinska | Julia Brzezinska | 1500 | 3034 |
-| Karaman | [Ali Teymur Karaman](/p/spelarprofiler/karaman) | 1500 | 2429 |
-| Kemal Gök | Kemal Gök | 1487 | \- |
-| Khatanbaatar Khandsuren | Khatanbaatar Khandsuren | 1500 | 3356 |
-| Kim | Kim Westerlundh | 1500 | 2085 |
-| Kim C | Kim C | 1500 | \- |
-| Kimberly | Kimberly | 1494 | \- |
-| Klara Widerström | Klara Widerström | 1490 | \- |
-| Klas B | Klas B | 1496 | \- |
-| Konrad | Konrad Fröschl | 1500 | 563 |
-| Laila | [Laila Leonhardt](/p/spelarprofiler/laila) | 1512 | 2036 |
-| Lars J | [Lars Järdö](/p/spelarprofiler/larsj) | 1518 | 2532 |
-| Lars K | Lars Kjestrup | 1500 | 780 |
-| Lars Larsson | Lars Larsson | 1503 | \- |
-| Lasse Floberg | Lasse Floberg | 1496 | \- |
-| Lena S | Lena Sahlen | 1500 | 104 |
-| Lille-Ba Richthoff | Lille-Ba Richthoff | 1472 | \- |
-| Linnea | Linnea Edlund | 1500 | 2737 |
-| Lisa | Lisa Larsson | 1500 | 2759 |
-| Lorena | Lorena Masi | 1500 | 2786 |
-| Lukas | Lukas Hallberg | 1500 | 3351 |
-| Lövet | Michael Löfblad | 1500 | 514 |
-| Madeleine Sandström | Madeleine Sandström | 1496 | \- |
-| Madelene | Madelene von Gerber | 1500 | 2586 |
-| Magnus Andersson | Magnus Andersson | 1523 | \- |
-| Magnus Envall | Magnus Envall | 1492 | \- |
-| Mahbod Ahmadpouryazdi | Mahbod Ahmadpouryazdi | 1500 | 3130 |
-| Mahmoud | [Mahmoud Gramin](/p/spelarprofiler/mahmoud) | 1538 | 1516 |
-| Mahmoud Kh | Mahmoud Khwaiter | 1500 | 2779 |
-| Manouchehr | Manouchehr Parchami-Araghi | 1500 | \- |
-| Marcus E | Marcus Ekholm | 1500 | 1970 |
-| Marianne L | Marianne Lind | 1495 | \- |
-| Martin | Martin Alm | 1597 | 1134 |
-| Martin Adenhav | Martin Adenhav | 1492 | \- |
-| Martin B | Martin B | 1496 | \- |
-| Martin W | Martin Wester | 1500 | 3020 |
-| Mats Elzén | Mats Elzén | 1494 | \- |
-| Mats Lindberg | Mats Lindberg | 1500 | \- |
-| Mats S | Mats Sandberg | 1499 | 1784 |
-| Mats W | Mats Westin | 1500 | 2077 |
-| Mattias | [Mattias Rosendahl](/p/spelarprofiler/mattias) | 1535 | 1951 |
-| Mattias Roos | Mattias Roos | 1500 | 2678 |
-| Mattias Sundström | Mattias Sundström | 1500 | 3245 |
-| Mattias T | Mattias Tengstrand | 1493 | \- |
-| Maud Akguder | Maud Akguder | 1484 | \- |
-| Max | Max | 1492 | \- |
-| Mehdi | Mehdi | 1500 | \- |
-| Mehmet | Mehmet Özkan | 1511 | 2132 |
-| Mehmet Kirik | Mehmet Kirik | 1592 | \- |
-| Meruzhan | Meruzhan | 1500 | \- |
-| Mia Ebbesson | Mia Ebbesson | 1500 | \- |
-| Micke | [Mikael Nilsson](/p/spelarprofiler/micke) | 1659 | 1790 |
-| Micke P | Mikael Primer | 1500 | 2742 |
-| Mika | Mika Olavi | 1491 | 2677 |
-| Mikael L Lindgren | Mikael L Lindgren | 1500 | \- |
-| Mikael Sundqvist | Mikael Sundqvist | 1496 | \- |
-| Mikael Wemming | Mikael Wemming | 1500 | \- |
-| Milorad | Milorad | 1500 | \- |
-| Mohsen Gharagozloo | Mohsen Gharagozloo | 1490 | \- |
-| Mose | Mose Musa | 1500 | 2782 |
-| Nader K | Nader Keshavarz | 1500 | 1346 |
-| Nader V | Nader Vosough Sharei | 1500 | 3126 |
-| Nenne | Nenne Grkovic | 1481 | 89 |
-| Nicolas Lysandrides | Nicolas Lysandrides | 1504 | \- |
-| Niklas Farhat | Niklas Farhat | 1588 | \- |
-| Niko | Niko ghos Yeghiazaryan | 1500 | \- |
-| Nino Poli | Nino Poli | 1500 | \- |
-| Ola H | Ola Hamring | 1500 | 212 |
-| Olle Bäckgren | Olle Bäckgren | 1500 | \- |
-| Olsian | Olsian Dule | 1500 | 2772 |
-| Omar | Omar Marwan Bawab | 1500 | 2696 |
-| Omid | Mohamad Badiei | 1500 | 723 |
-| Patrick | [Patrick Kimari](/p/spelarprofiler/patrick) | 1743 | 2487 |
-| Patrik Johansson | Patrik Johansson | 1500 | \- |
-| Pelle | Pelle | 1493 | \- |
-| Pelle Eriksson | Pelle Eriksson | 1459 | \- |
-| Pelle Wärngren | Pelle Wärngren | 1496 | \- |
-| Pendar Khalati | Pendar Khalati | 1493 | \- |
-| Penny | Penelope Ripley | 1500 | 2780 |
-| Per | Per | 1489 | \- |
-| Per S | Per Stenberg | 1500 | 23 |
-| Peter Bleckert | Peter Bleckert | 1496 | \- |
-| Peter Hedbrandt | Peter Hedbrandt | 1492 | \- |
-| Peter Thorander | Peter Thorander | 1500 | 376 |
-| Pether | Pether Ekman | 1500 | 2773 |
-| Petter B | Petter Bengtsson | 1500 | 1179 |
-| Petter Ferm | Petter Ferm | 1500 | 3246 |
-| Petter Sjöberg | Petter Sjöberg | 1500 | \- |
-| Peyman | [Peyman Solymani](/p/spelarprofiler/peyman) | 1525 | 2657 |
-| Ramtin | Ramtin Rafiee | 1500 | 2791 |
-| Rastkar | Rastkar Rauf | 1500 | 3032 |
-| Raymond | Raymond Baghdasarian | 1500 | \- |
-| Razmik | [Razmik Mehrabi](/p/spelarprofiler/razmik) | 1500 | 2666 |
-| Rickard Hellman | Rickard Hellman | 1484 | \- |
-| Rickard Lorenzen | Rickard Lorenzen | 1475 | \- |
-| Rickard Åkerstrand | Rickard Åkerstrand | 1492 | \- |
-| Rickie Silverhorn | Rickie Silverhorn | 1500 | \- |
-| Rizgar Kurdi | Rizgar Kurdi | 1661 | \- |
-| Robert | [Robert Karlsson](/p/spelarprofiler/robertk) | 1449 | 2596 |
-| Robert R | Robert Ricciuti | 1500 | 1537 |
-| Robert Sundström | Robert Sundström | 1500 | \- |
-| Roger Samuelsson | Roger Samuelsson | 1496 | \- |
-| Roland | Roland Sahlén | 1500 | 252 |
-| Roland Sundqvist | Roland Sundqvist | 1500 | \- |
-| Ronny Sandström | Ronny Sandström | 1486 | \- |
-| Ronny Selin | Ronny Selin | 1499 | \- |
-| Ruzmik | Ruzmik Shanazari | 1500 | 3211 |
-| Rönn | Thomas Rönn | 1500 | 853 |
-| Said Haffo | Said Haffo | 1500 | \- |
-| Sait I | Sait I | 1500 | \- |
-| Salim Chabo | Salim Chabo | 1500 | \- |
-| Samir Farhat | Samir Farhat | 1500 | \- |
-| Samuel Rosendahl | Samuel Rosendahl | 1487 | \- |
-| Sandra BF | Sandra Blixt-Fjellner | 1489 | 2589 |
-| Sara | Sara Nygren | 1500 | 3035 |
-| Sara Karlsson | Sara Karlsson | 1500 | \- |
-| Sara Strid | Sara Strid | 1494 | \- |
-| Savas | Savas | 1500 | \- |
-| Shahin Sateei | Shahin Sateei | 1494 | \- |
-| Sia | Siavash Hooshmand | 1435 | 2432 |
-| Simon | [Simon Olsson](/p/spelarprofiler/simono) | 1327 | 2104 |
-| Souti | Souti | 1476 | \- |
-| Stefan Ho | [Stefan Hogeborn](/p/spelarprofiler/stefanhog) | 1486 | 2536 |
-| Stefan Hö | [Stefan Hörbing](/p/spelarprofiler/stefanhor) | 1498 | 2506 |
-| Stefan Poon | Stefan Poon | 1500 | \- |
-| Stig Landström | Stig Landström | 1500 | \- |
-| Sture L | Sture Lifh | 1500 | 554 |
-| Ted Massoud | Ted Massoud | 1492 | \- |
-| Therese Bäckgren | Therese Bäckgren | 1496 | \- |
-| Tim | Tim | 1500 | \- |
-| Tim A | Tim A | 1421 | \- |
-| Tina | Tina | 1496 | \- |
-| Tobias Risemark | Tobias Risemark | 1500 | 3251 |
-| Tobias S | Tobias Schön | 1500 | 2203 |
-| Tommy A | Tommy Anderssom | 1500 | 1495 |
-| Tommy B | Tommy Berggren | 1500 | 1917 |
-| Turgay | Turgay | 1496 | \- |
-| Uffe | Ulf Larsson | 1500 | 80 |
-| Ulf Brinkkjaer | Ulf Brinkkjaer | 1500 | \- |
-| Ulf Kristiansson | Ulf Kristiansson | 1517 | \- |
-| Ulrika Hammarström | Ulrika Hammarström | 1500 | 974 |
-| Vera | Vera Jerfelt | 1500 | \- |
-| Vian | Vian Sadwand | 1486 | 2540 |
-| Viktor Elm | Viktor Elm | 1489 | \- |
-| Warner | Warner Solomon (GB) | 1500 | 3054 |
-| Welat Ektiren | Welat Ektiren | 1495 | \- |
-| Yazdan Shah Hosseini | Yazdan Shah Hosseini | 1448 | \- |
-| Zeki | Zeki | 1492 | \- |
-| Zhina | Zhina Bergström | 1517 | 1974 |
-| Zou | Zhouhaier Jha | 1500 | 2752 |
-| Åsa G | Åsa Georgson | 1500 | \- |
-| Åsa S | Åsa Söderberg | 1501 | 2535 |
-| Åsa Starfjord | Åsa Starfjord | 1496 | \- |
-| Öner Cicek | Öner Cicek | 1485 | \- |
-| Örjan Nordhage | Örjan Nordhage | 1500 | \- |
+</div>
