@@ -13,7 +13,6 @@ import { Page } from './Page';
 import { PageEditor } from './PageEditor';
 import { PageView } from './PageView';
 import { Snow } from './Snow';
-import { SectionsProvider } from './sections';
 import { useTown } from './useTown';
 import { useSession } from './session';
 
@@ -62,47 +61,45 @@ export function App() {
   const town = useTown();
   return (
     // A column at least as tall as the window, so the footer sits at the bottom of short pages.
-    <SectionsProvider>
-      <Box sx={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
-        <Header />
-        {/* Above the sky behind the snow (react/Snow.tsx), so comets pass behind the text. */}
-        <Box component="main" sx={{ flex: 1, position: 'relative', zIndex: 1 }}>
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/p/*" element={<PageRoute />} />
-            <Route
-              path="/edit/*"
-              element={
-                <AdminOnly>
-                  <EditRoute />
-                </AdminOnly>
-              }
-            />
-            <Route
-              path="/new"
-              element={
-                <AdminOnly>
-                  <PageEditor />
-                </AdminOnly>
-              }
-            />
-            <Route
-              path="/admin/*"
-              element={
-                <AdminOnly>
-                  <Admin />
-                </AdminOnly>
-              }
-            />
-            <Route path="/login" element={<Login />} />
-            <Route path="/konto/*" element={<Account />} />
-            <Route path="/registrera" element={<Signup />} />
-            <Route path="*" element={<NotFound />} />
-          </Routes>
-        </Box>
-        <Footer />
-        {town && settings.snow_enabled === '1' && <Snow />}
+    <Box sx={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
+      <Header />
+      {/* Above the sky behind the snow (react/Snow.tsx), so comets pass behind the text. */}
+      <Box component="main" sx={{ flex: 1, position: 'relative', zIndex: 1 }}>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/p/*" element={<PageRoute />} />
+          <Route
+            path="/edit/*"
+            element={
+              <AdminOnly>
+                <EditRoute />
+              </AdminOnly>
+            }
+          />
+          <Route
+            path="/new"
+            element={
+              <AdminOnly>
+                <PageEditor />
+              </AdminOnly>
+            }
+          />
+          <Route
+            path="/admin/*"
+            element={
+              <AdminOnly>
+                <Admin />
+              </AdminOnly>
+            }
+          />
+          <Route path="/login" element={<Login />} />
+          <Route path="/konto/*" element={<Account />} />
+          <Route path="/registrera" element={<Signup />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
       </Box>
-    </SectionsProvider>
+      <Footer />
+      {town && settings.snow_enabled === '1' && <Snow />}
+    </Box>
   );
 }

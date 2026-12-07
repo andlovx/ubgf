@@ -7,6 +7,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { api } from '../api/ApiClient';
 import type { RenderedPage } from '../api/types';
 import type { SeasonYear } from '../results/SeasonTable';
+import { CHOICE } from './ChoiceRow';
 import { MarkdownContent } from './MarkdownContent';
 
 type Term = 'varen' | 'hosten';
@@ -19,19 +20,6 @@ const VIEWS: { view: View; label: string }[] = [
   { view: 'slutstallning', label: 'Slutställning' },
   { view: 'turneringar', label: 'Turneringar' },
 ];
-
-/** A choice in the rows: grey, and the one chosen bold on a lighter background. */
-const CHOICE = {
-  color: 'text.secondary',
-  minWidth: 0,
-  px: 1.25,
-  py: '3px',
-  lineHeight: 1.5,
-  borderRadius: '6px',
-  fontWeight: 400,
-  flexShrink: 0,
-  '&.active': { color: 'text.primary', fontWeight: 600, bgcolor: 'rgba(255, 255, 255, 0.08)' },
-};
 
 const slug = (href: string) => href.replace(/^\/p\//, '');
 

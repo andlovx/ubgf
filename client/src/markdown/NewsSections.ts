@@ -1,9 +1,12 @@
 /**
  * A list of news (`<div class="news">`, as on the page Arkiv) divided into
- * sections by its headings (`###`, such as the years). The header lists the
- * sections and the page shows one of them at a time.
+ * sections by its headings (`###`, such as the years). The page shows one of
+ * them at a time, with a row of them above it to choose from.
  */
 export class NewsSections {
+  /** The search parameter that names the section shown, such as `?ar=2024`. */
+  static readonly PARAM = 'ar';
+
   /** The names of the sections of the news list in a page's HTML, in order; none without one. */
   static names(html: string): string[] {
     const start = html.indexOf('<div class="news">');

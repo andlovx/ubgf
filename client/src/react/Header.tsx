@@ -17,7 +17,6 @@ import { Permissions } from '../auth/Permissions';
 import { Menu, type MenuLink } from '../menu/Menu';
 import { AccountMenu } from './AccountMenu';
 import { menuLinkProps } from './menuLinkProps';
-import { SECTION_PARAM, useSections } from './sections';
 import { useSession } from './session';
 import { brand } from './theme';
 
@@ -77,7 +76,7 @@ function nameLines(name: string): [string, string] {
 /**
  * The site header, which stays at the top as the page scrolls. Wide screens show
  * the main menu inline, with the other pages in rows under it, or, on a page
- * with sub pages such as Rankinglista or in sections such as Arkiv, those; narrow screens show every page in a drawer.
+ * with views such as Ranking's, those; narrow screens show every page in a drawer.
  */
 export function Header() {
   const { user, settings, pages, applications, refresh } = useSession();
@@ -90,7 +89,7 @@ export function Header() {
   const [first, rest] = nameLines(name);
   const menu = new Menu(pages, settings);
   // A main menu page with sub pages (such as Rankinglista) puts them under the main menu
-  // while it or one of them is shown, as a page in sections (Arkiv's years) puts those.
+  // while it or one of them is shown.
   const { pathname } = useLocation();
   const section = menu.section(decodeURI(pathname));
   const subpages = section?.views ?? [];
@@ -104,13 +103,6 @@ export function Header() {
           className: link.to === section.owner.to ? 'active' : undefined,
         }
       : menuLinkProps(link);
-  // A page in sections (such as Arkiv's years) puts them under the main menu instead.
-  const { sections, selected } = useSections();
-  const sectionLink = (section: string) => ({
-    component: Link,
-    to: { search: `?${SECTION_PARAM}=${encodeURIComponent(section)}` },
-    className: section === selected ? 'active' : undefined,
-  });
 
   async function logout() {
     closeMenu();
@@ -217,24 +209,6 @@ export function Header() {
                       </Button>
                     ))}
                   </Box>
-                ) : sections.length > 0 ? (
-                  <Box
-                    component="nav"
-                    aria-label="Delar av sidan"
-                    // As tall as the rows of other pages it stands in place of, so the main
-                    // menu above keeps its place when the page is chosen.
-                    sx={{
-                      display: 'flex',
-                      alignItems: 'flex-start',
-                      minHeight: `${rows.length * SECONDARY_LINE}rem`,
-                    }}
-                  >
-                    {sections.map((section) => (
-                      <Button key={section} {...sectionLink(section)} sx={SECONDARY}>
-                        {section}
-                      </Button>
-                    ))}
-                  </Box>
                 ) : (
                   rows.length > 0 && (
                     <Box component="nav" aria-label="Fler sidor">
@@ -284,7 +258,7 @@ export function Header() {
       >
         <List component="nav" aria-label="Sidor" onClick={closeMenu}>
           {/* Each main page with its views (Poängjakten's Ställning and Historik) under it,
-              indented, and the page shown with its sections (Arkiv's years). */}
+              indented. */}
           {menu.main.map((link) => [
             <ListItemButton key={link.to} {...mainLink(link)} sx={LINK}>
               <ListItemText primary={link.label} />
@@ -303,16 +277,6 @@ export function Header() {
                 sx={DRAWER_SUB}
               >
                 <ListItemText primary={view.label} />
-              </ListItemButton>
-            )),
-            ...(link.to === decodeURI(pathname) ? sections : []).map((name) => (
-              <ListItemButton
-                key={`${link.to} ${name}`}
-                {...sectionLink(name)}
-                dense
-                sx={DRAWER_SUB}
-              >
-                <ListItemText primary={name} />
               </ListItemButton>
             )),
           ])}

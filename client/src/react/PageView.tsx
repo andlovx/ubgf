@@ -15,11 +15,11 @@ import { MarkdownLayout } from '../markdown/MarkdownLayout';
 import { NewsSections } from '../markdown/NewsSections';
 import { Menu } from '../menu/Menu';
 import { VISIBILITY_NAMES } from '../text/labels';
+import { ChoiceRow } from './ChoiceRow';
 import { Loading } from './Loading';
 import { Login } from './Login';
 import { MarkdownContent } from './MarkdownContent';
 import { Page } from './Page';
-import { SECTION_PARAM, useSections } from './sections';
 import { useSession } from './session';
 
 type State =
@@ -58,22 +58,15 @@ export function PageView({ slug, home }: { slug: string; home?: boolean }) {
     if (redirect) window.location.replace(redirect);
   }, [redirect]);
 
-  // A page with a news list in sections (such as Arkiv) shows one section at a time;
-  // the header lists them, so they are told to it while the page is shown.
+  // A page with a news list in sections (such as Arkiv's years) shows one section at
+  // a time, with a row of them at the top of the page to choose from.
   const sections = useMemo(
     () => (state.status === 'ready' ? NewsSections.names(state.page.html) : []),
     [state],
   );
-  const { setSections } = useSections();
   const [params] = useSearchParams();
-  const sectionKey = sections.join('\n');
-  useEffect(() => {
-    setSections(sections);
-    return () => setSections([]);
-    // eslint-disable-next-line react-hooks/exhaustive-deps -- `sectionKey` stands for `sections`.
-  }, [sectionKey, setSections]);
   // The section the address names (`?ar=2024`), or else the first.
-  const named = params.get(SECTION_PARAM);
+  const named = params.get(NewsSections.PARAM);
   const section =
     sections.length === 0
       ? undefined
@@ -158,6 +151,18 @@ export function PageView({ slug, home }: { slug: string; home?: boolean }) {
           <Button component={Link} to={`/p/${parent.slug}`} size="small" startIcon={<ArrowBack />}>
             {parent.title}
           </Button>
+        )}
+        {sections.length > 0 && (
+          <ChoiceRow
+            label="Delar av sidan"
+            choices={sections.map((name) => ({
+              key: name,
+              label: name,
+              to: { search: `?${NewsSections.PARAM}=${encodeURIComponent(name)}` },
+              active: name === section,
+            }))}
+            sx={{ pb: 1.5, mb: 3, borderBottom: 1, borderColor: 'divider' }}
+          />
         )}
         <MarkdownContent html={page.html} home={home} text={!wide} section={section} />
       </article>
