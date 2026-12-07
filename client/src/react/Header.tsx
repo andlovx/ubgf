@@ -55,6 +55,8 @@ const SECONDARY = {
 };
 /** The height of a row of other pages under the main menu, in rem: its line height times its size. */
 const SECONDARY_LINE = 1.75 * 0.875;
+/** A view or section in the drawer, indented under its main page. */
+const DRAWER_SUB = { ...LINK, pl: 4, color: 'text.secondary', fontSize: '0.95rem' };
 /** How many of the other pages stand in each row under the main menu. */
 const SECONDARY_ROW = 7;
 /** "Logga in" is a plain underlined link, like the other links of the site. */
@@ -173,7 +175,7 @@ export function Header() {
           </Box>
 
           {/* Wide screens: everything inline. */}
-          <Box sx={{ display: { xs: 'none', md: 'flex' }, flex: 1, alignItems: 'center', gap: 1 }}>
+          <Box sx={{ display: { xs: 'none', lg: 'flex' }, flex: 1, alignItems: 'center', gap: 1 }}>
             {/* Centred in the space left over, so that half of it is between the name and the
                 menus and half between the menus and the account. The other pages stand in
                 rows under the main menu, beginning under its first link. */}
@@ -261,13 +263,13 @@ export function Header() {
           </Box>
 
           {/* Narrow screens: a button that opens the drawer below. */}
-          <Box sx={{ display: { md: 'none' }, flex: 1 }} />
+          <Box sx={{ display: { lg: 'none' }, flex: 1 }} />
           <IconButton
             color="inherit"
             edge="end"
             aria-label="Öppna menyn"
             onClick={() => setMenuOpen(true)}
-            sx={{ display: { md: 'none' } }}
+            sx={{ display: { lg: 'none' } }}
           >
             <MenuIcon />
           </IconButton>
@@ -281,18 +283,39 @@ export function Header() {
         slotProps={{ paper: { sx: { ...BAND, width: 'min(20rem, 85vw)' } } }}
       >
         <List component="nav" aria-label="Sidor" onClick={closeMenu}>
-          {menu.main.map((link) => (
-            <ListItemButton key={link.to} {...menuLinkProps(link)} sx={LINK}>
+          {/* Each main page with its views (Poängjakten's Ställning and Historik) under it,
+              indented, and the page shown with its sections (Arkiv's years). */}
+          {menu.main.map((link) => [
+            <ListItemButton key={link.to} {...mainLink(link)} sx={LINK}>
               <ListItemText primary={link.label} />
-            </ListItemButton>
-          ))}
-          {/* The sections of the page shown (such as Arkiv's years), then the other pages. */}
-          {sections.length > 0 && <Divider sx={{ my: 1, borderColor: 'divider' }} />}
-          {sections.map((section) => (
-            <ListItemButton key={section} {...sectionLink(section)} dense sx={LINK}>
-              <ListItemText primary={section} />
-            </ListItemButton>
-          ))}
+            </ListItemButton>,
+            ...menu.views(link).map((view) => (
+              <ListItemButton
+                key={`${view.to} view`}
+                component={Link}
+                to={view.to}
+                className={
+                  section?.owner.to === link.to && section.current === view.to
+                    ? 'active'
+                    : undefined
+                }
+                dense
+                sx={DRAWER_SUB}
+              >
+                <ListItemText primary={view.label} />
+              </ListItemButton>
+            )),
+            ...(link.to === decodeURI(pathname) ? sections : []).map((name) => (
+              <ListItemButton
+                key={`${link.to} ${name}`}
+                {...sectionLink(name)}
+                dense
+                sx={DRAWER_SUB}
+              >
+                <ListItemText primary={name} />
+              </ListItemButton>
+            )),
+          ])}
           {/* The drawer lists every page: the main ones first, then the rest. */}
           {menu.main.length > 0 && menu.other.length > 0 && (
             <Divider sx={{ my: 1, borderColor: 'divider' }} />

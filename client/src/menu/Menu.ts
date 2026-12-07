@@ -101,26 +101,35 @@ export class Menu {
    */
   section(path: string): Section | undefined {
     for (const owner of this.main) {
-      const slug = owner.to.slice('/p/'.length);
-      const views = VIEWS[slug];
-      if (owner.external || !views) continue;
-      // A sub page the visitor may not see, or that does not exist, is left out.
-      const subpages = views.pages
-        .map((name) => this.pages.find((page) => page.slug === `${slug}/${name}`))
-        .filter((page) => page !== undefined)
-        .map(Menu.link);
-      if (subpages.length === 0) continue;
-      const links = [{ ...owner, label: views.label }, ...subpages];
+      const links = this.views(owner);
+      if (links.length === 0) continue;
       if (path === owner.to || path.startsWith(`${owner.to}/`)) {
         return { owner, views: links, current: path };
       }
-      for (const [name, patterns] of Object.entries(views.belongs ?? {})) {
+      const belongs = VIEWS[owner.to.slice('/p/'.length)]?.belongs ?? {};
+      for (const [name, patterns] of Object.entries(belongs)) {
         if (patterns.some((pattern) => pattern.test(path))) {
           return { owner, views: links, current: `${owner.to}/${name}` };
         }
       }
     }
     return undefined;
+  }
+
+  /**
+   * The views of a main menu link (VIEWS), the page itself first under the name it
+   * has there; none for a page without views.
+   */
+  views(owner: MenuLink): MenuLink[] {
+    const slug = owner.to.slice('/p/'.length);
+    const views = VIEWS[slug];
+    if (owner.external || !views) return [];
+    // A sub page the visitor may not see, or that does not exist, is left out.
+    const subpages = views.pages
+      .map((name) => this.pages.find((page) => page.slug === `${slug}/${name}`))
+      .filter((page) => page !== undefined)
+      .map(Menu.link);
+    return subpages.length === 0 ? [] : [{ ...owner, label: views.label }, ...subpages];
   }
 
   /** The `main_menu`, `footer_menu` and `hidden_pages` settings are comma-separated lists of page slugs. */
