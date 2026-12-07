@@ -54,7 +54,7 @@ export const SETTING_DEFAULTS = {
   site_tagline: 'Uppsala Backgammonförening',
   home_page: 'index',
   /** Slugs of the pages in the header's main menu, in order, comma-separated. */
-  main_menu: 'arkiv,turneringar,poangjakten,rankinglista,klubb-bibliotek,youtube,facebook',
+  main_menu: 'turneringar,poangjakten,rankinglista,klubb-bibliotek,arkiv,youtube,facebook',
   /**
    * Slugs of the pages listed first under the main menu, in order, comma-separated; the
    * other pages follow in alphabetical order. The home page's slug makes a link
