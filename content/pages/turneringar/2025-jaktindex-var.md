@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten våren 2025
 
-Resultaten från torsdagsturneringarna våren 2025. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2025-05-29](/p/turneringar/2025-2025-05-29-1830-torsdagsturnering) | UBGF torsdagsturnering VT #19 | 13 | Einar Tryggvason (1023) |
 | [2025-05-22](/p/turneringar/2025-2025-05-22-1830-torsdagsturnering) | UBGF torsdagsturnering VT #18 | 16 | Lars Kjestrup (780) |
 | [2025-05-15](/p/turneringar/2025-2025-05-15-1830-torsdagsturnering) | UBGF torsdagsturnering VT #17 | 12 | Dan Sandberg (1021) |

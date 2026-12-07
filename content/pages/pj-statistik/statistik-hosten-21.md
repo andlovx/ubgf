@@ -1,8 +1,8 @@
 ---
-title: Statistik från poängjakten hösten 2021 - per 2021-12-09
+title: Poängjakten hösten 2021 - per 2021-12-09
 visibility: public
 ---
-## Statistik från poängjakten hösten 2021 <span class="muted">per 2021-12-09</span>
+## Poängjakten hösten 2021 <span class="muted">per 2021-12-09</span>
 
 <table>
 <thead>

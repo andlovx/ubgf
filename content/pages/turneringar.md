@@ -1,5 +1,5 @@
 ---
-title: Turneringar
+title: Spela
 visibility: public
 ---
 # Turneringar i UBGF:s regi:

@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten hösten 2015
 
-Resultaten från torsdagsturneringarna hösten 2015. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2015-09-10](http://sbgf.se/kalender/resultat.aspx?id=1786&type=3&apart=4) | Resultatet finns hos SBGF |  |  |
 | [2015-09-17](/p/pj/pj2015-pj150917) | UBGF Torsdagsturnering v. 38 (Monrad) | 5 | Mahmoud Gramin |
 | [2015-10-08](/p/pj/pj2015-pj151008) | UBGF Torsdagsturnering v. 41 | 6 |  |

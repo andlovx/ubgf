@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten hösten 2019
 
-Resultaten från torsdagsturneringarna hösten 2019. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2019-12-12](/p/pj/pj2019-pj191212) | UBGF Torsdagsturnering HT19 #16 | 13 | Patrick Kimari |
 | [2019-12-05](/p/pj/pj2019-pj191205) | UBGF Torsdagsturnering HT19 #15 | 13 | Mikael Nilsson |
 | [2019-11-28](/p/pj/pj2019-pj191128) | UBGF Torsdagsturnering HT19 #14 | 12 | Sture Lifh |

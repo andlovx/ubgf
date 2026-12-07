@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten hösten 2011
 
-Resultaten från torsdagsturneringarna hösten 2011. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2011-09-01](/p/pj/pj2011-pj110901) | UBGF Torsdagsturnering v. 35 (Monrad) | 4 | Ali Marankoz |
 | [2011-09-15](/p/pj/pj2011-pj110915) | UBGF Torsdagsturnering v. 37 (Monrad) | 4 | Ali Marankoz |
 | [2011-09-22](/p/pj/pj2011-pj110922) | UBGF Torsdagsturnering v. 38 (Monrad) | 4 | Mikael Nilsson |

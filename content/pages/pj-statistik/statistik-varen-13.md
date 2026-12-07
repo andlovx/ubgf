@@ -1,10 +1,10 @@
 ---
-title: Statistik varen 13
+title: Poängjakten våren 2013
 visibility: public
 ---
 | | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten våren 2013 - Slutställning | | | | | | | | | |
+| Poängjakten våren 2013 - Slutställning | | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | P/T | Vinst% | Turn.v | Finaler |
 | Dennis | 45 | 6 | 18 | 13 | 2,2 | 7,5 | <span class="up">72%</span> | 2 | 3 |
 | Ali M | 153 | 19 | 68 | 46 | 2,4 | 8,1 | <span class="up">68%</span> | 7 | 14 |

@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten våren 2026
 
-Resultaten från torsdagsturneringarna våren 2026. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2026-06-04](/p/turneringar/2026-2026-06-04-1830-torsdagsturnering) | UBGF torsdagsturnering VT #22 | 13 | Lars Kjestrup (780) |
 | [2026-05-28](/p/turneringar/2026-2026-05-28-1830-torsdagsturnering) | UBGF torsdagsturnering VT #21 | 12 | Dan Sandberg (1021) |
 | [2026-05-21](/p/turneringar/2026-2026-05-21-1830-torsdagsturnering) | UBGF torsdagsturnering VT #20 | 12 | Robert Karlsson (2596) |

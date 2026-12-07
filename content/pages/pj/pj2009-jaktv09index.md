@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten våren 2009
 
-Resultaten från torsdagsturneringarna våren 2009. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2009-01-15](/p/pj/pj2009-pj090115) | UBGF Torsdagsturnering v.3 (Monrad) |  | Dennis Nilsson |
 | [2009-01-22](/p/pj/pj2009-pj090122) | Torsdagsturnering | 8 | Mattias |
 | [2009-01-29](/p/pj/pj2009-pj090129) | Torsdagsturnering | 9 | Micke |

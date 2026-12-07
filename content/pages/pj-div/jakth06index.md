@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten hösten 2006
 
-Resultaten från torsdagsturneringarna hösten 2006. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2006-09-14](/p/pj-div/pj060914) | Torsdagsturnering | 6 | Rizgar |
 | [2006-09-21](/p/pj-div/pj060921) | Torsdagsturnering | 7 | Said |
 | [2006-09-28](/p/pj-div/pj060928) | Torsdagsturnering | 11 | Rizgar |

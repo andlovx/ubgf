@@ -1,8 +1,8 @@
 ---
-title: Statistik från poängjakten våren 2020 - per 2020-03-19
+title: Poängjakten våren 2020 - per 2020-03-19
 visibility: public
 ---
-## Statistik från poängjakten våren 2020 <span class="muted">per 2020-03-19</span>
+## Poängjakten våren 2020 <span class="muted">per 2020-03-19</span>
 
 <table>
 <thead>

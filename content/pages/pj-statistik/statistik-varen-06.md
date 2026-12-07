@@ -1,10 +1,10 @@
 ---
-title: Statistik varen 06
+title: Poängjakten våren 2006
 visibility: public
 ---
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten t o m 2006-04-13 | | | | | | | | |
+| Poängjakten t o m 2006-04-13 | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | Vinst% | Turn.v | Turn.f |
 | Ulf K | 13 | 1 | 4 | 4 | 4,00 | <span class="up">100%</span> | 1 | 1 |
 | Kim C | 12 | 1 | 4 | 3 | 3,00 | <span class="up">75%</span> | 1 | 1 |

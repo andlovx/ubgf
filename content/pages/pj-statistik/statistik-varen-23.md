@@ -1,8 +1,8 @@
 ---
-title: Statistik från poängjakten våren 2023 - per 2023-05-25
+title: Poängjakten våren 2023 - per 2023-05-25
 visibility: public
 ---
-## Statistik från poängjakten våren 2023 <span class="muted">per 2023-05-25</span>
+## Poängjakten våren 2023 <span class="muted">per 2023-05-25</span>
 
 <table>
 <thead>

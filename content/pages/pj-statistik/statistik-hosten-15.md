@@ -1,10 +1,10 @@
 ---
-title: Statistik hosten 15
+title: Poängjakten hösten 2015
 visibility: public
 ---
 | | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten hösten 2015 - Slutställning | | | | | | | | | |
+| Poängjakten hösten 2015 - Slutställning | | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | P/T | Vinst% | Turn.v | Finaler |
 | Joakim T | 30 | 6 | 17 | 12 | 2,0 | 5,0 | <span class="up">71%</span> | 3 | 3 |
 | Martin | 15 | 3 | 9 | 6 | 2,0 | 5,0 | <span class="up">67%</span> | 1 | 2 |

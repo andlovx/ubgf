@@ -1,10 +1,10 @@
 ---
-title: Statistik varen 07
+title: Poängjakten våren 2007
 visibility: public
 ---
 | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten - slutställning våren 2007 | | | | | | | |
+| Poängjakten - slutställning våren 2007 | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | Vinst% | Turn.v | Finaler |
 | Dennis | 73 | 10 | 31 | 23 | <span class="up">74%</span> | 4 | 5 |
 | Nicolas | 45 | 9 | 18 | 12 | <span class="up">67%</span> | 3 | 3 |

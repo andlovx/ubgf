@@ -2,7 +2,9 @@ import { lazy, Suspense, useLayoutEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { NewsSections } from '../markdown/NewsSections';
 import { PictureRow } from '../markdown/PictureRow';
+import { SeasonTable, type SeasonYear } from '../results/SeasonTable';
 import { LibraryCatalogue } from './LibraryCatalogue';
+import { SeasonBrowser } from './SeasonBrowser';
 
 // Loaded only when a page has a chart: the chart library is large and few pages need it.
 const ChartBlock = lazy(() =>
@@ -12,8 +14,10 @@ const ChartBlock = lazy(() =>
 interface Block {
   host: HTMLElement;
   /** The block's language: what it shows. */
-  kind: 'chart' | 'bibliotek';
+  kind: 'chart' | 'bibliotek' | 'seasons';
   source: string;
+  /** For `seasons`: the table of seasons it stands in place of. */
+  years?: SeasonYear[];
 }
 
 /**
@@ -21,6 +25,8 @@ interface Block {
  * are shown as something the client draws: the language `chart` as a chart
  * of the data in it, and `bibliotek` as the club's books, read from the server.
  * The block is hidden and its content drawn in an element placed after it.
+ * In the same way a table of seasons (`<div class="seasons">`, Poängjakten's
+ * Historik) is shown as a choice of year and term (SeasonBrowser).
  */
 export function MarkdownContent({
   html,
@@ -63,6 +69,21 @@ export function MarkdownContent({
           source: code.textContent ?? '',
         });
       });
+    container.current?.querySelectorAll<HTMLElement>('div.seasons').forEach((table) => {
+      let host = table.nextElementSibling;
+      if (!(host instanceof HTMLElement && host.dataset.chartHost !== undefined)) {
+        host = document.createElement('div');
+        (host as HTMLElement).dataset.chartHost = '';
+        table.after(host);
+      }
+      table.hidden = true;
+      found.push({
+        host: host as HTMLElement,
+        kind: 'seasons',
+        source: '',
+        years: SeasonTable.parse(table),
+      });
+    });
     setBlocks(found);
   }, [html, section]);
 
@@ -82,6 +103,8 @@ export function MarkdownContent({
             <Suspense fallback={null}>
               <ChartBlock source={block.source} />
             </Suspense>
+          ) : block.kind === 'seasons' ? (
+            <SeasonBrowser years={block.years ?? []} />
           ) : (
             <LibraryCatalogue />
           ),

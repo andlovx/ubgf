@@ -1,10 +1,10 @@
 ---
-title: Statistik hosten 17
+title: Poängjakten hösten 2017
 visibility: public
 ---
 | | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten hösten 2017 - Slutställning | | | | | | | | | |
+| Poängjakten hösten 2017 - Slutställning | | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | P/T | Vinst% | Turn.v | Finaler |
 | Laila | 6 | 1 | 4 | 3 | 3,0 | 6,0 | <span class="up">75%</span> | | 1 |
 | Joakim T | 53 | 15 | 31 | 20 | 1,3 | 3,5 | <span class="up">65%</span> | 4 | 5 |

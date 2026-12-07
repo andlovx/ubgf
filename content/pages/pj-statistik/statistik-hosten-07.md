@@ -1,10 +1,10 @@
 ---
-title: Statistik hosten 07
+title: Poängjakten hösten 2007
 visibility: public
 ---
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten hösten 2007 - Slutställning | | | | | | | | |
+| Poängjakten hösten 2007 - Slutställning | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | Vinst% | Turn.v | Finaler |
 | <span class="muted">Ulf</span> | 14 | 2 | 5 | <span class="muted">4</span> | <span class="muted">2,00</span> | <span class="up">80%</span> | <span class="muted">1</span> | <span class="muted">1</span> |
 | Göran | 48 | 9 | 22 | 15 | 1,67 | <span class="up">68%</span> | 2 | 3 |

@@ -1,10 +1,10 @@
 ---
-title: Statistik varen 17
+title: Poängjakten våren 2017
 visibility: public
 ---
 | | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten våren 2017 - Slutställning | | | | | | | | | |
+| Poängjakten våren 2017 - Slutställning | | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | P/T | Vinst% | Turn.v | Finaler |
 | Mehmet K | 9 | 1 | 4 | 4 | 4,0 | 9,0 | <span class="up">100%</span> | 1 | 1 |
 | Patrick | 61 | 17 | 36 | 22 | 1,3 | 3,6 | <span class="up">61%</span> | 3 | 8 |

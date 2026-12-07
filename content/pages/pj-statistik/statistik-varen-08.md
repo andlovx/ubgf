@@ -1,10 +1,10 @@
 ---
-title: Statistik varen 08
+title: Poängjakten våren 2008
 visibility: public
 ---
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten - Slutställning våren 2008 | | | | | | | | |
+| Poängjakten - Slutställning våren 2008 | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | Vinst% | Turn.v | Finaler |
 | Rizgar | 117 | 18 | 47 | 33 | 1,83 | <span class="up">70%</span> | 7 | 8 |
 | Göran | 80 | 16 | 38 | 24 | 1,50 | <span class="up">63%</span> | 3 | 4 |

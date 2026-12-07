@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten hösten 2012
 
-Resultaten från torsdagsturneringarna hösten 2012. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2012-09-06](/p/pj/pj2012-pj120906) | Torsdagsturnering | 6 | Ali |
 | [2012-09-13](/p/pj/pj2012-pj120913) | UBGF Torsdsagsturnering v 37 (Monrad) | 4 | Ali Marankoz |
 | [2012-09-20](/p/pj/pj2012-pj120920) | UBGF Torsdagsturnering v. 38 (Monrad) | 4 | Ali Marankoz |

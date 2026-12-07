@@ -1,10 +1,10 @@
 ---
-title: Statistik varen 11
+title: Poängjakten våren 2011
 visibility: public
 ---
 | | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten våren 2011 - Slutställning | | | | | | | | | |
+| Poängjakten våren 2011 - Slutställning | | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | P/T | Vinst% | Turn.v | Finaler |
 | <span class="muted">Johan W</span> | <span class="muted">9</span> | <span class="muted">2</span> | <span class="muted">5</span> | <span class="muted">3</span> | <span class="muted">1,5</span> | <span class="muted">4,5</span> | <span class="muted">60%</span> | <span class="muted">0</span> | <span class="muted">1</span> |
 | Micke | 111 | 16 | 50 | 29 | 1,8 | 6,9 | <span class="up">58%</span> | 5 | 9 |

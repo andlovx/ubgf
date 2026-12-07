@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten våren 2015
 
-Resultaten från torsdagsturneringarna våren 2015. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2015-01-22](/p/pj/pj2015-pj150122) | UBGF Torsdagsturnering v. 4 | 6 | Niklas Farhat |
 | [2015-01-29](/p/pj/pj2015-pj150129) | UBGF Torsdagsturnering v. 5 (Monrad) | 4 | Mikael Nilsson |
 | [2015-02-05](/p/pj/pj2015-pj150205) | UBGF Torsdagsturnering v. 6 (Monrad) | 4 | Ali Marankoz |

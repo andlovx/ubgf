@@ -1,10 +1,10 @@
 ---
-title: Statistik varen 05
+title: Poängjakten våren 2005
 visibility: public
 ---
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten - Slutställning våren 2005 | | | | | | | | |
+| Poängjakten - Slutställning våren 2005 | | | | | | | | |
 | (I grått de som spelat mindre än 10 matcher under våren) | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | Vinst% | Turn.v | Turn.f |
 | <span class="muted">Salle</span> | <span class="muted">13</span> | <span class="muted">1</span> | <span class="muted">5</span> | <span class="muted">4</span> | <span class="muted">4,00</span> | <span class="muted">80,0%</span> | <span class="muted">1</span> | <span class="muted">1</span> |

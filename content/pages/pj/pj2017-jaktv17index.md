@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten våren 2017
 
-Resultaten från torsdagsturneringarna våren 2017. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2017-01-19](/p/pj/pj2017-pj170119) | UBGF Torsdagsturnering v.3 | 7 | Ali Marankoz |
 | [2017-01-27](/p/pj/pj2017-pj170126) | UBGF Torsdagsturnering v. 4 | 7 | Ali Marankoz |
 | [2017-02-02](/p/pj/pj2017-pj170202) | UBGF Torsdagsturnering v. 5 | 9 | Patrick Kimari |

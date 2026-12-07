@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten våren 2012
 
-Resultaten från torsdagsturneringarna våren 2012. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2012-01-19](/p/pj/pj2012-pj120119) | UBGF Torsdagsturnering v. 3 (Monrad) | 4 | Mikael Nilsson |
 | [2012-01-26](/p/pj/pj2012-pj120126) | UBGF Torsdagsturnering v. 4 (Monrad) | 4 | Ali Marankoz |
 | [2012-02-02](/p/pj/pj2012-pj120202) | UBGF Torsdagsturnering v. 5 (Monrad) | 4 | Mikael Nilsson |

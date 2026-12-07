@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten hösten 2021
 
-Resultaten från torsdagsturneringarna hösten 2021. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2021-12-09](/p/turneringar/2021-2021-12-09-1900-torsdagsturnering) | UBGF Torsdagsturnering HT#14 | 10 | Ulf Larsson (80) |
 | [2021-12-02](/p/turneringar/2021-2021-12-02-1900-torsdagsturnering) | UBGF Torsdagsturnering HT#13 | 13 | Cilla Clark (1942) |
 | [2021-11-25](/p/turneringar/2021-2021-11-25-1900-torsdagsturnering) | UBGF Torsdagsturnering HT#12 | 7 | Joakim Tengstrand (2421) |

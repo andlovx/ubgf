@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten våren 2022
 
-Resultaten från torsdagsturneringarna våren 2022. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2022-05-26](/p/turneringar/2022-2022-05-26-1900-torsdagsturnering) | UBGF Torsdagsturnering VT#21 | 10 | Albert Baghdasarian (2554) |
 | [2022-05-19](/p/turneringar/2022-2022-05-19-1900-torsdagsturnering) | UBGF Torsdagsturnering VT#20 | 10 | Patrick Kimari (2487) |
 | [2022-05-12](/p/turneringar/2022-2022-05-12-1900-torsdagsturnering) | UBGF Torsdagsturnering VT#19 | 10 | Patrick Kimari (2487) |

@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten våren 2010
 
-Resultaten från torsdagsturneringarna våren 2010. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2010-01-21](/p/pj/pj2010-pj100121) | UBGF Torsdagsturnering v. 3 (Monrad) |  | Mikael Nilsson |
 | [2010-01-28](/p/pj/pj2010-pj100128) | Torsdagsturnering | 8 | Rizgar |
 | [2010-02-04](/p/pj/pj2010-pj100204) | Torsdagsturnering | 6 | Göran |

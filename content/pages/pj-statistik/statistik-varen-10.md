@@ -1,10 +1,10 @@
 ---
-title: Statistik varen 10
+title: Poängjakten våren 2010
 visibility: public
 ---
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten våren 2010 - Slutställning | | | | | | | | |
+| Poängjakten våren 2010 - Slutställning | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | Vinst% | Turn.v | Finaler |
 | Dennis | 20 | 3 | 7 | 5 | 1,7 | <span class="up">71%</span> | 1 | 2 |
 | Rizgar | 19 | 2 | 7 | 5 | 2,5 | <span class="up">71%</span> | 1 | 2 |

@@ -1,10 +1,10 @@
 ---
-title: Statistik varen 16
+title: Poängjakten våren 2016
 visibility: public
 ---
 | | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten våren 2016 - Slutställning | | | | | | | | | |
+| Poängjakten våren 2016 - Slutställning | | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | P/T | Vinst% | Turn.v | Finaler |
 | Ali M | 94 | 19 | 52 | 37 | 1,9 | 4,9 | <span class="up">71%</span> | 8 | 11 |
 | Mehmet K | 41 | 9 | 23 | 16 | 1,8 | 4,6 | <span class="up">70%</span> | 2 | 6 |

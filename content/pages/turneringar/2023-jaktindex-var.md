@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten våren 2023
 
-Resultaten från torsdagsturneringarna våren 2023. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2023-05-25](/p/turneringar/2023-2023-05-25-1900-torsdagsturnering) | UBGF Torsdagsturnering VT#20 | 7 | Mikael Nilsson (1790) |
 | [2023-05-11](/p/turneringar/2023-2023-05-11-1900-torsdagsturnering) | UBGF Torsdagsturnering VT#18 | 11 | Dennis Nilsson (1409) |
 | [2023-05-04](/p/turneringar/2023-2023-05-04-1900-torsdagsturnering) | UBGF Torsdagsturnering VT#17 | 7 | Mikael Nilsson (1790) |

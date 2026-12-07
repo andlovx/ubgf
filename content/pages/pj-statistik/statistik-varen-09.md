@@ -1,10 +1,10 @@
 ---
-title: Statistik varen 09
+title: Poängjakten våren 2009
 visibility: public
 ---
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten - Slutställning våren 2009 | | | | | | | | |
+| Poängjakten - Slutställning våren 2009 | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | Vinst% | Turn.v | Finaler |
 | <span class="muted">Mattias</span> | <span class="muted">13</span> | <span class="muted">2</span> | <span class="muted">4</span> | <span class="muted">3</span> | <span class="muted">1,50</span> | <span class="muted">75%</span> | <span class="muted">1</span> | <span class="muted">1</span> |
 | Dennis | 46 | 9 | 20 | 13 | 1,44 | <span class="up">65%</span> | 2 | 2 |

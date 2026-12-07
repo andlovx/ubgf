@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten våren 2014
 
-Resultaten från torsdagsturneringarna våren 2014. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2014-01-22](/p/pj/pj2014-pj140122) | UBGF Torsdagsturnering v. 4 (Monrad) | 5 | Mahmoud Gramin |
 | [2014-01-29](/p/pj/pj2014-pj140129) | UBGF Torsdagsturnering v. 5 (Monrad) | 5 | Ali Marankoz |
 | [2014-02-05](/p/pj/pj2014-pj140205) | UBGF Torsdagsturnering v. 6 (Monrad) | 4 | Mikael Nilsson |

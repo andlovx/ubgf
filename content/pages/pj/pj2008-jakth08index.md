@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten hösten 2008
 
-Resultaten från torsdagsturneringarna hösten 2008. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2008-08-28](/p/pj/pj2008-pj080828) | Torsdagsturnering | 8 | Mahmoud |
 | [2008-09-04](/p/pj/pj2008-pj080904) | Torsdagsturnering | 8 | Ali |
 | [2008-09-11](/p/pj/pj2008-pj080911) | Torsdagsturnering | 5 | Rizgar |

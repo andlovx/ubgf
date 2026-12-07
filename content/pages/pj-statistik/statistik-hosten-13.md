@@ -1,10 +1,10 @@
 ---
-title: Statistik hosten 13
+title: Poängjakten hösten 2013
 visibility: public
 ---
 | | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten hösten 2013 - Slutställning | | | | | | | | | |
+| Poängjakten hösten 2013 - Slutställning | | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | P/T | Vinst% | Turn.v | Finaler |
 | Niklas | 43 | 4 | 14 | 11 | 2,8 | 10,8 | <span class="up">79%</span> | 3 | 4 |
 | Ali M | 116 | 15 | 54 | 33 | 2,2 | 7,7 | <span class="up">61%</span> | 5 | 8 |

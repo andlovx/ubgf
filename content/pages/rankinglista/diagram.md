@@ -4,7 +4,7 @@ visibility: public
 ---
 ## Ratingdiagram
 
-Rankingutveckling (peka på diagrammet för att se värdena)
+Rankingutveckling (peka på kurvorna för att se värdena)
 
 ```chart
 {

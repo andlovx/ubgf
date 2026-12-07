@@ -1,8 +1,8 @@
 ---
-title: Statistik från poängjakten hösten 2023 - per 2023-12-07
+title: Poängjakten hösten 2023 - per 2023-12-07
 visibility: public
 ---
-## Statistik från poängjakten hösten 2023 <span class="muted">per 2023-12-07</span>
+## Poängjakten hösten 2023 <span class="muted">per 2023-12-07</span>
 
 <table>
 <thead>

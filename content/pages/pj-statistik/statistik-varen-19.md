@@ -1,10 +1,10 @@
 ---
-title: Statistik varen 19
+title: Poängjakten våren 2019
 visibility: public
 ---
 | | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten Våren 2019 - Slutställning | | | | | | | | | |
+| Poängjakten våren 2019 - Slutställning | | | | | | | | | |
 | Namn | Total P | Antal T | Antal M | Vinster | V/T | P/T | Vinst% | Turn.v | Finaler |
 | Lars J | 10 | 2 | 5 | 4 | 2,0 | 5,0 | <span class="up">80%</span> | 1 | 1 |
 | Patrick | 51 | 10 | 27 | 21 | 2,1 | 5,1 | <span class="up">78%</span> | 4 | 6 |

@@ -1,10 +1,10 @@
 ---
-title: Statistik hosten 08
+title: Poängjakten hösten 2008
 visibility: public
 ---
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten - Slutställning hösten 2008 | | | | | | | | |
+| Poängjakten - Slutställning hösten 2008 | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | Vinst% | Turn.v | Finaler |
 | Ali M | 82 | 14 | 33 | 20 | 1,43 | <span class="up">61%</span> | 4 | 5 |
 | Göran | 44 | 7 | 19 | 11 | 1,57 | <span class="up">58%</span> | 2 | 3 |

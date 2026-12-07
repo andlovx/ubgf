@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten hösten 2022
 
-Resultaten från torsdagsturneringarna hösten 2022. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2022-12-08](/p/turneringar/2022-2022-12-08-1900-torsdagsturnering) | UBGF Torsdagsturnering HT#15 | 11 | Robert Karlsson (2596) |
 | [2022-12-01](/p/turneringar/2022-2022-12-01-1900-torsdagsturnering) | UBGF Torsdagsturnering HT#14 | 10 | Patrick Kimari (2487) |
 | [2022-11-24](/p/turneringar/2022-2022-11-24-1900-torsdagsturnering) | UBGF Torsdagsturnering HT#13 | 12 | Robert Karlsson (2596) |

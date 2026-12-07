@@ -1,10 +1,10 @@
 ---
-title: Statistik hosten 19
+title: Poängjakten hösten 2019
 visibility: public
 ---
 | | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten Hösten 2019 - Slutställning | | | | | | | | | |
+| Poängjakten hösten 2019 - Slutställning | | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | P/T | Vinst% | Turn.v | Finaler |
 | <span class="muted">Sture</span> | <span class="muted">9</span> | <span class="muted">1</span> | <span class="muted">4</span> | <span class="muted">4</span> | <span class="muted">4,0</span> | <span class="muted">9,0</span> | <span class="muted">100%</span> | <span class="muted">1</span> | <span class="muted">1</span> |
 | <span class="muted">Mattias R</span> | <span class="muted">8</span> | <span class="muted">1</span> | <span class="muted">3</span> | <span class="muted">3</span> | <span class="muted">3,0</span> | <span class="muted">8,0</span> | <span class="muted">100%</span> | <span class="muted">1</span> | <span class="muted">1</span> |

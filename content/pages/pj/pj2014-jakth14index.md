@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten hösten 2014
 
-Resultaten från torsdagsturneringarna hösten 2014. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2014-09-04](/p/pj/pj2014-pj140904) | UBGF Torsdagsturnering v. 36 (Monrad) | 4 | Ali Marankoz |
 | [2014-09-11](/p/pj/pj2014-pj140911) | UBGF Torsdagsturnering v. 37 (Monrad) | 5 | Ali Marankoz |
 | [2014-09-18](/p/pj/pj2014-pj140918) | UBGF Torsdagsturnering v. 38 (Monrad) | 5 | Ali Marankoz |
