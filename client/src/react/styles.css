@@ -529,12 +529,19 @@
  * Tournament brackets (classes "bracket", "bracket-round", "bracket-heading",
  * "bracket-match", "bracket-champion"), on the tournament pages: one column
  * per round, side by side, each match a box with its two players, the winner
- * in bold where the page marks one, and the tournament's winner last in red.
- * Rounds wrap onto a new row when the screen is too narrow.
+ * in bold where the page marks one, and the tournament's winner last, beside
+ * the final, with a trophy. The rounds stay on one row; a bracket wider than
+ * the screen scrolls sideways.
  */
 .markdown .bracket {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  /* As wide as its rounds, reaching past the column to the right when the window has
+     room, so the winner is not cut off; narrower windows scroll it. */
+  width: max-content;
+  /* The column is at most 1152px wide and centred, so its left edge is half the rest in. */
+  max-width: min(100vw - 3rem, 50vw + 576px - 3rem);
   align-items: flex-start;
   gap: 1.25rem 1.25rem;
   margin: 1.5rem 0;
@@ -543,6 +550,8 @@
 
 .markdown .bracket-round {
   min-width: 13rem;
+  /* As wide as its widest box: on one row the rounds would otherwise be squeezed. */
+  flex-shrink: 0;
 }
 
 .markdown p.bracket-heading {
@@ -570,9 +579,23 @@
 }
 
 .markdown p.bracket-champion {
-  background: #7d1a1e;
   color: var(--mui-palette-text-primary);
   font-weight: 600;
+  /* Room on the right, as the matches have beside their names. */
+  padding-right: 2.75rem;
+}
+
+/* The trophy before the winner's name (MUI's EmojiEvents), in the colour of the text. */
+.markdown p.bracket-champion::before {
+  content: '';
+  display: inline-block;
+  width: 1.15em;
+  height: 1.15em;
+  margin-right: 0.45em;
+  vertical-align: -0.2em;
+  background-color: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M19 5h-2V3H7v2H5c-1.1 0-2 .9-2 2v1c0 2.55 1.92 4.63 4.39 4.94.63 1.5 1.98 2.63 3.61 2.96V19H7v2h10v-2h-4v-3.1c1.63-.33 2.98-1.46 3.61-2.96C19.08 12.63 21 10.55 21 8V7c0-1.1-.9-2-2-2M5 8V7h2v3.82C5.84 10.4 5 9.3 5 8m14 0c0 1.3-.84 2.4-2 2.82V7h2z'/%3E%3C/svg%3E")
+    center / contain no-repeat;
 }
 
 /* A quotation, or a note set apart: a darker panel with a red edge. */

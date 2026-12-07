@@ -1,10 +1,10 @@
 ---
-title: Statistik varen 12
+title: Poängjakten våren 2012
 visibility: public
 ---
 | | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten våren 2012 - Slutställning | | | | | | | | | |
+| Poängjakten våren 2012 - Slutställning | | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | P/T | Vinst% | Turn.v | Finaler |
 | Dennis | 25 | 3 | 10 | 8 | 2,7 | 8,3 | <span class="up">80%</span> | 1 | 2 |
 | Ali M | 145 | 17 | 59 | 42 | 2,5 | 8,5 | <span class="up">71%</span> | 8 | 11 |

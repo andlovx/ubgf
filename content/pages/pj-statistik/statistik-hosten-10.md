@@ -1,10 +1,10 @@
 ---
-title: Statistik hosten 10
+title: Poängjakten hösten 2010
 visibility: public
 ---
 | | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten hösten 2010 - Slutställning | | | | | | | | | |
+| Poängjakten hösten 2010 - Slutställning | | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | P/T | Vinst% | Turn.v | Finaler |
 | Dennis | 13 | 2 | 4 | 3 | 1,5 | 6,5 | <span class="up">75%</span> | 1 | 1 |
 | Göran | 71 | 10 | 30 | 19 | 1,9 | 7,1 | <span class="up">63%</span> | 4 | 5 |

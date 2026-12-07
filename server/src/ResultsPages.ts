@@ -85,7 +85,7 @@ export class ResultsPages {
     const played = results.seasons.filter((standings) => standings.tournaments.length > 0);
     for (const standings of played) {
       const { season } = standings;
-      const name = `Statistik från poängjakten ${ResultsPages.seasonName(season)}`;
+      const name = `Poängjakten ${ResultsPages.seasonName(season)}`;
       await save(
         ResultsPages.statisticsSlug(season),
         `${name} - per ${standings.date}`,
@@ -101,7 +101,8 @@ export class ResultsPages {
     await this.saveYearTable(
       'poangjakten/historik',
       'Historik',
-      '## Poängjaktens historik\n\nPoängjakten säsong för säsong.',
+      // No heading or text: the choices of year and term say what the page is.
+      '',
       played.map(({ season }) => season),
       (season) =>
         `[${ResultsPages.seasonShortName(season)}](/p/${ResultsPages.statisticsSlug(season)}) · ` +
@@ -225,7 +226,7 @@ export class ResultsPages {
     return [
       '## Ratingdiagram',
       '',
-      'Rankingutveckling (peka på diagrammet för att se värdena)',
+      'Rankingutveckling (peka på kurvorna för att se värdena)',
       '',
       ResultsPages.diagram(results.diagram),
     ].join('\n');
@@ -411,10 +412,9 @@ export class ResultsPages {
     const lines = [
       `## Poängjakten ${name}`,
       '',
-      `Resultaten från torsdagsturneringarna ${name}. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)`,
-      '',
       '| Datum | Turnering | Spelare | Segrare |',
-      '| --- | --- | --- | --- |',
+      // The number of players centred under its heading.
+      '| --- | --- | :---: | --- |',
     ];
     for (const tournament of [...standings.tournaments].reverse()) {
       const count = tournament.participants.filter((p) => p.name !== PlayerList.BYE).length;
@@ -442,7 +442,10 @@ export class ResultsPages {
     written: string[],
   ): Promise<void> {
     const existing = await this.pages.get(slug);
-    const source = existing?.markdown ?? `${intro}\n\n| År | Våren | Hösten |\n| --- | --- | --- |`;
+    // The table in a `seasons` div, which the client shows as a choice of year and term.
+    const source =
+      existing?.markdown ??
+      `${intro}\n\n<div class="seasons">\n\n| År | Våren | Hösten |\n| --- | --- | --- |\n\n</div>`;
     const rows = new Map<number, string>();
     const before: string[] = [];
     const after: string[] = [];

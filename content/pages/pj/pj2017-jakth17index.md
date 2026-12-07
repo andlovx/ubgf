@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten hösten 2017
 
-Resultaten från torsdagsturneringarna hösten 2017. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2017-09-07](/p/pj/pj2017-pj170907) | UBGF Torsdagsturnering v. 36 | 8 | Joakim Tengstrand |
 | [2017-09-14](/p/pj/pj2017-pj170914) | UBGF Torsdagsturnering v. 37 | 7 | Joakim Tengstrand |
 | [2017-09-21](/p/pj/pj2017-pj170921) | UBGF Torsdagsturnering v. 38 | 7 | Charlie Victor |

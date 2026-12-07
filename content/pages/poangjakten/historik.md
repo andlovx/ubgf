@@ -2,9 +2,7 @@
 title: Historik
 visibility: public
 ---
-## Poängjakten historik
-
-Poängjakten säsong för säsong: säsongen leder till slutställningen, med poäng, matcher, vinster och placeringar för varje spelare, och *resultat* till torsdagsturneringarna den terminen.
+<div class="seasons">
 
 | År   | Våren                                                                                          | Hösten                                                                                            |
 | ---- | ---------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
@@ -13,8 +11,8 @@ Poängjakten säsong för säsong: säsongen leder till slutställningen, med po
 | 2024 | [Våren 24](/p/pj-statistik/statistik-varen-24) · [resultat](/p/turneringar/2024-jaktindex-var) | [Hösten 24](/p/pj-statistik/statistik-hosten-24) · [resultat](/p/turneringar/2024-jaktindex-host) |
 | 2023 | [Våren 23](/p/pj-statistik/statistik-varen-23) · [resultat](/p/turneringar/2023-jaktindex-var) | [Hösten 23](/p/pj-statistik/statistik-hosten-23) · [resultat](/p/turneringar/2023-jaktindex-host) |
 | 2022 | [Våren 22](/p/pj-statistik/statistik-varen-22) · [resultat](/p/turneringar/2022-jaktindex-var) | [Hösten 22](/p/pj-statistik/statistik-hosten-22) · [resultat](/p/turneringar/2022-jaktindex-host) |
-| 2021 | –                                                                                              | [Hösten 21](/p/pj-statistik/statistik-hosten-21) · [resultat](/p/turneringar/2021-jaktindex-host) |
-| 2020 | [Våren 20](/p/pj-statistik/statistik-varen-20) · [resultat](/p/turneringar/2020-jaktindex-var) | –                                                                                                 |
+| 2021 | – | [Hösten 21](/p/pj-statistik/statistik-hosten-21) · [resultat](/p/turneringar/2021-jaktindex-host) |
+| 2020 | [Våren 20](/p/pj-statistik/statistik-varen-20) · [resultat](/p/turneringar/2020-jaktindex-var) | – |
 | 2019 | [Våren 19](/p/pj-statistik/statistik-varen-19) · [resultat](/p/pj/pj2019-jaktv19index)         | [Hösten 19](/p/pj-statistik/statistik-hosten-19) · [resultat](/p/pj/pj2019-jakth19index)          |
 | 2018 | [Våren 18](/p/pj-statistik/statistik-varen-18) · [resultat](/p/pj/pj2018-jaktv18index)         | [Hösten 18](/p/pj-statistik/statistik-hosten-18) · [resultat](/p/pj/pj2018-jakth18index)          |
 | 2017 | [Våren 17](/p/pj-statistik/statistik-varen-17) · [resultat](/p/pj/pj2017-jaktv17index)         | [Hösten 17](/p/pj-statistik/statistik-hosten-17) · [resultat](/p/pj/pj2017-jakth17index)          |
@@ -31,4 +29,5 @@ Poängjakten säsong för säsong: säsongen leder till slutställningen, med po
 | 2006 | [Våren 06](/p/pj-statistik/statistik-varen-06) · [resultat](/p/pj-div/jaktv06index)            | [Hösten 06](/p/pj-statistik/statistik-hosten-06) · [resultat](/p/pj-div/jakth06index)             |
 | 2005 | [Våren 05](/p/pj-statistik/statistik-varen-05)                                                 | [Hösten 05](/p/pj-statistik/statistik-hosten-2005)                                                |
 
-Ett streck betyder att det inte finns någon statistik från den terminen.
+</div>
+

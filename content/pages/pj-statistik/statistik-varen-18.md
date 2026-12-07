@@ -1,10 +1,10 @@
 ---
-title: Statistik varen 18
+title: Poängjakten våren 2018
 visibility: public
 ---
 | | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten Våren 2018 - Slutställning | | | | | | | | | |
+| Poängjakten våren 2018 - Slutställning | | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | P/T | Vinst% | Turn.v | Finaler |
 | Patrick | 70 | 16 | 43 | 30 | 1,9 | 4,4 | <span class="up">70%</span> | 3 | 9 |
 | Micke | 65 | 19 | 40 | 26 | 1,4 | 3,4 | <span class="up">65%</span> | 5 | 5 |

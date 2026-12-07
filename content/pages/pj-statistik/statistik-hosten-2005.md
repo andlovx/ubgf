@@ -1,10 +1,10 @@
 ---
-title: Statistik hosten 2005
+title: Poängjakten hösten 2005
 visibility: public
 ---
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten - Slutställning hösten 2005 | | | | | | | | |
+| Poängjakten - Slutställning hösten 2005 | | | | | | | | |
 | (I grått de som spelat mindre än 10 matcher under hösten) | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | Vinst% | Turn.v | Turn.f |
 | <span class="muted">Robert R</span> | <span class="muted">12</span> | <span class="muted">1</span> | <span class="muted">3</span> | <span class="muted">3</span> | <span class="muted">3,00</span> | <span class="muted">100%</span> | <span class="muted">1</span> | <span class="muted">1</span> |

@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten hösten 2025
 
-Resultaten från torsdagsturneringarna hösten 2025. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2025-12-04](/p/turneringar/2025-2025-12-04-1830-torsdagsturnering) | UBGF torsdagsturnering HT #15 | 12 | Sara Nygren (3035) |
 | [2025-11-27](/p/turneringar/2025-2025-11-27-1830-torsdagsturnering) | UBGF torsdagsturnering HT #14 | 14 | Patrick Kimari (2487) |
 | [2025-11-20](/p/turneringar/2025-2025-11-20-1830-torsdagsturnering) | UBGF torsdagsturnering HT #13 | 10 | Andreas Widerlöv (3222) |

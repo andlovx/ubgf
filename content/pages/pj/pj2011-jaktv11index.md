@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten våren 2011
 
-Resultaten från torsdagsturneringarna våren 2011. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2011-01-20](/p/pj/pj2011-pj110120) | Torsdagsturnering | 6 | Göran |
 | [2011-01-27](/p/pj/pj2011-pj110127) | UBGF Torsdagsturnering v. 4 (Monrad) | 4 | Mahmoud Gramin |
 | [2011-02-03](/p/pj/pj2011-pj110203) | Torsdagsturnering | 6 | Göran |

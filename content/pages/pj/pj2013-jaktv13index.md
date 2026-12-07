@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten våren 2013
 
-Resultaten från torsdagsturneringarna våren 2013. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2013-01-17](/p/pj/pj2013-pj130117) | UBGF Torsdagsturnering v. 3 (Monrad) | 4 | Mahmoud Gramin |
 | [2013-01-24](/p/pj/pj2013-pj130124) | UBGF Torsdagsturnering v. 4 (Monrad) | 4 | Ali Marankoz |
 | [2013-01-31](/p/pj/pj2013-pj130131) | Torsdagsturnering | 6 | Mahmoud |

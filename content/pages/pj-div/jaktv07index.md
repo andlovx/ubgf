@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten våren 2007
 
-Resultaten från torsdagsturneringarna våren 2007. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2007-01-18](/p/pj-div/pj070118) | Torsdagsturnering | 8 | Olle |
 | [2007-01-25](/p/pj-div/pj070125) | Torsdagsturnering | 13 | Martin |
 | [2007-02-01](/p/pj-div/pj070201) | Torsdagsturnering | 9 | Dennis |

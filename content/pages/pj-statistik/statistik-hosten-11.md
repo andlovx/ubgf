@@ -1,10 +1,10 @@
 ---
-title: Statistik hosten 11
+title: Poängjakten hösten 2011
 visibility: public
 ---
 | | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten hösten 2011 - Slutställning | | | | | | | | | |
+| Poängjakten hösten 2011 - Slutställning | | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | P/T | Vinst% | Turn.v | Finaler |
 | Ali M | 90 | 10 | 41 | 28 | 2,8 | 9,0 | <span class="up">68%</span> | 4 | 8 |
 | Micke | 66 | 8 | 30 | 18 | 2,3 | 8,3 | <span class="up">60%</span> | 3 | 6 |

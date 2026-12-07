@@ -1,8 +1,8 @@
 ---
-title: Statistik från poängjakten våren 2024 - per 2024-05-30
+title: Poängjakten våren 2024 - per 2024-05-30
 visibility: public
 ---
-## Statistik från poängjakten våren 2024 <span class="muted">per 2024-05-30</span>
+## Poängjakten våren 2024 <span class="muted">per 2024-05-30</span>
 
 <table>
 <thead>

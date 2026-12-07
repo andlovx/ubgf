@@ -1,10 +1,10 @@
 ---
-title: Statistik hosten 06
+title: Poängjakten hösten 2006
 visibility: public
 ---
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten - slutställning hösten 2006 | | | | | | | | |
+| Poängjakten - slutställning hösten 2006 | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | Vinst% | Turn.v | Finaler |
 | Dennis | 13 | 1 | 4 | 4 | 4,00 | <span class="up">100%</span> | 1 | 1 |
 | Ulf K | 17 | 2 | 6 | 5 | 2,50 | <span class="up">83%</span> | 1 | 1 |

@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten hösten 2010
 
-Resultaten från torsdagsturneringarna hösten 2010. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2010-08-26](/p/pj/pj2010-pj100826) | Torsdagsturnering | 7 | Göran |
 | [2010-09-02](/p/pj/pj2010-pj100902) | UBGF Torsdagsturnering v.35 (Monrad) | 5 | Göran Karlsson |
 | [2010-09-09](/p/pj/pj2010-pj100909) | Torsdagsturnering | 6 | Ali M |

@@ -1,8 +1,8 @@
 ---
-title: Statistik från poängjakten våren 2022 - per 2022-05-26
+title: Poängjakten våren 2022 - per 2022-05-26
 visibility: public
 ---
-## Statistik från poängjakten våren 2022 <span class="muted">per 2022-05-26</span>
+## Poängjakten våren 2022 <span class="muted">per 2022-05-26</span>
 
 <table>
 <thead>

@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten våren 2006
 
-Resultaten från torsdagsturneringarna våren 2006. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2006-01-12](/p/pj-div/pj060112) | Torsdagsturnering | 10 | Ali |
 | [2006-01-19](/p/pj-div/pj060119) | Torsdagsturnering | 7 | Said |
 | [2006-01-26](/p/pj-div/pj060126) | Torsdagsturnering | 9 | Mahmoud |

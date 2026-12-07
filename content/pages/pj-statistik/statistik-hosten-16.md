@@ -1,10 +1,10 @@
 ---
-title: Statistik hosten 16
+title: Poängjakten hösten 2016
 visibility: public
 ---
 | | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten hösten 2016 - slutställning | | | | | | | | | |
+| Poängjakten hösten 2016 - slutställning | | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | P/T | Vinst% | Turn.v | Finaler |
 | Patrick | 13 | 2 | 6 | 5 | 2,5 | 6,5 | <span class="up">83%</span> | 1 | 2 |
 | Ali M | 54 | 12 | 32 | 22 | 1,8 | 4,5 | <span class="up">69%</span> | 5 | 5 |

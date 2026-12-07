@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten våren 2018
 
-Resultaten från torsdagsturneringarna våren 2018. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2018-01-18](/p/pj/pj2018-pj180118) | UBGF Torsdagsturnering VT#1 | 10 | Mikael Nilsson |
 | [2018-01-25](/p/pj/pj2018-pj180125) | UBGF Torsdagsturnering VT#2 | 12 | Mikael Nilsson |
 | [2018-02-01](/p/pj/pj2018-pj180201) | UBGF Torsdagsturnering VT#3 | 11 | Ali Marankoz |

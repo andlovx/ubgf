@@ -1,10 +1,10 @@
 ---
-title: Statistik varen 14
+title: Poängjakten våren 2014
 visibility: public
 ---
 | | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten våren 2014 -Slutställning | | | | | | | | | |
+| Poängjakten våren 2014 -Slutställning | | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | P/T | Vinst% | Turn.v | Finaler |
 | Einar | 8 | 1 | 3 | 3 | 3,0 | 8,0 | <span class="up">100%</span> | 1 | 1 |
 | Ali M | 92 | 17 | 57 | 39 | 2,3 | 5,4 | <span class="up">68%</span> | 7 | 9 |

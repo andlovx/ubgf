@@ -14,7 +14,7 @@ import { useState } from 'react';
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
 import { api } from '../api/ApiClient';
 import { Permissions } from '../auth/Permissions';
-import { Menu } from '../menu/Menu';
+import { Menu, type MenuLink } from '../menu/Menu';
 import { AccountMenu } from './AccountMenu';
 import { menuLinkProps } from './menuLinkProps';
 import { SECTION_PARAM, useSections } from './sections';
@@ -90,7 +90,18 @@ export function Header() {
   // A main menu page with sub pages (such as Rankinglista) puts them under the main menu
   // while it or one of them is shown, as a page in sections (Arkiv's years) puts those.
   const { pathname } = useLocation();
-  const subpages = menu.section(decodeURI(pathname));
+  const section = menu.section(decodeURI(pathname));
+  const subpages = section?.views ?? [];
+  // On a page of a main menu page's views, that page is marked, even when its address
+  // lies elsewhere (a season Historik links to); otherwise NavLink marks the current page.
+  const mainLink = (link: MenuLink) =>
+    section && !link.external
+      ? {
+          component: Link,
+          to: link.to,
+          className: link.to === section.owner.to ? 'active' : undefined,
+        }
+      : menuLinkProps(link);
   // A page in sections (such as Arkiv's years) puts them under the main menu instead.
   const { sections, selected } = useSections();
   const sectionLink = (section: string) => ({
@@ -175,7 +186,7 @@ export function Header() {
                   sx={{ display: 'flex', whiteSpace: 'nowrap' }}
                 >
                   {menu.main.map((link) => (
-                    <Button key={link.to} {...menuLinkProps(link)} sx={LINK}>
+                    <Button key={link.to} {...mainLink(link)} sx={LINK}>
                       {link.label}
                     </Button>
                   ))}
@@ -197,7 +208,7 @@ export function Header() {
                         component={Link}
                         to={link.to}
                         // Marked only on itself: the page owning the others is not marked on them.
-                        className={decodeURI(pathname) === link.to ? 'active' : undefined}
+                        className={section?.current === link.to ? 'active' : undefined}
                         sx={SECONDARY}
                       >
                         {link.label}

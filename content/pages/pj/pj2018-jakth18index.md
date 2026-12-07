@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten hösten 2018
 
-Resultaten från torsdagsturneringarna hösten 2018. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2018-08-30](/p/pj/pj2018-pj180830) | UBGF Torsdagsturnering HT#1 | 12 | Patrick Kimari |
 | [2018-09-06](/p/pj/pj2018-pj180906) | UBGF Torsdagsturnering HT#2 | 14 | Jan-Erik Skoglund |
 | [2018-09-13](/p/pj/pj2018-pj180913) | UBGF Torsdagsturnering HT#3 | 9 | Joakim Tengstrand |

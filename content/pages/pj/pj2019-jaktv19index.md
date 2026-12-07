@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten våren 2019
 
-Resultaten från torsdagsturneringarna våren 2019. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2019-05-30](/p/pj/pj2019-pj190530) | UBGF Torsdagsturnering VT#20 | 6 | Alex Yazdani |
 | [2019-05-23](/p/pj/pj2019-pj190523) | UBGF Torsdagsturnering VT#19 | 10 | Patrick Kimari |
 | [2019-05-16](/p/pj/pj2019-pj190516) | UBGF Torsdagsturnering VT#18 | 10 | Ali Marankoz |

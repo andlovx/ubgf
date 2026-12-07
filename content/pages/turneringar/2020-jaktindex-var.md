@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten våren 2020
 
-Resultaten från torsdagsturneringarna våren 2020. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2020-03-19](/p/turneringar/2020-2020-03-19-1900-torsdagsturnering) | UBGF Torsdagsturnering VT#11 | 8 | Johan Norberg (2486) |
 | [2020-03-12](/p/turneringar/2020-2020-03-12-1900-torsdagsturnering) | UBGF Torsdagsturnering VT#10 | 11 | Ali Marankoz (1972) |
 | [2020-03-05](/p/turneringar/2020-2020-03-05-1900-torsdagsturnering) | UBGF Torsdagsturnering VT#9 | 12 | Robert Karlsson (2596) |

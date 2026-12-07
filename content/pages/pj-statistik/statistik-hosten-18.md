@@ -1,10 +1,10 @@
 ---
-title: Statistik hosten 18
+title: Poängjakten hösten 2018
 visibility: public
 ---
 | | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten Hösten 2018 - Slutställning | | | | | | | | | |
+| Poängjakten hösten 2018 - Slutställning | | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | P/T | Vinst% | Turn.v | Finaler |
 | Joakim T | 72 | 14 | 36 | 28 | 2,0 | 5,1 | <span class="up">78%</span> | 6 | 9 |
 | Åsa | 5 | 1 | 3 | 2 | 2,0 | 5,0 | <span class="up">67%</span> | | 1 |

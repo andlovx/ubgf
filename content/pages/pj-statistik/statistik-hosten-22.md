@@ -1,8 +1,8 @@
 ---
-title: Statistik från poängjakten hösten 2022 - per 2022-12-08
+title: Poängjakten hösten 2022 - per 2022-12-08
 visibility: public
 ---
-## Statistik från poängjakten hösten 2022 <span class="muted">per 2022-12-08</span>
+## Poängjakten hösten 2022 <span class="muted">per 2022-12-08</span>
 
 <table>
 <thead>

@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten hösten 2009
 
-Resultaten från torsdagsturneringarna hösten 2009. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2009-09-03](/p/pj/pj2009-pj090903) | UBGF Torsdagsturnering v.36 (Monrad) |  | Mikael Nilsson |
 | [2009-09-10](/p/pj/pj2009-pj090910) | UBGF Torsdagsturnering v. 37 (Monrad) |  | Rizgar Kurdi |
 | [2009-09-17](/p/pj/pj2009-pj090917) | Torsdagsturnering | 6 | Mattias |

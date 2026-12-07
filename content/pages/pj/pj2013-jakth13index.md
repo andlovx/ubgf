@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten hösten 2013
 
-Resultaten från torsdagsturneringarna hösten 2013. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2013-08-22](/p/pj/pj2013-pj130822) | UBGF Torsdagsturnering v. 34 (Monrad) | 5 | Mikael Nilsson |
 | [2013-08-29](/p/pj/pj2013-pj130829) | UBGF Torsdagsturnering v. 35 (Monrad) | 4 | Mahmoud Gramin |
 | [2013-09-12](/p/pj/pj2013-pj130912) | UBGF Torsdagsturnering v. 37 (Monrad) | 4 | Mikael Nilsson |

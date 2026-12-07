@@ -1,8 +1,8 @@
 ---
-title: Statistik från poängjakten våren 2024 - slutställning
+title: Poängjakten våren 2024 - slutställning
 visibility: public
 ---
-## Statistik från poängjakten våren 2024 - slutställning
+## Poängjakten våren 2024 - slutställning
 
 | **Ranking** | **Namn** | **Poäng** | **T** | **M** | **V** | **1:a** | **2:a** | **%** | **V/T** | **P/T** |  | **Matcher** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

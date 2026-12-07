@@ -9,6 +9,46 @@ export interface MenuLink {
   external: boolean;
 }
 
+interface Views {
+  /** The name the main menu page itself has among its views. */
+  label: string;
+  /** Its sub pages, by their names in its directory, in order. */
+  pages: string[];
+  /** Other pages that belong to one of the views, by the view's name: they mark it. */
+  belongs?: Record<string, RegExp[]>;
+}
+
+/**
+ * The main menu pages shown as views under the main menu while they, one of
+ * their sub pages, or a page that belongs to one is shown. Other sub
+ * directories, such as the tournaments under Turneringar, are collections
+ * reached through links.
+ */
+const VIEWS: Record<string, Views> = {
+  rankinglista: { label: 'Lista', pages: ['diagram', 'ratinghistorik'] },
+  poangjakten: {
+    label: 'Ställning',
+    pages: ['historik'],
+    // The seasons Historik links to: their standings and their Thursday tournaments.
+    belongs: {
+      historik: [
+        /^\/p\/pj-statistik\//,
+        /^\/p\/turneringar\/\d{4}-jaktindex-/,
+        /^\/p\/pj\/pj\d{4}-jakt[vh]\d{2}index$/,
+        /^\/p\/pj-div\/jakt[vh]\d{2}index$/,
+      ],
+    },
+  },
+};
+
+/** The views of a main menu page, and the one the page shown is or belongs to. */
+export interface Section {
+  owner: MenuLink;
+  views: MenuLink[];
+  /** The address of the view to mark. */
+  current: string;
+}
+
 /**
  * The site's navigation, split in two. The main links are the pages named by
  * the `main_menu` setting, in that order; they sit in the header. All other
@@ -18,17 +58,6 @@ export interface MenuLink {
  * leading to the site's root), and the rest follow in alphabetical order.
  * Pages in sub directories are in neither.
  */
-/**
- * The main menu pages shown as views under the main menu while they or one of
- * their sub pages is shown: the name the page itself has there, and its sub
- * pages in order. Other sub directories, such as the tournaments under
- * Turneringar, are collections reached through links.
- */
-const VIEWS: Record<string, { label: string; pages: string[] }> = {
-  rankinglista: { label: 'Lista', pages: ['diagram', 'ratinghistorik'] },
-  poangjakten: { label: 'Ställning', pages: ['historik'] },
-};
-
 export class Menu {
   readonly main: MenuLink[];
   readonly other: MenuLink[];
@@ -66,23 +95,32 @@ export class Menu {
   }
 
   /**
-   * The views of the main menu page that the page at `path` belongs to (VIEWS),
-   * such as Ranking's: the page itself first, as Lista, then Diagram and Historik.
+   * The views of the main menu page that the page at `path` is, or belongs to
+   * (VIEWS), such as Ranking's: the page itself first, as Lista, then Diagram
+   * and Historik.
    */
-  section(path: string): MenuLink[] {
-    const owner = this.main.find(
-      (link) => !link.external && (path === link.to || path.startsWith(`${link.to}/`)),
-    );
-    if (!owner) return [];
-    const slug = owner.to.slice('/p/'.length);
-    const views = VIEWS[slug];
-    if (!views) return [];
-    // A sub page the visitor may not see, or that does not exist, is left out.
-    const subpages = views.pages
-      .map((name) => this.pages.find((page) => page.slug === `${slug}/${name}`))
-      .filter((page) => page !== undefined)
-      .map(Menu.link);
-    return subpages.length === 0 ? [] : [{ ...owner, label: views.label }, ...subpages];
+  section(path: string): Section | undefined {
+    for (const owner of this.main) {
+      const slug = owner.to.slice('/p/'.length);
+      const views = VIEWS[slug];
+      if (owner.external || !views) continue;
+      // A sub page the visitor may not see, or that does not exist, is left out.
+      const subpages = views.pages
+        .map((name) => this.pages.find((page) => page.slug === `${slug}/${name}`))
+        .filter((page) => page !== undefined)
+        .map(Menu.link);
+      if (subpages.length === 0) continue;
+      const links = [{ ...owner, label: views.label }, ...subpages];
+      if (path === owner.to || path.startsWith(`${owner.to}/`)) {
+        return { owner, views: links, current: path };
+      }
+      for (const [name, patterns] of Object.entries(views.belongs ?? {})) {
+        if (patterns.some((pattern) => pattern.test(path))) {
+          return { owner, views: links, current: `${owner.to}/${name}` };
+        }
+      }
+    }
+    return undefined;
   }
 
   /** The `main_menu`, `footer_menu` and `hidden_pages` settings are comma-separated lists of page slugs. */

@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten hösten 2023
 
-Resultaten från torsdagsturneringarna hösten 2023. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2023-12-07](/p/turneringar/2023-2023-12-07-1900-torsdagsturnering) | UBGF Torsdagsturnering HT#15 | 15 | Johan Norberg (2486) |
 | [2023-11-30](/p/turneringar/2023-2023-11-30-1900-torsdagsturnering) | UBGF Torsdagsturnering HT#14 | 9 | Robert Karlsson (2596) |
 | [2023-11-23](/p/turneringar/2023-2023-11-23-1900-torsdagsturnering) | UBGF Torsdagsturnering HT#13 | 13 | Dennis Nilsson (1409) |

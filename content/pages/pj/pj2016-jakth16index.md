@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten hösten 2016
 
-Resultaten från torsdagsturneringarna hösten 2016. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2016-09-08](/p/pj/pj2016-pj160908) | UBGF Torsdagsturnering v36 | 9 | Ali Marankoz |
 | [2016-09-15](/p/pj/pj2016-pj160915) | UBGF Torsdagsturnering v37 | 6 | Ali Marankoz |
 | [2016-09-22](/p/pj/pj2016-pj160922) | UBGF Torsdagsturnering v38 | 6 | Joakim Tengstrand |

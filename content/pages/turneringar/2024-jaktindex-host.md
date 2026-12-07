@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten hösten 2024
 
-Resultaten från torsdagsturneringarna hösten 2024. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2024-12-06](/p/turneringar/2024-2024-12-06-1830-torsdagsturnering) | UBGF Torsdagsturnering HT#15 | 17 | Mehmet Özkan (2132) |
 | [2024-11-28](/p/turneringar/2024-2024-11-28-1830-torsdagsturnering) | UBGF Torsdagsturnering HT#14 | 17 | Andreas Gidlöf (755) |
 | [2024-11-21](/p/turneringar/2024-2024-11-21-1830-torsdagsturnering) | UBGF Torsdagsturnering HT#13 | 17 | Dan Sandberg (1021) |

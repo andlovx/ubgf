@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten våren 2016
 
-Resultaten från torsdagsturneringarna våren 2016. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2016-01-21](/p/pj/pj2016-pj160121) | UBGF Torsdagsturnering v. 3 | 5 | Ali Marankoz |
 | [2016-01-28](/p/pj/pj2016-pj160128) | UBGF Torsdagsturnering v. 4 | 6 | Ali Marankoz |
 | [2016-02-04](/p/pj/pj2016-pj160204) | UBGF Torsdagsturnering v. 5 | 5 | Ali Marankoz |

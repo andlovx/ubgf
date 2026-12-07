@@ -1,10 +1,10 @@
 ---
-title: Statistik hosten 09
+title: Poängjakten hösten 2009
 visibility: public
 ---
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten - Slutställning hösten 2009 | | | | | | | | |
+| Poängjakten - Slutställning hösten 2009 | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | Vinst% | Turn.v | Finaler |
 | Ali M | 27 | 2 | 10 | 9 | 4,5 | <span class="up">90%</span> | 2 | 2 |
 | Robert | 7 | 1 | 3 | 2 | 2,0 | <span class="up">67%</span> | | 1 |

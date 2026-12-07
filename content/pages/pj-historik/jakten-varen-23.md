@@ -1,8 +1,8 @@
 ---
-title: Statistik från poängjakten våren 2023 - slutställning
+title: Poängjakten våren 2023 - slutställning
 visibility: public
 ---
-## Statistik från poängjakten våren 2023 - slutställning
+## Poängjakten våren 2023 - slutställning
 
 | **Ranking** | **Namn** | **Poäng** | **T** | **M** | **V** | **1:a** | **2:a** | **%** | **V/T** | **P/T** |  | **Matcher** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

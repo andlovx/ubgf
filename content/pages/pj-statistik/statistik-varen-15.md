@@ -1,10 +1,10 @@
 ---
-title: Statistik varen 15
+title: Poängjakten våren 2015
 visibility: public
 ---
 | | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten våren 2015 - Slutställning | | | | | | | | | |
+| Poängjakten våren 2015 - Slutställning | | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | P/T | Vinst% | Turn.v | Finaler |
 | Ali M | 93 | 15 | 50 | 38 | 2,5 | 6,2 | <span class="up">76%</span> | 9 | 11 |
 | Martin | 33 | 8 | 23 | 13 | 1,6 | 4,1 | <span class="up">57%</span> | 3 | 3 |

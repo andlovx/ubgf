@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten våren 2008
 
-Resultaten från torsdagsturneringarna våren 2008. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2008-01-17](/p/pj/pj2008-pj080117) | Torsdagsturnering | 11 | Rizgar |
 | [2008-01-24](/p/pj/pj2008-pj080124) | Torsdagsturnering | 10 | Rizgar |
 | [2008-01-31](/p/pj/pj2008-pj080131) | Torsdagsturnering | 11 | Rizgar |

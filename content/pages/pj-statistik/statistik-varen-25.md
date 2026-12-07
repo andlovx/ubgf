@@ -1,8 +1,8 @@
 ---
-title: Statistik från poängjakten våren 2025 - per 2025-05-29
+title: Poängjakten våren 2025 - per 2025-05-29
 visibility: public
 ---
-## Statistik från poängjakten våren 2025 <span class="muted">per 2025-05-29</span>
+## Poängjakten våren 2025 <span class="muted">per 2025-05-29</span>
 
 <table>
 <thead>

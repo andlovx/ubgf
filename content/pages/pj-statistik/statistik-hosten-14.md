@@ -1,10 +1,10 @@
 ---
-title: Statistik hosten 14
+title: Poängjakten hösten 2014
 visibility: public
 ---
 | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Statistik från poängjakten hösten 2014 - Slutställning | | | | | | | | |
+| Poängjakten hösten 2014 - Slutställning | | | | | | | | |
 | Namn | Totalpoäng | Antal T | Antal M | Vinster | V/T | Vinst% | Turn.v | Finaler |
 | Martin | 8 | 1 | 3 | 3 | 3,0 | <span class="up">100%</span> | 1 | 1 |
 | Ali M | 57 | 12 | 38 | 25 | 2,1 | <span class="up">66%</span> | 5 | 5 |

@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten hösten 2007
 
-Resultaten från torsdagsturneringarna hösten 2007. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2007-08-30](/p/pj-div/pj070830) | Torsdagsturnering | 15 | Mahmoud |
 | [2007-09-06](/p/pj-div/pj070906) | Torsdagsturnering | 16 | Göran |
 | [2007-09-13](/p/pj-div/pj070913) | Torsdagsturnering | 15 | Nicolas |

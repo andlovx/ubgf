@@ -4,10 +4,8 @@ visibility: public
 ---
 ## Poängjakten våren 2024
 
-Resultaten från torsdagsturneringarna våren 2024. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
-
 | Datum | Turnering | Spelare | Segrare |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | [2024-05-30](/p/turneringar/2024-2024-05-30-1830-torsdagsturnering) | UBGF Torsdagsturnering VT#20 | 16 | Johan Norberg (2486) |
 | [2024-05-23](/p/turneringar/2024-2024-05-23-1830-torsdagsturnering) | UBGF Torsdagsturnering VT#19 | 14 | Ali Marankoz (1972) |
 | [2024-05-09](/p/turneringar/2024-2024-05-09-1830-torsdagsturnering) | UBGF Torsdagsturnering VT#17 | 23 | Siavash Hooshmand (2432) |
