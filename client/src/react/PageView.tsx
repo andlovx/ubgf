@@ -13,6 +13,7 @@ import type { RenderedPage } from '../api/types';
 import { Permissions } from '../auth/Permissions';
 import { MarkdownLayout } from '../markdown/MarkdownLayout';
 import { NewsSections } from '../markdown/NewsSections';
+import { Menu } from '../menu/Menu';
 import { VISIBILITY_NAMES } from '../text/labels';
 import { Loading } from './Loading';
 import { Login } from './Login';
@@ -27,7 +28,7 @@ type State =
   | { status: 'error'; code: number; message: string };
 
 export function PageView({ slug, home }: { slug: string; home?: boolean }) {
-  const { user, pages } = useSession();
+  const { user, pages, settings } = useSession();
   const [state, setState] = useState<State>({ status: 'loading' });
   const isAdmin = Permissions.isAdmin(user);
 
@@ -122,9 +123,12 @@ export function PageView({ slug, home }: { slug: string; home?: boolean }) {
 
   const { page } = state;
   // A page in a sub directory links back to the page the directory is named after, if there is one.
-  const parent = page.slug.includes('/')
-    ? pages.find((other) => other.slug === page.slug.split('/')[0])
-    : undefined;
+  // Not for a page under one in the main menu: the header lists it beside its parent then.
+  const parentSlug = page.slug.includes('/') ? page.slug.split('/')[0] : undefined;
+  const parent =
+    parentSlug && !Menu.slugs(settings.main_menu).includes(parentSlug)
+      ? pages.find((other) => other.slug === parentSlug)
+      : undefined;
   return (
     <Page wide={wide}>
       <article>

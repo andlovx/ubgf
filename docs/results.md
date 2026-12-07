@@ -43,12 +43,12 @@ The arithmetic follows the earlier program step by step, including where it roun
 | page                                                 | content                                                                |
 | ---------------------------------------------------- | ---------------------------------------------------------------------- |
 | `rankinglista`, `rankinglista/diagram`               | The ranking, and the rating diagram (it replaces the pages `diagram-1599` and `-1600`, which a rebuild removes). |
-| `ovrigt/rankinghistorik`                             | Every rated match, and the start ratings.                              |
+| `rankinglista/ratinghistorik`                        | Every rated match, and the start ratings (it replaces `ovrigt/rankinghistorik`, which a rebuild removes).                              |
 | `poangjakten`                                        | The current season, with the play-off line.                            |
 | `pj-statistik/statistik-<varen                       | hosten>-<yy>`                                                          | Each season's standings.   |
 | `turneringar/<year>-jaktindex-<var                   | host>`                                                                 | Each season's tournaments. |
 | `turneringar/<year>-<id>`                            | One tournament.                                                        |
-| `pj-statistik`, `ovrigt/jaktresultat`                | Only the rows of the seasons above are rewritten; older rows are kept. |
+| `poangjakten/historik`                               | Each season's standings and its Thursday tournaments; only the rows of the seasons above are rewritten, older rows are kept. (It replaces `pj-statistik` and `ovrigt/jaktresultat`, which a rebuild removes.) |
 
 A page whose text has not changed is not written. Pages for the years before 2020 came from the old site and are never touched. These pages must not be edited by hand, since a rebuild overwrites them.
 

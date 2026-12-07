@@ -57,7 +57,12 @@ export function AccountMenu({ onLogout }: { onLogout: () => void }) {
         endIcon={<ExpandMore />}
         sx={{ textTransform: 'none', fontWeight: 500, pl: 0.5, borderRadius: 999 }}
       >
-        <Badge badgeContent={waiting} color="error" overlap="circular" sx={{ mr: 1.25 }}>
+        <Badge
+          badgeContent={waiting}
+          color="error"
+          overlap="circular"
+          sx={{ mr: { xs: 0, xl: 1.25 } }}
+        >
           <Avatar
             src={user.avatarUrl ?? undefined}
             alt=""
@@ -77,7 +82,15 @@ export function AccountMenu({ onLogout }: { onLogout: () => void }) {
         </Badge>
         <Box
           component="span"
-          sx={{ maxWidth: 180, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}
+          // The name only where there is room for it beside the main menu; the menu that
+          // opens shows it too.
+          sx={{
+            display: { xs: 'none', xl: 'inline' },
+            maxWidth: 180,
+            overflow: 'hidden',
+            textOverflow: 'ellipsis',
+            whiteSpace: 'nowrap',
+          }}
         >
           {user.name}
         </Box>

@@ -4,7 +4,7 @@ visibility: public
 ---
 ## Uppsalarankingen (Slutranking 22-12-31)
 
-[Ratinghistorik](/p/ovrigt/rankinghistorik)
+[Ratinghistorik](/p/rankinglista/ratinghistorik)
 
 [Diagram](/p/rankinglista/diagram)
 

@@ -12,7 +12,18 @@ export interface Page extends PageSource {
 interface CacheEntry {
   mtimeMs: number;
   page: Page;
+  /** The pages it shows part of (a `nyheter` block), with their mtimes when it was rendered. */
+  includes: { slug: string; mtimeMs: number | undefined }[];
 }
+
+/**
+ * A fenced block with the language `nyheter` shows the latest news from a list
+ * of news in sections (the page Arkiv): the first section, without its heading.
+ * The block may name the page; it is `arkiv` when it is empty. So the home page
+ * shows this year's news while they are written in one place, Arkiv.
+ */
+const NEWS_BLOCK = /^```nyheter[ \t]*\n([\s\S]*?)^```[ \t]*$/m;
+const NEWS_PAGE = 'arkiv';
 
 /** One part of a slug: lower-case letters and digits, with single hyphens between them. */
 const SEGMENT = '[a-z0-9]+(?:-[a-z0-9]+)*';
@@ -82,17 +93,66 @@ export class PageStore {
     }
 
     const cached = this.cache.get(slug);
-    if (cached?.mtimeMs === mtimeMs) return cached.page;
+    if (cached?.mtimeMs === mtimeMs && (await this.unchanged(cached.includes))) {
+      return cached.page;
+    }
 
     const source = PageFile.parse(await fs.readFile(file, 'utf8'), slug);
+    const { markdown, includes } = await this.withNews(source.markdown);
     const page: Page = {
       slug,
       ...source,
-      html: this.renderer.render(source.markdown),
+      html: this.renderer.render(markdown),
       updatedAt: new Date(mtimeMs).toISOString(),
     };
-    this.cache.set(slug, { mtimeMs, page });
+    this.cache.set(slug, { mtimeMs, page, includes });
     return page;
+  }
+
+  private async mtimeOf(slug: string): Promise<number | undefined> {
+    try {
+      return (await fs.stat(this.file(slug))).mtimeMs;
+    } catch {
+      return undefined;
+    }
+  }
+
+  private async unchanged(includes: CacheEntry['includes']): Promise<boolean> {
+    for (const include of includes) {
+      if ((await this.mtimeOf(include.slug)) !== include.mtimeMs) return false;
+    }
+    return true;
+  }
+
+  /**
+   * Replaces a `nyheter` block with the first section of the news on the page it
+   * names, if that page is public. Only the Markdown that is rendered changes:
+   * the page's own source keeps the block, so the editor shows it as written.
+   */
+  private async withNews(
+    markdown: string,
+  ): Promise<{ markdown: string; includes: CacheEntry['includes'] }> {
+    const block = NEWS_BLOCK.exec(markdown);
+    if (!block) return { markdown, includes: [] };
+    const slug = block[1]!.trim() || NEWS_PAGE;
+    if (!PageStore.isValidSlug(slug)) return { markdown, includes: [] };
+    const mtimeMs = await this.mtimeOf(slug);
+    let news = '';
+    if (mtimeMs !== undefined) {
+      const source = PageFile.parse(await fs.readFile(this.file(slug), 'utf8'), slug);
+      if (source.visibility === 'public') news = PageStore.firstSection(source.markdown);
+    }
+    return { markdown: markdown.replace(NEWS_BLOCK, () => news), includes: [{ slug, mtimeMs }] };
+  }
+
+  /** The first section of a news list: what follows its first `###` heading, up to the next. */
+  static firstSection(markdown: string): string {
+    const lines = markdown.split('\n');
+    const start = lines.findIndex((line) => line.startsWith('### '));
+    if (start < 0) return '';
+    const rest = lines.slice(start + 1);
+    const end = rest.findIndex((line) => line.startsWith('### ') || line.trim() === '</div>');
+    return (end < 0 ? rest : rest.slice(0, end)).join('\n').trim();
   }
 
   async list(): Promise<Page[]> {

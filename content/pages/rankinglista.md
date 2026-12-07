@@ -1,10 +1,8 @@
 ---
-title: Rankinglista
+title: Ranking
 visibility: public
 ---
 ## Uppsalarankingen <span class="muted">per 2026-12-03</span>
-
-[Diagram](/p/rankinglista/diagram) · [Ratinghistorik](/p/ovrigt/rankinghistorik)
 
 <table>
 <thead>

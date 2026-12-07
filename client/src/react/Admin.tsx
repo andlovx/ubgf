@@ -74,7 +74,8 @@ function SettingsForm() {
         <Autocomplete
           multiple
           options={pages
-            .filter((page) => page.slug !== values.home_page && !page.slug.includes('/'))
+            // The home page too: it is the link Hem, to the site's root.
+            .filter((page) => !page.slug.includes('/'))
             .map((page) => page.slug)}
           getOptionLabel={(slug) => pages.find((page) => page.slug === slug)?.title ?? slug}
           value={Menu.slugs(values.main_menu)}
@@ -105,6 +106,22 @@ function SettingsForm() {
               {...params}
               label="Övriga sidor"
               helperText="Visas först på raderna under huvudmenyn, i den här ordningen. Övriga följer i bokstavsordning."
+            />
+          )}
+        />
+        <Autocomplete
+          multiple
+          options={pages
+            .filter((page) => page.slug !== values.home_page && !page.slug.includes('/'))
+            .map((page) => page.slug)}
+          getOptionLabel={(slug) => pages.find((page) => page.slug === slug)?.title ?? slug}
+          value={Menu.slugs(values.hidden_pages)}
+          onChange={(_event, slugs) => setValues({ ...values, hidden_pages: slugs.join(',') })}
+          renderInput={(params) => (
+            <TextField
+              {...params}
+              label="Dolda i menyn"
+              helperText="Visas inte i menyerna, men går att nå genom länkar på andra sidor."
             />
           )}
         />

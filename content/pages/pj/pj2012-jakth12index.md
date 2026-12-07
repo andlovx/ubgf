@@ -4,7 +4,7 @@ visibility: public
 ---
 ## Poängjakten hösten 2012
 
-Resultaten från torsdagsturneringarna hösten 2012. Välj ett datum för att se hela turneringen. [Alla terminer](/p/ovrigt/jaktresultat)
+Resultaten från torsdagsturneringarna hösten 2012. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
 
 | Datum | Turnering | Spelare | Segrare |
 | --- | --- | --- | --- |

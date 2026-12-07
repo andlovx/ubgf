@@ -4,8 +4,6 @@ visibility: public
 ---
 ## Poängjakten hösten 2026 <span class="muted">per 2026-12-03</span>
 
-[Format och krav för deltagande](/p/turneringar) · [Grundläggande backgammonregler](/p/regler) · [Resultat från de enskilda torsdagsturneringarna](/p/ovrigt/jaktresultat) · [Statistik för tidigare säsonger](/p/pj-statistik)
-
 <table>
 <thead>
 <tr><th>Plats</th><th>Namn</th><th>Poäng</th><th>T</th><th>M</th><th>V</th><th>1:a</th><th>2:a</th><th>V/T</th><th>P/T</th><th>%</th><th>Matcher</th></tr>

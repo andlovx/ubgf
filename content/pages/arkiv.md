@@ -4,6 +4,16 @@ visibility: public
 ---
 <div class="news">
 
+### 2026
+
+**Grattis till vinnaren av [den totala Poängjakten Våren 2026](/p/pj-statistik/statistik-varen-26) [Robert Karlsson](/p/spelarprofiler/robertk) samt vinnaren av [Poängjaktens slutspel våren 2026](/p/turneringar/2026-2026-06-11-1830-torsdagsturnering), [Albert Baghdasarian](/p/spelarprofiler/albertb), som i slutspelets final besegrade [Johan Norberg](/p/spelarprofiler/johan). Hur Poängjaktslutspelet spelades ser ni [här](/p/turneringar/2026-2026-06-11-1830-torsdagsturnering).**
+
+![](/media/pj-pj2026-pj-vinnare-vt26.jpg "Vinnaren av vårens poängjakt 2026, [Robert Karlsson](/p/spelarprofiler/robertk)") ![](/media/pj-pj2026-pj-slutspelsvinnare-vt26.jpg "Vinnaren av vårens Poängjaktsslutspel 2026, [Albert Baghdasarian](/p/spelarprofiler/albertb)")
+
+**Grattis till vinnarna av Nyårsrullen 2026,  Mohamad Omid Badiei som vann Main (finalmotståndaren var Daniel Robertsson) och Sara som vann Consolation (Finalmotståndare Zhina Bergström) [Här ser ni hur Main spelades](/p/nr/nr2026-nr-2026-main) och [här ser ni hur Consolation spelades.](/p/nr/nr2026-nr-2026-consolation)**
+
+![](/media/nr-nr2026-nr-vinnare-2026.jpg "Vinnaren av Nyårsrullen 2026, Mohamad Omid Badiei") ![](/media/nr-nr2026-nr-consolationvinnare-2026.jpg "Vinnaren av Nyårsrullen 2026 Consolation, Sara")
+
 ### 2025
 
 **KM 2025. Grattis till vinnaren av 2025 års Klubbmästerskap, [Micke Nilsson](/p/spelarprofiler/micke), som i finalen besegrade [Daniel Robertsson](/p/spelarprofiler/robertk) . Hur KM spelades ser ni [här](/p/turneringar/2025-2025-10-18-1230-ubgf-klubbmasterskap).**
@@ -60,7 +70,7 @@ visibility: public
 
 **Nu är vi igång med [torsdagsturneringarna](/p/turneringar) på Västertorgsbaren igen. OBS! Nytt från hösten 2023 är att man för att få delta i klubbens torsdagsturneringar måste vara medlem i SBGF (Svenska Backgammonförbundet) eftersom våra turneringar annars inte kan registreras på SBGF-rankingen. För info om hur man blir medlem i SBGF, [klicka på denna länk: http://www.sbgf.se/index.php?func=medlemskap](http://www.sbgf.se/index.php?func=medlemskap)**
 
-**Är ni osäker på om ni är aktiv medlem hos SBGF så kan ni kontrollera det genom att gå till deras rankinglista:** [**http://www.sbgf.se/index.php?func=rating**](http://www.sbgf.se/index.php?func=rating) **. Om ni finns med på den listan är ni aktiv medlem, saknas ni där är ni det inte.**  **[Statistik](/p/pj-statistik), [poängjakt](/p/poangjakten), [ranking](/p/rankinglista)** samt **[rankinghistorik](/p/ovrigt/rankinghistorik), är uppdaterade!** De senare är kodade och skapade av Joakim Tengstrand. Där kan man se bland annat resultatet från sina senaste matcher, hur rankingen förändrats sedan förra uppdateringen, Youtube-länkar till filmade matcher, länkar till XG-analys av många matcher, vilken vinstprocent man måste ha mot respektive motståndare för att hålla sin ranking och mycket mer.
+**Är ni osäker på om ni är aktiv medlem hos SBGF så kan ni kontrollera det genom att gå till deras rankinglista:** [**http://www.sbgf.se/index.php?func=rating**](http://www.sbgf.se/index.php?func=rating) **. Om ni finns med på den listan är ni aktiv medlem, saknas ni där är ni det inte.**  **[Statistik](/p/poangjakten/historik), [poängjakt](/p/poangjakten), [ranking](/p/rankinglista)** samt **[rankinghistorik](/p/rankinglista/ratinghistorik), är uppdaterade!** De senare är kodade och skapade av Joakim Tengstrand. Där kan man se bland annat resultatet från sina senaste matcher, hur rankingen förändrats sedan förra uppdateringen, Youtube-länkar till filmade matcher, länkar till XG-analys av många matcher, vilken vinstprocent man måste ha mot respektive motståndare för att hålla sin ranking och mycket mer.
 
 Från och med hösten 2023 används World Backgammon Federations (WBGF) tävlingsregler för tävlingar i SBGF:s regi, och därmed även i UBGF:s regi. [Här hittar ni en PDF-version av de aktuella reglerna.](https://wbgf.info/tournament-rules/)
 

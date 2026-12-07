@@ -1,5 +1,5 @@
 ---
-title: Ratingdiagram
+title: Diagram
 visibility: public
 ---
 ## Ratingdiagram

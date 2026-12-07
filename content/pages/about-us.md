@@ -10,4 +10,4 @@ Om inte annat anges är det [World Backgammon Federations tävlingsregler](http:
 
 **Kommande tävlingar/evenemang i UBGF:s regi utöver Torsdagsturneringar och dess slutspel, med länkar till ytterligare info i deras FB-evenmang. Ni kan också hitta mer detaljerad information om tävlingarna [i vår kalender](/p/kalender):**
 
-**[Statistik](/p/pj-statistik), [poängjakt](/p/poangjakten), [ranking](/p/rankinglista)** samt **[rankinghistorik](/p/ovrigt/rankinghistorik), är uppdaterade!** De senare är kodade och skapade av Joakim Tengstrand. Där kan man se bland annat resultatet från sina senaste matcher samt hur rankingen förändrats sedan förra uppdateringen.
+**[Statistik](/p/poangjakten/historik), [poängjakt](/p/poangjakten), [ranking](/p/rankinglista)** samt **[rankinghistorik](/p/rankinglista/ratinghistorik), är uppdaterade!** De senare är kodade och skapade av Joakim Tengstrand. Där kan man se bland annat resultatet från sina senaste matcher samt hur rankingen förändrats sedan förra uppdateringen.

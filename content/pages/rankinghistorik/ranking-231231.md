@@ -4,7 +4,7 @@ visibility: public
 ---
 ## Uppsalarankingen (per 2023-12-14)
 
-[Ratinghistorik](/p/ovrigt/rankinghistorik)
+[Ratinghistorik](/p/rankinglista/ratinghistorik)
 
 [Diagram](/p/rankinglista/diagram)
 

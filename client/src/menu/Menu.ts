@@ -18,35 +18,74 @@ export interface MenuLink {
  * leading to the site's root), and the rest follow in alphabetical order.
  * Pages in sub directories are in neither.
  */
+/**
+ * The main menu pages shown as views under the main menu while they or one of
+ * their sub pages is shown: the name the page itself has there, and its sub
+ * pages in order. Other sub directories, such as the tournaments under
+ * Turneringar, are collections reached through links.
+ */
+const VIEWS: Record<string, { label: string; pages: string[] }> = {
+  rankinglista: { label: 'Lista', pages: ['diagram', 'ratinghistorik'] },
+  poangjakten: { label: 'Ställning', pages: ['historik'] },
+};
+
 export class Menu {
   readonly main: MenuLink[];
   readonly other: MenuLink[];
+  /** The pages the visitor may see, kept for `subpages`. */
+  private readonly pages: PageSummary[];
 
   /** `pages` are the pages the visitor may see; the home page is reached through the logo. */
   constructor(pages: PageSummary[], settings: Settings) {
-    // Pages in sub directories are reached through links on other pages, not through the menu.
+    this.pages = pages;
+    // Pages in sub directories, and those the `hidden_pages` setting names, are reached
+    // through links on other pages, not through the menu.
+    const hidden = Menu.slugs(settings.hidden_pages ?? '');
     const listed = pages.filter(
-      (page) => page.slug !== settings.home_page && !page.slug.includes('/'),
+      (page) =>
+        page.slug !== settings.home_page && !page.slug.includes('/') && !hidden.includes(page.slug),
     );
-    const order = Menu.slugs(settings.main_menu);
-    // A slug in the setting that names no visible page is skipped.
-    const main = order
-      .map((slug) => listed.find((page) => page.slug === slug))
-      .filter((page) => page !== undefined);
-
-    this.main = main.map(Menu.link);
-    const rest = listed.filter((page) => !main.includes(page));
-    // The setting may also name the home page, which leads to the site's root.
+    // The settings may also name the home page, which leads to the site's root.
     const home = pages.find((page) => page.slug === settings.home_page);
-    const first = Menu.slugs(settings.footer_menu)
-      .map((slug) => (slug === settings.home_page ? home : rest.find((page) => page.slug === slug)))
+    const homeLink = (page: PageSummary): MenuLink =>
+      page === home ? { ...Menu.link(page), to: '/', external: false } : Menu.link(page);
+    const find = (slug: string) =>
+      slug === settings.home_page ? home : listed.find((page) => page.slug === slug);
+
+    // A slug in the setting that names no visible page is skipped.
+    const main = Menu.slugs(settings.main_menu)
+      .map(find)
       .filter((page) => page !== undefined);
-    this.other = [...first, ...rest.filter((page) => !first.includes(page))].map((page) =>
-      page === home ? { ...Menu.link(page), to: '/', external: false } : Menu.link(page),
-    );
+    this.main = main.map(homeLink);
+
+    const rest = listed.filter((page) => !main.includes(page));
+    const first = Menu.slugs(settings.footer_menu)
+      .map(find)
+      .filter((page): page is PageSummary => page !== undefined && !main.includes(page));
+    this.other = [...first, ...rest.filter((page) => !first.includes(page))].map(homeLink);
   }
 
-  /** The `main_menu` and `footer_menu` settings are comma-separated lists of page slugs. */
+  /**
+   * The views of the main menu page that the page at `path` belongs to (VIEWS),
+   * such as Ranking's: the page itself first, as Lista, then Diagram and Historik.
+   */
+  section(path: string): MenuLink[] {
+    const owner = this.main.find(
+      (link) => !link.external && (path === link.to || path.startsWith(`${link.to}/`)),
+    );
+    if (!owner) return [];
+    const slug = owner.to.slice('/p/'.length);
+    const views = VIEWS[slug];
+    if (!views) return [];
+    // A sub page the visitor may not see, or that does not exist, is left out.
+    const subpages = views.pages
+      .map((name) => this.pages.find((page) => page.slug === `${slug}/${name}`))
+      .filter((page) => page !== undefined)
+      .map(Menu.link);
+    return subpages.length === 0 ? [] : [{ ...owner, label: views.label }, ...subpages];
+  }
+
+  /** The `main_menu`, `footer_menu` and `hidden_pages` settings are comma-separated lists of page slugs. */
   static slugs(setting: string): string[] {
     return [
       ...new Set(
