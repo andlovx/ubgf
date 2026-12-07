@@ -52,10 +52,6 @@ const SECONDARY = {
   py: 0,
   lineHeight: 1.75,
 };
-/** The height of a row of other pages under the main menu, in rem: its line height times its size. */
-const SECONDARY_LINE = 1.75 * 0.875;
-/** A view or section in the drawer, indented under its main page. */
-const DRAWER_SUB = { ...LINK, pl: 4, color: 'text.secondary', fontSize: '0.95rem' };
 /** How many of the other pages stand in each row under the main menu. */
 const SECONDARY_ROW = 7;
 /** "Logga in" is a plain underlined link, like the other links of the site. */
@@ -75,8 +71,8 @@ function nameLines(name: string): [string, string] {
 
 /**
  * The site header, which stays at the top as the page scrolls. Wide screens show
- * the main menu inline, with the other pages in rows under it, or, on a page
- * with views such as Ranking's, those; narrow screens show every page in a drawer.
+ * the main menu inline, with the other pages in rows under it; narrow screens
+ * show every page in a drawer.
  */
 export function Header() {
   const { user, settings, pages, applications, refresh } = useSession();
@@ -88,11 +84,10 @@ export function Header() {
   const name = settings.site_tagline || settings.site_title;
   const [first, rest] = nameLines(name);
   const menu = new Menu(pages, settings);
-  // A main menu page with sub pages (such as Rankinglista) puts them under the main menu
-  // while it or one of them is shown.
+  // A main menu page's views (such as Ranking's Diagram) stand at the top of the page
+  // (PageView); here the page owning them is marked while one of them is shown.
   const { pathname } = useLocation();
   const section = menu.section(decodeURI(pathname));
-  const subpages = section?.views ?? [];
   // On a page of a main menu page's views, that page is marked, even when its address
   // lies elsewhere (a season Historik links to); otherwise NavLink marks the current page.
   const mainLink = (link: MenuLink) =>
@@ -185,44 +180,18 @@ export function Header() {
                     </Button>
                   ))}
                 </Box>
-                {subpages.length > 0 ? (
-                  <Box
-                    component="nav"
-                    aria-label="Undersidor"
-                    // As tall as the rows of other pages it stands in place of.
-                    sx={{
-                      display: 'flex',
-                      alignItems: 'flex-start',
-                      minHeight: `${rows.length * SECONDARY_LINE}rem`,
-                    }}
-                  >
-                    {subpages.map((link) => (
-                      <Button
-                        key={link.to}
-                        component={Link}
-                        to={link.to}
-                        // Marked only on itself: the page owning the others is not marked on them.
-                        className={section?.current === link.to ? 'active' : undefined}
-                        sx={SECONDARY}
-                      >
-                        {link.label}
-                      </Button>
+                {rows.length > 0 && (
+                  <Box component="nav" aria-label="Fler sidor">
+                    {rows.map((row, index) => (
+                      <Box key={index} sx={{ display: 'flex' }}>
+                        {row.map((link) => (
+                          <Button key={link.to} {...menuLinkProps(link)} sx={SECONDARY}>
+                            {link.label}
+                          </Button>
+                        ))}
+                      </Box>
                     ))}
                   </Box>
-                ) : (
-                  rows.length > 0 && (
-                    <Box component="nav" aria-label="Fler sidor">
-                      {rows.map((row, index) => (
-                        <Box key={index} sx={{ display: 'flex' }}>
-                          {row.map((link) => (
-                            <Button key={link.to} {...menuLinkProps(link)} sx={SECONDARY}>
-                              {link.label}
-                            </Button>
-                          ))}
-                        </Box>
-                      ))}
-                    </Box>
-                  )
                 )}
               </Box>
             </Box>
@@ -257,29 +226,11 @@ export function Header() {
         slotProps={{ paper: { sx: { ...BAND, width: 'min(20rem, 85vw)' } } }}
       >
         <List component="nav" aria-label="Sidor" onClick={closeMenu}>
-          {/* Each main page with its views (Poängjakten's Ställning and Historik) under it,
-              indented. */}
-          {menu.main.map((link) => [
+          {menu.main.map((link) => (
             <ListItemButton key={link.to} {...mainLink(link)} sx={LINK}>
               <ListItemText primary={link.label} />
-            </ListItemButton>,
-            ...menu.views(link).map((view) => (
-              <ListItemButton
-                key={`${view.to} view`}
-                component={Link}
-                to={view.to}
-                className={
-                  section?.owner.to === link.to && section.current === view.to
-                    ? 'active'
-                    : undefined
-                }
-                dense
-                sx={DRAWER_SUB}
-              >
-                <ListItemText primary={view.label} />
-              </ListItemButton>
-            )),
-          ])}
+            </ListItemButton>
+          ))}
           {/* The drawer lists every page: the main ones first, then the rest. */}
           {menu.main.length > 0 && menu.other.length > 0 && (
             <Divider sx={{ my: 1, borderColor: 'divider' }} />

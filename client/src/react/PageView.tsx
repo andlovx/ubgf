@@ -74,6 +74,10 @@ export function PageView({ slug, home }: { slug: string; home?: boolean }) {
         ? named
         : sections[0];
 
+  // A main menu page's views (Ranking's Lista, Diagram and Historik) stand in a row at
+  // the top of each of them, and of the pages that belong to one (the seasons Historik links to).
+  const views = home ? undefined : new Menu(pages, settings).section(`/p/${slug}`);
+
   // Pages with wide tables get the wide column.
   const wide = useMemo(
     () => home || (state.status === 'ready' && MarkdownLayout.wantsWideColumn(state.page.html)),
@@ -151,6 +155,18 @@ export function PageView({ slug, home }: { slug: string; home?: boolean }) {
           <Button component={Link} to={`/p/${parent.slug}`} size="small" startIcon={<ArrowBack />}>
             {parent.title}
           </Button>
+        )}
+        {views && (
+          <ChoiceRow
+            label="Vyer"
+            choices={views.views.map((view) => ({
+              key: view.to,
+              label: view.label,
+              to: view.to,
+              active: view.to === views.current,
+            }))}
+            sx={{ pb: 1.5, mb: 3, borderBottom: 1, borderColor: 'divider' }}
+          />
         )}
         {sections.length > 0 && (
           <ChoiceRow
