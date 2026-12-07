@@ -12,6 +12,7 @@ import { ApiError } from '../api/ApiError';
 import type { RenderedPage } from '../api/types';
 import { Permissions } from '../auth/Permissions';
 import { MarkdownLayout } from '../markdown/MarkdownLayout';
+import { MonthSections } from '../markdown/MonthSections';
 import { NewsSections } from '../markdown/NewsSections';
 import { Menu } from '../menu/Menu';
 import { VISIBILITY_NAMES } from '../text/labels';
@@ -65,10 +66,16 @@ export function PageView({ slug, home }: { slug: string; home?: boolean }) {
     [state],
   );
   const [params] = useSearchParams();
+  // Sections named after months (Ranking's Historik) are chosen by year and month.
+  const months = useMemo(() => MonthSections.parse(sections), [sections]);
+  const month = months
+    ? MonthSections.choose(months, params.get(NewsSections.PARAM), params.get(MonthSections.PARAM))
+    : undefined;
   // The section the address names (`?ar=2024`), or else the first.
   const named = params.get(NewsSections.PARAM);
-  const section =
-    sections.length === 0
+  const section = month
+    ? month.name
+    : sections.length === 0
       ? undefined
       : named !== null && sections.includes(named)
         ? named
@@ -168,17 +175,48 @@ export function PageView({ slug, home }: { slug: string; home?: boolean }) {
             sx={{ pb: 1.5, mb: 3, borderBottom: 1, borderColor: 'divider' }}
           />
         )}
-        {sections.length > 0 && (
-          <ChoiceRow
-            label="Delar av sidan"
-            choices={sections.map((name) => ({
-              key: name,
-              label: name,
-              to: { search: `?${NewsSections.PARAM}=${encodeURIComponent(name)}` },
-              active: name === section,
-            }))}
-            sx={{ pb: 1.5, mb: 3, borderBottom: 1, borderColor: 'divider' }}
-          />
+        {months && month ? (
+          <>
+            <ChoiceRow
+              label="År"
+              choices={[...new Set(months.map((entry) => entry.year))].map((year) => ({
+                key: year,
+                label: year,
+                to: { search: `?${NewsSections.PARAM}=${year}` },
+                active: year === month.year,
+              }))}
+              sx={{ pb: 1 }}
+            />
+            <ChoiceRow
+              label="Månad"
+              choices={MonthSections.SHORT.map((short, index) => ({
+                key: short,
+                label: short,
+                to: {
+                  search: `?${NewsSections.PARAM}=${month.year}&${MonthSections.PARAM}=${short}`,
+                },
+                active: index === month.month,
+                // A month without matches cannot be chosen.
+                disabled: !months.some(
+                  (entry) => entry.year === month.year && entry.month === index,
+                ),
+              }))}
+              sx={{ pb: 1.5, mb: 3, borderBottom: 1, borderColor: 'divider' }}
+            />
+          </>
+        ) : (
+          sections.length > 0 && (
+            <ChoiceRow
+              label="Delar av sidan"
+              choices={sections.map((name) => ({
+                key: name,
+                label: name,
+                to: { search: `?${NewsSections.PARAM}=${encodeURIComponent(name)}` },
+                active: name === section,
+              }))}
+              sx={{ pb: 1.5, mb: 3, borderBottom: 1, borderColor: 'divider' }}
+            />
+          )
         )}
         <MarkdownContent html={page.html} home={home} text={!wide} section={section} />
       </article>

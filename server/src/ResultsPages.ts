@@ -23,6 +23,22 @@ const RACE_HEADINGS = [
   '%',
   'Matcher',
 ];
+/** The months' names, January first. */
+const MONTHS = [
+  'januari',
+  'februari',
+  'mars',
+  'april',
+  'maj',
+  'juni',
+  'juli',
+  'augusti',
+  'september',
+  'oktober',
+  'november',
+  'december',
+];
+
 /** The players above this rank qualify for the Uppsala championship. */
 const CHAMPIONSHIP_PLACES = 8;
 /** The rating diagram is taller than a chart's default, for its many lines. */
@@ -65,6 +81,7 @@ export class ResultsPages {
 
     await save('rankinglista', 'Ranking', this.ranking(results));
     await save('rankinglista/ratinghistorik', 'Historik', this.history(results));
+    await save('rankinglista/spelare', 'Spelare', this.startRatings(results));
     await save('rankinglista/diagram', 'Diagram', ResultsPages.diagrams(results));
     // The two diagrams once had a page each; the page above replaces them.
     // The rating history moved under the ranking list, beside the diagram, and the
@@ -162,7 +179,10 @@ export class ResultsPages {
     ].join('\n');
   }
 
-  /** Every rated match, the latest tournament first, and the ratings everyone started from. */
+  /**
+   * Every rated match, the latest tournament first, a section per month (`<div class="sections">`,
+   * headed such as "December 2026"): the page shows one month at a time, chosen by year and month.
+   */
   private history(results: Results): string {
     const lines = [
       `## Rankinghistorik UBGF${ResultsPages.asOf(results.lastTournamentDate)}`,
@@ -173,25 +193,48 @@ export class ResultsPages {
         'på Youtube. Om matchen har analyserats med [eXtreme Gammon](http://www.extremegammon.com/) följer ' +
         'spelarnas PR (Performance Rating, lägre = bättre), vinnarens först.',
       '',
-      '| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |',
-      '| --- | --- | --- | --- | --- | --- |',
+      '<div class="sections">',
     ];
+    let month: string | undefined;
     for (const tournament of results.tournaments) {
       const name = `[${ResultsPages.escapeMarkdown(tournament.name)}](/p/${TournamentFile.slug(tournament.id)})`;
       for (const match of tournament.matches) {
         if (!match.rated) continue;
+        if (tournament.date.slice(0, 7) !== month) {
+          month = tournament.date.slice(0, 7);
+          lines.push(
+            '',
+            `### ${ResultsPages.monthName(month)}`,
+            '',
+            '| **Datum** | **Turnering** | **Omgång** | **Längd** | **Vinnare** | **Förlorare** |',
+            '| --- | --- | --- | --- | --- | --- |',
+          );
+        }
         lines.push(
           `| ${tournament.date} | ${name} | ${match.round} | ${match.length} | ${this.historyCell(match, true)} | ${this.historyCell(match, false)} |`,
         );
       }
     }
-    lines.push(
+    lines.push('', '</div>');
+    return lines.join('\n');
+  }
+
+  /** A month (`2026-12`) as a heading: "December 2026". */
+  private static monthName(month: string): string {
+    const name = MONTHS[Number(month.slice(5, 7)) - 1]!;
+    return `${name[0]!.toUpperCase()}${name.slice(1)} ${month.slice(0, 4)}`;
+  }
+
+  /** The ratings everyone started from, each player by the short name the history uses. */
+  private startRatings(results: Results): string {
+    const lines = [
+      '## Spelare',
       '',
       'Spelarnas ranking per 2019-12-31, eller 1500 om de tillkommit senare:',
       '',
       '| **Kortnamn** | **Namn** | **Ranking** | **SBGF** |',
       '| --- | --- | --- | --- |',
-    );
+    ];
     const players = [...results.players.players]
       .map((player) => ({ player, short: player.alias ?? player.name }))
       .sort((a, b) => (a.short < b.short ? -1 : a.short > b.short ? 1 : 0));

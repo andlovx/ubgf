@@ -1,5 +1,6 @@
 /**
- * A list of news (`<div class="news">`, as on the page Arkiv) divided into
+ * A list of news (`<div class="news">`, as on the page Arkiv), or any part of a
+ * page in `<div class="sections">` (Ranking's Historik), divided into
  * sections by its headings (`###`, such as the years). The page shows one of
  * them at a time, with a row of them above it to choose from.
  */
@@ -9,7 +10,7 @@ export class NewsSections {
 
   /** The names of the sections of the news list in a page's HTML, in order; none without one. */
   static names(html: string): string[] {
-    const start = html.indexOf('<div class="news">');
+    const start = html.search(/<div class="(news|sections)">/);
     if (start < 0) return [];
     const parser = new DOMParser();
     return [...html.slice(start).matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>/g)]
@@ -18,11 +19,11 @@ export class NewsSections {
   }
 
   /**
-   * Shows only the section `name` of each news list in `container`: its heading
+   * Shows only the section `name` of each news list (or `sections`) in `container`: its heading
    * and what follows it up to the next heading. Undefined shows them all.
    */
   static show(container: HTMLElement, name: string | undefined): void {
-    container.querySelectorAll('.news').forEach((news) => {
+    container.querySelectorAll('.news, .sections').forEach((news) => {
       let current: string | undefined;
       for (const element of Array.from(news.children)) {
         if (element.tagName === 'H3') current = element.textContent?.trim();

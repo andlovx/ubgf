@@ -25,7 +25,7 @@ interface Views {
  * reached through links.
  */
 const VIEWS: Record<string, Views> = {
-  rankinglista: { label: 'Lista', pages: ['diagram', 'ratinghistorik'] },
+  rankinglista: { label: 'Lista', pages: ['diagram', 'ratinghistorik', 'spelare'] },
   poangjakten: {
     label: 'Ställning',
     pages: ['historik'],

@@ -82,6 +82,21 @@
   max-width: 62rem;
 }
 
+/*
+ * On a phone the large text of the home page and the text pages is smaller, so
+ * that more of it fits on a line (18px instead of 22px), and their sub headings with it.
+ */
+@media (max-width: 599.95px) {
+  .markdown:is(.home, .text) > :is(p, ul, ol) {
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+
+  .markdown.text h3 {
+    font-size: 1.4rem;
+  }
+}
+
 .markdown.home :is(img, .figure) {
   margin-left: 0;
 }
@@ -788,7 +803,7 @@
  * The sections of a news list not shown (NewsSections hides them). Stronger than
  * the rules that set pictures side by side, which would otherwise show them.
  */
-.markdown .news > [hidden] {
+.markdown :is(.news, .sections) > [hidden] {
   display: none !important;
 }
 
