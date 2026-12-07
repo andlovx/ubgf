@@ -4,7 +4,7 @@ visibility: public
 ---
 ## Poängjakten hösten 2025
 
-Resultaten från torsdagsturneringarna hösten 2025. Välj ett datum för att se hela turneringen. [Alla terminer](/p/ovrigt/jaktresultat)
+Resultaten från torsdagsturneringarna hösten 2025. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
 
 | Datum | Turnering | Spelare | Segrare |
 | --- | --- | --- | --- |

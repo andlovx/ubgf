@@ -221,6 +221,28 @@ describe('PageStore', () => {
     expect(await store.delete('about')).toBe(false);
   });
 
+  it('shows the latest news from Arkiv in a nyheter block, and follows changes to it', async () => {
+    const news = (latest: string) =>
+      `<div class="news">\n\n### 2026\n\n${latest}\n\n### 2025\n\nOld news\n\n</div>`;
+    await store.save('arkiv', { title: 'Arkiv', visibility: 'public', markdown: news('First') });
+    await store.save('index', { title: 'Hem', visibility: 'public', markdown: '```nyheter\n```' });
+
+    const home = await store.get('index');
+    expect(home!.html).toContain('First');
+    expect(home!.html).not.toContain('Old news');
+    expect(home!.html).not.toContain('2026');
+    expect(home!.markdown).toBe('```nyheter\n```');
+
+    // A later change to Arkiv shows on the home page too.
+    await new Promise((resolve) => setTimeout(resolve, 20));
+    await store.save('arkiv', { title: 'Arkiv', visibility: 'public', markdown: news('Second') });
+    expect((await store.get('index'))!.html).toContain('Second');
+
+    // News from a page not everyone may read is not shown.
+    await store.save('arkiv', { title: 'Arkiv', visibility: 'users', markdown: news('Secret') });
+    expect((await store.get('index'))!.html).not.toContain('Secret');
+  });
+
   it('keeps pages in sub directories', async () => {
     await store.save('top', { title: 'Top', visibility: 'public', markdown: 't' });
     await store.save('archive/old', { title: 'Old', visibility: 'public', markdown: 'o' });

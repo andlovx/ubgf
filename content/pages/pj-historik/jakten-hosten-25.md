@@ -8,7 +8,7 @@ För detaljer kring format och krav för deltagande i torsdagsturneringarna/poä
 
 För grundläggande regler om hur backgammon spelas, se avsnittet om [Grundläggande backgammonregler](/p/regler).
 
-[Här kan ni se resultaten från de enskilda torsdagsturneringarna.](/p/ovrigt/jaktresultat)
+[Här kan ni se resultaten från de enskilda torsdagsturneringarna.](/p/poangjakten/historik)
 
 ## Poängjakten hösten 2025 - per 2025-12-04
 

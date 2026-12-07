@@ -63,11 +63,20 @@ export class ResultsPages {
       if (await this.save(slug, { title, visibility: 'public', markdown })) written.push(slug);
     };
 
-    await save('rankinglista', 'Rankinglista', this.ranking(results));
-    await save('ovrigt/rankinghistorik', 'Rankinghistorik', this.history(results));
-    await save('rankinglista/diagram', 'Ratingdiagram', ResultsPages.diagrams(results));
+    await save('rankinglista', 'Ranking', this.ranking(results));
+    await save('rankinglista/ratinghistorik', 'Historik', this.history(results));
+    await save('rankinglista/diagram', 'Diagram', ResultsPages.diagrams(results));
     // The two diagrams once had a page each; the page above replaces them.
-    for (const slug of ['rankinglista/diagram-1599', 'rankinglista/diagram-1600']) {
+    // The rating history moved under the ranking list, beside the diagram, and the
+    // statistics and results of Poängjakten under it, as its views.
+    for (const slug of [
+      'rankinglista/diagram-1599',
+      'rankinglista/diagram-1600',
+      'ovrigt/rankinghistorik',
+      'pj-statistik',
+      'ovrigt/jaktresultat',
+      'poangjakten/resultat',
+    ]) {
       if (await this.pages.delete(slug)) written.push(slug);
     }
 
@@ -88,20 +97,15 @@ export class ResultsPages {
         ResultsPages.seasonIndex(standings, results.players),
       );
     }
+    // Each season leads to its standings, and "resultat" to its Thursday tournaments.
     await this.saveYearTable(
-      'pj-statistik',
-      'PJ-statistik',
-      '## Poängjaktens statistik\n\nStatistik från poängjakten, säsong för säsong.',
+      'poangjakten/historik',
+      'Historik',
+      '## Poängjaktens historik\n\nPoängjakten säsong för säsong.',
       played.map(({ season }) => season),
-      (season) => ResultsPages.statisticsSlug(season),
-      written,
-    );
-    await this.saveYearTable(
-      'ovrigt/jaktresultat',
-      'Resultat från poängjakten',
-      '## Resultat från poängjakten\n\nResultaten från torsdagsturneringarna, termin för termin.',
-      played.map(({ season }) => season),
-      (season) => ResultsPages.seasonIndexSlug(season),
+      (season) =>
+        `[${ResultsPages.seasonShortName(season)}](/p/${ResultsPages.statisticsSlug(season)}) · ` +
+        `[resultat](/p/${ResultsPages.seasonIndexSlug(season)})`,
       written,
     );
 
@@ -145,8 +149,6 @@ export class ResultsPages {
     }
     return [
       `## Uppsalarankingen${ResultsPages.asOf(results.lastTournamentDate)}`,
-      '',
-      '[Diagram](/p/rankinglista/diagram) · [Ratinghistorik](/p/ovrigt/rankinghistorik)',
       '',
       '<table>',
       '<thead>',
@@ -264,10 +266,6 @@ export class ResultsPages {
     const heading = `## Poängjakten ${ResultsPages.seasonName(standings.season)}${ResultsPages.asOf(standings.date)}`;
     return [
       heading,
-      '',
-      '[Format och krav för deltagande](/p/turneringar) · [Grundläggande backgammonregler](/p/regler) · ' +
-        '[Resultat från de enskilda torsdagsturneringarna](/p/ovrigt/jaktresultat) · ' +
-        '[Statistik för tidigare säsonger](/p/pj-statistik)',
       '',
       this.raceTable(standings.rows, true),
       '',
@@ -413,7 +411,7 @@ export class ResultsPages {
     const lines = [
       `## Poängjakten ${name}`,
       '',
-      `Resultaten från torsdagsturneringarna ${name}. Välj ett datum för att se hela turneringen. [Alla terminer](/p/ovrigt/jaktresultat)`,
+      `Resultaten från torsdagsturneringarna ${name}. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)`,
       '',
       '| Datum | Turnering | Spelare | Segrare |',
       '| --- | --- | --- | --- |',
@@ -440,7 +438,7 @@ export class ResultsPages {
     title: string,
     intro: string,
     seasons: Season[],
-    target: (season: Season) => string,
+    cell: (season: Season) => string,
     written: string[],
   ): Promise<void> {
     const existing = await this.pages.get(slug);
@@ -456,8 +454,7 @@ export class ResultsPages {
         inTable = true;
       } else (inTable ? after : before).push(line);
     }
-    const link = (season: Season | undefined): string =>
-      season ? `[${ResultsPages.seasonShortName(season)}](/p/${target(season)})` : '–';
+    const link = (season: Season | undefined): string => (season ? cell(season) : '–');
     for (const year of new Set(seasons.map((season) => season.year))) {
       const of = (term: Season['term']): Season | undefined =>
         seasons.find((season) => season.year === year && season.term === term);

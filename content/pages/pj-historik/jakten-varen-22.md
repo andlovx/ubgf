@@ -8,7 +8,7 @@ Varje torsdag kl 19.00 (registrering 18.45-19.00) på [Västertorgbaren](https:/
 
 Den spelare som samlat ihop flest poäng under terminen får förutom titeln Poängjaktsvinnare även en ståtlig pokal. De 12 spelare som samlat flest poäng under säsongen (terminsvis) får delta i terminens slutspel, där ytterligare en pokal står på spel. Matcherna ger rankingpoäng på [Uppsalarankingen](/p/rankinglista) samt på Sverigerankingen. Torsdagsturneringarna samt Poängjaktslutspelet spelas enligt SBGF:s regelverk, med enda undantaget att klockregeln Preferens (för förklaring, se [klockregler](http://www.sbgf.se/ubgf/regler.htm#klockregler)) tillämpas.
 
-[Här kan ni se resultaten från de enskilda torsdagsturneringarna.](/p/ovrigt/jaktresultat)
+[Här kan ni se resultaten från de enskilda torsdagsturneringarna.](/p/poangjakten/historik)
 
 | **Ranking** | **Namn** | **Poäng** | **T** | **M** | **V** | **1:a** | **2:a** | **%** | **V/T** | **P/T** |  | **Matcher** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

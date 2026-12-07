@@ -4,7 +4,7 @@ visibility: public
 ---
 ## Poängjakten våren 2023
 
-Resultaten från torsdagsturneringarna våren 2023. Välj ett datum för att se hela turneringen. [Alla terminer](/p/ovrigt/jaktresultat)
+Resultaten från torsdagsturneringarna våren 2023. Välj ett datum för att se hela turneringen. [Alla terminer](/p/poangjakten/historik)
 
 | Datum | Turnering | Spelare | Segrare |
 | --- | --- | --- | --- |

@@ -1,5 +1,5 @@
 ---
-title: Rankinghistorik
+title: Historik
 visibility: public
 ---
 ## Rankinghistorik UBGF <span class="muted">per 2026-12-03</span>

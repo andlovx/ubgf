@@ -57,6 +57,8 @@ export interface Settings {
   main_menu: string;
   /** Slugs of the pages listed first under the main menu, in order, comma-separated. */
   footer_menu: string;
+  /** Slugs of pages left out of the menus, comma-separated. */
+  hidden_pages: string;
 }
 
 export interface PageSummary {

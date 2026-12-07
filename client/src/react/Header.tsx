@@ -11,7 +11,7 @@ import ListItemButton from '@mui/material/ListItemButton';
 import ListItemText from '@mui/material/ListItemText';
 import Toolbar from '@mui/material/Toolbar';
 import { useState } from 'react';
-import { Link, NavLink, useNavigate } from 'react-router-dom';
+import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
 import { api } from '../api/ApiClient';
 import { Permissions } from '../auth/Permissions';
 import { Menu } from '../menu/Menu';
@@ -56,7 +56,7 @@ const SECONDARY = {
 /** The height of a row of other pages under the main menu, in rem: its line height times its size. */
 const SECONDARY_LINE = 1.75 * 0.875;
 /** How many of the other pages stand in each row under the main menu. */
-const SECONDARY_ROW = 8;
+const SECONDARY_ROW = 7;
 /** "Logga in" is a plain underlined link, like the other links of the site. */
 const LOGIN = {
   color: brand.ink,
@@ -74,8 +74,8 @@ function nameLines(name: string): [string, string] {
 
 /**
  * The site header, which stays at the top as the page scrolls. Wide screens show
- * the main menu inline, with the other pages in rows under it, or, on a page in
- * sections such as Arkiv, its sections; narrow screens show every page in a drawer.
+ * the main menu inline, with the other pages in rows under it, or, on a page
+ * with sub pages such as Rankinglista or in sections such as Arkiv, those; narrow screens show every page in a drawer.
  */
 export function Header() {
   const { user, settings, pages, applications, refresh } = useSession();
@@ -87,6 +87,10 @@ export function Header() {
   const name = settings.site_tagline || settings.site_title;
   const [first, rest] = nameLines(name);
   const menu = new Menu(pages, settings);
+  // A main menu page with sub pages (such as Rankinglista) puts them under the main menu
+  // while it or one of them is shown, as a page in sections (Arkiv's years) puts those.
+  const { pathname } = useLocation();
+  const subpages = menu.section(decodeURI(pathname));
   // A page in sections (such as Arkiv's years) puts them under the main menu instead.
   const { sections, selected } = useSections();
   const sectionLink = (section: string) => ({
@@ -164,14 +168,43 @@ export function Header() {
                 rows under the main menu, beginning under its first link. */}
             <Box sx={{ display: 'flex', flex: 1, justifyContent: 'center' }}>
               <Box sx={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start' }}>
-                <Box component="nav" aria-label="Sidor" sx={{ display: 'flex', flexWrap: 'wrap' }}>
+                <Box
+                  component="nav"
+                  aria-label="Sidor"
+                  // On one line: the main menu does not break.
+                  sx={{ display: 'flex', whiteSpace: 'nowrap' }}
+                >
                   {menu.main.map((link) => (
                     <Button key={link.to} {...menuLinkProps(link)} sx={LINK}>
                       {link.label}
                     </Button>
                   ))}
                 </Box>
-                {sections.length > 0 ? (
+                {subpages.length > 0 ? (
+                  <Box
+                    component="nav"
+                    aria-label="Undersidor"
+                    // As tall as the rows of other pages it stands in place of.
+                    sx={{
+                      display: 'flex',
+                      alignItems: 'flex-start',
+                      minHeight: `${rows.length * SECONDARY_LINE}rem`,
+                    }}
+                  >
+                    {subpages.map((link) => (
+                      <Button
+                        key={link.to}
+                        component={Link}
+                        to={link.to}
+                        // Marked only on itself: the page owning the others is not marked on them.
+                        className={decodeURI(pathname) === link.to ? 'active' : undefined}
+                        sx={SECONDARY}
+                      >
+                        {link.label}
+                      </Button>
+                    ))}
+                  </Box>
+                ) : sections.length > 0 ? (
                   <Box
                     component="nav"
                     aria-label="Delar av sidan"
