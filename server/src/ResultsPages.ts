@@ -243,7 +243,7 @@ export class ResultsPages {
       'Spelarnas ranking per 2019-12-31, eller 1500 om de tillkommit senare:',
       '',
       '| **Kortnamn** | **Namn** | **Ranking** | **SBGF** |',
-      '| --- | --- | --- | --- |',
+      '| --- | --- | :---: | --- |',
     ];
     const players = [...results.players.players]
       .map((player) => ({ player, short: player.alias ?? player.name }))

@@ -101,6 +101,33 @@
   margin-left: 0;
 }
 
+/*
+ * The club's introduction (class "intro", on Om oss), in the headings' serif, and
+ * the small board under it (class "board"), centred, before the page's text.
+ */
+.markdown > p.intro {
+  font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  font-size: 1.625rem;
+  line-height: 1.4;
+  color: var(--mui-palette-text-primary);
+}
+
+.markdown > p.board img {
+  width: 340px;
+  margin: 2rem auto 2.5rem;
+  border-radius: 0;
+}
+
+@media (max-width: 599.95px) {
+  .markdown > p.intro {
+    font-size: 1.25rem;
+  }
+
+  .markdown > p.board img {
+    width: 240px;
+  }
+}
+
 
 .markdown img {
   display: block;
