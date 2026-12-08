@@ -7,7 +7,7 @@ visibility: public
 Spelarnas ranking per 2019-12-31, eller 1500 om de tillkommit senare:
 
 | **Kortnamn** | **Namn** | **Ranking** | **SBGF** |
-| --- | --- | --- | --- |
+| --- | --- | :---: | --- |
 | AC Feldt | AC Feldt | 1500 | \- |
 | Acef | Acef Kia Kajouri | 1500 | <a href="https://sbgf.se/indexSbgf.php?func=player&pid=2244" target="_blank" rel="noopener noreferrer">2244</a> |
 | Adam Frydman | Adam Frydman | 1476 | \- |

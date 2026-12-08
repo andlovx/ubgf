@@ -87,6 +87,9 @@ export class MarkdownRenderer {
         'profile-kicker',
         'profile-nickname',
         'profile-caption',
+        // The club's introduction on Om oss, and the small board under it.
+        'intro',
+        'board',
       ],
     },
   };
