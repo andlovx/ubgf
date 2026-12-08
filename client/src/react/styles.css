@@ -684,7 +684,7 @@
 /*
  * Panels side by side (classes "panels" and "panel"), such as the explanation
  * and the points under Poängjakten: each a darker box with a heading and a
- * small table without lines, its first column in bold.
+ * small table without lines, its keys in bold, each at the top left of its row.
  */
 .markdown .panels {
   display: grid;
@@ -718,6 +718,9 @@
   padding: 0.3rem 1.25rem 0.3rem 0;
   border-bottom: none;
   color: #dcd9d2;
+  /* A key in line with the first line of its text, which may wrap. */
+  text-align: left;
+  vertical-align: top;
 }
 
 .markdown .panel td:nth-child(odd) {

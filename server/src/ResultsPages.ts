@@ -406,11 +406,6 @@ export class ResultsPages {
       if (rank === SEEDED_PLACES) mark = 'yellow';
       else if (tied && rank === PLAYOFF_PLACES - 1) mark = undefined;
       else if (rank === limit) mark = undefined;
-      if (withPlayoffLine && rank === SEEDED_PLACES && rows.length > SEEDED_PLACES) {
-        lines.push(
-          ResultsPages.raceLimit('Plats 1–4 går direkt till kvartsfinal i Poängjaktsslutspelet'),
-        );
-      }
       if (withPlayoffLine && rank === limit && rank < rows.length) {
         lines.push(
           ResultsPages.raceLimit(
@@ -442,10 +437,14 @@ export class ResultsPages {
       '<div class="panel">',
       '<h3>Förklaring</h3>',
       '<table>',
-      row('T', `Spelade torsdagsturneringar, av totalt ${total}`, '2:a', 'Antal andraplatser'),
-      row('M', 'Antal spelade matcher', '%', 'Vinstprocent'),
-      row('V', 'Antal vunna matcher', 'V/T', 'Vinster per turnering'),
-      row('1:a', 'Antal turneringsvinster', 'P/T', 'Poäng per turnering'),
+      row('T', `Spelade torsdagsturneringar, av totalt ${total}`),
+      row('M', 'Antal spelade matcher'),
+      row('V', 'Antal vunna matcher'),
+      row('1:a', 'Antal turneringsvinster'),
+      row('2:a', 'Antal andraplatser'),
+      row('%', 'Vinstprocent'),
+      row('V/T', 'Vinster per turnering'),
+      row('P/T', 'Poäng per turnering'),
       '</table>',
       '</div>',
       '<div class="panel">',
