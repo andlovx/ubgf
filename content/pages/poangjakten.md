@@ -149,9 +149,6 @@ visibility: public
 <tr><td></td><td>2026-09-03</td><td>1</td><td colspan="3">Dan</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
 </tbody>
 <tbody>
-<tr class="limit"><td colspan="12">Plats 1–4 går direkt till kvartsfinal i Poängjaktsslutspelet</td></tr>
-</tbody>
-<tbody>
 <tr><td>5</td><td class="yellow"><a href="/p/spelarprofiler/robertk">Robert</a></td><td><strong>34</strong></td><td>13</td><td>27</td><td>15</td><td>1</td><td>1</td><td>1,2</td><td>2,6</td><td class="percent50">56%</td><td><details><summary>Matcher</summary></details></td></tr>
 <tr><td></td><th>Datum</th><th>Rond</th><th colspan="3">Motståndare</th><th>Poäng</th><th>Vinst</th><th>Final</th><td></td><td></td><td></td></tr>
 <tr class="shaded"><td></td><td>2026-12-03</td><td>1</td><td colspan="3">Dennis</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
@@ -606,10 +603,14 @@ visibility: public
 <div class="panel">
 <h3>Förklaring</h3>
 <table>
-<tr><td>T</td><td>Spelade torsdagsturneringar, av totalt 15</td><td>2:a</td><td>Antal andraplatser</td></tr>
-<tr><td>M</td><td>Antal spelade matcher</td><td>%</td><td>Vinstprocent</td></tr>
-<tr><td>V</td><td>Antal vunna matcher</td><td>V/T</td><td>Vinster per turnering</td></tr>
-<tr><td>1:a</td><td>Antal turneringsvinster</td><td>P/T</td><td>Poäng per turnering</td></tr>
+<tr><td>T</td><td>Spelade torsdagsturneringar, av totalt 15</td></tr>
+<tr><td>M</td><td>Antal spelade matcher</td></tr>
+<tr><td>V</td><td>Antal vunna matcher</td></tr>
+<tr><td>1:a</td><td>Antal turneringsvinster</td></tr>
+<tr><td>2:a</td><td>Antal andraplatser</td></tr>
+<tr><td>%</td><td>Vinstprocent</td></tr>
+<tr><td>V/T</td><td>Vinster per turnering</td></tr>
+<tr><td>P/T</td><td>Poäng per turnering</td></tr>
 </table>
 </div>
 <div class="panel">

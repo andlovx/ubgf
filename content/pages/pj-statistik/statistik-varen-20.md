@@ -203,10 +203,14 @@ visibility: public
 <div class="panel">
 <h3>Förklaring</h3>
 <table>
-<tr><td>T</td><td>Spelade torsdagsturneringar, av totalt 11</td><td>2:a</td><td>Antal andraplatser</td></tr>
-<tr><td>M</td><td>Antal spelade matcher</td><td>%</td><td>Vinstprocent</td></tr>
-<tr><td>V</td><td>Antal vunna matcher</td><td>V/T</td><td>Vinster per turnering</td></tr>
-<tr><td>1:a</td><td>Antal turneringsvinster</td><td>P/T</td><td>Poäng per turnering</td></tr>
+<tr><td>T</td><td>Spelade torsdagsturneringar, av totalt 11</td></tr>
+<tr><td>M</td><td>Antal spelade matcher</td></tr>
+<tr><td>V</td><td>Antal vunna matcher</td></tr>
+<tr><td>1:a</td><td>Antal turneringsvinster</td></tr>
+<tr><td>2:a</td><td>Antal andraplatser</td></tr>
+<tr><td>%</td><td>Vinstprocent</td></tr>
+<tr><td>V/T</td><td>Vinster per turnering</td></tr>
+<tr><td>P/T</td><td>Poäng per turnering</td></tr>
 </table>
 </div>
 <div class="panel">
