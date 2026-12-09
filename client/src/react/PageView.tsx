@@ -91,7 +91,7 @@ export function PageView({ slug, home }: { slug: string; home?: boolean }) {
     [state, home],
   );
 
-  if (state.status === 'loading' || redirect) return <Loading />;
+  if (state.status === 'loading' || redirect) return <Loading fill />;
 
   if (state.status === 'error') {
     if (state.code === 401) return <Login message="Logga in för att läsa den här sidan." />;

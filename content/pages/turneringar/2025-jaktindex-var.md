@@ -12,8 +12,7 @@ visibility: public
 | 2025-05-08 | [UBGF torsdagsturnering VT #16](/p/turneringar/2025-2025-05-08-1830-torsdagsturnering) | 14 | Andreas Gidlöf (755) |
 | 2025-04-24 | [UBGF torsdagsturnering VT #15](/p/turneringar/2025-2025-04-24-1830-torsdagsturnering) | 11 | Mehmet Özkan (2132) |
 | 2025-04-17 | [UBGF torsdagsturnering VT #14](/p/turneringar/2025-2025-04-17-1830-torsdagsturnering) | 16 | Daniel Robertsson (2688) |
-| 2025-04-13 | [UBGF torsdagsturnering VT #13 \[2025-04-10\]](/p/turneringar/2025-2025-04-13-1830-torsdagsturnering) | 14 | Bijan Rafiee (2781) |
-| 2025-04-10 | [UBGF torsdagsturnering VT #13 \[2025-04-10\]](/p/turneringar/2025-2025-04-10-1830-torsdagsturnering) | 14 | Bijan Rafiee (2781) |
+| 2025-04-10 | [UBGF torsdagsturnering VT #13 \[2025-04-13\]](/p/turneringar/2025-2025-04-10-1830-torsdagsturnering) | 14 | Bijan Rafiee (2781) |
 | 2025-04-03 | [UBGF torsdagsturnering VT #12](/p/turneringar/2025-2025-04-03-1830-torsdagsturnering) | 15 | Bijan Rafiee (2781) |
 | 2025-03-27 | [UBGF Torsdagsturnering VT#11](/p/turneringar/2025-2025-03-27-1830-torsdagsturnering) | 18 | Mehmet Özkan (2132) |
 | 2025-03-20 | [UBGF Torsdagsturnering VT#10](/p/turneringar/2025-2025-03-20-1830-torsdagsturnering) | 17 | Robert Ricciuti (1537) |
