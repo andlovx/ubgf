@@ -101,6 +101,24 @@
   margin-left: 0;
 }
 
+/*
+ * A year of news on the home page after the first ("Nyheter på startsidan till och
+ * med"): large, under a line across the column, dividing the years.
+ */
+.markdown.home > h3 {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--mui-palette-divider);
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+@media (max-width: 599.95px) {
+  .markdown.home > h3 {
+    font-size: 1.75rem;
+  }
+}
+
 /* The link to older news at the end of the home page, set apart from the last of them. */
 .markdown.home > p.older {
   margin-top: 2.5rem;
@@ -864,6 +882,11 @@
  */
 .markdown :is(.news, .sections) > [hidden] {
   display: none !important;
+}
+
+/* The heading of the year shown on Arkiv: the row of years at the top already names it. */
+.markdown .news > h3 {
+  display: none;
 }
 
 /*

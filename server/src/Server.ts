@@ -19,7 +19,8 @@ export class Server {
     this.app = new App(
       this.config,
       this.db,
-      new PageStore(this.config.pagesDir),
+      // The home page shows Arkiv's news down to the year the settings name.
+      new PageStore(this.config.pagesDir, undefined, () => this.db.getSettings().home_news_until),
       new ImageStore(this.config.imagesDir),
       new ResultsStore(this.config.resultsDir),
     );

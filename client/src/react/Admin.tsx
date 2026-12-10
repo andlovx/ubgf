@@ -12,10 +12,11 @@ import Tab from '@mui/material/Tab';
 import Tabs from '@mui/material/Tabs';
 import TextField from '@mui/material/TextField';
 import Typography from '@mui/material/Typography';
-import { useState, type FormEvent } from 'react';
+import { useEffect, useState, type FormEvent } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import { api } from '../api/ApiClient';
 import type { Settings } from '../api/types';
+import { NewsSections } from '../markdown/NewsSections';
 import { Menu } from '../menu/Menu';
 import { Applications } from './Applications';
 import { DiagramAdmin } from './DiagramAdmin';
@@ -32,6 +33,14 @@ function SettingsForm() {
   const { settings, pages, refresh } = useSession();
   const [values, setValues] = useState<Settings>(settings);
   const [status, setStatus] = useState<{ ok: boolean; text: string } | null>(null);
+  // The years of the news on Arkiv, the latest first: how far back the home page may show them.
+  const [years, setYears] = useState<string[]>([]);
+  useEffect(() => {
+    api.page('arkiv').then(
+      (page) => setYears(NewsSections.names(page.html)),
+      () => setYears([]),
+    );
+  }, []);
 
   const set = (key: keyof Settings) => (event: { target: { value: string } }) =>
     setValues({ ...values, [key]: event.target.value });
@@ -70,6 +79,22 @@ function SettingsForm() {
                 {page.title} ({page.slug})
               </MenuItem>
             ))}
+        </TextField>
+        <TextField
+          select
+          label="Nyheter på startsidan till och med"
+          value={years.includes(values.home_news_until) ? values.home_news_until : ''}
+          onChange={set('home_news_until')}
+          // The empty value is a choice too: only the latest year.
+          slotProps={{ select: { displayEmpty: true }, inputLabel: { shrink: true } }}
+          helperText="Startsidan visar nyheterna från det senaste året till och med det här. ”Äldre nyheter →” leder till året före, på Arkiv."
+        >
+          <MenuItem value="">{years[0] ?? 'Det senaste året'}</MenuItem>
+          {years.slice(1).map((year) => (
+            <MenuItem key={year} value={year}>
+              {year}
+            </MenuItem>
+          ))}
         </TextField>
         <Autocomplete
           multiple
