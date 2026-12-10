@@ -6,6 +6,7 @@ visibility: public
 
 | Datum | Turnering | Spelare | Segrare |
 | --- | --- | :---: | --- |
+| 2026-12-09 | [UBGF onsdagsturnering HT #16](/p/turneringar/2026-2026-12-09-1830-onsdagsturnering) | 8 | Robert Karlsson (2596) |
 | 2026-12-03 | [UBGF torsdagsturnering HT #15](/p/turneringar/2026-2026-12-03-1830-torsdagsturnering) | 18 | Charlie Victor (2485) |
 | 2026-11-26 | [UBGF torsdagsturnering HT #14](/p/turneringar/2026-2026-11-26-1830-torsdagsturnering) | 11 | Anders Lövgren (2671) |
 | 2026-11-19 | [UBGF torsdagsturnering HT #13](/p/turneringar/2026-2026-11-19-1830-torsdagsturnering) | 12 | Ruzmik Shanazari (3211) |

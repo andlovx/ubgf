@@ -1,0 +1,68 @@
+{
+  "name": "UBGF onsdagsturnering HT #16",
+  "poangjakt": true,
+  "rounds": [
+    {
+      "round": 1,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Linnea Edlund",
+          "s1": 2596,
+          "s2": 2737
+        },
+        {
+          "p1": "Dan Sandberg",
+          "p2": "Ruzmik Shanazari",
+          "s1": 1021,
+          "s2": 3211
+        },
+        {
+          "p1": "Anders Lövgren",
+          "p2": "Martin Wester",
+          "s1": 2671,
+          "s2": 3020
+        },
+        {
+          "p1": "Bijan Rafiee",
+          "p2": "Cilla Clark",
+          "s1": 2781,
+          "s2": 1942
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Dan Sandberg",
+          "s1": 2596,
+          "s2": 1021
+        },
+        {
+          "p1": "Bijan Rafiee",
+          "p2": "Anders Lövgren",
+          "s1": 2781,
+          "s2": 2671
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "length": 7,
+      "matches": [
+        {
+          "p1": "Robert Karlsson",
+          "p2": "Bijan Rafiee",
+          "s1": 2596,
+          "s2": 2781
+        }
+      ],
+      "winner": "Robert Karlsson"
+    }
+  ],
+  "sbgfId": 104245
+}

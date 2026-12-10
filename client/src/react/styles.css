@@ -52,11 +52,11 @@
  * wide column, with their tables, keep the smaller text.
  */
 .markdown.text > :is(p, ul, ol) {
-  font-size: 1.4rem;
+  font-size: 1.2rem;
 }
 
 .markdown.text h3 {
-  font-size: 1.75rem;
+  font-size: 1.5rem;
 }
 
 .markdown a {
@@ -75,7 +75,7 @@
  * it. Pictures stay in the flow of the text, aligned with it on the left.
  */
 .markdown.home > :is(p, ul, ol) {
-  font-size: 1.4rem;
+  font-size: 1.2rem;
 }
 
 .markdown.home > * {
@@ -84,7 +84,7 @@
 
 /*
  * On a phone the large text of the home page and the text pages is smaller, so
- * that more of it fits on a line (18px instead of 22px), and their sub headings with it.
+ * that more of it fits on a line (18px instead of 19px), and their sub headings with it.
  */
 @media (max-width: 599.95px) {
   .markdown:is(.home, .text) > :is(p, ul, ol) {
