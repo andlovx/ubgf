@@ -214,8 +214,37 @@ export function PageView({ slug, home }: { slug: string; home?: boolean }) {
                 label: name,
                 to: { search: `?${NewsSections.PARAM}=${encodeURIComponent(name)}` },
                 active: name === section,
+                // A choice made further down the page starts the section from its beginning.
+                onClick: () => window.scrollTo({ top: 0 }),
               }))}
-              sx={{ pb: 1.5, mb: 3, borderBottom: 1, borderColor: 'divider' }}
+              // Part of the page, but it stays under the header as the page scrolls (Arkiv's years).
+              sx={{
+                position: 'sticky',
+                top: 'var(--header-height, 0px)',
+                zIndex: 1,
+                bgcolor: 'background.default',
+                // Out to the edge of the page on the left, over the news' grey points as they
+                // pass under it, the years staying where they are.
+                ml: { xs: -2, sm: -3 },
+                pl: { xs: 2, sm: 3 },
+                // Under its line the text fades as it slides in under the row.
+                '&::after': {
+                  content: '""',
+                  position: 'absolute',
+                  top: '100%',
+                  left: 0,
+                  right: 0,
+                  height: 22,
+                  pointerEvents: 'none',
+                  background: (theme) =>
+                    `linear-gradient(${theme.palette.background.default}, transparent)`,
+                },
+                pt: 1,
+                pb: 1.5,
+                mb: 3,
+                borderBottom: 1,
+                borderColor: 'divider',
+              }}
             />
           )
         )}

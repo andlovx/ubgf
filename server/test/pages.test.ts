@@ -231,12 +231,22 @@ describe('PageStore', () => {
     expect(home!.html).toContain('First');
     expect(home!.html).not.toContain('Old news');
     expect(home!.html).not.toContain('2026');
+    expect(home!.html).toContain('<p class="older"><a href="/p/arkiv?ar=2025">Äldre nyheter →</a></p>');
     expect(home!.markdown).toBe('```nyheter\n```');
 
     // A later change to Arkiv shows on the home page too.
     await new Promise((resolve) => setTimeout(resolve, 20));
     await store.save('arkiv', { title: 'Arkiv', visibility: 'public', markdown: news('Second') });
     expect((await store.get('index'))!.html).toContain('Second');
+
+    // With a single year there is no older news to link to.
+    await new Promise((resolve) => setTimeout(resolve, 20));
+    await store.save('arkiv', {
+      title: 'Arkiv',
+      visibility: 'public',
+      markdown: '<div class="news">\n\n### 2026\n\nOnly\n\n</div>',
+    });
+    expect((await store.get('index'))!.html).not.toContain('Äldre nyheter');
 
     // News from a page not everyone may read is not shown.
     await store.save('arkiv', { title: 'Arkiv', visibility: 'users', markdown: news('Secret') });

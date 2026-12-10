@@ -140,7 +140,15 @@ export class PageStore {
     let news = '';
     if (mtimeMs !== undefined) {
       const source = PageFile.parse(await fs.readFile(this.file(slug), 'utf8'), slug);
-      if (source.visibility === 'public') news = PageStore.firstSection(source.markdown);
+      if (source.visibility === 'public') {
+        news = PageStore.firstSection(source.markdown);
+        // Then a link to the year before, chosen on the page of news (NewsSections' `?ar=`).
+        const older = PageStore.secondHeading(source.markdown);
+        if (older) {
+          const href = `/p/${slug}?ar=${encodeURIComponent(older)}`;
+          news += `\n\n<p class="older"><a href="${href}">Äldre nyheter →</a></p>`;
+        }
+      }
     }
     return { markdown: markdown.replace(NEWS_BLOCK, () => news), includes: [{ slug, mtimeMs }] };
   }
@@ -153,6 +161,16 @@ export class PageStore {
     const rest = lines.slice(start + 1);
     const end = rest.findIndex((line) => line.startsWith('### ') || line.trim() === '</div>');
     return (end < 0 ? rest : rest.slice(0, end)).join('\n').trim();
+  }
+
+  /** The name of a news list's second section (its second `###` heading), if it has one. */
+  static secondHeading(markdown: string): string | undefined {
+    const headings: string[] = [];
+    for (const line of markdown.split('\n')) {
+      if (line.trim() === '</div>') break;
+      if (line.startsWith('### ')) headings.push(line.slice(4).trim());
+    }
+    return headings[1];
   }
 
   async list(): Promise<Page[]> {

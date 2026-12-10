@@ -101,6 +101,11 @@
   margin-left: 0;
 }
 
+/* The link to older news at the end of the home page, set apart from the last of them. */
+.markdown.home > p.older {
+  margin-top: 2.5rem;
+}
+
 /*
  * The club's introduction (class "intro", on Om oss), in the headings' serif, and
  * the small board under it (class "board"), centred, before the page's text.

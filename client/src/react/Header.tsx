@@ -10,7 +10,7 @@ import List from '@mui/material/List';
 import ListItemButton from '@mui/material/ListItemButton';
 import ListItemText from '@mui/material/ListItemText';
 import Toolbar from '@mui/material/Toolbar';
-import { useState } from 'react';
+import { useLayoutEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
 import { api } from '../api/ApiClient';
 import { Permissions } from '../auth/Permissions';
@@ -80,6 +80,20 @@ export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const closeMenu = () => setMenuOpen(false);
 
+  // The header's height, as `--header-height` on the document, for what stays just under it
+  // as the page scrolls (Arkiv's row of years). It changes with the width and the menu rows.
+  const bar = useRef<HTMLElement>(null);
+  useLayoutEffect(() => {
+    const element = bar.current;
+    if (!element) return;
+    const root = document.documentElement;
+    const observer = new ResizeObserver(() =>
+      root.style.setProperty('--header-height', `${element.offsetHeight}px`),
+    );
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, []);
+
   const isAdmin = Permissions.isAdmin(user);
   const name = settings.site_tagline || settings.site_title;
   const [first, rest] = nameLines(name);
@@ -116,6 +130,7 @@ export function Header() {
     // Stays at the top while the page scrolls. Positioned and given the app bar's z-index,
     // so that it lies above the falling snow (react/Snow.tsx) and no snow falls over it.
     <AppBar
+      ref={bar}
       position="sticky"
       elevation={0}
       sx={{

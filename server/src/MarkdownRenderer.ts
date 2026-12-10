@@ -90,6 +90,8 @@ export class MarkdownRenderer {
         // The club's introduction on Om oss, and the small board under it.
         'intro',
         'board',
+        // The link to older news at the end of the home page (PageStore).
+        'older',
       ],
     },
   };

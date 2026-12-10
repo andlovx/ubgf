@@ -26,7 +26,14 @@ export function ChoiceRow({
   sx,
 }: {
   label: string;
-  choices: { key: string; label: string; to: To; active: boolean; disabled?: boolean }[];
+  choices: {
+    key: string;
+    label: string;
+    to: To;
+    active: boolean;
+    disabled?: boolean;
+    onClick?: () => void;
+  }[];
   sx?: SxProps<Theme>;
 }) {
   return (
@@ -42,6 +49,7 @@ export function ChoiceRow({
           to={choice.to}
           className={choice.active ? 'active' : undefined}
           disabled={choice.disabled}
+          onClick={choice.onClick}
           sx={CHOICE}
         >
           {choice.label}
