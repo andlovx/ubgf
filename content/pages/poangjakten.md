@@ -2,189 +2,233 @@
 title: Poängjakten
 visibility: public
 ---
-## Poängjakten hösten 2026 <span class="muted">per 2026-12-03</span>
+## Poängjakten hösten 2026 <span class="muted">per 2026-12-09</span>
 
 <table>
 <thead>
 <tr><th>Plats</th><th>Namn</th><th>Poäng</th><th>T</th><th>M</th><th>V</th><th>1:a</th><th>2:a</th><th>V/T</th><th>P/T</th><th>%</th><th>Matcher</th></tr>
 </thead>
 <tbody>
-<tr><td>1</td><td class="green"><a href="/p/spelarprofiler/cilla">Cilla</a></td><td><strong>42</strong></td><td>14</td><td>31</td><td>18</td><td>1</td><td>3</td><td>1,3</td><td>3</td><td class="percent50">58%</td><td><details><summary>Matcher</summary></details></td></tr>
+<tr><td>1</td><td class="green">Dan</td><td><strong>43</strong></td><td>15</td><td>34</td><td>20</td><td>1</td><td>2</td><td>1,3</td><td>2,9</td><td class="percent50">59%</td><td><details><summary>Matcher</summary></details></td></tr>
 <tr><td></td><th>Datum</th><th>Rond</th><th colspan="3">Motståndare</th><th>Poäng</th><th>Vinst</th><th>Final</th><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-12-03</td><td>1</td><td colspan="3">Jon Brewer</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-12-03</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-12-03</td><td>3</td><td colspan="3">Dan</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-26</td><td>1</td><td colspan="3">Zou</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-19</td><td>1</td><td colspan="3">Dan</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-19</td><td>2</td><td colspan="3">Ruzmik</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-12</td><td>1</td><td colspan="3">Ruzmik</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-12</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-12</td><td>3</td><td colspan="3">Martin W</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-12</td><td>4</td><td colspan="3">Andreas</td><td>6</td><td><strong>Vinst</strong></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-05</td><td>1</td><td colspan="3">Fredrik</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-05</td><td>2</td><td colspan="3">Mehmet</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-05</td><td>3</td><td colspan="3">Ruzmik</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-29</td><td>1</td><td colspan="3">Ruzmik</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-29</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-29</td><td>3</td><td colspan="3">Anders</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-29</td><td>4</td><td colspan="3">Dan</td><td>3</td><td></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-22</td><td>1</td><td colspan="3">Robert R</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-15</td><td>1</td><td colspan="3">Jon Brewer</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-15</td><td>2</td><td colspan="3">Jonael</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-15</td><td>3</td><td colspan="3">Dan</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-15</td><td>4</td><td colspan="3">Anders</td><td>3</td><td></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-08</td><td>1</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-08</td><td>2</td><td colspan="3">Robert</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-01</td><td>1</td><td colspan="3">Robert</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-24</td><td>1</td><td colspan="3">Ruzmik</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-12-09</td><td>1</td><td colspan="3">Ruzmik</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-12-09</td><td>2</td><td colspan="3">Robert</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-12-03</td><td>1</td><td colspan="3">Johan</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-12-03</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-12-03</td><td>3</td><td colspan="3">Cilla</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-12-03</td><td>4</td><td colspan="3">Zou</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-26</td><td>1</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-26</td><td>2</td><td colspan="3">Ruzmik</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-26</td><td>3</td><td colspan="3">Dennis</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-19</td><td>1</td><td colspan="3">Cilla</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-12</td><td>1</td><td colspan="3">Patrick</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-12</td><td>2</td><td colspan="3">Andreas</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-05</td><td>1</td><td colspan="3">Andreas</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-29</td><td>1</td><td colspan="3">Fredrik</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-29</td><td>2</td><td colspan="3">Zou</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-29</td><td>3</td><td colspan="3">Jonael</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-29</td><td>4</td><td colspan="3">Cilla</td><td>6</td><td><strong>Vinst</strong></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-22</td><td>1</td><td colspan="3">Ruzmik</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-22</td><td>2</td><td colspan="3">Patrick</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-22</td><td>3</td><td colspan="3">Andreas</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-22</td><td>4</td><td colspan="3">Robert R</td><td>3</td><td></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-15</td><td>1</td><td colspan="3">Albert</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-15</td><td>2</td><td colspan="3">Robert</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-15</td><td>3</td><td colspan="3">Cilla</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-01</td><td>1</td><td colspan="3">Jonael</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-01</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-01</td><td>3</td><td colspan="3">Zou</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-24</td><td>1</td><td colspan="3">Elis</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
 <tr class="shaded"><td></td><td>2026-09-24</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-24</td><td>3</td><td colspan="3">Andreas</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-17</td><td>1</td><td colspan="3">Jonael</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-17</td><td>2</td><td colspan="3">Sara</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-17</td><td>3</td><td colspan="3">Andreas</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-10</td><td>1</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-10</td><td>2</td><td colspan="3">Mattias</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-10</td><td>3</td><td colspan="3">Simon</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-10</td><td>4</td><td colspan="3">Albert</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-10</td><td>5</td><td colspan="3">Charlie</td><td>3</td><td></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-03</td><td>1</td><td colspan="3">Jon Brewer</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-24</td><td>3</td><td colspan="3">Jon Brewer</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-24</td><td>4</td><td colspan="3">Patrick</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-24</td><td>5</td><td colspan="3">Robert R</td><td>3</td><td></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-17</td><td>1</td><td colspan="3">Charlie</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-17</td><td>2</td><td colspan="3">Andreas</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-10</td><td>1</td><td colspan="3">Mattias</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-03</td><td>1</td><td colspan="3">Anders</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-03</td><td>2</td><td colspan="3">Andreas</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-08-27</td><td>1</td><td colspan="3">Jon Brewer</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
 </tbody>
 <tbody>
-<tr><td>2</td><td class="green">Dan</td><td><strong>41</strong></td><td>14</td><td>32</td><td>19</td><td>1</td><td>2</td><td>1,4</td><td>2,9</td><td class="percent50">59%</td><td><details><summary>Matcher</summary></details></td></tr>
+<tr><td></td><td class="green"><a href="/p/spelarprofiler/cilla">Cilla</a></td><td><strong>43</strong></td><td>15</td><td>32</td><td>18</td><td>1</td><td>3</td><td>1,2</td><td>2,9</td><td class="percent50">56%</td><td><details><summary>Matcher</summary></details></td></tr>
 <tr><td></td><th>Datum</th><th>Rond</th><th colspan="3">Motståndare</th><th>Poäng</th><th>Vinst</th><th>Final</th><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-12-03</td><td>1</td><td colspan="3">Johan</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-12-03</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-12-03</td><td>3</td><td colspan="3">Cilla</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-12-03</td><td>4</td><td colspan="3">Zou</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-26</td><td>1</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-26</td><td>2</td><td colspan="3">Ruzmik</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-26</td><td>3</td><td colspan="3">Dennis</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-19</td><td>1</td><td colspan="3">Cilla</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-12</td><td>1</td><td colspan="3">Patrick</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-12</td><td>2</td><td colspan="3">Andreas</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-05</td><td>1</td><td colspan="3">Andreas</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-29</td><td>1</td><td colspan="3">Fredrik</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-29</td><td>2</td><td colspan="3">Zou</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-29</td><td>3</td><td colspan="3">Jonael</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-29</td><td>4</td><td colspan="3">Cilla</td><td>6</td><td><strong>Vinst</strong></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-22</td><td>1</td><td colspan="3">Ruzmik</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-22</td><td>2</td><td colspan="3">Patrick</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-22</td><td>3</td><td colspan="3">Andreas</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-22</td><td>4</td><td colspan="3">Robert R</td><td>3</td><td></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-15</td><td>1</td><td colspan="3">Albert</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-15</td><td>2</td><td colspan="3">Robert</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-15</td><td>3</td><td colspan="3">Cilla</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-01</td><td>1</td><td colspan="3">Jonael</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-01</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-01</td><td>3</td><td colspan="3">Zou</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-24</td><td>1</td><td colspan="3">Elis</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-24</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-24</td><td>3</td><td colspan="3">Jon Brewer</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-24</td><td>4</td><td colspan="3">Patrick</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-24</td><td>5</td><td colspan="3">Robert R</td><td>3</td><td></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-17</td><td>1</td><td colspan="3">Charlie</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-17</td><td>2</td><td colspan="3">Andreas</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-10</td><td>1</td><td colspan="3">Mattias</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-03</td><td>1</td><td colspan="3">Anders</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-03</td><td>2</td><td colspan="3">Andreas</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-08-27</td><td>1</td><td colspan="3">Jon Brewer</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-</tbody>
-<tbody>
-<tr><td>3</td><td class="green">Ruzmik</td><td><strong>39</strong></td><td>13</td><td>24</td><td>14</td><td>3</td><td>0</td><td>1,1</td><td>3</td><td class="percent50">58%</td><td><details><summary>Matcher</summary></details></td></tr>
-<tr><td></td><th>Datum</th><th>Rond</th><th colspan="3">Motståndare</th><th>Poäng</th><th>Vinst</th><th>Final</th><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-12-03</td><td>1</td><td colspan="3">Zou</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-26</td><td>1</td><td colspan="3">Bijan</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-26</td><td>2</td><td colspan="3">Dan</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-19</td><td>1</td><td colspan="3">Bijan</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-19</td><td>2</td><td colspan="3">Cilla</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-19</td><td>3</td><td colspan="3">Robert</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-19</td><td>4</td><td colspan="3">Mehmet</td><td>6</td><td><strong>Vinst</strong></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-12</td><td>1</td><td colspan="3">Cilla</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-05</td><td>1</td><td colspan="3">Albert</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-05</td><td>2</td><td colspan="3">Zou</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-05</td><td>3</td><td colspan="3">Cilla</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-05</td><td>4</td><td colspan="3">Bijan</td><td>6</td><td><strong>Vinst</strong></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-29</td><td>1</td><td colspan="3">Cilla</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-22</td><td>1</td><td colspan="3">Dan</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-15</td><td>1</td><td colspan="3">Jonael</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-01</td><td>1</td><td colspan="3">Charlie</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-24</td><td>1</td><td colspan="3">Cilla</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-17</td><td>1</td><td colspan="3">Robert R</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-17</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-17</td><td>3</td><td colspan="3">Fredrik</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-17</td><td>4</td><td colspan="3">Andreas</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-17</td><td>5</td><td colspan="3">Bijan</td><td>6</td><td><strong>Vinst</strong></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-10</td><td>1</td><td colspan="3">Zou</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-08-27</td><td>1</td><td colspan="3">Bijan</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-08-27</td><td>2</td><td colspan="3">Patrick</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-</tbody>
-<tbody>
-<tr><td>4</td><td class="green">Anders</td><td><strong>37</strong></td><td>12</td><td>22</td><td>13</td><td>3</td><td>0</td><td>1,1</td><td>3,1</td><td class="percent50">59%</td><td><details><summary>Matcher</summary></details></td></tr>
-<tr><td></td><th>Datum</th><th>Rond</th><th colspan="3">Motståndare</th><th>Poäng</th><th>Vinst</th><th>Final</th><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-12-03</td><td>1</td><td colspan="3">Robert R</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-26</td><td>1</td><td colspan="3">Andreas</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-26</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-26</td><td>3</td><td colspan="3">Zou</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-26</td><td>4</td><td colspan="3">Dennis</td><td>6</td><td><strong>Vinst</strong></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-12</td><td>1</td><td colspan="3">Robert R</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-05</td><td>1</td><td colspan="3">Martin W</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-05</td><td>2</td><td colspan="3">Robert</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-29</td><td>1</td><td colspan="3">Robert R</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-12-09</td><td>1</td><td colspan="3">Bijan</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-12-03</td><td>1</td><td colspan="3">Jon Brewer</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-12-03</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-12-03</td><td>3</td><td colspan="3">Dan</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-26</td><td>1</td><td colspan="3">Zou</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-19</td><td>1</td><td colspan="3">Dan</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-19</td><td>2</td><td colspan="3">Ruzmik</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-12</td><td>1</td><td colspan="3">Ruzmik</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-12</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-12</td><td>3</td><td colspan="3">Martin W</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-12</td><td>4</td><td colspan="3">Andreas</td><td>6</td><td><strong>Vinst</strong></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-05</td><td>1</td><td colspan="3">Fredrik</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-05</td><td>2</td><td colspan="3">Mehmet</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-05</td><td>3</td><td colspan="3">Ruzmik</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-29</td><td>1</td><td colspan="3">Ruzmik</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
 <tr class="shaded"><td></td><td>2026-10-29</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-29</td><td>3</td><td colspan="3">Cilla</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-22</td><td>1</td><td colspan="3">Zou</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-15</td><td>1</td><td colspan="3">Andreas</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-15</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-15</td><td>3</td><td colspan="3">Bijan</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-15</td><td>4</td><td colspan="3">Cilla</td><td>6</td><td><strong>Vinst</strong></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-08</td><td>1</td><td colspan="3">Martin W</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-08</td><td>2</td><td colspan="3">Khatanbaatar Khandsuren</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-08</td><td>3</td><td colspan="3">David A</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-08</td><td>4</td><td colspan="3">Robert</td><td>6</td><td><strong>Vinst</strong></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-24</td><td>1</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-24</td><td>2</td><td colspan="3">Bijan</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-24</td><td>3</td><td colspan="3">Robert R</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-17</td><td>1</td><td colspan="3">Fredrik</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-10</td><td>1</td><td colspan="3">Charlie</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-03</td><td>1</td><td colspan="3">Dan</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-</tbody>
-<tbody>
-<tr><td>5</td><td class="yellow"><a href="/p/spelarprofiler/robertk">Robert</a></td><td><strong>34</strong></td><td>13</td><td>27</td><td>15</td><td>1</td><td>1</td><td>1,2</td><td>2,6</td><td class="percent50">56%</td><td><details><summary>Matcher</summary></details></td></tr>
-<tr><td></td><th>Datum</th><th>Rond</th><th colspan="3">Motståndare</th><th>Poäng</th><th>Vinst</th><th>Final</th><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-12-03</td><td>1</td><td colspan="3">Dennis</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-12-03</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-12-03</td><td>3</td><td colspan="3">Mehmet</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-26</td><td>1</td><td colspan="3">Dennis</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-19</td><td>1</td><td colspan="3">Jon Brewer</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-19</td><td>2</td><td colspan="3">Johan</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-19</td><td>3</td><td colspan="3">Ruzmik</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-12</td><td>1</td><td colspan="3">Zou</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-12</td><td>2</td><td colspan="3">Martin W</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-05</td><td>1</td><td colspan="3">Jon Brewer</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-05</td><td>2</td><td colspan="3">Anders</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-05</td><td>3</td><td colspan="3">Bijan</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-22</td><td>1</td><td colspan="3">Albert</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-15</td><td>1</td><td colspan="3">Patrick</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-15</td><td>2</td><td colspan="3">Dan</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-08</td><td>1</td><td colspan="3">Bijan</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-08</td><td>2</td><td colspan="3">Cilla</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-08</td><td>3</td><td colspan="3">Jonael</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-08</td><td>4</td><td colspan="3">Anders</td><td>3</td><td></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-01</td><td>1</td><td colspan="3">Cilla</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-01</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-01</td><td>3</td><td colspan="3">Mehmet</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-01</td><td>4</td><td colspan="3">Zou</td><td>6</td><td><strong>Vinst</strong></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-24</td><td>1</td><td colspan="3">Charlie</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-29</td><td>3</td><td colspan="3">Anders</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-29</td><td>4</td><td colspan="3">Dan</td><td>3</td><td></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-22</td><td>1</td><td colspan="3">Robert R</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-15</td><td>1</td><td colspan="3">Jon Brewer</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-15</td><td>2</td><td colspan="3">Jonael</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-15</td><td>3</td><td colspan="3">Dan</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-15</td><td>4</td><td colspan="3">Anders</td><td>3</td><td></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-08</td><td>1</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-08</td><td>2</td><td colspan="3">Robert</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-01</td><td>1</td><td colspan="3">Robert</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-24</td><td>1</td><td colspan="3">Ruzmik</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td>2026-09-24</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-24</td><td>3</td><td colspan="3">Patrick</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-17</td><td>1</td><td colspan="3">Jon Brewer</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-17</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-17</td><td>3</td><td colspan="3">Bijan</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-03</td><td>1</td><td colspan="3">Lukas</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-08-27</td><td>1</td><td colspan="3">Sara</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-24</td><td>3</td><td colspan="3">Andreas</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-17</td><td>1</td><td colspan="3">Jonael</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-17</td><td>2</td><td colspan="3">Sara</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-17</td><td>3</td><td colspan="3">Andreas</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-10</td><td>1</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-10</td><td>2</td><td colspan="3">Mattias</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-10</td><td>3</td><td colspan="3">Simon</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-10</td><td>4</td><td colspan="3">Albert</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-10</td><td>5</td><td colspan="3">Charlie</td><td>3</td><td></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-03</td><td>1</td><td colspan="3">Jon Brewer</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
 </tbody>
 <tbody>
-<tr><td>6</td><td class="yellow">Jonael</td><td><strong>31</strong></td><td>14</td><td>24</td><td>11</td><td>1</td><td>1</td><td>0,8</td><td>2,2</td><td class="percent40">46%</td><td><details><summary>Matcher</summary></details></td></tr>
+<tr><td>3</td><td class="green"><a href="/p/spelarprofiler/robertk">Robert</a></td><td><strong>42</strong></td><td>14</td><td>30</td><td>18</td><td>2</td><td>1</td><td>1,3</td><td>3</td><td class="percent60">60%</td><td><details><summary>Matcher</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th colspan="3">Motståndare</th><th>Poäng</th><th>Vinst</th><th>Final</th><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-12-09</td><td>1</td><td colspan="3">Linnea</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-12-09</td><td>2</td><td colspan="3">Dan</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-12-09</td><td>3</td><td colspan="3">Bijan</td><td>6</td><td><strong>Vinst</strong></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-12-03</td><td>1</td><td colspan="3">Dennis</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-12-03</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-12-03</td><td>3</td><td colspan="3">Mehmet</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-26</td><td>1</td><td colspan="3">Dennis</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-19</td><td>1</td><td colspan="3">Jon Brewer</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-19</td><td>2</td><td colspan="3">Johan</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-19</td><td>3</td><td colspan="3">Ruzmik</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-12</td><td>1</td><td colspan="3">Zou</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-12</td><td>2</td><td colspan="3">Martin W</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-05</td><td>1</td><td colspan="3">Jon Brewer</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-05</td><td>2</td><td colspan="3">Anders</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-05</td><td>3</td><td colspan="3">Bijan</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-22</td><td>1</td><td colspan="3">Albert</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-15</td><td>1</td><td colspan="3">Patrick</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-15</td><td>2</td><td colspan="3">Dan</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-08</td><td>1</td><td colspan="3">Bijan</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-08</td><td>2</td><td colspan="3">Cilla</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-08</td><td>3</td><td colspan="3">Jonael</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-08</td><td>4</td><td colspan="3">Anders</td><td>3</td><td></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-01</td><td>1</td><td colspan="3">Cilla</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-01</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-01</td><td>3</td><td colspan="3">Mehmet</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-01</td><td>4</td><td colspan="3">Zou</td><td>6</td><td><strong>Vinst</strong></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-24</td><td>1</td><td colspan="3">Charlie</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-24</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-24</td><td>3</td><td colspan="3">Patrick</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-17</td><td>1</td><td colspan="3">Jon Brewer</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-17</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-17</td><td>3</td><td colspan="3">Bijan</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-03</td><td>1</td><td colspan="3">Lukas</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-08-27</td><td>1</td><td colspan="3">Sara</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>4</td><td class="green">Ruzmik</td><td><strong>40</strong></td><td>14</td><td>25</td><td>14</td><td>3</td><td>0</td><td>1</td><td>2,9</td><td class="percent50">56%</td><td><details><summary>Matcher</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th colspan="3">Motståndare</th><th>Poäng</th><th>Vinst</th><th>Final</th><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-12-09</td><td>1</td><td colspan="3">Dan</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-12-03</td><td>1</td><td colspan="3">Zou</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-26</td><td>1</td><td colspan="3">Bijan</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-26</td><td>2</td><td colspan="3">Dan</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-19</td><td>1</td><td colspan="3">Bijan</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-19</td><td>2</td><td colspan="3">Cilla</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-19</td><td>3</td><td colspan="3">Robert</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-19</td><td>4</td><td colspan="3">Mehmet</td><td>6</td><td><strong>Vinst</strong></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-12</td><td>1</td><td colspan="3">Cilla</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-05</td><td>1</td><td colspan="3">Albert</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-05</td><td>2</td><td colspan="3">Zou</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-05</td><td>3</td><td colspan="3">Cilla</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-05</td><td>4</td><td colspan="3">Bijan</td><td>6</td><td><strong>Vinst</strong></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-29</td><td>1</td><td colspan="3">Cilla</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-22</td><td>1</td><td colspan="3">Dan</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-15</td><td>1</td><td colspan="3">Jonael</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-01</td><td>1</td><td colspan="3">Charlie</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-24</td><td>1</td><td colspan="3">Cilla</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-17</td><td>1</td><td colspan="3">Robert R</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-17</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-17</td><td>3</td><td colspan="3">Fredrik</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-17</td><td>4</td><td colspan="3">Andreas</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-17</td><td>5</td><td colspan="3">Bijan</td><td>6</td><td><strong>Vinst</strong></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-10</td><td>1</td><td colspan="3">Zou</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-08-27</td><td>1</td><td colspan="3">Bijan</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-08-27</td><td>2</td><td colspan="3">Patrick</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>5</td><td class="yellow">Anders</td><td><strong>39</strong></td><td>13</td><td>24</td><td>14</td><td>3</td><td>0</td><td>1,1</td><td>3</td><td class="percent50">58%</td><td><details><summary>Matcher</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th colspan="3">Motståndare</th><th>Poäng</th><th>Vinst</th><th>Final</th><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-12-09</td><td>1</td><td colspan="3">Martin W</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-12-09</td><td>2</td><td colspan="3">Bijan</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-12-03</td><td>1</td><td colspan="3">Robert R</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-26</td><td>1</td><td colspan="3">Andreas</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-26</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-26</td><td>3</td><td colspan="3">Zou</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-26</td><td>4</td><td colspan="3">Dennis</td><td>6</td><td><strong>Vinst</strong></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-12</td><td>1</td><td colspan="3">Robert R</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-05</td><td>1</td><td colspan="3">Martin W</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-05</td><td>2</td><td colspan="3">Robert</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-29</td><td>1</td><td colspan="3">Robert R</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-29</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-29</td><td>3</td><td colspan="3">Cilla</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-22</td><td>1</td><td colspan="3">Zou</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-15</td><td>1</td><td colspan="3">Andreas</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-15</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-15</td><td>3</td><td colspan="3">Bijan</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-15</td><td>4</td><td colspan="3">Cilla</td><td>6</td><td><strong>Vinst</strong></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-08</td><td>1</td><td colspan="3">Martin W</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-08</td><td>2</td><td colspan="3">Khatanbaatar Khandsuren</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-08</td><td>3</td><td colspan="3">David A</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-08</td><td>4</td><td colspan="3">Robert</td><td>6</td><td><strong>Vinst</strong></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-24</td><td>1</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-24</td><td>2</td><td colspan="3">Bijan</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-24</td><td>3</td><td colspan="3">Robert R</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-17</td><td>1</td><td colspan="3">Fredrik</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-10</td><td>1</td><td colspan="3">Charlie</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-03</td><td>1</td><td colspan="3">Dan</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>6</td><td class="yellow">Bijan</td><td><strong>35</strong></td><td>16</td><td>29</td><td>13</td><td>0</td><td>3</td><td>0,8</td><td>2,2</td><td class="percent40">45%</td><td><details><summary>Matcher</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th colspan="3">Motståndare</th><th>Poäng</th><th>Vinst</th><th>Final</th><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-12-09</td><td>1</td><td colspan="3">Cilla</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-12-09</td><td>2</td><td colspan="3">Anders</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-12-09</td><td>3</td><td colspan="3">Robert</td><td>3</td><td></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-12-03</td><td>1</td><td colspan="3">Charlie</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-26</td><td>1</td><td colspan="3">Ruzmik</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-19</td><td>1</td><td colspan="3">Ruzmik</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-12</td><td>1</td><td colspan="3">Jonael</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-12</td><td>2</td><td colspan="3">Robert R</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-05</td><td>1</td><td colspan="3">Jonael</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-05</td><td>2</td><td colspan="3">Andreas</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-05</td><td>3</td><td colspan="3">Robert</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-05</td><td>4</td><td colspan="3">Ruzmik</td><td>3</td><td></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-29</td><td>1</td><td colspan="3">Albert</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-29</td><td>2</td><td colspan="3">Jonael</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-22</td><td>1</td><td colspan="3">Fredrik</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-15</td><td>1</td><td colspan="3">Mehmet</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-15</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-15</td><td>3</td><td colspan="3">Anders</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-08</td><td>1</td><td colspan="3">Robert</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-10-01</td><td>1</td><td colspan="3">Mehmet</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-24</td><td>1</td><td colspan="3">Jonael</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-24</td><td>2</td><td colspan="3">Anders</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-17</td><td>1</td><td colspan="3">Mehmet</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-17</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-17</td><td>3</td><td colspan="3">Robert</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-17</td><td>4</td><td colspan="3">Albert</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-17</td><td>5</td><td colspan="3">Ruzmik</td><td>3</td><td></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-10</td><td>1</td><td colspan="3">Mehmet</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-03</td><td>1</td><td colspan="3">Simon</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-03</td><td>2</td><td colspan="3">Jonael</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-08-27</td><td>1</td><td colspan="3">Ruzmik</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td>7</td><td class="yellow">Jonael</td><td><strong>31</strong></td><td>14</td><td>24</td><td>11</td><td>1</td><td>1</td><td>0,8</td><td>2,2</td><td class="percent40">46%</td><td><details><summary>Matcher</summary></details></td></tr>
 <tr><td></td><th>Datum</th><th>Rond</th><th colspan="3">Motståndare</th><th>Poäng</th><th>Vinst</th><th>Final</th><td></td><td></td><td></td></tr>
 <tr class="shaded"><td></td><td>2026-12-03</td><td>1</td><td colspan="3">Mattias</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td>2026-11-19</td><td>1</td><td colspan="3">Mehmet</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
@@ -241,38 +285,6 @@ visibility: public
 <tr class="shaded"><td></td><td>2026-09-03</td><td>4</td><td colspan="3">Jonael</td><td>6</td><td><strong>Vinst</strong></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
 <tr><td></td><td>2026-08-27</td><td>1</td><td colspan="3">Mehmet</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td>2026-08-27</td><td>2</td><td colspan="3">Sara</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-</tbody>
-<tbody>
-<tr><td>8</td><td class="yellow">Bijan</td><td><strong>30</strong></td><td>15</td><td>26</td><td>11</td><td>0</td><td>2</td><td>0,7</td><td>2</td><td class="percent40">42%</td><td><details><summary>Matcher</summary></details></td></tr>
-<tr><td></td><th>Datum</th><th>Rond</th><th colspan="3">Motståndare</th><th>Poäng</th><th>Vinst</th><th>Final</th><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-12-03</td><td>1</td><td colspan="3">Charlie</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-26</td><td>1</td><td colspan="3">Ruzmik</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-19</td><td>1</td><td colspan="3">Ruzmik</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-12</td><td>1</td><td colspan="3">Jonael</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-12</td><td>2</td><td colspan="3">Robert R</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-05</td><td>1</td><td colspan="3">Jonael</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-05</td><td>2</td><td colspan="3">Andreas</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-05</td><td>3</td><td colspan="3">Robert</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-05</td><td>4</td><td colspan="3">Ruzmik</td><td>3</td><td></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-29</td><td>1</td><td colspan="3">Albert</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-29</td><td>2</td><td colspan="3">Jonael</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-22</td><td>1</td><td colspan="3">Fredrik</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-15</td><td>1</td><td colspan="3">Mehmet</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-15</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-15</td><td>3</td><td colspan="3">Anders</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-08</td><td>1</td><td colspan="3">Robert</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-10-01</td><td>1</td><td colspan="3">Mehmet</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-24</td><td>1</td><td colspan="3">Jonael</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-24</td><td>2</td><td colspan="3">Anders</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-17</td><td>1</td><td colspan="3">Mehmet</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-17</td><td>2</td><td colspan="3">Bye</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-17</td><td>3</td><td colspan="3">Robert</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-17</td><td>4</td><td colspan="3">Albert</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-17</td><td>5</td><td colspan="3">Ruzmik</td><td>3</td><td></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-10</td><td>1</td><td colspan="3">Mehmet</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-03</td><td>1</td><td colspan="3">Simon</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-03</td><td>2</td><td colspan="3">Jonael</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-08-27</td><td>1</td><td colspan="3">Ruzmik</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
 </tbody>
 <tbody>
 <tr><td>9</td><td class="yellow">Zou</td><td><strong>29</strong></td><td>13</td><td>25</td><td>12</td><td>0</td><td>2</td><td>0,9</td><td>2,2</td><td class="percent40">48%</td><td><details><summary>Matcher</summary></details></td></tr>
@@ -444,7 +456,21 @@ visibility: public
 <tr><td></td><td>2026-08-27</td><td>3</td><td colspan="3">Jonael</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
 </tbody>
 <tbody>
-<tr><td>16</td><td>Dennis</td><td><strong>10</strong></td><td>4</td><td>8</td><td>4</td><td>0</td><td>1</td><td>1</td><td>2,5</td><td class="percent50">50%</td><td><details><summary>Matcher</summary></details></td></tr>
+<tr><td>16</td><td>Martin W</td><td><strong>10</strong></td><td>8</td><td>10</td><td>2</td><td>0</td><td>0</td><td>0,2</td><td>1,2</td><td class="percent20">20%</td><td><details><summary>Matcher</summary></details></td></tr>
+<tr><td></td><th>Datum</th><th>Rond</th><th colspan="3">Motståndare</th><th>Poäng</th><th>Vinst</th><th>Final</th><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-12-09</td><td>1</td><td colspan="3">Anders</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-12-03</td><td>1</td><td colspan="3">Mehmet</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-19</td><td>1</td><td colspan="3">Johan</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-12</td><td>1</td><td colspan="3">Mehmet</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-12</td><td>2</td><td colspan="3">Robert</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-11-12</td><td>3</td><td colspan="3">Cilla</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-11-05</td><td>1</td><td colspan="3">Anders</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-10-08</td><td>1</td><td colspan="3">Anders</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-09-17</td><td>1</td><td colspan="3">Albert</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-09-10</td><td>1</td><td colspan="3">Jon Brewer</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody>
+<tbody>
+<tr><td></td><td>Dennis</td><td><strong>10</strong></td><td>4</td><td>8</td><td>4</td><td>0</td><td>1</td><td>1</td><td>2,5</td><td class="percent50">50%</td><td><details><summary>Matcher</summary></details></td></tr>
 <tr><td></td><th>Datum</th><th>Rond</th><th colspan="3">Motståndare</th><th>Poäng</th><th>Vinst</th><th>Final</th><td></td><td></td><td></td></tr>
 <tr class="shaded"><td></td><td>2026-12-03</td><td>1</td><td colspan="3">Robert</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td></td><td>2026-11-26</td><td>1</td><td colspan="3">Robert</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
@@ -457,20 +483,7 @@ visibility: public
 <tr><td></td><td>2026-09-17</td><td>3</td><td colspan="3">Albert</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
 </tbody>
 <tbody>
-<tr><td>17</td><td>Martin W</td><td><strong>9</strong></td><td>7</td><td>9</td><td>2</td><td>0</td><td>0</td><td>0,3</td><td>1,3</td><td class="percent20">22%</td><td><details><summary>Matcher</summary></details></td></tr>
-<tr><td></td><th>Datum</th><th>Rond</th><th colspan="3">Motståndare</th><th>Poäng</th><th>Vinst</th><th>Final</th><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-12-03</td><td>1</td><td colspan="3">Mehmet</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-19</td><td>1</td><td colspan="3">Johan</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-12</td><td>1</td><td colspan="3">Mehmet</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-12</td><td>2</td><td colspan="3">Robert</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-11-12</td><td>3</td><td colspan="3">Cilla</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-11-05</td><td>1</td><td colspan="3">Anders</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-10-08</td><td>1</td><td colspan="3">Anders</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td></td><td>2026-09-17</td><td>1</td><td colspan="3">Albert</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-09-10</td><td>1</td><td colspan="3">Jon Brewer</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
-</tbody>
-<tbody>
-<tr><td></td><td>Sara</td><td><strong>9</strong></td><td>4</td><td>9</td><td>5</td><td>0</td><td>0</td><td>1,2</td><td>2,2</td><td class="percent50">56%</td><td><details><summary>Matcher</summary></details></td></tr>
+<tr><td>18</td><td>Sara</td><td><strong>9</strong></td><td>4</td><td>9</td><td>5</td><td>0</td><td>0</td><td>1,2</td><td>2,2</td><td class="percent50">56%</td><td><details><summary>Matcher</summary></details></td></tr>
 <tr><td></td><th>Datum</th><th>Rond</th><th colspan="3">Motståndare</th><th>Poäng</th><th>Vinst</th><th>Final</th><td></td><td></td><td></td></tr>
 <tr class="shaded"><td></td><td>2026-10-22</td><td>1</td><td colspan="3">Mehmet</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
 <tr class="shaded"><td></td><td>2026-10-22</td><td>2</td><td colspan="3">Fredrik</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
@@ -507,12 +520,13 @@ visibility: public
 <tr><td></td><td>2026-09-10</td><td>1</td><td colspan="3">Albert</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
 </tbody>
 <tbody>
-<tr><td>21</td><td>Linnea</td><td><strong>6</strong></td><td>1</td><td>4</td><td>3</td><td>0</td><td>1</td><td>3</td><td>6</td><td class="percent70">75%</td><td><details><summary>Matcher</summary></details></td></tr>
+<tr><td></td><td>Linnea</td><td><strong>7</strong></td><td>2</td><td>5</td><td>3</td><td>0</td><td>1</td><td>1,5</td><td>3,5</td><td class="percent60">60%</td><td><details><summary>Matcher</summary></details></td></tr>
 <tr><td></td><th>Datum</th><th>Rond</th><th colspan="3">Motståndare</th><th>Poäng</th><th>Vinst</th><th>Final</th><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-08-27</td><td>1</td><td colspan="3">Simon</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-08-27</td><td>2</td><td colspan="3">Jon Brewer</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-08-27</td><td>3</td><td colspan="3">Sara</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
-<tr class="shaded"><td></td><td>2026-08-27</td><td>4</td><td colspan="3">Jonael</td><td>3</td><td></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
+<tr class="shaded"><td></td><td>2026-12-09</td><td>1</td><td colspan="3">Robert</td><td>1</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-08-27</td><td>1</td><td colspan="3">Simon</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-08-27</td><td>2</td><td colspan="3">Jon Brewer</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-08-27</td><td>3</td><td colspan="3">Sara</td><td>1</td><td><strong>Vinst</strong></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td>2026-08-27</td><td>4</td><td colspan="3">Jonael</td><td>3</td><td></td><td><strong>Final</strong></td><td></td><td></td><td></td></tr>
 </tbody>
 <tbody>
 <tr><td>22</td><td>Gal</td><td><strong>5</strong></td><td>3</td><td>5</td><td>2</td><td>0</td><td>0</td><td>0,7</td><td>1,7</td><td class="percent40">40%</td><td><details><summary>Matcher</summary></details></td></tr>
@@ -603,7 +617,7 @@ visibility: public
 <div class="panel">
 <h3>Förklaring</h3>
 <table>
-<tr><td>T</td><td>Spelade torsdagsturneringar, av totalt 15</td></tr>
+<tr><td>T</td><td>Spelade torsdagsturneringar, av totalt 16</td></tr>
 <tr><td>M</td><td>Antal spelade matcher</td></tr>
 <tr><td>V</td><td>Antal vunna matcher</td></tr>
 <tr><td>1:a</td><td>Antal turneringsvinster</td></tr>

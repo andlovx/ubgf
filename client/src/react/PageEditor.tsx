@@ -50,6 +50,16 @@ function savedMode(): EditorMode {
   }
 }
 
+/**
+ * Whether the text has a `div` around part of it, such as Arkiv's news list. The
+ * formatted editor shows such text without complaint but writes it back changed
+ * (the first heading inside the `div` joins it and stops being a heading), so such
+ * text is only edited as Markdown.
+ */
+function hasBlockHtml(markdown: string): boolean {
+  return /^\s*<div[\s>]/m.test(markdown);
+}
+
 const MONOSPACE = 'ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
 
 /** Edits the page `slug`, or creates a new page when no slug is given. */
@@ -72,6 +82,10 @@ export function PageEditor({ slug }: { slug?: string }) {
   const [notice, setNotice] = useState<string | null>(null);
 
   function chooseMode(next: EditorMode) {
+    if (next === 'rich' && hasBlockHtml(markdown)) {
+      showSource();
+      return;
+    }
     setMode(next);
     setNotice(null);
     // The preview belongs to the Markdown mode; the formatted editor is its own preview.
@@ -106,6 +120,7 @@ export function PageEditor({ slug }: { slug?: string }) {
         setVisibility(page.visibility);
         setMarkdown(page.markdown);
         setRedirect(page.redirect ?? '');
+        if (savedMode() === 'rich' && hasBlockHtml(page.markdown)) showSource();
         setLoading(false);
       },
       (err: unknown) => {
@@ -117,7 +132,7 @@ export function PageEditor({ slug }: { slug?: string }) {
     return () => {
       cancelled = true;
     };
-  }, [slug]);
+  }, [slug, showSource]);
 
   const targetSlug = slug ?? newSlug.trim();
   const pagePath = targetSlug === settings.home_page ? '/' : `/p/${targetSlug}`;

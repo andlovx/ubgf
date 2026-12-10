@@ -2,7 +2,7 @@
 title: Historik
 visibility: public
 ---
-## Rankinghistorik UBGF <span class="muted">per 2026-12-03</span>
+## Rankinghistorik UBGF <span class="muted">per 2026-12-09</span>
 
 Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+ om vinst, - om förlust) och sedan en procentsiffra som visar hur många procent av matcherna man måste vinna mot sin motståndare för att bibehålla rankingskillnaden. Om matchen har filmats följer även en länk till den streamade matchen på Youtube. Om matchen har analyserats med [eXtreme Gammon](http://www.extremegammon.com/) följer spelarnas PR (Performance Rating, lägre = bättre), vinnarens först.
 
@@ -15,7 +15,14 @@ Efter namnet visas den nya rankingen, därefter hur mycket rankingen ändrats (+
 <tr><th>Datum</th><th>Turnering</th><th align="center">Omgång</th><th align="center">Längd</th><th>Vinnare</th><th>Förlorare</th></tr>
 </thead>
 <tbody>
-<tr><td>2026-12-03</td><td><a href="/p/turneringar/2026-2026-12-03-1830-torsdagsturnering">UBGF torsdagsturnering HT #15</a></td><td align="center">1</td><td align="center">7</td><td>Dan 1602,51 <span class="up">+6,22</span> (42%)</td><td><a href="/p/spelarprofiler/johan">Johan</a> 1706,35 <span class="down">-6,22</span> (58%)</td></tr>
+<tr><td>2026-12-09</td><td><a href="/p/turneringar/2026-2026-12-09-1830-onsdagsturnering">UBGF onsdagsturnering HT #16</a></td><td align="center">1</td><td align="center">7</td><td><a href="/p/spelarprofiler/robertk">Robert</a> 1586,21 <span class="up">+4,08</span> (62%)</td><td>Linnea 1424,49 <span class="down">-4,08</span> (38%)</td></tr>
+<tr><td>2026-12-09</td><td><a href="/p/turneringar/2026-2026-12-09-1830-onsdagsturnering">UBGF onsdagsturnering HT #16</a></td><td align="center">1</td><td align="center">7</td><td>Dan 1604,24 <span class="up">+4,2</span> (61%)</td><td>Ruzmik 1458,2 <span class="down">-4,2</span> (39%)</td></tr>
+<tr><td>2026-12-09</td><td><a href="/p/turneringar/2026-2026-12-09-1830-onsdagsturnering">UBGF onsdagsturnering HT #16</a></td><td align="center">1</td><td align="center">7</td><td>Anders 1414,58 <span class="up">+5,57</span> (48%)</td><td>Martin W 1437,66 <span class="down">-5,57</span> (52%)</td></tr>
+<tr><td>2026-12-09</td><td><a href="/p/turneringar/2026-2026-12-09-1830-onsdagsturnering">UBGF onsdagsturnering HT #16</a></td><td align="center">1</td><td align="center">7</td><td>Bijan 1479,39 <span class="up">+5,3</span> (51%)</td><td><a href="/p/spelarprofiler/cilla">Cilla</a> 1470,12 <span class="down">-5,3</span> (49%)</td></tr>
+<tr><td>2026-12-09</td><td><a href="/p/turneringar/2026-2026-12-09-1830-onsdagsturnering">UBGF onsdagsturnering HT #16</a></td><td align="center">2</td><td align="center">7</td><td><a href="/p/spelarprofiler/robertk">Robert</a> 1591,65 <span class="up">+5,44</span> (50%)</td><td>Dan 1598,8 <span class="down">-5,44</span> (50%)</td></tr>
+<tr><td>2026-12-09</td><td><a href="/p/turneringar/2026-2026-12-09-1830-onsdagsturnering">UBGF onsdagsturnering HT #16</a></td><td align="center">2</td><td align="center">7</td><td>Bijan 1484,16 <span class="up">+4,77</span> (56%)</td><td>Anders 1409,81 <span class="down">-4,77</span> (44%)</td></tr>
+<tr><td>2026-12-09</td><td><a href="/p/turneringar/2026-2026-12-09-1830-onsdagsturnering">UBGF onsdagsturnering HT #16</a></td><td align="center">3</td><td align="center">7</td><td><a href="/p/spelarprofiler/robertk">Robert</a> 1596,08 <span class="up">+4,43</span> (59%)</td><td>Bijan 1479,73 <span class="down">-4,43</span> (41%)</td></tr>
+<tr class="next"><td>2026-12-03</td><td><a href="/p/turneringar/2026-2026-12-03-1830-torsdagsturnering">UBGF torsdagsturnering HT #15</a></td><td align="center">1</td><td align="center">7</td><td>Dan 1602,51 <span class="up">+6,22</span> (42%)</td><td><a href="/p/spelarprofiler/johan">Johan</a> 1706,35 <span class="down">-6,22</span> (58%)</td></tr>
 <tr><td>2026-12-03</td><td><a href="/p/turneringar/2026-2026-12-03-1830-torsdagsturnering">UBGF torsdagsturnering HT #15</a></td><td align="center">1</td><td align="center">7</td><td><a href="/p/spelarprofiler/cilla">Cilla</a> 1479,73 <span class="up">+5,23</span> (51%)</td><td>Jon Brewer 1461,67 <span class="down">-5,23</span> (49%)</td></tr>
 <tr><td>2026-12-03</td><td><a href="/p/turneringar/2026-2026-12-03-1830-torsdagsturnering">UBGF torsdagsturnering HT #15</a></td><td align="center">1</td><td align="center">7</td><td><a href="/p/spelarprofiler/mattias">Mattias</a> 1477,86 <span class="up">+5,51</span> (49%)</td><td>Jonael 1493,44 <span class="down">-5,51</span> (51%)</td></tr>
 <tr><td>2026-12-03</td><td><a href="/p/turneringar/2026-2026-12-03-1830-torsdagsturnering">UBGF torsdagsturnering HT #15</a></td><td align="center">1</td><td align="center">7</td><td>Zou 1411,34 <span class="up">+5,79</span> (46%)</td><td>Ruzmik 1462,4 <span class="down">-5,79</span> (54%)</td></tr>

@@ -141,11 +141,12 @@ export function PageView({ slug, home }: { slug: string; home?: boolean }) {
             <Chip label={VISIBILITY_NAMES[page.visibility]} size="small" variant="outlined" />
             <Button
               component={Link}
-              to={`/edit/${page.slug}`}
+              // The home page only shows the latest news, which are written on Arkiv.
+              to={home ? '/edit/arkiv' : `/edit/${page.slug}`}
               size="small"
               startIcon={<EditOutlined />}
             >
-              Redigera
+              {home ? 'Redigera nyheter' : 'Redigera'}
             </Button>
           </Stack>
         )}
