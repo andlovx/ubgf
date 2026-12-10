@@ -14,11 +14,15 @@ interface CacheEntry {
   page: Page;
   /** The pages it shows part of (a `nyheter` block), with their mtimes when it was rendered. */
   includes: { slug: string; mtimeMs: number | undefined }[];
+  /** The oldest year of news it shows (the setting), when it was rendered. */
+  newsUntil: string;
 }
 
 /**
  * A fenced block with the language `nyheter` shows the latest news from a list
- * of news in sections (the page Arkiv): the first section, without its heading.
+ * of news in sections (the page Arkiv): the first section, without its heading,
+ * and the sections after it down to the one the setting `home_news_until` names,
+ * each under its heading.
  * The block may name the page; it is `arkiv` when it is empty. So the home page
  * shows this year's news while they are written in one place, Arkiv.
  */
@@ -49,6 +53,8 @@ export class PageStore {
   constructor(
     private readonly dir: string,
     readonly renderer = new MarkdownRenderer(),
+    /** The oldest section of news the home page shows (`home_news_until`); empty: only the latest. */
+    private readonly newsUntil: () => string = () => '',
   ) {}
 
   static isValidSlug(slug: string): boolean {
@@ -93,19 +99,24 @@ export class PageStore {
     }
 
     const cached = this.cache.get(slug);
-    if (cached?.mtimeMs === mtimeMs && (await this.unchanged(cached.includes))) {
+    const newsUntil = this.newsUntil();
+    if (
+      cached?.mtimeMs === mtimeMs &&
+      cached.newsUntil === newsUntil &&
+      (await this.unchanged(cached.includes))
+    ) {
       return cached.page;
     }
 
     const source = PageFile.parse(await fs.readFile(file, 'utf8'), slug);
-    const { markdown, includes } = await this.withNews(source.markdown);
+    const { markdown, includes } = await this.withNews(source.markdown, newsUntil);
     const page: Page = {
       slug,
       ...source,
       html: this.renderer.render(markdown),
       updatedAt: new Date(mtimeMs).toISOString(),
     };
-    this.cache.set(slug, { mtimeMs, page, includes });
+    this.cache.set(slug, { mtimeMs, page, includes, newsUntil });
     return page;
   }
 
@@ -125,12 +136,15 @@ export class PageStore {
   }
 
   /**
-   * Replaces a `nyheter` block with the first section of the news on the page it
-   * names, if that page is public. Only the Markdown that is rendered changes:
-   * the page's own source keeps the block, so the editor shows it as written.
+   * Replaces a `nyheter` block with the news on the page it names, if that page is
+   * public: its first section, then those after it down to the section `until`
+   * (if it has one by that name), each under its heading, and then a link to the
+   * section after the last shown. Only the Markdown that is rendered changes: the
+   * page's own source keeps the block, so the editor shows it as written.
    */
   private async withNews(
     markdown: string,
+    until: string,
   ): Promise<{ markdown: string; includes: CacheEntry['includes'] }> {
     const block = NEWS_BLOCK.exec(markdown);
     if (!block) return { markdown, includes: [] };
@@ -140,37 +154,42 @@ export class PageStore {
     let news = '';
     if (mtimeMs !== undefined) {
       const source = PageFile.parse(await fs.readFile(this.file(slug), 'utf8'), slug);
-      if (source.visibility === 'public') {
-        news = PageStore.firstSection(source.markdown);
-        // Then a link to the year before, chosen on the page of news (NewsSections' `?ar=`).
-        const older = PageStore.secondHeading(source.markdown);
-        if (older) {
-          const href = `/p/${slug}?ar=${encodeURIComponent(older)}`;
-          news += `\n\n<p class="older"><a href="${href}">Äldre nyheter →</a></p>`;
-        }
-      }
+      if (source.visibility === 'public') news = PageStore.latestNews(slug, source.markdown, until);
     }
     return { markdown: markdown.replace(NEWS_BLOCK, () => news), includes: [{ slug, mtimeMs }] };
   }
 
-  /** The first section of a news list: what follows its first `###` heading, up to the next. */
-  static firstSection(markdown: string): string {
-    const lines = markdown.split('\n');
-    const start = lines.findIndex((line) => line.startsWith('### '));
-    if (start < 0) return '';
-    const rest = lines.slice(start + 1);
-    const end = rest.findIndex((line) => line.startsWith('### ') || line.trim() === '</div>');
-    return (end < 0 ? rest : rest.slice(0, end)).join('\n').trim();
+  /** The news of the page `slug` the home page shows, as described at `withNews`. */
+  static latestNews(slug: string, markdown: string, until: string): string {
+    const sections = PageStore.sections(markdown);
+    if (sections.length === 0) return '';
+    const last = Math.max(
+      0,
+      sections.findIndex((section) => section.name === until.trim()),
+    );
+    const parts = sections
+      .slice(0, last + 1)
+      .map((section, index) =>
+        index === 0 ? section.body : `### ${section.name}\n\n${section.body}`,
+      );
+    // Then a link to the section after, chosen on the page of news (NewsSections' `?ar=`).
+    const older = sections[last + 1];
+    if (older) {
+      const href = `/p/${slug}?ar=${encodeURIComponent(older.name)}`;
+      parts.push(`<p class="older"><a href="${href}">Äldre nyheter →</a></p>`);
+    }
+    return parts.join('\n\n');
   }
 
-  /** The name of a news list's second section (its second `###` heading), if it has one. */
-  static secondHeading(markdown: string): string | undefined {
-    const headings: string[] = [];
+  /** The sections of a news list: each `###` heading's text and what follows it, up to the next. */
+  static sections(markdown: string): { name: string; body: string }[] {
+    const sections: { name: string; lines: string[] }[] = [];
     for (const line of markdown.split('\n')) {
       if (line.trim() === '</div>') break;
-      if (line.startsWith('### ')) headings.push(line.slice(4).trim());
+      if (line.startsWith('### ')) sections.push({ name: line.slice(4).trim(), lines: [] });
+      else sections.at(-1)?.lines.push(line);
     }
-    return headings[1];
+    return sections.map(({ name, lines }) => ({ name, body: lines.join('\n').trim() }));
   }
 
   async list(): Promise<Page[]> {

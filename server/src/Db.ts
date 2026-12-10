@@ -66,6 +66,12 @@ export const SETTING_DEFAULTS = {
    * through links on other pages.
    */
   hidden_pages: '',
+  /**
+   * The oldest section of Arkiv's news (a year, such as '2025') the home page shows,
+   * from the latest down ("Nyheter på startsidan till och med" under Admin); empty
+   * shows only the latest.
+   */
+  home_news_until: '',
 } as const;
 
 export type SettingKey = keyof typeof SETTING_DEFAULTS;

@@ -231,7 +231,9 @@ describe('PageStore', () => {
     expect(home!.html).toContain('First');
     expect(home!.html).not.toContain('Old news');
     expect(home!.html).not.toContain('2026');
-    expect(home!.html).toContain('<p class="older"><a href="/p/arkiv?ar=2025">Äldre nyheter →</a></p>');
+    expect(home!.html).toContain(
+      '<p class="older"><a href="/p/arkiv?ar=2025">Äldre nyheter →</a></p>',
+    );
     expect(home!.markdown).toBe('```nyheter\n```');
 
     // A later change to Arkiv shows on the home page too.
@@ -251,6 +253,28 @@ describe('PageStore', () => {
     // News from a page not everyone may read is not shown.
     await store.save('arkiv', { title: 'Arkiv', visibility: 'users', markdown: news('Secret') });
     expect((await store.get('index'))!.html).not.toContain('Secret');
+  });
+
+  it('shows the news down to the year the setting names, each year after the first under its heading', async () => {
+    let until = '2025';
+    const pages = new PageStore(dir, undefined, () => until);
+    const markdown =
+      '<div class="news">\n\n### 2026\n\nNew\n\n### 2025\n\nLast year\n\n### 2024\n\nOld\n\n</div>';
+    await pages.save('arkiv', { title: 'Arkiv', visibility: 'public', markdown });
+    await pages.save('index', { title: 'Hem', visibility: 'public', markdown: '```nyheter\n```' });
+
+    let html = (await pages.get('index'))!.html;
+    expect(html).toContain('New');
+    expect(html).toMatch(/<h3[^>]*>2025<\/h3>/);
+    expect(html).toContain('Last year');
+    expect(html).not.toContain('Old');
+    expect(html).toContain('href="/p/arkiv?ar=2024"');
+
+    // A year Arkiv does not have shows only the latest; a changed setting renders the page again.
+    until = '1999';
+    html = (await pages.get('index'))!.html;
+    expect(html).not.toContain('Last year');
+    expect(html).toContain('href="/p/arkiv?ar=2025"');
   });
 
   it('keeps pages in sub directories', async () => {

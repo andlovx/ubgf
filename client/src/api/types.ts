@@ -59,6 +59,8 @@ export interface Settings {
   footer_menu: string;
   /** Slugs of pages left out of the menus, comma-separated. */
   hidden_pages: string;
+  /** The oldest year of Arkiv's news the home page shows; empty: only the latest. */
+  home_news_until: string;
 }
 
 export interface PageSummary {
