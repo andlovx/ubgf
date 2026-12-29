@@ -8,15 +8,19 @@ import { Snowfall } from '../snow/Snowfall';
  * silhouette of Uppsala (`data-snow="sticky"`) also catches every flake that reaches it.
  */
 function surfaces() {
-  const found: { element: HTMLElement; ground: boolean; landing: number }[] = [];
+  const found: Parameters<Snowfall['setSurfaces']>[0] = [];
   document.querySelectorAll<HTMLElement>('.markdown img').forEach((element) => {
-    found.push({ element, ground: false, landing: 0 });
+    found.push({ element, ground: false, landing: 0, layer: null });
   });
   document.querySelectorAll<HTMLElement>('[data-snow="sticky"]').forEach((element) => {
-    found.push({ element, ground: false, landing: 1 });
+    // The canvas over the silhouette, where the snow lying on it is drawn (react/Footer.tsx).
+    const layer = element.parentElement?.querySelector<HTMLCanvasElement>(
+      'canvas[data-snow="layer"]',
+    );
+    found.push({ element, ground: false, landing: 1, layer: layer ?? null });
   });
   document.querySelectorAll<HTMLElement>('[data-snow="ground"]').forEach((element) => {
-    found.push({ element, ground: true, landing: 0 });
+    found.push({ element, ground: true, landing: 0, layer: null });
   });
   return found;
 }
@@ -71,6 +75,7 @@ export function Snow() {
       window.removeEventListener('scroll', redraw);
       window.clearInterval(finding);
       cancelAnimationFrame(request);
+      snow.clearLayers();
     };
   }, [theme]);
 
@@ -86,8 +91,8 @@ export function Snow() {
       {/* The sky with the comets, behind the page's content (which App lifts above it). */}
       <canvas ref={sky} aria-hidden style={{ ...layer, zIndex: 0 }} />
       {/* The snow: below the header (appBar), so no snow falls over it, and below menus
-          and dialogs. */}
-      <canvas ref={canvas} aria-hidden style={{ ...layer, zIndex: theme.zIndex.appBar - 1 }} />
+          and dialogs. The footer lies between the two, in front of the falling snow. */}
+      <canvas ref={canvas} aria-hidden style={{ ...layer, zIndex: theme.zIndex.appBar - 2 }} />
     </>
   );
 }

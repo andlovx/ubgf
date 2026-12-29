@@ -1,4 +1,5 @@
 import Box from '@mui/material/Box';
+import { SnowSurface } from '../snow/SnowSurface';
 import { useTown } from './useTown';
 
 /**
@@ -12,8 +13,16 @@ export function Footer() {
   if (!town) return null;
 
   return (
-    // Above the sky behind the snow (react/Snow.tsx), so comets pass behind it.
-    <Box component="footer" sx={{ position: 'relative', zIndex: 1, mt: { xs: 2, md: 6 } }}>
+    // Above the sky and the falling snow (react/Snow.tsx), so both pass behind the town,
+    // also while the page bounces at its end; below the header.
+    <Box
+      component="footer"
+      sx={{
+        position: 'relative',
+        zIndex: (theme) => theme.zIndex.appBar - 1,
+        mt: { xs: 2, md: 6 },
+      }}
+    >
       <Box
         component="img"
         src="/images/uppsala-silhouette.svg"
@@ -30,6 +39,20 @@ export function Footer() {
           minHeight: 140,
           objectFit: 'cover',
           objectPosition: 'center bottom',
+        }}
+      />
+      {/* The snow lying on the silhouette. It is here and not in the window's layer of
+          falling snow so that it moves with the silhouette when the page bounces. */}
+      <canvas
+        data-snow="layer"
+        aria-hidden
+        style={{
+          position: 'absolute',
+          left: 0,
+          top: -SnowSurface.LAYER_MARGIN,
+          width: '100%',
+          height: `calc(100% + ${SnowSurface.LAYER_MARGIN}px)`,
+          pointerEvents: 'none',
         }}
       />
     </Box>

@@ -9,6 +9,9 @@
  * Positions are CSS pixels in the window, like the flakes.
  */
 export class SnowSurface {
+  /** How far the layer reaches above the element, for flakes lying on its highest point. */
+  static readonly LAYER_MARGIN = 8;
+
   /** Columns whose alpha is at or below this count as empty. */
   static readonly SOLID_ALPHA = 40;
 
@@ -26,6 +29,12 @@ export class SnowSurface {
     readonly ground: boolean,
     /** The share of the flakes reaching the edge that land on it; the rest pass behind. */
     readonly landing: number,
+    /**
+     * The canvas the landed flakes are drawn on. It belongs to the page, over the element,
+     * so the browser moves both together, also in the bounce at the end of the page, which
+     * scripts cannot see.
+     */
+    readonly layer: HTMLCanvasElement | null = null,
   ) {
     this.box = element.getBoundingClientRect();
     this.known = ground;
@@ -57,6 +66,20 @@ export class SnowSurface {
       this.measured = key;
       this.measure(this.element);
     }
+  }
+
+  /** Empties the layer, fitted to the element, and gives what to draw on it with. */
+  clearLayer(ratio: number): CanvasRenderingContext2D | null {
+    if (!this.layer) return null;
+    const width = Math.round(this.box.width * ratio);
+    const height = Math.round((this.box.height + SnowSurface.LAYER_MARGIN) * ratio);
+    // Setting the size allocates the canvas anew, so only when it has changed.
+    if (this.layer.width !== width) this.layer.width = width;
+    if (this.layer.height !== height) this.layer.height = height;
+    const context = this.layer.getContext('2d');
+    context?.setTransform(1, 0, 0, 1, 0, 0);
+    context?.clearRect(0, 0, width, height);
+    return context;
   }
 
   /** The window y of the upper edge at window x, or undefined where there is nothing. */

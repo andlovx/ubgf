@@ -43,7 +43,8 @@ interface Lying {
  * changes direction. Flakes do not show through the surfaces on the page
  * (pictures and the ground). A surface can catch flakes on its upper edge
  * (the silhouette of Uppsala catches all); they slide slowly down any slope
- * there and melt after a while. Three seconds after the start a shooting
+ * there and melt after a while, drawn on the surface's own layer, which moves
+ * with the page. Three seconds after the start a shooting
  * star, and then every 5 to 12 seconds a shooting star or a comet, glides
  * across the sky behind the page's content (`Comet`), on a second canvas
  * that lies behind it. Both canvases cover the window; the caller sizes them
@@ -101,11 +102,18 @@ export class Snowfall {
   ) {}
 
   /** The surfaces on the page now; ones already known keep what they have measured. */
-  setSurfaces(elements: { element: HTMLElement; ground: boolean; landing: number }[]): void {
+  setSurfaces(
+    elements: {
+      element: HTMLElement;
+      ground: boolean;
+      landing: number;
+      layer: HTMLCanvasElement | null;
+    }[],
+  ): void {
     this.surfaces = elements.map(
-      ({ element, ground, landing }) =>
+      ({ element, ground, landing, layer }) =>
         this.surfaces.find((surface) => surface.element === element) ??
-        new SnowSurface(element, ground, landing),
+        new SnowSurface(element, ground, landing, layer),
     );
     this.lying = this.lying.filter((lying) => this.surfaces.includes(lying.surface));
   }
@@ -170,6 +178,11 @@ export class Snowfall {
     this.draw();
   }
 
+  /** Empties the surfaces' layers, which stay on the page when the snow is gone. */
+  clearLayers(): void {
+    for (const surface of this.surfaces) surface.clearLayer(this.ratio);
+  }
+
   draw(): void {
     const context = this.canvas.getContext('2d');
     if (!context) return;
@@ -187,19 +200,18 @@ export class Snowfall {
       if (this.surfaces.some((surface) => surface.hides(x, flake.y))) continue;
       this.paint(context, flake, x, flake.y, flake.opacity);
     }
+    const layers = new Map(
+      this.surfaces.map((surface) => [surface, surface.clearLayer(this.ratio)] as const),
+    );
     for (const lying of this.lying) {
+      const layer = layers.get(lying.surface);
+      if (!layer) continue;
       const edge = lying.surface.edgeAt(lying.surface.left + lying.along);
       if (edge === undefined) continue;
       const melting = Math.min(1, (lying.life - lying.age) / Snowfall.MELT);
       // The flake rests on the edge, a little sunk into it.
-      const y = edge - lying.flake.size * 0.25;
-      this.paint(
-        context,
-        lying.flake,
-        lying.surface.left + lying.along,
-        y,
-        lying.flake.opacity * melting,
-      );
+      const y = edge - lying.surface.top + SnowSurface.LAYER_MARGIN - lying.flake.size * 0.25;
+      this.paint(layer, lying.flake, lying.along, y, lying.flake.opacity * melting);
     }
   }
 
