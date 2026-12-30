@@ -83,6 +83,8 @@ RESULTS_DIR=/var/lib/ubgf/results
 
 `NODE_ENV=production` is set by the service in the next step. It makes the server serve the built client and require the session secret.
 
+The server reads `.env` only when it starts. After changing it, restart the site (`sudo systemctl restart ubgf`); until then the old values stay in effect. The journal shows what a start found: it warns, for example, when no login provider is configured.
+
 ### 3. Login providers
 
 A provider is offered on the login page when both its values are set. Register the site with each provider you want, and give it this callback address:
@@ -116,6 +118,8 @@ Restart=on-failure
 WantedBy=multi-user.target
 ```
 
+`ExecStart` must name the `node` program by its full path, since systemd does not search your `PATH`. `/usr/bin/node` is where a distribution's package or NodeSource puts it; if you installed Node another way, such as unpacking it under `/opt`, use the path `command -v node` prints. With the wrong path the service fails at once with status `203/EXEC`.
+
 ```sh
 sudo systemctl daemon-reload
 sudo systemctl enable --now ubgf
@@ -125,9 +129,13 @@ curl -s http://localhost:3000/api/me     # {"user":null,"providers":["google","f
 
 The server reads `/srv/ubgf/.env` itself. On its first start it creates the database. It logs to the journal (`journalctl -u ubgf`), and warns there at startup when no login provider or no root user is configured.
 
-### 5. nginx
+### 5. nginx, for port 80
 
-`/etc/nginx/sites-available/ubgf`, linked into `sites-enabled`:
+nginx refuses its whole configuration while a server block names a certificate that does not exist, and then keeps running the configuration it had, or does not start at all. So set it up in two steps: first port 80 alone, which is all Let's Encrypt needs to check the domain, then HTTPS once the certificate exists.
+
+The domain must already point at this server: an A record (and AAAA, for IPv6) for every name the site will use, `www` too if it is to work.
+
+`/etc/nginx/sites-available/ubgf`, for now:
 
 ```nginx
 server {
@@ -135,6 +143,57 @@ server {
     server_name ubgf.example.org;
 
     # Let's Encrypt checks the domain here; see the certificate step.
+    location /.well-known/acme-challenge/ {
+        root /var/www/letsencrypt;
+    }
+    location / {
+        proxy_pass http://127.0.0.1:3000;
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_set_header X-Forwarded-Proto $scheme;
+    }
+}
+```
+
+Link it into `sites-enabled`, remove the default site, and check that nginx serves the directory Let's Encrypt will look in:
+
+```sh
+sudo ln -s /etc/nginx/sites-available/ubgf /etc/nginx/sites-enabled/ubgf
+sudo rm -f /etc/nginx/sites-enabled/default
+sudo mkdir -p /var/www/letsencrypt/.well-known/acme-challenge
+echo ok | sudo tee /var/www/letsencrypt/.well-known/acme-challenge/test
+sudo nginx -t && sudo systemctl reload nginx
+curl -i http://ubgf.example.org/.well-known/acme-challenge/test     # 200 and "ok"
+```
+
+Do not go on until the last command answers `ok`: the certificate step fails in the same way otherwise.
+
+### 6. The certificate, then HTTPS
+
+Obtain the certificate with the script in `tools/certificate/` (its README has the details). `CERT_DOMAINS` takes several names, comma-separated (`"ubgf.example.org,www.ubgf.example.org"`); the first names the certificate. Choose them now: once the certificate exists the script only renews it, and a name added later needs certbot's `--expand` (see the README).
+
+```sh
+sudo mkdir -p /etc/ubgf
+sudo tee /etc/ubgf/certificate.conf <<'EOF'
+CERT_DOMAINS="ubgf.example.org"
+CERT_EMAIL="webmaster@example.org"
+CERT_WEBROOT="/var/www/letsencrypt"
+EOF
+
+sudo /srv/ubgf/tools/certificate/renew-certificate.sh --dry-run
+sudo /srv/ubgf/tools/certificate/renew-certificate.sh
+```
+
+Run the real request only after the dry run has succeeded: Let's Encrypt allows five failed validations per name per hour, and dry runs do not count.
+
+Then replace `/etc/nginx/sites-available/ubgf` with the full configuration, port 80 now redirecting to HTTPS:
+
+```nginx
+server {
+    listen 80;
+    server_name ubgf.example.org;
+
+    # Let's Encrypt checks the domain here when renewing.
     location /.well-known/acme-challenge/ {
         root /var/www/letsencrypt;
     }
@@ -162,28 +221,16 @@ server {
 }
 ```
 
+```sh
+sudo nginx -t && sudo systemctl reload nginx
+```
+
 - `X-Forwarded-For` gives the site the visitor's IP address, which the password login uses to slow down guessing from one address. Without it every visitor seems to come from nginx, and 20 wrong passwords from anyone would lock password login for everyone for a while. The site trusts the header only when `PUBLIC_URL` is an `https://` address, as in this setup.
 - `X-Forwarded-Proto` matters. The server trusts it (from one proxy) to know that the visitor used HTTPS, and will not set the session cookie otherwise. If login appears to succeed but the visitor is still logged out, check this header first.
 - Without `client_max_body_size`, uploading an image larger than 1 MB fails with an error from nginx, not from the site.
 - Keep port 3000 closed to the internet, so the Node server is only reachable through nginx.
 
-### 6. The certificate
-
-The HTTPS server block cannot start before the certificate exists. Enable the port 80 block first, then obtain the certificate with the script in `tools/certificate/` (its README has the details):
-
-```sh
-sudo mkdir -p /var/www/letsencrypt /etc/ubgf
-sudo tee /etc/ubgf/certificate.conf <<'EOF'
-CERT_DOMAINS="ubgf.example.org"
-CERT_EMAIL="webmaster@example.org"
-CERT_WEBROOT="/var/www/letsencrypt"
-EOF
-
-sudo /srv/ubgf/tools/certificate/renew-certificate.sh --dry-run
-sudo /srv/ubgf/tools/certificate/renew-certificate.sh
-```
-
-Then enable the HTTPS block, reload nginx, and have cron renew the certificate (`sudo crontab -e`):
+Last, have cron renew the certificate (`sudo crontab -e`); the script renews only within 30 days of expiry, and reloads nginx when it did:
 
 ```cron
 17 3 * * * /srv/ubgf/tools/certificate/renew-certificate.sh >> /var/log/ubgf-certificate.log 2>&1
@@ -241,9 +288,16 @@ To restore: stop the service, put the directory back, start the service.
 
 | symptom | likely cause |
 | --- | --- |
+| The service fails at once with status `203/EXEC` | `ExecStart` names a `node` that does not exist; use the path `command -v node` prints. |
 | The service stops at once with "SESSION_SECRET must be set in production" | `.env` is missing, unreadable for the `ubgf` user, or has no secret. |
 | The service stops with a message about `SUPER_USERS` | An entry is not written as `Name <email>`. |
 | The login page says no login provider is configured | No provider has both its id and its secret set. |
+| `nginx -t` fails with "cannot load certificate" | A server block names a certificate that does not exist yet, often the HTTPS block enabled before the certificate step, or one still naming `ubgf.example.org`. Enable only the port 80 block until the certificate exists. |
+| Let's Encrypt reports 404 for `/.well-known/acme-challenge/…` | nginx does not serve `/var/www/letsencrypt` for that name: another site (often `default`) answers, `server_name` does not match, or nginx still runs an older configuration because `nginx -t` fails. Check with the test file in step 5. |
+| Let's Encrypt reports "Connection refused" | nginx is not running (often after a failed restart; see `systemctl status nginx`), or port 80 is closed in the server's firewall. |
+| Let's Encrypt reports another IP address than the server's | The name's DNS record still points elsewhere, such as the old web hosting. Change the A record, or leave that name out of `CERT_DOMAINS` for now. |
+| A change to `.env` has no effect | The site was not restarted after it: `sudo systemctl restart ubgf`. |
+| Google answers "Error 401: invalid_client" | The client ID in `.env` is not the one in Google Cloud Console, often cut off when copied. A complete one starts with the project's number and a hyphen and ends with `.apps.googleusercontent.com`; the address `/auth/google` redirects to shows the one the site sends (`curl -sI https://ubgf.example.org/auth/google`). |
 | The provider shows a "redirect URI mismatch" error | The callback address registered with the provider differs from `PUBLIC_URL` plus `/auth/<provider>/callback`. |
 | Login returns to the site, still logged out | nginx does not send `X-Forwarded-Proto`, or `PUBLIC_URL` is not the `https://` address visitors use. |
 | "Inloggningen misslyckades" for a person who should have access | They are not added under Admin, or their Google or Facebook account uses another email address than the one they were added with. |

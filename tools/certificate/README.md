@@ -56,3 +56,10 @@ The script is silent when there is nothing to do, and exits with an error status
 - Port 80 must be reachable from the internet for the domain, also when the site itself only uses HTTPS.
 - Use `--dry-run` when trying things out. Let's Encrypt limits how many real certificates a domain may request per week, and failed attempts count against a separate limit.
 - Many certbot packages install their own timer that renews all certificates. That timer and this script do not conflict, but only this script reloads the web server with `CERT_RELOAD`.
+- `CERT_DOMAINS` is read when the first certificate is requested. Once it exists the script only renews it, and a name added to `CERT_DOMAINS` later is not added to it. To add one, run certbot once with the full list and `--expand`, keeping the certificate's name (the first domain); later renewals keep every name:
+
+  ```sh
+  sudo certbot certonly --cert-name example.org --domains example.org,www.example.org,new.example.org \
+    --expand --webroot --webroot-path /var/www/letsencrypt
+  ```
+- Every name must point at this server when the certificate is requested: Let's Encrypt checks each one, and one failing name fails the whole request.
