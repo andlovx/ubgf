@@ -19,6 +19,7 @@ import type { Settings } from '../api/types';
 import { NewsSections } from '../markdown/NewsSections';
 import { Menu } from '../menu/Menu';
 import { Applications } from './Applications';
+import { ContentSyncAlert } from './ContentSyncAlert';
 import { DiagramAdmin } from './DiagramAdmin';
 import { LibraryAdmin } from './LibraryAdmin';
 import { Page } from './Page';
@@ -217,6 +218,7 @@ export function Admin() {
       <Typography variant="h1" sx={{ mb: 2 }}>
         Administration
       </Typography>
+      <ContentSyncAlert />
       <Tabs
         value={tab.slug}
         variant="scrollable"

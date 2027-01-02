@@ -1,6 +1,7 @@
 import path from 'node:path';
 import { App } from './App.js';
 import { Config } from './Config.js';
+import { ContentRepo } from './ContentRepo.js';
 import { Db } from './Db.js';
 import { ImageStore } from './ImageStore.js';
 import { PageStore } from './PageStore.js';
@@ -11,11 +12,16 @@ export class Server {
   private readonly config: Config;
   private readonly db: Db;
   private readonly app: App;
+  private readonly contentRepo?: ContentRepo;
 
   constructor() {
     Server.loadEnvFile();
     this.config = new Config();
     this.db = new Db(this.config.databaseFile, this.config.superUsers);
+    const { contentGitBranch, contentDirs } = this.config;
+    if (contentGitBranch) {
+      this.contentRepo = new ContentRepo(Config.ROOT, contentGitBranch, contentDirs);
+    }
     this.app = new App(
       this.config,
       this.db,
@@ -23,6 +29,8 @@ export class Server {
       new PageStore(this.config.pagesDir, undefined, () => this.db.getSettings().home_news_until),
       new ImageStore(this.config.imagesDir),
       new ResultsStore(this.config.resultsDir),
+      undefined,
+      this.contentRepo,
     );
   }
 
@@ -37,7 +45,7 @@ export class Server {
 
   /** Starts listening, and shuts down cleanly on SIGINT or SIGTERM. */
   start(): void {
-    const { config, db } = this;
+    const { config, db, contentRepo } = this;
 
     // Express 5 also calls this callback when listening fails, with the error.
     const server = this.app.express.listen(config.port, (err?: Error) => {
@@ -52,6 +60,10 @@ export class Server {
       }
       console.log(`UBGF server listening on http://localhost:${config.port}`);
       if (config.devClientUrl) console.log(`Development: open the site at ${config.devClientUrl}`);
+      if (contentRepo) {
+        console.log(`Content changes are pushed to the branch ${config.contentGitBranch}.`);
+        contentRepo.start();
+      }
       if (!config.google && !config.facebook) {
         console.warn('No OAuth provider is configured; see .env.example.');
       }
@@ -64,7 +76,8 @@ export class Server {
 
     for (const signal of ['SIGINT', 'SIGTERM'] as const) {
       process.on(signal, () => {
-        server.close(() => {
+        server.close(async () => {
+          await contentRepo?.stop();
           db.close();
           process.exit(0);
         });

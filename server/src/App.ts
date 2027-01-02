@@ -3,6 +3,7 @@ import express, { type ErrorRequestHandler } from 'express';
 import { Api } from './Api.js';
 import { Auth } from './Auth.js';
 import type { Config } from './Config.js';
+import { ContentRepo } from './ContentRepo.js';
 import type { Db } from './Db.js';
 import { ImageStore } from './ImageStore.js';
 import { Library } from './Library.js';
@@ -20,7 +21,10 @@ import { Signups } from './Signups.js';
 export class App {
   readonly express = express();
 
-  /** `throttle` slows down password guessing; tests pass one without the pause. */
+  /**
+   * `throttle` slows down password guessing; tests pass one without the pause.
+   * `contentRepo` commits what is changed on the site; without it git is left alone.
+   */
   constructor(
     config: Config,
     db: Db,
@@ -28,6 +32,7 @@ export class App {
     images: ImageStore,
     results: ResultsStore,
     throttle = new LoginThrottle(),
+    contentRepo?: ContentRepo,
   ) {
     const app = this.express;
     app.disable('x-powered-by');
@@ -36,6 +41,13 @@ export class App {
     const signups = new Signups(db, throttle);
     const auth = new Auth(config, db, passwords, signups);
     auth.install(app);
+    if (contentRepo) {
+      // Every route that writes content files is under one of these.
+      app.use(['/api/pages', '/api/images', '/api/results'], contentRepo.recordChanges);
+    }
+    app.get('/api/content-sync', Auth.requireAdmin, async (_req, res) => {
+      res.json(contentRepo ? await contentRepo.status() : ContentRepo.DISABLED);
+    });
     // Before the other API routes, which end by answering 404 for anything unknown.
     app.use(
       '/api/results',

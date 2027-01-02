@@ -24,6 +24,11 @@ export class Config {
   readonly imagesDir: string;
   /** Where the players, tournaments and settings behind the results pages are stored. */
   readonly resultsDir: string;
+  /**
+   * The branch changes to the content are committed to and exchanged with GitHub
+   * on (`CONTENT_GIT_SYNC`), or null when the site leaves git alone.
+   */
+  readonly contentGitBranch: string | null;
   /** Built client to serve, or null when the Vite dev server serves it. */
   readonly clientDir: string | null;
   /** Vite dev server that page requests are redirected to in development, else null. */
@@ -51,6 +56,18 @@ export class Config {
     this.pagesDir = Config.resolve(env.PAGES_DIR, 'content/pages');
     this.imagesDir = Config.resolve(env.IMAGES_DIR, 'content/images');
     this.resultsDir = Config.resolve(env.RESULTS_DIR, 'content/results');
+    this.contentGitBranch =
+      env.CONTENT_GIT_SYNC === '1' ? env.CONTENT_GIT_BRANCH || 'master' : null;
+    if (this.contentGitBranch) {
+      for (const dir of this.contentDirs) {
+        const relative = path.relative(Config.ROOT, dir);
+        if (!relative || relative.split(path.sep)[0] === '..' || path.isAbsolute(relative)) {
+          throw new Error(
+            `CONTENT_GIT_SYNC: ${dir} is outside the repository; leave PAGES_DIR, IMAGES_DIR and RESULTS_DIR unset`,
+          );
+        }
+      }
+    }
     this.clientDir = this.production ? path.join(Config.ROOT, 'client/dist') : null;
     this.devClientUrl = this.production
       ? null
@@ -59,6 +76,11 @@ export class Config {
     this.google = Config.credentials(env, 'GOOGLE');
     this.facebook = Config.credentials(env, 'FACEBOOK');
     this.devLogin = !this.production && env.DEV_LOGIN === '1';
+  }
+
+  /** The directories with everything that is content in files, not in the database. */
+  get contentDirs(): string[] {
+    return [this.pagesDir, this.imagesDir, this.resultsDir];
   }
 
   private static resolve(value: string | undefined, fallback: string): string {

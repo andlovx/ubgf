@@ -26,6 +26,8 @@ A tournament's id is its file name, `yyyy-mm-dd-hhmm-name`. It carries the date 
 
 A match names its players by name or alias; `Bye` is a missing opponent. In a cup the winners of a round are those who play in the next round, and the last round names the tournament's `winner`. A Monrad tournament lists each round's `winners` instead. `wo` marks a walk-over: a win in Poängjakten, but not rated.
 
+On the live site every change to these files, and to the pages a rebuild writes, is committed and pushed to GitHub (`docs/deployment.md`). Change tournaments and players on the live site only: a rebuild rewrites many pages, so tournaments added both there and in a developer's clone almost always conflict, and the exchange then stops until someone has merged them by hand. Changes to these files that arrive from GitHub do not start a rebuild; commit the rebuilt pages with them, or press "Räkna om allt" on the site.
+
 ## The rules
 
 - **Rating** is the FIBS formula (`RatingFormula`): a match of length L moves up to `4 * sqrt(L)` points. Ratings change after every match. A bye and a walk-over are not rated.

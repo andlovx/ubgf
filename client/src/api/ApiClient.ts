@@ -6,6 +6,7 @@ import type {
   BookWishInput,
   BookWithLoan,
   CatalogueBook,
+  ContentSyncStatus,
   DiagramSettings,
   LoanInput,
   SignupInput,
@@ -229,6 +230,11 @@ export class ApiClient {
   /** "Räkna om allt": computes everything from the tournaments and writes the pages. */
   rebuildResults(): Promise<RebuildStatus> {
     return this.call('POST', '/api/results/rebuild');
+  }
+
+  /** Whether what is changed on the site reaches GitHub. */
+  contentSync(): Promise<ContentSyncStatus> {
+    return this.call('GET', '/api/content-sync');
   }
 
   // --- the library --------------------------------------------------------------

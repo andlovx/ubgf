@@ -208,6 +208,17 @@ export interface RebuildStatus {
   warnings: string[];
 }
 
+/** How the exchange of content with GitHub is going. */
+export interface ContentSyncStatus {
+  enabled: boolean;
+  ok: boolean;
+  lastSyncedAt: string | null;
+  /** How many commits wait to be pushed. */
+  pending: number;
+  /** What is wrong, in Swedish. */
+  error: string | null;
+}
+
 /** A tournament SBGF has registered that is not fetched yet, with what the server proposes. */
 export interface SbgfTournament {
   id: number;

@@ -2,7 +2,7 @@
 
 How to run the site in production. The Node server itself has few requirements; this document describes one complete setup around it: a Linux server with systemd, nginx in front, and a certificate from Let's Encrypt. Other setups work too, as long as they meet the requirements in the first section.
 
-The examples use `/srv/ubgf` for the code, `/var/lib/ubgf` for the data, a system user named `ubgf`, and `ubgf.example.org` as the domain. Replace them with your own.
+The examples use `/srv/ubgf` for the code and the content, `/var/lib/ubgf` for the database, a system user named `ubgf`, and `ubgf.example.org` as the domain. Replace them with your own.
 
 ## What the site needs
 
@@ -10,7 +10,8 @@ The examples use `/srv/ubgf` for the code, `/var/lib/ubgf` for the data, a syste
 - **One long-running process.** `node server/dist/index.js` serves the API, the login routes, the uploaded images and the built client. There is no separate web application server and no external database.
 - **HTTPS in front of it.** The Node server speaks plain HTTP on `PORT`. A web server (here nginx) must terminate HTTPS and forward to it, setting `X-Forwarded-Proto`. Login does not work over plain HTTP in production: with an `https://` `PUBLIC_URL` the session cookie is marked secure.
 - **A writable place for data** that survives updates and is backed up: the SQLite database, the pages and the uploaded images.
-- **Outbound access** to Google and Facebook, for login.
+- **Outbound access** to Google and Facebook, for login, and to GitHub, for the content.
+- **Git 2.38 or later**, for committing the content.
 
 Run a single instance. Sessions and users live in one SQLite file and rendered pages are cached in the process, so several instances behind a load balancer would not see each other's changes.
 
@@ -25,11 +26,16 @@ Three things change while the site runs:
 | Uploaded images | `content/images/` | `IMAGES_DIR` |
 | Players and tournaments | `content/results/` | `RESULTS_DIR` |
 
-By default all of them are inside the code checkout, and the pages, images and results there are tracked by git. That is convenient in development, but in production it means that editing a page in the browser modifies the checkout, and a later `git pull` can conflict with it.
+The pages, images and results are content, and stay in the checkout, `/srv/ubgf/content`, where git tracks them. With `CONTENT_GIT_SYNC=1` the site commits every change made to them in the browser and pushes it to GitHub, so the repository always has the site's content. Only the database is kept elsewhere, in `/var/lib/ubgf`: it holds personal data and is never committed.
 
-This guide therefore moves all of them to `/var/lib/ubgf`, outside the checkout. Updating the code then never touches the content, and one directory holds everything that must be backed up. The pages, images and results in the repository are copied there once, as the starting content.
+### How the content is exchanged with GitHub
 
-If you would rather keep the content in git, leave `PAGES_DIR`, `IMAGES_DIR` and `RESULTS_DIR` unset and commit the changes from the server regularly. Then the checkout on the server is the master copy of the content.
+- A change made on the site is committed at once, with the editor's name as author (never their email address), and pushed about ten seconds later. If GitHub cannot be reached the commits wait on the server; the site tries again every five minutes.
+- **What others push to `master` is fetched every five minutes.** Changes to `content/` then go live without any further step, so a mistake pushed there is published too. Changes to the code only update the source files: they do not run until the site is built and restarted (see Updating).
+- The site merges, and never rebases or force-pushes. If the same lines have been changed both on the site and on GitHub it merges nothing: the live page stays as it is, changes go on being committed on the server, and a warning is shown under Admin until someone has resolved it (see "Resolving a conflict").
+- Everything is pushed, drafts and pages for members included, and deleted text and images remain in the history. Keep the repository private.
+
+Without `CONTENT_GIT_SYNC` the site leaves git alone, and changes made in the browser are uncommitted changes in the checkout.
 
 ## First installation
 
@@ -40,19 +46,28 @@ sudo useradd --system --home /srv/ubgf --shell /usr/sbin/nologin ubgf
 sudo mkdir -p /srv/ubgf /var/lib/ubgf
 sudo chown ubgf:ubgf /srv/ubgf /var/lib/ubgf
 
-sudo -u ubgf git clone <repository url> /srv/ubgf
+# The key the site reads and writes the repository with
+sudo mkdir -p /etc/ubgf
+sudo ssh-keygen -t ed25519 -N '' -C 'ubgf site' -f /etc/ubgf/deploy_key
+sudo touch /etc/ubgf/known_hosts
+sudo chown ubgf:ubgf /etc/ubgf/deploy_key /etc/ubgf/known_hosts
+sudo cat /etc/ubgf/deploy_key.pub
+```
+
+Add the public key on GitHub, under the repository's Settings → Deploy keys, with **Allow write access**. If `master` is protected, the rule must let the deploy key push. The key can write to the whole repository, code included, so keep it on the server only. It lives in `/etc/ubgf` because the home directory of `ubgf` is the checkout.
+
+```sh
+sudo -u ubgf git clone \
+  -c core.sshCommand='ssh -i /etc/ubgf/deploy_key -o IdentitiesOnly=yes -o UserKnownHostsFile=/etc/ubgf/known_hosts' \
+  git@github.com:<owner>/<repository>.git /srv/ubgf
 cd /srv/ubgf
 sudo -u ubgf npm ci
 sudo -u ubgf npm run build
 ```
 
+The first connection asks whether to trust GitHub's host key: compare it with the fingerprints GitHub publishes, and answer yes. The site itself can never answer that question. `-c core.sshCommand` is saved in the clone, so the site and `git pull` use the same key.
+
 `npm run build` compiles the server to `server/dist` and the client to `client/dist`. The development dependencies are needed for it, so do not pass `--omit=dev` to `npm ci`.
-
-Copy the starting content out of the checkout:
-
-```sh
-sudo -u ubgf cp -r /srv/ubgf/content/pages /srv/ubgf/content/images /srv/ubgf/content/results /var/lib/ubgf/
-```
 
 ### 2. Configuration
 
@@ -71,14 +86,14 @@ FACEBOOK_CLIENT_ID=...
 FACEBOOK_CLIENT_SECRET=...
 
 DATABASE_FILE=/var/lib/ubgf/ubgf.sqlite
-PAGES_DIR=/var/lib/ubgf/pages
-IMAGES_DIR=/var/lib/ubgf/images
-RESULTS_DIR=/var/lib/ubgf/results
+
+CONTENT_GIT_SYNC=1
 ```
 
 - `PUBLIC_URL` is the address visitors use, without a trailing slash. The login callback addresses are built from it, and its `https://` is what turns on secure cookies.
 - `SESSION_SECRET` is required in production; the server refuses to start without it. Changing it later logs everyone out.
 - `SUPER_USERS` lists the root users as `Name <email>`. At least one is needed: nobody else can log in until a root user or an administrator has added them under Admin.
+- `CONTENT_GIT_SYNC=1` commits and pushes changes to the content, on the branch `CONTENT_GIT_BRANCH` names (`master` by default), which must be the one checked out. Leave `PAGES_DIR`, `IMAGES_DIR` and `RESULTS_DIR` unset: the server refuses to start with content outside the repository.
 - `DEV_LOGIN` has no effect in production, whatever it is set to.
 
 `NODE_ENV=production` is set by the service in the next step. It makes the server serve the built client and require the session secret.
@@ -113,6 +128,8 @@ WorkingDirectory=/srv/ubgf
 Environment=NODE_ENV=production
 ExecStart=/usr/bin/node server/dist/index.js
 Restart=on-failure
+# Let the site finish a git command that is running when it is stopped.
+KillMode=mixed
 
 [Install]
 WantedBy=multi-user.target
@@ -173,7 +190,6 @@ Do not go on until the last command answers `ok`: the certificate step fails in 
 Obtain the certificate with the script in `tools/certificate/` (its README has the details). `CERT_DOMAINS` takes several names, comma-separated (`"ubgf.example.org,www.ubgf.example.org"`); the first names the certificate. Choose them now: once the certificate exists the script only renews it, and a name added later needs certbot's `--expand` (see the README).
 
 ```sh
-sudo mkdir -p /etc/ubgf
 sudo tee /etc/ubgf/certificate.conf <<'EOF'
 CERT_DOMAINS="ubgf.example.org"
 CERT_EMAIL="webmaster@example.org"
@@ -263,24 +279,70 @@ The import refuses to run when the library already has books, so it cannot add t
 
 ```sh
 cd /srv/ubgf
-sudo -u ubgf git pull
+sudo systemctl stop ubgf
+sudo -u ubgf git pull --no-rebase
 sudo -u ubgf npm ci
 sudo -u ubgf npm run build
-sudo systemctl restart ubgf
+sudo systemctl start ubgf
 ```
 
+- The site is stopped first so that it does not run git at the same time. `--no-rebase` merges, in case changes made on the site are waiting to be pushed.
+- **"Already up to date" does not mean that the new code is running.** The site fetches from GitHub itself, so the source may have arrived earlier; it runs only after the build and the restart. Always do every step.
+- For the same reason, update the site before running one of the command-line tools (`npm run results:rebuild` and the others) if new code may have arrived: they run from the source.
 - Database changes are applied automatically when the server starts. They only go forwards, so take a backup before an update that changes the database (the commit will touch `MIGRATIONS` in `server/src/Db.ts`).
-- The restart takes a second or two. Logged-in users stay logged in, since sessions are in the database.
+- The site is down while it is built, a minute or so. Logged-in users stay logged in, since sessions are in the database.
 - New variables are described in `.env.example`; compare it with your `.env` after pulling.
-- With the content in `/var/lib/ubgf`, changes to `content/` in the repository do not reach the live site. Copy over what you want by hand.
+
+### Moving the content into the checkout
+
+An installation made before `CONTENT_GIT_SYNC` existed has its live content in `/var/lib/ubgf`. To move it, first make the deploy key as in step 1 and name it in the existing checkout:
+
+```sh
+cd /srv/ubgf
+sudo -u ubgf git config core.sshCommand 'ssh -i /etc/ubgf/deploy_key -o IdentitiesOnly=yes -o UserKnownHostsFile=/etc/ubgf/known_hosts'
+sudo -u ubgf git remote set-url origin git@github.com:<owner>/<repository>.git
+```
+
+Then stop the site, back up, and copy the live content over the checkout's:
+
+```sh
+sudo systemctl stop ubgf
+sudo cp -a /var/lib/ubgf /var/lib/ubgf.backup
+sudo -u ubgf git pull --no-rebase
+sudo -u ubgf cp -r /var/lib/ubgf/pages /var/lib/ubgf/images /var/lib/ubgf/results content/
+sudo -u ubgf git status
+sudo -u ubgf git diff
+```
+
+Review the differences: the live content replaces what the repository had, so a change made only in the repository shows up as undone. Restore such files with `git checkout -- <file>`. Files deleted on the site are still in the checkout; delete them there too. Then commit, remove `PAGES_DIR`, `IMAGES_DIR` and `RESULTS_DIR` from `.env`, add `CONTENT_GIT_SYNC=1`, and build and start as under Updating:
+
+```sh
+sudo -u ubgf git add content
+sudo -u ubgf git -c user.name='UBGF webbplats' -c user.email=site@ubgf.invalid commit -m 'Bring over the content of the live site'
+```
+
+When the site has run well for a while, remove `pages`, `images` and `results` from `/var/lib/ubgf`, and the backup.
+
+### Resolving a conflict
+
+When Admin says that the same content has been changed both here and on GitHub:
+
+```sh
+cd /srv/ubgf
+sudo systemctl stop ubgf
+sudo -u ubgf git fetch
+sudo -u ubgf git -c user.name='UBGF webbplats' -c user.email=site@ubgf.invalid merge origin/master
+```
+
+Git names the files in conflict. Edit each one, or keep one side of it: `git checkout --ours <file>` for the site's version, `--theirs` for GitHub's. Then, all as the `ubgf` user, `git add` the files and run `git commit` with the same two `-c` settings. Start the site again; it pushes the result. Do not start it before the merge is committed, since visitors would see the conflict markers.
+
+If the conflict is in the results (`content/results`, or pages written by "Räkna om allt"), settle the files in `content/results` first, take either side of the pages, and press "Räkna om allt" once the site runs.
 
 ## Backups
 
-Back up `/var/lib/ubgf` and `/srv/ubgf/.env`. Everything else can be recreated from the repository.
+Back up `/var/lib/ubgf` and `/srv/ubgf/.env`. The code and the content can be recreated from the repository, as long as Admin shows no warning that changes are waiting. A new deploy key can be made at any time.
 
 The database is in use while the site runs, and it keeps recent changes in a second file beside it (`ubgf.sqlite-wal`). Copying only `ubgf.sqlite` can therefore give an incomplete backup. Either stop the service while copying the directory, or copy the whole directory including the `-wal` and `-shm` files and accept that the newest changes may be missing.
-
-The pages and images are ordinary files and can be copied at any time.
 
 To restore: stop the service, put the directory back, start the service.
 
@@ -305,4 +367,6 @@ To restore: stop the service, put the directory back, start the service.
 | A root user has forgotten their password | Set a new one on the server with `npm run password:set -- <email>`. |
 | Uploading a large image fails | `client_max_body_size` is missing in nginx. |
 | The site shows a blank page or "Cannot GET /" | `NODE_ENV=production` is not set, or the client was not built. |
-| Edited pages are gone after an update | `PAGES_DIR` is unset, so the pages lived in the checkout and the update replaced them. |
+| The service stops with a message about `CONTENT_GIT_SYNC` | `PAGES_DIR`, `IMAGES_DIR` or `RESULTS_DIR` names a directory outside the repository. Remove them from `.env`. |
+| Admin warns that changes have not been sent to GitHub | The warning gives the reason, and `journalctl -u ubgf` has git's own message after "Content sync:". "Permission denied (publickey)": the key is not added on GitHub, or not readable for `ubgf`. "Host key verification failed": connect once by hand, `sudo -u ubgf git fetch` in `/srv/ubgf`. "read only": the deploy key lacks write access. |
+| The journal says that `index.lock` exists | A git command was interrupted. Check that no git command is running, then delete `/srv/ubgf/.git/index.lock`. |
