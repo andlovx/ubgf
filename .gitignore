@@ -2,6 +2,8 @@ node_modules/
 /scratch/
 dist/
 .env
+.cache/
+.npm/
 data/
 *.log
 content/results/status.json
