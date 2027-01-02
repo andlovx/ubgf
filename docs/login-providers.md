@@ -77,24 +77,26 @@ Official guide: [Manage OAuth Clients](https://support.google.com/cloud/answer/1
 
 You need a Facebook account, registered as a developer at [Meta for Developers](https://developers.facebook.com/) (free; it asks you to confirm your account).
 
-1. At Meta for Developers, open **My Apps** and choose **Create app**.
-2. Give the app a name ("UBGF") and a contact email address.
-3. As use case, choose **Authenticate and request data from users with Facebook Login**.
-4. In the app's dashboard, open that use case to customise it:
-   - Under **Permissions**, add **email**. `public_profile` is there from the start. Without `email` Facebook does not tell the site the visitor's address, and nobody can log in.
-   - Under **Settings**, add the Facebook callback address from the table above to **Valid OAuth Redirect URIs**.
-5. Open **App settings > Basic**. The **App ID** and the **App secret** are there (click "Show" for the secret). Copy them into `.env`:
+1. Open [Create an app](https://developers.facebook.com/apps/creation/) (or **My Apps** and **Create app**). Meta goes through five screens; click **Next** after each:
+   - **App details:** the app's name ("UBGF") and a contact email address.
+   - **Use cases:** choose **Authenticate and request data from users with Facebook Login**. A use case cannot be removed later, so choose only this one.
+   - **Business:** the site needs no business portfolio. Choose **I don't want to connect a business portfolio yet.**
+   - **Requirements:** information only, such as that some permissions need App Review. The ones the site uses do not; see step 2.
+   - **Overview:** check it, and click **Go to dashboard**.
+2. In the dashboard, click **Use cases** in the menu on the left (or its pencil icon), then the Facebook Login use case, to see its permissions. `public_profile` is there from the start. If **email** is not listed as added, click **Add** next to it. Without `email` Facebook does not tell the site the visitor's address, and nobody can log in. Neither permission needs App Review.
+3. Open **Facebook Login** and its **Settings** (under **Products** in the menu on the left, or within the use case). Under **Client OAuth Settings**, add the Facebook callback address from the table above to **Valid OAuth Redirect URIs** and save. Meta requires Strict Mode, so the address must match exactly, and **Enforce HTTPS** is on, so it must be the `https://` one.
+4. Open **App settings > Basic**. The **App ID** and the **App secret** are there (click **Show** for the secret). Copy them into `.env`, and restart the site:
 
    ```sh
    FACEBOOK_CLIENT_ID=123456789012345
    FACEBOOK_CLIENT_SECRET=0123456789abcdef0123456789abcdef
    ```
 
-6. Publish the app. A new app is in **development mode**, where only people with a role on the app (you, and others you add under **App roles**) can log in. To let every member log in it must be switched to **live**. Meta asks for some details first, under App settings > Basic: at least a link to a privacy policy, and usually an app icon and a category. Depending on Meta's current rules it may also ask you to verify your identity or business.
+5. Until now the app is in **development mode**, where only people with a role on the app (you, and others you add under **App roles**) can log in. Try the login yourself first. To let every member log in, publish it: **Publish > Go live**, then the **Go live** button at the bottom right. Meta asks for some details under **App settings > Basic** first. Its documentation marks the **Display name**, **Contact email**, **Terms of Service URL**, **App icon**, **Category** and **App purpose** as needed for live mode, and the dashboard may also ask for a **Privacy policy URL** and a **User data deletion** URL or instructions. Business verification is not required to go live for an app that only uses `public_profile` and `email`.
 
-In development mode Facebook accepts `http://localhost` callback addresses without them being listed, so testing on your own computer needs no extra setting.
+For trying it on your own computer, add the local callback too (`http://localhost:5173/auth/facebook/callback`) under **Valid OAuth Redirect URIs**; Meta's documentation does not promise that local addresses are accepted without it.
 
-Official guides: [Facebook Login use case](https://developers.facebook.com/docs/development/create-an-app/facebook-login-use-case) and [Create an app](https://developers.facebook.com/documentation/facebook-login/create-an-app).
+Official guides: [Create an app](https://developers.facebook.com/docs/development/create-an-app/), [Facebook Login use case](https://developers.facebook.com/docs/development/create-an-app/facebook-login-use-case), [Login security](https://developers.facebook.com/docs/facebook-login/security/) (redirect addresses, Strict Mode), [App modes](https://developers.facebook.com/docs/development/build-and-test/app-modes) and [Publishing](https://developers.facebook.com/docs/development/release/).
 
 ## Trying it on your own computer
 
@@ -107,7 +109,7 @@ GOOGLE_CLIENT_SECRET=...
 SUPER_USERS="Your Name <the address of your Google account>"
 ```
 
-Register `http://localhost:5173/auth/google/callback` as a redirect URI at Google, start the site with `npm run dev`, and log in at <http://localhost:5173/login>. Both providers allow plain `http` for `localhost` only.
+Register `http://localhost:5173/auth/google/callback` as a redirect URI at Google, start the site with `npm run dev`, and log in at <http://localhost:5173/login>. Google allows plain `http` for `localhost` only. At Facebook, list the local address as well (see the Facebook section); if its **Enforce HTTPS** setting refuses it, test Facebook login on the real `https://` address instead.
 
 It is common to make separate credentials for development and production (a second client at Google, a second app at Facebook), so that testing never involves the real secret.
 
