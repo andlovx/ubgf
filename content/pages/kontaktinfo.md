@@ -2,6 +2,7 @@
 title: Kontakt
 visibility: public
 ---
+
 #### Om du har några frågor gällande Uppsala Backgammonförening kan du kontakta någon av följande:
 
 [Johan Norberg](mailto:johan.norberg@lfv.se) (johan.norberg@lfv.se), Ordförande, styrelseledamot, tävlingsansvarig och webbfixare
@@ -14,5 +15,3 @@ visibility: public
 [UBGF:s Youtube-kanal](https://www.youtube.com/channel/UCmxAPhu4HMrlneCtXI1xZkA)
 [UBGF:s Facebook-grupp](https://www.facebook.com/groups/uppsalabg/)
 [UBGF:s Discord](https://discord.gg/cg84uzEBBf)
-
-Test#2
